@@ -238,6 +238,7 @@ Leurs répliques n'utilisent que « neutre » (sauf Vaelor : une colère), donc 
 | `vashti` | (0, 0, 1024, 1024) | (510, 592) | — | (26/11) |
 | `vask` | (3, 14, 1013, 1024) | (595, 410) | — | (26/11) |
 | `ibrek` | (0, 0, 1024, 1024) | (602, 525) | — | Vulpin (26/11) |
+| `ferrand` | (0, 27, 997, 1024) | (610, 425) | — | expert en antiquités, lunettes (généré le 26/11, intégré le 9/12) |
 
 Deuxième série faite à 14 h. **Durna** (49, 55, 1018, 1024), bouche (392, 410), lueur orange + braises : faite. Le 26/11, Gemini renvoyait souvent « I encountered an error » sur les retouches (yeux fermés) : relancer la même demande, compter 3 à 5 min par image. Plusieurs bustes de la 2e série ont un bas arrondi malgré la consigne : à refaire si le groupe trouve que ça se voit trop dans les dialogues.
 
