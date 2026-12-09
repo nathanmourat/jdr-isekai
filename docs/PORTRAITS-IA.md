@@ -239,6 +239,13 @@ Leurs répliques n'utilisent que « neutre » (sauf Vaelor : une colère), donc 
 | `vask` | (3, 14, 1013, 1024) | (595, 410) | — | (26/11) |
 | `ibrek` | (0, 0, 1024, 1024) | (602, 525) | — | Vulpin (26/11) |
 | `ferrand` | (0, 27, 997, 1024) | (610, 425) | — | expert en antiquités, lunettes (généré le 26/11, intégré le 9/12) |
+| `gareth` | (0, 8, 1016, 1024) | (575, 490) | — | fermier, chapeau de paille, manche de fourche (9/12) |
+| `thaliel` | (5, 28, 1001, 1024) | (567, 460) | — | elfe aubergiste, tablier vert (9/12) |
+| `mirwen` | (13, 40, 997, 1024) | (585, 435) | lucioles | elfe âgée, tresse aux graines (9/12) |
+| `tobin` | (18, 18, 1024, 1024) | (455, 498) | — | apprenti de l'Ordre, 19 ans (9/12) |
+| `mentor` | (65, 65, 1024, 1024) | (370, 462) | — | Maître Orlo ; la 1re retouche « yeux fermés » avait changé la pose : redemandée (9/12) |
+| `kezir` | (18, 18, 1024, 1024) | (440, 445) | lueur dorée + ombre | voilé, bouche cachée par le voile (9/12) |
+| `sirene` | (5, 43, 986, 1024) | (582, 460) | lueur turquoise + magie | Néréa ; la 1re version avait un haut d'algues trop ajusté : retouchée en tunique ample + châle (9/12) |
 
 Deuxième série faite à 14 h. **Durna** (49, 55, 1018, 1024), bouche (392, 410), lueur orange + braises : faite. Le 26/11, Gemini renvoyait souvent « I encountered an error » sur les retouches (yeux fermés) : relancer la même demande, compter 3 à 5 min par image. Plusieurs bustes de la 2e série ont un bas arrondi malgré la consigne : à refaire si le groupe trouve que ça se voit trop dans les dialogues.
 
