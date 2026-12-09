@@ -1,0 +1,17 @@
+{
+ "taille": 512,
+ "expressions": {
+  "neutre": {
+   "bouche": [
+    0.3858,
+    0.4818
+   ],
+   "largeur": 0.06,
+   "ouverte": false,
+   "cou": [
+    0.3858,
+    0.5568
+   ]
+  }
+ }
+}

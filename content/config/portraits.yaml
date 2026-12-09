@@ -56,3 +56,10 @@ portraits:
     vask: { lueur: null, particules: null }
     ibrek: { lueur: null, particules: null }
     ferrand: { lueur: null, particules: null }
+    gareth: { lueur: null, particules: null }
+    thaliel: { lueur: null, particules: null }
+    mirwen: { lueur: null, particules: lucioles }
+    tobin: { lueur: null, particules: null }
+    mentor: { lueur: null, particules: null }
+    kezir: { lueur: "#e0b040", particules: ombre }
+    sirene: { lueur: "#70d0c0", particules: magie }
