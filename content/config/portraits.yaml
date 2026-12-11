@@ -63,3 +63,6 @@ portraits:
     mentor: { lueur: null, particules: null }
     kezir: { lueur: "#e0b040", particules: ombre }
     sirene: { lueur: "#70d0c0", particules: magie }
+    rival: { lueur: null, particules: null }
+    ami-enfance: { lueur: null, particules: null }
+    lyss: { lueur: null, particules: braises }
