@@ -246,6 +246,9 @@ Leurs répliques n'utilisent que « neutre » (sauf Vaelor : une colère), donc 
 | `mentor` | (65, 65, 1024, 1024) | (370, 462) | — | Maître Orlo ; la 1re retouche « yeux fermés » avait changé la pose : redemandée (9/12) |
 | `kezir` | (18, 18, 1024, 1024) | (440, 445) | lueur dorée + ombre | voilé, bouche cachée par le voile (9/12) |
 | `sirene` | (5, 43, 986, 1024) | (582, 460) | lueur turquoise + magie | Néréa ; la 1re version avait un haut d'algues trop ajusté : retouchée en tunique ample + châle (9/12) |
+| `rival` | (26, 26, 1024, 1024) | (435, 525) | — | Cassian, dessiné vers 14 ans (11/12) |
+| `ami-enfance` | (10, 10, 1024, 1024) | (460, 500) | — | Pipa, dessinée vers 14 ans (11/12) |
+| `lyss` | (0, 0, 1024, 1024) | (475, 492) | braises | air d'une jeune femme d'environ 20 ans ; 1re discussion abandonnée (Gemini redessinait tout pour les yeux fermés) (11/12) |
 
 Deuxième série faite à 14 h. **Durna** (49, 55, 1018, 1024), bouche (392, 410), lueur orange + braises : faite. Le 26/11, Gemini renvoyait souvent « I encountered an error » sur les retouches (yeux fermés) : relancer la même demande, compter 3 à 5 min par image. Plusieurs bustes de la 2e série ont un bas arrondi malgré la consigne : à refaire si le groupe trouve que ça se voit trop dans les dialogues.
 
