@@ -1,20 +1,92 @@
 # Textes de content/campagne/saison-1/chapitre-6/epilogues.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Épilogue — Printemps 1030
+  en: Epilogue — Spring 1030
+  es: Epílogo — Primavera de 1030
+  de: Epilog — Frühling 1030
+  ja: エピローグ — 1030年、春
 - fr: Printemps 1030. Dix-huit ans après l'Appel, vous marchez dans les rues de Lysmont. Les enfants vous montrent du doigt. Les vieux vous saluent. Les marchands vous font des prix.
+  en: Spring 1030. Eighteen years after the Calling, you walk through the streets of Lysmont. Children point at you. Old folk greet you. Merchants give you discounts.
+  es: Primavera de 1030. Dieciocho años después de la Llamada, caminas por las calles de Lysmont. Los niños te señalan con el dedo. Los viejos te saludan. Los mercaderes te hacen descuentos.
+  de: Frühling 1030. Achtzehn Jahre nach dem Ruf gehst du durch die Straßen von Lysmont. Die Kinder zeigen auf dich. Die Alten grüßen dich. Die Händler machen dir gute Preise.
+  ja: 1030年、春。召喚から十八年、リスモンの通りを歩く。子どもたちが指をさし、年寄りが会釈し、商人が値引きしてくれる。
 - fr: La broche du rang S brille sur votre poitrine. À la Guilde, Dame Rowena a fait accrocher votre portrait au-dessus du tableau des contrats. Les jeunes recrues vous demandent des autographes.
+  en: The rank S brooch shines on your chest. At the Guild, Lady Rowena has had your portrait hung above the contract board. Young recruits ask you for autographs.
+  es: El broche de rango S brilla en tu pecho. En el Gremio, Dama Rowena ha mandado colgar tu retrato encima del tablón de contratos. Los jóvenes reclutas te piden autógrafos.
+  de: Die Brosche des Rangs S glänzt an deiner Brust. In der Gilde hat Dame Rowena dein Porträt über dem Auftragsbrett aufhängen lassen. Die jungen Rekruten bitten dich um Autogramme.
+  ja: 胸にはSランクのブローチが輝く。ギルドでは、ロウェナ夫人が依頼板の上に肖像画を飾らせた。若い新人たちが、サインをねだってくる。
 - fr: Sur vos terres, à la lisière de Sylvenoire, les champs ont été replantés. Les miliciens qui ont tenu la porte de Fort-Aube sont rentrés chez eux en héros. On a donné votre nom au moulin.
+  en: On your lands, at the edge of Sylvenoire, the fields have been replanted. The militiamen who held the gate of Fort-Aube have come home as heroes. The mill has been given your name.
+  es: En tus tierras, en el lindero de Sylvenoire, se han vuelto a plantar los campos. Los milicianos que defendieron la puerta de Fort-Aube han vuelto a casa como héroes. Al molino le han puesto tu nombre.
+  de: Auf deinem Land am Rand von Sylvenoire sind die Felder neu bestellt. Die Milizionäre, die das Tor von Fort-Aube hielten, sind als Helden heimgekehrt. Die Mühle trägt jetzt deinen Namen.
+  ja: シルヴェノワールのほとりの領地では、畑に再び種がまかれた。フォール＝オーブの門を守った民兵たちは、英雄として帰ってきた。風車には、領主の名がつけられた。
 - fr: Aveline de Castelroc ne vous quitte plus. « Une capitaine a besoin de quelqu'un à protéger », dit-elle. Personne n'est dupe.
+  en: Aveline de Castelroc no longer leaves your side. “A captain needs someone to protect,” she says. Nobody is fooled.
+  es: Aveline de Castelroc ya no se separa de ti. «Una capitana necesita a alguien a quien proteger», dice. No engaña a nadie.
+  de: Aveline de Castelroc weicht nicht mehr von deiner Seite. „Als Hauptmann braucht man jemanden, den man beschützen kann“, sagt sie. Niemand fällt darauf herein.
+  ja: アヴリーヌ・ド・カステルロックは、もうそばを離れない。「隊長には、守る相手が必要だからな」と言う。それを真に受ける者はいない。
 - fr: Séraphine vous écrit toutes les semaines, de longues lettres pleines de lois à changer et de dessins dans les marges.
+  en: Séraphine writes to you every week, long letters full of laws to change and drawings in the margins.
+  es: Serafina te escribe todas las semanas, largas cartas llenas de leyes por cambiar y de dibujos en los márgenes.
+  de: Séraphine schreibt dir jede Woche lange Briefe voller Gesetze, die es zu ändern gilt, und mit Zeichnungen am Rand.
+  ja: セラフィーヌからは毎週、長い手紙が届く。改めたい法のことがびっしりと、余白には絵が描いてある。
 - fr: Kaya débarque sans prévenir, deux fois par mois, avec un contrat « trop facile pour moi toute seule ».
+  en: Kaya turns up unannounced, twice a month, with a contract that is “too easy for me on my own”.
+  es: Kaya se presenta sin avisar, dos veces al mes, con un contrato «demasiado fácil para mí sola».
+  de: Kaya taucht zweimal im Monat unangekündigt auf, mit einem Auftrag, der „für mich allein zu leicht“ ist.
+  ja: カヤは月に二度、予告もなく押しかけてくる。「あたし一人じゃ簡単すぎる」依頼を持って。
 - fr: Elianne passe vous voir chaque dimanche, et vous marchez longtemps, sans rien dire. C'est le meilleur moment de la semaine.
+  en: Elianne comes to see you every Sunday, and you walk for a long time, without a word. It is the best moment of the week.
+  es: Elianne pasa a verte todos los domingos, y camináis largo rato, sin decir nada. Es el mejor momento de la semana.
+  de: Elianne besucht dich jeden Sonntag, und ihr geht lange spazieren, ohne ein Wort. Es ist der schönste Moment der Woche.
+  ja: エリアンヌは日曜ごとに訪ねてくる。二人で長いこと、何も言わずに歩く。一週間でいちばんいい時間だ。
 - fr: Nadja vous a réservé une part de la Maison Kesh. « Associé à vie. C'est dans le contrat. Lis les petites lignes. »
+  en: Nadja has set aside a share of the House of Kesh for you. “Partners for life. It's in the contract. Read the small print.”
+  es: Nadja te ha reservado una parte de la Casa Kesh. «Sociedad de por vida. Está en el contrato. Lee la letra pequeña.»
+  de: Nadja hat dir einen Anteil am Haus Kesh reserviert. „Partnerschaft auf Lebenszeit. Steht im Vertrag. Lies das Kleingedruckte.“
+  ja: ナジャは、ケシュ商会の持ち分を取っておいてくれた。「終身の共同経営よ。契約書に書いてあるわ。小さい字も読んでね」
 - fr: Ilyssë vous envoie chacun de ses livres, dédicacés d'une phrase sarcastique, différente à chaque fois.
+  en: Ilyssë sends you each of her books, inscribed with a sarcastic sentence, different every time.
+  es: Ilyssë te envía cada uno de sus libros, dedicado con una frase sarcástica, distinta cada vez.
+  de: Ilyssë schickt dir jedes ihrer Bücher, mit einer sarkastischen Widmung, jedes Mal einer anderen.
+  ja: イリッセは本を出すたび送ってくれる。皮肉な献辞つきで。毎回、文句が違う。
 - fr: Ysoria atterrit parfois dans votre jardin, au milieu de la nuit, avec le petit Atchoum, pour « vérifier que tout va bien ».
+  en: Ysoria sometimes lands in your garden in the middle of the night, with little Achoo, to “check that all is well”.
+  es: Ysoria aterriza a veces en tu jardín, en mitad de la noche, con el pequeño Achís, para «comprobar que todo va bien».
+  de: Ysoria landet manchmal mitten in der Nacht mit dem kleinen Hatschi in deinem Garten, um „nachzusehen, ob alles in Ordnung ist“.
+  ja: イゾリアは時おり真夜中に、小さなハクションを連れて庭へ舞い降りる。「無事かどうか、確かめに来た」のだそうだ。
 - fr: Morra et Lyss viennent dîner chez vous tous les mois. Morra apporte le pain. Lyss pose mille questions.
+  en: Morra and Lyss come to dinner at your place every month. Morra brings the bread. Lyss asks a thousand questions.
+  es: Morra y Lyss vienen a cenar a tu casa todos los meses. Morra trae el pan. Lyss hace mil preguntas.
+  de: Morra und Lyss kommen jeden Monat zu dir zum Abendessen. Morra bringt das Brot mit. Lyss stellt tausend Fragen.
+  ja: モッラとリスは毎月、夕食に来る。モッラはパンを持ってきて、リスは質問を千個する。
 - fr: Mais d'abord, il y a eu la porte. Ce mois-là, au sommet de la Citadelle, vous avez regardé longtemps les lumières de votre ancien monde. Puis il a fallu choisir.
+  en: But first, there was the door. That month, at the summit of the Citadel, you looked for a long time at the lights of your old world. Then you had to choose.
+  es: Pero antes estuvo la puerta. Aquel mes, en la cima de la Ciudadela, miraste largo rato las luces de tu antiguo mundo. Luego hubo que elegir.
+  de: Doch zuerst war da die Tür. In jenem Monat hast du an der Spitze der Zitadelle lange auf die Lichter deiner alten Welt geblickt. Dann musstest du wählen.
+  ja: だがその前に、扉のことがあった。あの月、城塞の頂で、かつての世界の灯りを長いこと眺めた。そして、選ばなければならなかった。
 - fr: Rester à Velmaris. Ce monde est devenu le vôtre.
+  en: Stay in Velmaris. This world has become yours.
+  es: Quedarte en Velmaris. Este mundo se ha convertido en el tuyo.
+  de: In Velmaris bleiben. Diese Welt ist deine geworden.
+  ja: ヴェルマリスに残る。ここはもう、自分の世界だ。
 - fr: Rentrer chez vous, en promettant de revenir un jour.
+  en: Go home, promising to come back one day.
+  es: Volver a casa, con la promesa de regresar algún día.
+  de: Nach Hause gehen und versprechen, eines Tages zurückzukommen.
+  ja: いつか戻ると約束し、元の世界へ帰る。
 - fr: Quand la porte s'est refermée, vous avez senti quelque chose se fermer aussi en vous. Puis s'ouvrir, autrement. Velmaris. Chez vous.
+  en: When the door closed, you felt something close inside you too. Then open, differently. Velmaris. Home.
+  es: Cuando la puerta se cerró, sentiste que algo se cerraba también dentro de ti. Y luego se abría, de otra manera. Velmaris. Tu casa.
+  de: Als sich die Tür schloss, hast du gespürt, wie sich auch in dir etwas schloss. Und sich dann öffnete, auf andere Weise. Velmaris. Dein Zuhause.
+  ja: 扉が閉じたとき、自分の中でも何かが閉じるのを感じた。そして、別の形で開いた。ヴェルマリス。我が家だ。
 - fr: Vous avez franchi la porte avec un sac, une épée, et une lettre pour chacun de ceux qui restaient. De l'autre côté, il paraît que vous n'aviez pas vieilli d'un jour. Ilyssë dit qu'une porte, ça peut se rouvrir. Un jour. Peut-être en saison 2.
+  en: You went through the door with a bag, a sword, and a letter for each of those who stayed. On the other side, it seems you had not aged a day. Ilyssë says a door can always be opened again. One day. Perhaps in season 2.
+  es: Cruzaste la puerta con una bolsa, una espada y una carta para cada uno de los que se quedaban. Al otro lado, parece que no habías envejecido ni un día. Ilyssë dice que una puerta puede volver a abrirse. Algún día. Quizá en la temporada 2.
+  de: Du bist mit einer Tasche, einem Schwert und einem Brief für jeden der Zurückbleibenden durch die Tür gegangen. Auf der anderen Seite warst du anscheinend keinen Tag gealtert. Ilyssë sagt, eine Tür kann man wieder öffnen. Eines Tages. Vielleicht in Staffel 2.
+  ja: 荷物ひとつと剣を持ち、残る人々それぞれに手紙を残して、扉をくぐった。向こう側では、一日も年を取っていなかったらしい。扉はまた開けられる、とイリッセは言う。いつの日か。ひょっとしたら、シーズン2で。
 - fr: Le soir tombe sur Lysmont. Quelque part, une auberge allume ses lanternes. Une nouvelle histoire attend. Elle attend toujours.
+  en: Evening falls on Lysmont. Somewhere, an inn is lighting its lanterns. A new story is waiting. There is always one waiting.
+  es: Cae la tarde sobre Lysmont. En algún lugar, una posada enciende sus linternas. Una nueva historia espera. Siempre espera.
+  de: Der Abend senkt sich über Lysmont. Irgendwo zündet ein Gasthaus seine Laternen an. Eine neue Geschichte wartet. Sie wartet immer.
+  ja: リスモンに夕闇が下りる。どこかの宿屋が、灯籠に火を入れる。新しい物語が待っている。いつだって、待っている。

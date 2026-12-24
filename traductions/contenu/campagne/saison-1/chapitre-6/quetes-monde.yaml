@@ -1,22 +1,102 @@
 # Textes de content/campagne/saison-1/chapitre-6/quetes-monde.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Le dernier écuyer
+  en: The Last Squire
+  es: El último escudero
+  de: Der letzte Knappe
+  ja: 最後の従者
 - fr: Dans la Forêt pétrifiée, une statue de chevalier murmure. Les ombres du Voile se nourrissent de ses souvenirs.
+  en: In the Petrified Forest, a statue of a knight is whispering. The shades of the Veil feed on its memories.
+  es: En el Bosque petrificado, una estatua de caballero susurra. Las sombras del Velo se alimentan de sus recuerdos.
+  de: Im Versteinerten Wald flüstert die Statue eines Ritters. Die Schatten des Schleiers nähren sich von ihren Erinnerungen.
+  ja: 石化した森で、騎士の像がささやいている。ヴェールの影が、その記憶を食らっているのだ。
 - fr: Trouver la statue qui murmure, dans la Forêt pétrifiée.
+  en: Find the whispering statue in the Petrified Forest.
+  es: Encontrar la estatua que susurra, en el Bosque petrificado.
+  de: Die flüsternde Statue im Versteinerten Wald finden.
+  ja: 石化した森で、ささやく像を見つける。
 - fr: Montrer l'insigne à la Sergente Valka, au Relais de la Guilde du camp.
+  en: Show the badge to Sergeant Valka at the camp's Guild office.
+  es: Mostrar la insignia a la sargento Valka, en la oficina del Gremio del campamento.
+  de: Feldwebel Valka im Gildenkontor des Lagers das Abzeichen zeigen.
+  ja: 陣営のギルド支部で、ヴァルカ軍曹に徽章を見せる。
 - fr: Insigne de la Compagnie du Seuil
+  en: Badge of the Company of the Threshold
+  es: Insignia de la Compañía del Umbral
+  de: Abzeichen der Kompanie der Schwelle
+  ja: 境界隊の徽章
 - fr: Un insigne de bronze en forme de porte entrouverte, fendu en deux. Celui des compagnons du Premier Appelé, en 430.
+  en: A bronze badge in the shape of a half-open door, split in two. That of the companions of the First Summoned, in 430.
+  es: Una insignia de bronce con forma de puerta entreabierta, partida en dos. La de los compañeros del Primer Llamado, en 430.
+  de: Ein Bronzeabzeichen in Form einer halb offenen Tür, entzweigebrochen. Es gehörte den Gefährten des Ersten Gerufenen, im Jahr 430.
+  ja: わずかに開いた扉の形をした青銅の徽章。二つに割れている。430年、最初の召喚者の仲間たちがつけていたもの。
 - fr: Entre les arbres de pierre, une statue de jeune chevalier, à genoux, l'épée plantée devant lui. Ses lèvres de pierre bougent. « Messire… c'est vous ? Vous êtes revenu ? »
+  en: Among the stone trees, a statue of a young knight, kneeling, his sword planted before him. His stone lips move. “My lord… is it you? Have you come back?”
+  es: Entre los árboles de piedra, la estatua de un joven caballero, de rodillas, con la espada clavada ante él. Sus labios de piedra se mueven. «Mi señor… ¿sois vos? ¿Habéis vuelto?»
+  de: Zwischen den steinernen Bäumen kniet die Statue eines jungen Ritters, das Schwert vor sich in den Boden gestoßen. Seine steinernen Lippen bewegen sich. „Herr … seid Ihr es? Seid Ihr zurückgekehrt?“
+  ja: 石の木々の間に、ひざまずく若い騎士の像。目の前に剣が突き立ててある。石の唇が動いた。「我が君……あなた様ですか？お戻りになったのですか？」
 - fr: Autour de la statue, des ombres sans visage tournent lentement, comme des corbeaux autour d'un champ. Chaque fois qu'elles la frôlent, la voix devient plus faible.
+  en: Around the statue, faceless shades circle slowly, like crows around a field. Each time they brush against it, the voice grows weaker.
+  es: Alrededor de la estatua, unas sombras sin rostro dan vueltas despacio, como cuervos alrededor de un campo. Cada vez que la rozan, la voz se hace más débil.
+  de: Um die Statue kreisen langsam gesichtslose Schatten, wie Krähen um ein Feld. Jedes Mal, wenn sie sie streifen, wird die Stimme schwächer.
+  ja: 像のまわりを、顔のない影が、畑に群がる鴉のようにゆっくりと巡っている。影がかすめるたび、声が弱くなっていく。
 - fr: Chasser les ombres.
+  en: Drive off the shades.
+  es: Ahuyentar a las sombras.
+  de: Die Schatten vertreiben.
+  ja: 影を追い払う。
 - fr: Les ombres reculent enfin dans la brume, rassasiées ou lassées. La statue respire encore.
+  en: The shades finally draw back into the mist, sated or weary. The statue is still breathing.
+  es: Las sombras retroceden por fin hacia la bruma, saciadas o cansadas. La estatua todavía respira.
+  de: Endlich weichen die Schatten in den Nebel zurück, gesättigt oder müde. Die Statue atmet noch.
+  ja: 影はようやく霧の中へ退いた。満ち足りたのか、飽きたのか。像は、まだ息をしている。
 - fr: « Je m'appelle Lucan. J'étais l'écuyer du Premier Appelé, mon seigneur Orvan. » La voix de pierre tremble. « En 437, il avait compris ce que coûtaient les Appels. Il voulait le dire au monde. Les paladins de l'Ordre nous ont attendus ici. »
+  en: “My name is Lucan. I was squire to the First Summoned, my lord Orvan.” The stone voice trembles. “In 437, he had understood what the Callings cost. He wanted to tell the world. The paladins of the Order were waiting for us here.”
+  es: «Me llamo Lucan. Era el escudero del Primer Llamado, mi señor Orvan.» La voz de piedra tiembla. «En 437 había comprendido lo que costaban las Llamadas. Quería contárselo al mundo. Los paladines de la Orden nos esperaron aquí.»
+  de: „Ich heiße Lucan. Ich war der Knappe des Ersten Gerufenen, meines Herrn Orvan.“ Die steinerne Stimme zittert. „Im Jahr 437 hatte er begriffen, was die Rufe kosten. Er wollte es der Welt sagen. Die Paladine des Ordens haben uns hier aufgelauert.“
+  ja: 「私はリュカン。最初の召喚者、我が君オルヴァンの従者でした」石の声が震える。「437年、あの方は召喚の代償に気づかれた。それを世に伝えようとなさったのです。教団の聖騎士たちが、ここで待ち伏せていました」
 - fr: « Ils ne l'ont pas tué. Ils l'ont scellé dans la cendre, vivant. Moi, ils m'ont changé en pierre pour que je ne raconte rien. Six siècles à genoux. » Un silence. « Les ombres disent qu'il règne maintenant sur ce pays. Je ne veux pas les croire. »
+  en: “They didn't kill him. They sealed him in the ash, alive. Me, they turned to stone so that I would tell nothing. Six centuries on my knees.” A silence. “The shades say that he now reigns over this land. I don't want to believe them.”
+  es: «No lo mataron. Lo sellaron en la ceniza, vivo. A mí me convirtieron en piedra para que no contara nada. Seis siglos de rodillas.» Un silencio. «Las sombras dicen que ahora reina sobre este país. No quiero creerlas.»
+  de: „Sie haben ihn nicht getötet. Sie haben ihn lebendig in der Asche versiegelt. Mich haben sie in Stein verwandelt, damit ich nichts erzähle. Sechs Jahrhunderte auf den Knien.“ Stille. „Die Schatten sagen, er herrsche nun über dieses Land. Ich will ihnen nicht glauben.“
+  ja: 「殺しはしませんでした。生きたまま、灰の中に封じたのです。私は、何も語れぬよう石に変えられました。六世紀、ひざまずいたままで」沈黙。「影たちは言います。あの方が今、この地を治めていると。信じたくは、ありません」
 - fr: Morra a baissé sa faux. « Les démons de ma garnison racontent la même histoire, à voix basse. On les fouettait pour ça. »
+  en: Morra has lowered her scythe. “The demons in my garrison tell the same story, in whispers. They were whipped for it.”
+  es: Morra ha bajado la guadaña. «Los demonios de mi guarnición cuentan la misma historia, en voz baja. Los azotaban por ello.»
+  de: Morra hat ihre Sense gesenkt. „Die Dämonen meiner Garnison erzählen dieselbe Geschichte, hinter vorgehaltener Hand. Dafür wurden sie ausgepeitscht.“
+  ja: モッラが鎌を下ろす。「私の駐屯地の魔族も、同じ話をささやいていた。そのたびに、鞭打たれていたがな」
 - fr: « Nous le retrouverons. Nous lui dirons que tu as tenu parole. »
+  en: “We'll find him. We'll tell him you kept your word.”
+  es: «Lo encontraremos. Le diremos que cumpliste tu palabra.»
+  de: „Wir werden ihn finden. Wir werden ihm sagen, dass du Wort gehalten hast.“
+  ja: 「必ず見つける。約束を守り抜いたと伝えるよ」
 - fr: « Repose-toi, Lucan. Ton service est fini. »
+  en: “Rest, Lucan. Your service is over.”
+  es: «Descansa, Lucan. Tu servicio ha terminado.»
+  de: „Ruh dich aus, Lucan. Dein Dienst ist beendet.“
+  ja: 「休むんだ、リュカン。務めは終わった」
 - fr: La statue sourit. Puis elle se fend, lentement, et tombe en poussière fine que le vent emporte vers la Citadelle. Il ne reste dans la cendre qu'un insigne de bronze fendu, en forme de porte entrouverte.
+  en: The statue smiles. Then it splits, slowly, and falls into a fine dust that the wind carries towards the Citadel. All that remains in the ash is a split bronze badge, in the shape of a half-open door.
+  es: La estatua sonríe. Luego se agrieta, despacio, y se deshace en un polvo fino que el viento se lleva hacia la Ciudadela. En la ceniza solo queda una insignia de bronce partida, con forma de puerta entreabierta.
+  de: Die Statue lächelt. Dann bekommt sie langsam Risse und zerfällt zu feinem Staub, den der Wind zur Zitadelle trägt. In der Asche bleibt nur ein zerbrochenes Bronzeabzeichen in Form einer halb offenen Tür zurück.
+  ja: 像が微笑む。それからゆっくりとひび割れ、細かな塵となって、風に乗り城塞のほうへ運ばれていった。灰の中に残ったのは、わずかに開いた扉の形をした、割れた青銅の徽章だけだった。
 - fr: Dans la Forêt pétrifiée, Lucan, écuyer du Premier Appelé, raconte la trahison de 437 avant de tomber en poussière.
+  en: In the Petrified Forest, Lucan, squire to the First Summoned, tells of the betrayal of 437 before crumbling to dust.
+  es: En el Bosque petrificado, Lucan, escudero del Primer Llamado, cuenta la traición de 437 antes de deshacerse en polvo.
+  de: Im Versteinerten Wald erzählt Lucan, Knappe des Ersten Gerufenen, vom Verrat des Jahres 437, bevor er zu Staub zerfällt.
+  ja: 石化した森で、最初の召喚者の従者リュカンが437年の裏切りを語り、塵となって消える。
 - fr: "Le dernier écuyer : l'insigne"
+  en: "The Last Squire: The Badge"
+  es: "El último escudero: la insignia"
+  de: "Der letzte Knappe: Das Abzeichen"
+  ja: 最後の従者：徽章
 - fr: "La Sergente Valka prend l'insigne et le retourne longtemps. Ses oreilles déchirées se couchent. « La Compagnie du Seuil. Les chroniques de la Guilde en parlent : les premiers aventuriers à avoir suivi un Appelé. Officiellement, ils sont tous morts en héros avec lui. »"
+  en: "Sergeant Valka takes the badge and turns it over for a long time. Her torn ears flatten. “The Company of the Threshold. The Guild chronicles mention it: the first adventurers to have followed a Summoned. Officially, they all died heroes, with him.”"
+  es: "La sargento Valka toma la insignia y le da vueltas largo rato. Se le agachan las orejas desgarradas. «La Compañía del Umbral. Las crónicas del Gremio hablan de ella: los primeros aventureros que siguieron a un Llamado. Oficialmente, todos murieron como héroes, con él.»"
+  de: "Feldwebel Valka nimmt das Abzeichen und dreht es lange hin und her. Ihre zerfetzten Ohren legen sich an. „Die Kompanie der Schwelle. Die Chroniken der Gilde erwähnen sie: die ersten Abenteurer, die einem Gerufenen gefolgt sind. Offiziell sind sie alle mit ihm den Heldentod gestorben.“"
+  ja: ヴァルカ軍曹が徽章を受け取り、長いこと裏返して眺める。裂けた耳が伏せた。「境界隊。ギルドの年代記に出てくる。召喚者に従った、最初の冒険者たちだ。公式には、全員あいつとともに英雄として死んだことになってる」
 - fr: « Officiellement. » Elle vous rend l'insigne. « Gardez-le. Si vous montez à la Citadelle, il vaut mieux qu'il soit avec vous qu'au fond d'un tiroir. »
+  en: “Officially.” She hands the badge back to you. “Keep it. If you go up to the Citadel, better it's with you than at the back of a drawer.”
+  es: «Oficialmente.» Os devuelve la insignia. «Guardadla. Si subís a la Ciudadela, más vale que esté con vosotros que en el fondo de un cajón.»
+  de: „Offiziell.“ Sie gibt euch das Abzeichen zurück. „Behaltet es. Wenn ihr zur Zitadelle hinaufgeht, ist es bei euch besser aufgehoben als in einer Schublade.“
+  ja: 「公式には、な」徽章を返してくる。「持っていろ。城塞へ登るなら、引き出しの奥より、あんたらと一緒のほうがいい」

@@ -1,139 +1,627 @@
 # Textes de content/campagne/saison-1/chapitre-6/principale.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Au-delà du Mur
+  en: Beyond the Wall
+  es: Más allá del Muro
+  de: Jenseits des Walls
+  ja: 壁の向こうへ
 - fr: Germinal 1027. Quinze ans depuis l'Appel. Ceux d'entre vous qui sont arrivés à dix-huit ans en ont trente-trois. Vous avez des cicatrices, des domaines, des gens qui comptent sur vous.
+  en: Germinal 1027. Fifteen years since the Calling. Those of you who arrived at eighteen are now thirty-three. You have scars, domains, people who count on you.
+  es: Germinal de 1027. Quince años desde la Llamada. Quienes llegasteis con dieciocho años tenéis ahora treinta y tres. Tenéis cicatrices, dominios, gente que cuenta con vosotros.
+  de: Keimmond 1027. Fünfzehn Jahre seit dem Ruf. Wer von euch mit achtzehn ankam, ist jetzt dreiunddreißig. Ihr habt Narben, Ländereien, Menschen, die auf euch zählen.
+  ja: 1027年芽吹月。召喚から十五年。十八で来た者は、三十三になった。傷跡があり、領地があり、頼りにしてくれる人々がいる。
 - fr: "La Maréchale Corvin plante une dernière figurine sur la carte : une tour noire, au centre des Terres Cendrées. « La Citadelle d'Obsidienne. Trois ans de marche, peut-être moins. L'armée tiendra le camp. Vous, vous irez jusqu'au bout. »"
+  en: "Marshal Corvin plants one last figurine on the map: a black tower, at the heart of the Ashlands. “The Obsidian Citadel. Three years' march, perhaps less. The army will hold the camp. You will go all the way.”"
+  es: "La Mariscala Corvin planta una última figurita en el mapa: una torre negra, en el centro de las Tierras Cenicientas. «La Ciudadela de Obsidiana. Tres años de marcha, quizá menos. El ejército defenderá el campamento. Vosotros llegaréis hasta el final.»"
+  de: "Marschallin Corvin setzt eine letzte Figur auf die Karte: einen schwarzen Turm in der Mitte der Aschelande. „Die Obsidianzitadelle. Drei Jahre Marsch, vielleicht weniger. Das Heer hält das Lager. Ihr geht bis zum Ende.“"
+  ja: コルヴァン元帥が地図に最後の駒を立てる。灰の大地の中心に、黒い塔。「黒曜石の城塞だ。三年の行軍、あるいはもっと短いか。陣営は軍が守る。君たちは、最後まで行け」
 - fr: Sur la grande table de l'État-major, à la place de la Maréchale, il n'y a plus que son épée, posée en travers de la carte. Personne n'ose s'y asseoir. On vous demande de décider de la route.
+  en: On the great table of the Headquarters, in the Marshal's place, there is now only her sword, laid across the map. Nobody dares sit there. You are asked to decide the route.
+  es: En la gran mesa del Estado Mayor, en el sitio de la Mariscala, ya solo está su espada, puesta de través sobre el mapa. Nadie se atreve a sentarse ahí. Os piden que decidáis la ruta.
+  de: Am großen Tisch des Hauptquartiers liegt am Platz der Marschallin nur noch ihr Schwert, quer über der Karte. Niemand wagt es, sich dorthin zu setzen. Man bittet euch, den Weg zu bestimmen.
+  ja: 司令部の大きな卓。元帥の席には、地図の上に横たえられた剣があるだけだ。誰もそこに座ろうとしない。進む道を決めてほしい、と頼まれる。
 - fr: Séraphine roule la carte. « Mon père voulait que j'attende ici. Je lui ai répondu que j'avais trente ans et une épée. » Elle sourit. « Il n'a rien dit. C'est un progrès. »
+  en: Séraphine rolls up the map. “My father wanted me to wait here. I told him I was thirty and had a sword.” She smiles. “He said nothing. That's progress.”
+  es: Serafina enrolla el mapa. «Mi padre quería que esperara aquí. Le contesté que tenía treinta años y una espada.» Sonríe. «No dijo nada. Es un avance.»
+  de: Séraphine rollt die Karte zusammen. „Mein Vater wollte, dass ich hier warte. Ich habe ihm geantwortet, dass ich dreißig bin und ein Schwert habe.“ Sie lächelt. „Er hat nichts gesagt. Das ist ein Fortschritt.“
+  ja: セラフィーヌが地図を巻く。「お父様は、ここで待てとおっしゃったの。だから言ったわ。私は三十歳で、剣も持っていますって」微笑む。「何も言い返さなかった。進歩ね」
 - fr: Ilyssë a les mains pleines de cartes du Voile. « Plus on approche de la Citadelle, plus le Voile est fin. Si on recoud quelque chose, ce sera là-bas. »
+  en: Ilyssë's hands are full of maps of the Veil. “The closer we get to the Citadel, the thinner the Veil. If we mend anything, it will be there.”
+  es: Ilyssë tiene las manos llenas de mapas del Velo. «Cuanto más nos acercamos a la Ciudadela, más fino es el Velo. Si recosemos algo, será allí.»
+  de: Ilyssë hat die Hände voller Karten des Schleiers. „Je näher wir der Zitadelle kommen, desto dünner wird der Schleier. Wenn wir etwas zusammennähen, dann dort.“
+  ja: イリッセは両手いっぱいにヴェールの図を抱えている。「城塞に近づくほど、ヴェールは薄くなる。縫い直すとしたら、あそこよ」
 - fr: « En route. Jusqu'à la Citadelle. »
+  en: “Let's go. All the way to the Citadel.”
+  es: «En marcha. Hasta la Ciudadela.»
+  de: „Auf geht's. Bis zur Zitadelle.“
+  ja: 「出発だ。城塞まで」
 - fr: La porte des Cendres se referme derrière l'armée. Devant vous, la plaine grise s'étend jusqu'à l'horizon. Le ciel est couleur de braise, et il ne fait jamais tout à fait nuit.
+  en: The gate of the Ashes closes behind the army. Before you, the grey plain stretches to the horizon. The sky is the colour of embers, and it never gets quite dark.
+  es: La puerta de las Cenizas se cierra tras el ejército. Ante vosotros, la llanura gris se extiende hasta el horizonte. El cielo es del color de la brasa, y nunca llega a hacerse del todo de noche.
+  de: Das Tor der Asche schließt sich hinter dem Heer. Vor euch erstreckt sich die graue Ebene bis zum Horizont. Der Himmel hat die Farbe von Glut, und es wird nie ganz Nacht.
+  ja: 軍の後ろで灰の門が閉じる。目の前には、灰色の平原が地平線まで続いている。空は熾火の色で、夜になりきることがない。
 - fr: Au bout de trois jours de marche, on plante le Camp de l'Aube. Mère Brisac installe sa marmite avant même qu'on ait monté les tentes. Durna installe son enclume. Un dragon se couche sur la colline et s'endort.
+  en: After three days' march, the Camp of Dawn is pitched. Mother Brisac sets up her pot before the tents are even standing. Durna sets up her anvil. A dragon lies down on the hill and falls asleep.
+  es: Tras tres días de marcha, se levanta el Campamento del Alba. La Madre Brisac instala su olla antes incluso de que estén montadas las tiendas. Durna instala su yunque. Un dragón se tumba en la colina y se duerme.
+  de: Nach drei Tagen Marsch wird das Lager der Morgenröte aufgeschlagen. Mutter Brisac stellt ihren Topf auf, noch bevor die Zelte stehen. Durna stellt ihren Amboss auf. Ein Drache legt sich auf den Hügel und schläft ein.
+  ja: 三日歩いた先に、暁の陣営を張る。天幕も立たぬうちに、ブリザック母さんは鍋を据え、ドゥルナは金床を据えた。竜が一頭、丘に寝そべって眠りはじめる。
 - fr: "Germinal 1027 : {groupe} franchissent la porte des Terres Cendrées. L'alliance plante le Camp de l'Aube."
+  en: "Germinal 1027: {groupe} pass through the gate of the Ashlands. The alliance pitches the Camp of Dawn."
+  es: "Germinal de 1027: {groupe} cruzan la puerta de las Tierras Cenicientas. La alianza levanta el Campamento del Alba."
+  de: "Keimmond 1027: {groupe} durchschreiten das Tor der Aschelande. Das Bündnis schlägt das Lager der Morgenröte auf."
+  ja: 1027年芽吹月：{groupe}が灰の大地の門を越える。同盟軍が暁の陣営を張る。
 - fr: Cendrebourg
   en: Cendrebourg
   es: Cendrebourg
   de: Cendrebourg
   ja: サンドルブール
 - fr: "Brumaire 1027. Les éclaireurs ont trouvé un village. Pas une caserne : un village. Des maisons de basalte, des champs de champignons gris, un puits. Et des démons qui travaillent la terre."
+  en: "Brumaire 1027. The scouts have found a village. Not a barracks: a village. Basalt houses, fields of grey mushrooms, a well. And demons working the land."
+  es: "Brumario de 1027. Los exploradores han encontrado un pueblo. No un cuartel: un pueblo. Casas de basalto, campos de setas grises, un pozo. Y demonios que trabajan la tierra."
+  de: "Nebelmond 1027. Die Späher haben ein Dorf gefunden. Keine Kaserne: ein Dorf. Häuser aus Basalt, Felder mit grauen Pilzen, ein Brunnen. Und Dämonen, die die Erde bestellen."
+  ja: 1027年霧月。斥候が村を見つけた。兵舎ではない。村だ。玄武岩の家々、灰色の茸の畑、井戸。そして、土を耕す魔族たち。
 - fr: Quand vous arrivez, ils lâchent leurs outils. Les mères cachent les enfants derrière elles. Personne ne prend une arme. Ils n'en ont pas.
+  en: When you arrive, they drop their tools. Mothers hide their children behind them. Nobody reaches for a weapon. They have none.
+  es: Cuando llegáis, sueltan sus herramientas. Las madres esconden a los niños detrás de ellas. Nadie coge un arma. No tienen.
+  de: Als ihr ankommt, lassen sie ihre Werkzeuge fallen. Mütter verstecken die Kinder hinter sich. Niemand greift zur Waffe. Sie haben keine.
+  ja: 近づくと、彼らは道具を取り落とした。母親たちが子どもを背に隠す。武器を取る者はいない。持っていないのだ。
 - fr: Une très vieille démone s'avance, appuyée sur un bâton. « Je suis Ashka. Il n'y a pas de soldats ici. Le Souverain a pris tous ceux qui pouvaient se battre. Il ne reste que nous. » Elle baisse la tête. « Faites ce que vous êtes venus faire. »
+  en: A very old demoness steps forward, leaning on a stick. “I am Ashka. There are no soldiers here. The Sovereign took everyone who could fight. Only we are left.” She bows her head. “Do what you came to do.”
+  es: Una demonia muy vieja se adelanta, apoyada en un bastón. «Soy Ashka. Aquí no hay soldados. El Soberano se llevó a todos los que podían luchar. Solo quedamos nosotros.» Baja la cabeza. «Haced lo que habéis venido a hacer.»
+  de: Eine uralte Dämonin tritt vor, auf einen Stock gestützt. „Ich bin Ashka. Hier gibt es keine Soldaten. Der Herrscher hat alle geholt, die kämpfen konnten. Nur wir sind übrig.“ Sie senkt den Kopf. „Tut, wozu ihr gekommen seid.“
+  ja: とても年老いた魔族の女が、杖にすがって進み出る。「わたしはアシュカ。ここに兵はおらん。戦える者は、みな君主に取られた。残ったのは、わたしらだけじゃ」頭を垂れる。「しに来たことを、するがいい」
 - fr: Morra pose la main sur votre bras. Elle a la voix qui tremble. « Je suis née dans un village comme celui-là. »
+  en: Morra lays her hand on your arm. Her voice is trembling. “I was born in a village like this one.”
+  es: Morra os pone la mano en el brazo. Le tiembla la voz. «Nací en un pueblo como este.»
+  de: Morra legt euch die Hand auf den Arm. Ihre Stimme zittert. „Ich wurde in einem Dorf wie diesem geboren.“
+  ja: モッラが腕に手を置いてくる。声が震えている。「私は、こういう村で生まれた」
 - fr: "La Sergente Valka, derrière vous, à voix basse : « Les ordres de l'état-major disent de ne rien laisser derrière nous. Rien. » Elle ne vous regarde pas. « Vous décidez. »"
+  en: "Sergeant Valka, behind you, in a low voice: “Headquarters' orders say to leave nothing behind us. Nothing.” She does not look at you. “You decide.”"
+  es: "La sargento Valka, detrás de vosotros, en voz baja: «Las órdenes del Estado Mayor dicen que no dejemos nada a nuestras espaldas. Nada.» No os mira. «Vosotros decidís.»"
+  de: "Feldwebel Valka, hinter euch, leise: „Die Befehle des Hauptquartiers lauten, nichts hinter uns zurückzulassen. Nichts.“ Sie sieht euch nicht an. „Ihr entscheidet.“"
+  ja: 背後から、ヴァルカ軍曹が低い声で言う。「司令部の命令は、後ろに何も残すな、だ。何ひとつな」目を合わせようとしない。「決めるのは、あんたらだ」
 - fr: « Personne ne vous fera de mal. L'armée passera à côté du village. »
+  en: “No one will hurt you. The army will go around the village.”
+  es: «Nadie os hará daño. El ejército rodeará el pueblo.»
+  de: „Niemand wird euch etwas tun. Das Heer zieht am Dorf vorbei.“
+  ja: 「誰も傷つけません。軍は村をよけて通ります」
 - fr: « Partagez votre eau avec l'armée, et nous protégerons le village jusqu'à la fin de la guerre. »
+  en: “Share your water with the army, and we will protect the village until the end of the war.”
+  es: «Compartid vuestra agua con el ejército, y protegeremos el pueblo hasta el final de la guerra.»
+  de: „Teilt euer Wasser mit dem Heer, und wir beschützen das Dorf bis zum Ende des Krieges.“
+  ja: 「軍に水を分けてください。戦が終わるまで、村を守ります」
 - fr: « Les ordres sont les ordres. » Brûler le village.
+  en: “Orders are orders.” Burn the village.
+  es: «Las órdenes son las órdenes.» Quemar el pueblo.
+  de: „Befehl ist Befehl.“ Das Dorf niederbrennen.
+  ja: 「命令は命令だ」村を焼く。
 - fr: Ashka vous regarde longtemps. Puis elle se met à pleurer, sans bruit. « Six cents ans qu'on nous dit que les humains sont des monstres. » Elle essuie ses yeux. « Je dirai aux autres villages que c'était un mensonge. »
+  en: Ashka looks at you for a long time. Then she begins to weep, soundlessly. “Six hundred years they've told us that humans are monsters.” She wipes her eyes. “I will tell the other villages it was a lie.”
+  es: Ashka os mira largo rato. Luego se echa a llorar, sin ruido. «Seiscientos años diciéndonos que los humanos son monstruos.» Se seca los ojos. «Les diré a los otros pueblos que era mentira.»
+  de: Ashka sieht euch lange an. Dann beginnt sie lautlos zu weinen. „Seit sechshundert Jahren sagt man uns, die Menschen seien Ungeheuer.“ Sie wischt sich die Augen. „Ich werde den anderen Dörfern sagen, dass es gelogen war.“
+  ja: アシュカは長いことこちらを見つめ、やがて声もなく泣き出した。「六百年、人間は怪物だと聞かされてきた」目をぬぐう。「ほかの村にも伝えよう。あれは嘘だった、と」
 - fr: Ashka hoche la tête, lentement, puis tend la main, à la manière humaine. Elle ne sait pas bien faire. « Marché conclu. » Le soir même, les enfants démons viennent voir les dragons de près. Les dragons font semblant de dormir.
+  en: Ashka nods slowly, then holds out her hand, the human way. She does not quite know how. “It's a deal.” That same evening, the demon children come to see the dragons up close. The dragons pretend to be asleep.
+  es: Ashka asiente despacio y luego tiende la mano, a la manera humana. No sabe muy bien cómo se hace. «Trato hecho.» Esa misma noche, los niños demonio vienen a ver a los dragones de cerca. Los dragones se hacen los dormidos.
+  de: Ashka nickt langsam und streckt dann die Hand aus, nach Menschenart. Sie weiß nicht recht, wie das geht. „Abgemacht.“ Noch am selben Abend kommen die Dämonenkinder, um sich die Drachen aus der Nähe anzusehen. Die Drachen stellen sich schlafend.
+  ja: アシュカはゆっくりうなずき、人間のやり方で手を差し出した。少しぎこちない。「取り引き成立じゃ」その晩、魔族の子どもたちが竜を間近で見に来た。竜たちは、寝たふりをしている。
 - fr: Le feu prend vite, dans les champs gris. Les démons fuient vers les collines, sans se retourner. Ashka ne fuit pas. Elle reste assise devant sa maison, jusqu'au bout.
+  en: The fire spreads quickly through the grey fields. The demons flee to the hills without looking back. Ashka does not flee. She stays sitting in front of her house, to the end.
+  es: El fuego prende rápido en los campos grises. Los demonios huyen hacia las colinas, sin volverse. Ashka no huye. Se queda sentada delante de su casa, hasta el final.
+  de: Das Feuer breitet sich schnell in den grauen Feldern aus. Die Dämonen fliehen in die Hügel, ohne sich umzudrehen. Ashka flieht nicht. Sie bleibt vor ihrem Haus sitzen, bis zum Ende.
+  ja: 灰色の畑に、火はたちまち回った。魔族たちは振り返りもせず丘へ逃げていく。アシュカは逃げない。家の前に座ったまま、最後まで動かなかった。
 - fr: Morra regarde brûler le village. Elle ne dit rien. Le lendemain matin, sa tente est vide. Il ne reste que sa corne brisée, posée sur votre lit.
+  en: Morra watches the village burn. She says nothing. The next morning, her tent is empty. All that is left is her broken horn, laid on your bed.
+  es: Morra mira arder el pueblo. No dice nada. A la mañana siguiente, su tienda está vacía. Solo queda su cuerno roto, puesto sobre vuestra cama.
+  de: Morra sieht zu, wie das Dorf brennt. Sie sagt nichts. Am nächsten Morgen ist ihr Zelt leer. Nur ihr zerbrochenes Horn ist noch da, es liegt auf eurem Bett.
+  ja: モッラは燃える村を見ていた。何も言わない。翌朝、彼女の天幕は空だった。寝床の上に、折れた角だけが残されていた。
 - fr: Elianne est restée toute la nuit à genoux devant les cendres. Elle ne vous a plus adressé la parole pendant un mois.
+  en: Elianne stayed all night on her knees before the ashes. She did not speak to you again for a month.
+  es: Elianne pasó toda la noche de rodillas ante las cenizas. No volvió a dirigiros la palabra en un mes.
+  de: Elianne kniete die ganze Nacht vor der Asche. Einen Monat lang sprach sie kein Wort mehr mit euch.
+  ja: エリアンヌは一晩じゅう、灰の前にひざまずいていた。それからひと月、ひと言も口をきいてくれなかった。
 - fr: "Brumaire 1027 : {groupe} arrivent à Cendrebourg, un village de démons sans soldats."
+  en: "Brumaire 1027: {groupe} arrive in Cendrebourg, a demon village without soldiers."
+  es: "Brumario de 1027: {groupe} llegan a Cendrebourg, un pueblo de demonios sin soldados."
+  de: "Nebelmond 1027: {groupe} erreichen Cendrebourg, ein Dämonendorf ohne Soldaten."
+  ja: 1027年霧月：{groupe}が、兵のいない魔族の村サンドルブールに到着する。
 - fr: La Forêt pétrifiée
   en: The Petrified Forest
   es: El Bosque petrificado
   de: Der Versteinerte Wald
   ja: 石化した森
 - fr: Solaire 1028. Les arbres de la Forêt pétrifiée sont figés en plein mouvement, comme si un vent terrible les avait couchés il y a six siècles et s'était arrêté d'un coup. Au milieu, une clairière. Et une voix.
+  en: Solar 1028. The trees of the Petrified Forest are frozen in mid-movement, as if a terrible wind had flattened them six centuries ago and stopped all at once. In the middle, a clearing. And a voice.
+  es: Solar de 1028. Los árboles del Bosque petrificado están congelados en pleno movimiento, como si un viento terrible los hubiera tumbado hace seis siglos y se hubiera detenido de golpe. En medio, un claro. Y una voz.
+  de: Sonnenmond 1028. Die Bäume des Versteinerten Waldes sind mitten in der Bewegung erstarrt, als hätte ein furchtbarer Wind sie vor sechs Jahrhunderten gebeugt und wäre dann jäh verstummt. In der Mitte eine Lichtung. Und eine Stimme.
+  ja: 1028年陽月。石化した森の木々は、動きの途中で凍りついている。六世紀前にすさまじい風がなぎ倒し、その風が不意にやんだかのように。真ん中に開けた場所があり、声が聞こえる。
 - fr: "Le Voile est si fin, ici, que le passé se rejoue. Devant vous, transparent comme un reflet : un jeune homme en vêtements étranges, perdu au milieu d'un cercle de prêtres. Le Premier Appel. An 430."
+  en: "The Veil is so thin here that the past plays out again. Before you, transparent as a reflection: a young man in strange clothes, lost in the middle of a circle of priests. The First Calling. The year 430."
+  es: "El Velo es tan fino aquí que el pasado vuelve a representarse. Ante vosotros, transparente como un reflejo: un joven con ropa extraña, perdido en medio de un círculo de sacerdotes. La Primera Llamada. Año 430."
+  de: "Der Schleier ist hier so dünn, dass sich die Vergangenheit noch einmal abspielt. Vor euch, durchsichtig wie ein Spiegelbild: ein junger Mann in seltsamer Kleidung, verloren inmitten eines Kreises von Priestern. Der Erste Ruf. Das Jahr 430."
+  ja: ここではヴェールがあまりに薄く、過去が繰り返される。目の前に、水鏡のように透けた光景。見慣れない服の若者が、神官の輪の真ん中で途方に暮れている。最初の召喚。430年だ。
 - fr: "« Qui êtes-vous ? Où suis-je ? » Le jeune homme a votre accent. L'accent de votre monde. Un prêtre lui répond : « Tu es Orvan. Tu es notre champion. Tu vas tuer les dragons pour nous. »"
+  en: "“Who are you? Where am I?” The young man has your accent. The accent of your world. A priest answers him: “You are Orvan. You are our champion. You will kill the dragons for us.”"
+  es: "«¿Quiénes sois? ¿Dónde estoy?» El joven tiene vuestro acento. El acento de vuestro mundo. Un sacerdote le responde: «Eres Orvan. Eres nuestro campeón. Vas a matar a los dragones por nosotros.»"
+  de: "„Wer seid ihr? Wo bin ich?“ Der junge Mann hat euren Akzent. Den Akzent eurer Welt. Ein Priester antwortet ihm: „Du bist Orvan. Du bist unser Champion. Du wirst die Drachen für uns töten.“"
+  ja: 「あんたたちは誰だ？ここはどこなんだ？」若者の訛りには覚えがある。元の世界の訛りだ。神官が答える。「そなたはオルヴァン。我らの勇者だ。我らのために竜を殺すのだ」
 - fr: Regarder la suite du souvenir.
+  en: Watch the rest of the memory.
+  es: Ver el resto del recuerdo.
+  de: Den Rest der Erinnerung ansehen.
+  ja: 記憶の続きを見る。
 - fr: Le souvenir avance. Orvan se bat contre les dragons, gagne, revient. Les prêtres le félicitent. Puis le Voile se déchire derrière lui, et les premières Cendres tombent sur la vallée.
+  en: The memory moves forward. Orvan fights the dragons, wins, returns. The priests congratulate him. Then the Veil tears behind him, and the first Ashes fall on the valley.
+  es: El recuerdo avanza. Orvan lucha contra los dragones, vence, regresa. Los sacerdotes lo felicitan. Luego el Velo se desgarra detrás de él, y las primeras Cenizas caen sobre el valle.
+  de: Die Erinnerung läuft weiter. Orvan kämpft gegen die Drachen, siegt, kehrt zurück. Die Priester beglückwünschen ihn. Dann reißt der Schleier hinter ihm, und die erste Asche fällt auf das Tal.
+  ja: 記憶は進む。オルヴァンは竜と戦い、勝ち、戻ってくる。神官たちが称える。そのとき背後でヴェールが裂け、最初の灰が谷に降った。
 - fr: « Il faut refermer », dit un prêtre. « Il faut quelqu'un de l'autre côté pour tenir le fil. » Ils regardent Orvan. Ils le poussent dans la déchirure, et la referment sur lui. Il crie votre langue en tombant.
+  en: “It must be closed,” says a priest. “Someone must be on the other side to hold the thread.” They look at Orvan. They push him into the tear and close it over him. He screams in your language as he falls.
+  es: «Hay que cerrarlo», dice un sacerdote. «Hace falta alguien al otro lado para sostener el hilo.» Miran a Orvan. Lo empujan al desgarro y lo cierran sobre él. Grita en vuestra lengua mientras cae.
+  de: „Er muss geschlossen werden“, sagt ein Priester. „Jemand muss auf der anderen Seite den Faden halten.“ Sie sehen Orvan an. Sie stoßen ihn in den Riss und schließen ihn über ihm. Im Fallen schreit er in eurer Sprache.
+  ja: 「閉じねばならぬ」神官が言う。「向こう側で、糸を持つ者が要る」皆がオルヴァンを見た。裂け目へ突き落とし、その上から閉じる。落ちながら叫ぶ声は、元の世界の言葉だった。
 - fr: Elianne a la main sur la bouche. « Ils l'ont abandonné là. Dans les Cendres. Pour recoudre le Voile avec lui dedans. »
+  en: Elianne has her hand over her mouth. “They abandoned him there. In the Ashes. To mend the Veil with him inside.”
+  es: Elianne se tapa la boca con la mano. «Lo abandonaron ahí. En las Cenizas. Para recoser el Velo con él dentro.»
+  de: Elianne hält sich die Hand vor den Mund. „Sie haben ihn dort zurückgelassen. In der Asche. Um den Schleier mit ihm darin zusammenzunähen.“
+  ja: エリアンヌが口元を手で覆う。「あそこに置き去りにしたんですね。灰の中に。ヴェールを縫い直すために、あの人を中に閉じ込めたまま」
 - fr: "Ilyssë, très pâle : « Ça n'a pas marché. Le Voile ne se recoud pas avec quelqu'un dedans. Il se recoud avec quelqu'un qui tient le fil de son plein gré. » Elle vous regarde. « Ils ont fait de lui le Souverain des Cendres. Six cents ans de colère. »"
+  en: "Ilyssë, very pale: “It didn't work. The Veil can't be mended with someone inside it. It is mended with someone who holds the thread of their own free will.” She looks at you. “They made him the Ash Sovereign. Six hundred years of anger.”"
+  es: "Ilyssë, muy pálida: «No funcionó. El Velo no se recose con alguien dentro. Se recose con alguien que sostiene el hilo por voluntad propia.» Os mira. «Hicieron de él el Soberano de las Cenizas. Seiscientos años de ira.»"
+  de: "Ilyssë, ganz blass: „Es hat nicht funktioniert. Man näht den Schleier nicht zusammen, indem jemand darin steckt. Man näht ihn mit jemandem zusammen, der den Faden aus freiem Willen hält.“ Sie sieht euch an. „Sie haben ihn zum Aschenherrscher gemacht. Sechshundert Jahre Zorn.“"
+  ja: イリッセが青ざめて言う。「うまくいかなかったのよ。人を閉じ込めても、ヴェールは縫えない。自分の意志で糸を持つ人がいて、はじめて縫い直せるの」こちらを見る。「灰の君主を生んだのは、彼らだわ。六百年分の怒りとともに」
 - fr: Les arbres de pierre se mettent à bouger. Le souvenir s'efface, et les ombres du Voile, attirées par votre chaleur, sortent des troncs.
+  en: The stone trees begin to move. The memory fades, and the shades of the Veil, drawn by your warmth, come out of the trunks.
+  es: Los árboles de piedra empiezan a moverse. El recuerdo se borra, y las sombras del Velo, atraídas por vuestro calor, salen de los troncos.
+  de: Die steinernen Bäume beginnen sich zu bewegen. Die Erinnerung verblasst, und die Schatten des Schleiers, von eurer Wärme angelockt, treten aus den Stämmen.
+  ja: 石の木々が動きはじめた。記憶が薄れ、体温に引き寄せられたヴェールの影が、幹から抜け出してくる。
 - fr: Se défendre contre les ombres.
+  en: Defend yourselves against the shades.
+  es: Defenderse de las sombras.
+  de: Sich gegen die Schatten verteidigen.
+  ja: 影から身を守る。
 - fr: Quand les ombres se dissipent, la forêt redevient silencieuse. Vous savez maintenant qui vous attend au sommet de la Citadelle. Un Appelé. Comme vous. Le premier.
+  en: When the shades scatter, the forest falls silent again. You now know who awaits you at the summit of the Citadel. A Summoned. Like you. The first.
+  es: Cuando las sombras se disipan, el bosque vuelve a quedar en silencio. Ahora sabéis quién os espera en la cima de la Ciudadela. Un Llamado. Como vosotros. El primero.
+  de: Als sich die Schatten auflösen, wird der Wald wieder still. Ihr wisst jetzt, wer euch an der Spitze der Zitadelle erwartet. Ein Gerufener. Wie ihr. Der erste.
+  ja: 影が散ると、森は再び静まり返る。城塞の頂で待つのが誰か、今はもう分かる。召喚者だ。自分たちと同じ。最初の一人。
 - fr: "Solaire 1028 : dans la Forêt pétrifiée, {groupe} voient le souvenir du Premier Appel. Orvan était un Appelé, abandonné par l'Ordre."
+  en: "Solar 1028: in the Petrified Forest, {groupe} see the memory of the First Calling. Orvan was a Summoned, abandoned by the Order."
+  es: "Solar de 1028: en el Bosque petrificado, {groupe} ven el recuerdo de la Primera Llamada. Orvan era un Llamado, abandonado por la Orden."
+  de: "Sonnenmond 1028: Im Versteinerten Wald sehen {groupe} die Erinnerung an den Ersten Ruf. Orvan war ein Gerufener, vom Orden zurückgelassen."
+  ja: 1028年陽月：石化した森で、{groupe}が最初の召喚の記憶を見る。オルヴァンは、教団に見捨てられた召喚者だった。
 - fr: La Citadelle d'Obsidienne
+  en: The Obsidian Citadel
+  es: La Ciudadela de Obsidiana
+  de: Die Obsidianzitadelle
+  ja: 黒曜石の城塞
 - fr: "Floréal 1029. La Citadelle d'Obsidienne. De près, ce n'est pas une tour : c'est une montagne taillée, lisse comme un miroir noir. Votre reflet vous regarde entrer."
+  en: "Floreal 1029. The Obsidian Citadel. Up close, it is not a tower: it is a carved mountain, smooth as a black mirror. Your reflection watches you enter."
+  es: "Floreal de 1029. La Ciudadela de Obsidiana. De cerca no es una torre: es una montaña tallada, lisa como un espejo negro. Vuestro reflejo os mira entrar."
+  de: "Blütenmond 1029. Die Obsidianzitadelle. Aus der Nähe ist sie kein Turm: Sie ist ein behauener Berg, glatt wie ein schwarzer Spiegel. Euer Spiegelbild sieht euch beim Eintreten zu."
+  ja: 1029年花月。黒曜石の城塞。近くで見れば、塔ではない。黒い鏡のようになめらかに削られた、ひとつの山だ。映った自分の姿が、入っていくこちらを見ている。
 - fr: Morra serre la clé de braise si fort que sa main fume. « Les cellules sont au milieu. Lyss est au milieu. » Elle relève la tête. « On y va. »
+  en: Morra grips the ember key so tightly that her hand is smoking. “The cells are in the middle. Lyss is in the middle.” She raises her head. “Let's go.”
+  es: Morra aprieta la llave de brasa tan fuerte que le humea la mano. «Las celdas están en el medio. Lyss está en el medio.» Levanta la cabeza. «Vamos.»
+  de: Morra umklammert den Glutschlüssel so fest, dass ihre Hand raucht. „Die Zellen sind in der Mitte. Lyss ist in der Mitte.“ Sie hebt den Kopf. „Gehen wir.“
+  ja: 熾火の鍵を握るモッラの手から、煙が上がっている。「独房は真ん中だ。リスは真ん中にいる」顔を上げた。「行くぞ」
 - fr: Entrer dans la Citadelle.
+  en: Enter the Citadel.
+  es: Entrar en la Ciudadela.
+  de: Die Zitadelle betreten.
+  ja: 城塞に入る。
 - fr: Le Geôlier vous repousse vers la porte. Mais ses clés ont glissé de sa ceinture pendant le combat. Elles sont dans votre main.
+  en: The Jailer drives you back towards the gate. But his keys slipped from his belt during the fight. They are in your hand.
+  es: El Carcelero os hace retroceder hacia la puerta. Pero las llaves se le han caído del cinturón durante el combate. Están en vuestra mano.
+  de: Der Kerkermeister drängt euch zum Tor zurück. Doch im Kampf sind ihm die Schlüssel vom Gürtel gerutscht. Sie sind in eurer Hand.
+  ja: 牢番に門まで押し戻される。だが戦いのさなか、鍵が腰から滑り落ちていた。今は、この手の中にある。
 - fr: Le Geôlier est tombé. Ses clés sonnent dans votre main. Derrière lui, un couloir de cellules, et au fond, une porte gravée d'une couronne de flammes.
+  en: The Jailer has fallen. His keys jingle in your hand. Behind him, a corridor of cells and, at the end, a door engraved with a crown of flames.
+  es: El Carcelero ha caído. Sus llaves suenan en vuestra mano. Detrás de él, un pasillo de celdas y, al fondo, una puerta con una corona de llamas grabada.
+  de: Der Kerkermeister ist gefallen. Seine Schlüssel klirren in eurer Hand. Hinter ihm ein Gang voller Zellen und am Ende eine Tür, in die eine Flammenkrone graviert ist.
+  ja: 牢番は倒れた。手の中で鍵が鳴る。その後ろには独房の並ぶ廊下。突き当たりには、炎の冠が刻まれた扉。
 - fr: "Dans les cellules, des prisonniers de six siècles : des soldats du royaume, des elfes, des démons qui ont dit non. Et dans la dernière, une jeune démone aux cheveux de braise, enchaînée au mur par des chaînes d'obsidienne."
+  en: "In the cells, prisoners of six centuries: soldiers of the kingdom, elves, demons who said no. And in the last, a young demoness with ember hair, bound to the wall by obsidian chains."
+  es: "En las celdas, prisioneros de seis siglos: soldados del reino, elfos, demonios que dijeron no. Y en la última, una joven demonia de cabello de brasa, encadenada a la pared con cadenas de obsidiana."
+  de: "In den Zellen Gefangene aus sechs Jahrhunderten: Soldaten des Königreichs, Elfen, Dämonen, die Nein gesagt haben. Und in der letzten eine junge Dämonin mit Gluthaar, mit Obsidianketten an die Wand gefesselt."
+  ja: 独房には六世紀分の囚人がいた。王国の兵、エルフ、否と言った魔族。そして最後の独房に、熾火色の髪をした若い魔族の女が、黒曜石の鎖で壁につながれていた。
 - fr: « Morra ? » La jeune démone ouvre de grands yeux. « Morra, c'est toi ? Tu as… des amis ? »
+  en: “Morra?” The young demoness opens her eyes wide. “Morra, is that you? You have… friends?”
+  es: «¿Morra?» La joven demonia abre mucho los ojos. «Morra, ¿eres tú? ¿Tienes… amigos?»
+  de: „Morra?“ Die junge Dämonin reißt die Augen auf. „Morra, bist du das? Du hast … Freunde?“
+  ja: 「モッラ？」若い魔族が目を見開く。「モッラ、姉さんなの？……友だちが、できたの？」
 - fr: Morra glisse la clé de braise dans la serrure. Les chaînes d'obsidienne fondent comme de la cire. Lyss tombe dans les bras de sa sœur.
+  en: Morra slides the ember key into the lock. The obsidian chains melt like wax. Lyss falls into her sister's arms.
+  es: Morra desliza la llave de brasa en la cerradura. Las cadenas de obsidiana se funden como cera. Lyss cae en brazos de su hermana.
+  de: Morra steckt den Glutschlüssel ins Schloss. Die Obsidianketten schmelzen wie Wachs. Lyss fällt ihrer Schwester in die Arme.
+  ja: モッラが熾火の鍵を錠に差し込む。黒曜石の鎖が蝋のように溶けた。リスが姉の腕の中に倒れ込む。
 - fr: Morra pleure. Morwenna, commandante de la Première Légion, trois cents ans, pleure comme une enfant, sa petite sœur serrée contre elle. Personne ne fait de remarque. Personne n'en a envie.
+  en: Morra is weeping. Morwenna, commander of the First Legion, three hundred years old, weeps like a child, her little sister held tight against her. Nobody makes a remark. Nobody wants to.
+  es: Morra llora. Morwenna, comandante de la Primera Legión, trescientos años, llora como una niña, con su hermana pequeña apretada contra ella. Nadie hace ningún comentario. A nadie le apetece.
+  de: Morra weint. Morwenna, Kommandantin der Ersten Legion, dreihundert Jahre alt, weint wie ein Kind, ihre kleine Schwester fest an sich gedrückt. Niemand macht eine Bemerkung. Niemand will es.
+  ja: モッラが泣いている。第一軍団の指揮官モルウェンナ、三百歳が、妹を抱きしめて子どものように泣いている。何か言う者はいない。言いたい者も、いない。
 - fr: La jeune démone vous regarde. « Ces chaînes ne s'ouvrent pas avec des clés. Il faut… je ne sais pas. » Elle sourit, courageuse. « Allez-y. Quand le Souverain tombera, elles tomberont peut-être aussi. »
+  en: The young demoness looks at you. “These chains don't open with keys. You need… I don't know.” She smiles, bravely. “Go on. When the Sovereign falls, maybe they'll fall too.”
+  es: La joven demonia os mira. «Estas cadenas no se abren con llaves. Hace falta… no lo sé.» Sonríe, valiente. «Seguid. Cuando caiga el Soberano, quizá caigan también.»
+  de: Die junge Dämonin sieht euch an. „Diese Ketten öffnen sich nicht mit Schlüsseln. Man braucht … ich weiß es nicht.“ Sie lächelt tapfer. „Geht weiter. Wenn der Herrscher fällt, fallen sie vielleicht auch.“
+  ja: 若い魔族の女がこちらを見る。「この鎖、鍵じゃ開かないの。必要なのは……分からない」気丈に微笑む。「行って。君主が倒れたら、これも外れるかもしれないから」
 - fr: Vous libérez tous les autres prisonniers avec les clés du Geôlier. Ils redescendent vers le camp, en vous bénissant dans dix langues.
+  en: You free all the other prisoners with the Jailer's keys. They make their way down to the camp, blessing you in ten languages.
+  es: Liberáis a todos los demás prisioneros con las llaves del Carcelero. Bajan hacia el campamento, bendiciéndoos en diez lenguas.
+  de: Mit den Schlüsseln des Kerkermeisters befreit ihr alle anderen Gefangenen. Sie steigen zum Lager hinab und segnen euch in zehn Sprachen.
+  ja: 牢番の鍵で、残りの囚人をみな解き放つ。十の言葉で祝福を唱えながら、陣営へと下りていった。
 - fr: "La porte à la couronne de flammes s'ouvre toute seule. Derrière, un escalier monte en spirale, très haut. Une voix descend, calme, presque amicale : « Prenez votre temps. Je vous attends depuis six cents ans. Je peux attendre encore un peu. »"
+  en: "The door with the crown of flames opens by itself. Behind it, a staircase spirals up, very high. A voice drifts down, calm, almost friendly: “Take your time. I have been waiting for you for six hundred years. I can wait a little longer.”"
+  es: "La puerta de la corona de llamas se abre sola. Detrás, una escalera sube en espiral, muy alto. Una voz desciende, tranquila, casi amistosa: «Tomaos vuestro tiempo. Llevo seiscientos años esperándoos. Puedo esperar un poco más.»"
+  de: "Die Tür mit der Flammenkrone öffnet sich von selbst. Dahinter windet sich eine Treppe weit empor. Eine Stimme dringt herab, ruhig, fast freundlich: „Lasst euch Zeit. Ich warte seit sechshundert Jahren auf euch. Ich kann noch ein wenig warten.“"
+  ja: 炎の冠の扉がひとりでに開く。その奥には、はるか高くへ続くらせん階段。穏やかな、親しげでさえある声が下りてきた。「ゆっくりでいい。六百年、待っていたのだ。もう少しくらい待てる」
 - fr: "Floréal 1029 : {groupe} entrent dans la Citadelle d'Obsidienne et libèrent ses prisonniers."
+  en: "Floreal 1029: {groupe} enter the Obsidian Citadel and free its prisoners."
+  es: "Floreal de 1029: {groupe} entran en la Ciudadela de Obsidiana y liberan a sus prisioneros."
+  de: "Blütenmond 1029: {groupe} betreten die Obsidianzitadelle und befreien ihre Gefangenen."
+  ja: 1029年花月：{groupe}が黒曜石の城塞に入り、囚人たちを解放する。
 - fr: Le Souverain des Cendres
   en: The Ash Sovereign
   es: El Soberano de las Cenizas
   de: Der Aschenherrscher
   ja: 灰の君主
 - fr: "Aurore 1029. Au sommet de la Citadelle, le ciel est si proche qu'on pourrait le toucher. Au centre de la salle, un trône d'obsidienne. Sous le trône, une fente de lumière violette : la première déchirure du Voile."
+  en: "Aurora 1029. At the summit of the Citadel, the sky is so close you could touch it. In the centre of the hall, an obsidian throne. Beneath the throne, a slit of violet light: the first tear in the Veil."
+  es: "Aurora de 1029. En la cima de la Ciudadela, el cielo está tan cerca que se podría tocar. En el centro de la sala, un trono de obsidiana. Bajo el trono, una grieta de luz violeta: el primer desgarro del Velo."
+  de: "Morgenrot 1029. An der Spitze der Zitadelle ist der Himmel so nah, dass man ihn berühren könnte. In der Mitte des Saals ein Thron aus Obsidian. Unter dem Thron ein Spalt aus violettem Licht: der erste Riss im Schleier."
+  ja: 1029年曙月。城塞の頂では、空が手で触れられそうなほど近い。広間の中央に、黒曜石の玉座。その下に、紫の光の裂け目。ヴェールの、最初の裂け目だ。
 - fr: Sur le trône, un homme se lève. Grand, maigre, une couronne de flammes noires sur la tête. Il a l'air fatigué. Il vous regarde un par un, longuement. « Vous avez mis le temps. »
+  en: On the throne, a man rises. Tall, thin, a crown of black flames on his head. He looks tired. He looks at each of you in turn, for a long time. “You took your time.”
+  es: En el trono, un hombre se levanta. Alto, delgado, con una corona de llamas negras en la cabeza. Parece cansado. Os mira uno a uno, largamente. «Habéis tardado.»
+  de: Vom Thron erhebt sich ein Mann. Groß, hager, eine Krone aus schwarzen Flammen auf dem Haupt. Er wirkt müde. Er sieht euch nacheinander lange an. „Ihr habt euch Zeit gelassen.“
+  ja: 玉座から男が立ち上がる。長身で痩せ、頭には黒い炎の冠。疲れて見える。一人ひとりを、じっくりと見つめた。「ずいぶん、かかったな」
 - fr: « Je suis Orvan. Le premier. Ils m'ont arraché à mon monde comme vous, et quand ils n'ont plus eu besoin de moi, ils m'ont jeté de l'autre côté. » Il sourit sans joie. « Chaque Appel depuis m'a rendu plus fort. Chaque Appelé est un peu mon enfant. Vous aussi. »
+  en: “I am Orvan. The first. They tore me from my world, as they did you, and when they no longer needed me, they threw me to the other side.” He smiles joylessly. “Every Calling since has made me stronger. Every Summoned is a little my child. You too.”
+  es: «Soy Orvan. El primero. Me arrancaron de mi mundo, como a vosotros, y cuando dejaron de necesitarme, me arrojaron al otro lado.» Sonríe sin alegría. «Cada Llamada desde entonces me ha hecho más fuerte. Cada Llamado es un poco hijo mío. Vosotros también.»
+  de: „Ich bin Orvan. Der Erste. Sie haben mich aus meiner Welt gerissen wie euch, und als sie mich nicht mehr brauchten, haben sie mich auf die andere Seite geworfen.“ Er lächelt freudlos. „Jeder Ruf seither hat mich stärker gemacht. Jeder Gerufene ist ein wenig mein Kind. Ihr auch.“
+  ja: 「私はオルヴァン。最初の一人だ。お前たちと同じように元の世界から引きはがされ、用が済むと、向こう側へ捨てられた」喜びのない笑み。「以来、召喚のたびに私は強くなった。召喚者はみな、いくらか私の子なのだ。お前たちもな」
 - fr: "Il lève la main gauche : il lui manque deux phalanges. « Saint Aldebrand. C'est le nom qu'ils m'ont donné, après. Un saint sans visage et sans histoire, pour que personne ne se souvienne du mien. » Un rire sec. « Ils vendent même mes os dans vos tavernes. »"
+  en: "He raises his left hand: two finger joints are missing. “Saint Aldebrand. That's the name they gave me, afterwards. A saint with no face and no story, so that no one would remember mine.” A dry laugh. “They even sell my bones in your taverns.”"
+  es: "Levanta la mano izquierda: le faltan dos falanges. «San Aldebrand. Ese es el nombre que me dieron, después. Un santo sin rostro y sin historia, para que nadie recordara la mía.» Una risa seca. «Hasta venden mis huesos en vuestras tabernas.»"
+  de: "Er hebt die linke Hand: Ihm fehlen zwei Fingerglieder. „Der heilige Aldebrand. So haben sie mich danach genannt. Ein Heiliger ohne Gesicht und ohne Geschichte, damit sich niemand an meine erinnert.“ Ein trockenes Lachen. „Sie verkaufen sogar meine Knochen in euren Tavernen.“"
+  ja: 左手を上げる。指の骨が二節、欠けていた。「聖アルデブラン。後になって、連中が私につけた名だ。顔も物語もない聖人。誰も本当の私を思い出さぬようにな」乾いた笑い。「酒場では、私の骨まで売っているではないか」
 - fr: « Vous avez dit la vérité au peuple. Je l'ai senti, ici. Le Voile a tremblé. » Il penche la tête. « C'est la première fois en six cents ans que quelqu'un fait ça. »
+  en: “You told the people the truth. I felt it, here. The Veil trembled.” He tilts his head. “It is the first time in six hundred years that anyone has done that.”
+  es: «Le dijisteis la verdad al pueblo. Lo sentí, aquí. El Velo tembló.» Ladea la cabeza. «Es la primera vez en seiscientos años que alguien hace eso.»
+  de: „Ihr habt dem Volk die Wahrheit gesagt. Ich habe es hier gespürt. Der Schleier hat gebebt.“ Er neigt den Kopf. „Zum ersten Mal seit sechshundert Jahren hat das jemand getan.“
+  ja: 「民に真実を告げたな。ここで感じた。ヴェールが震えたのだ」首をかしげる。「六百年で初めてだ。そんなことをした者は」
 - fr: « Vous avez épargné Cendrebourg. » Il a l'air surpris. Vraiment surpris. « Pourquoi ? »
+  en: “You spared Cendrebourg.” He looks surprised. Truly surprised. “Why?”
+  es: «Perdonasteis a Cendrebourg.» Parece sorprendido. Realmente sorprendido. «¿Por qué?»
+  de: „Ihr habt Cendrebourg verschont.“ Er wirkt überrascht. Wirklich überrascht. „Warum?“
+  ja: 「サンドルブールを見逃したな」驚いた顔だ。心から驚いている。「なぜだ？」
 - fr: « Vous avez brûlé Cendrebourg. » Il hoche la tête, lentement. « Vous êtes bien mes enfants. »
+  en: “You burned Cendrebourg.” He nods slowly. “You are my children indeed.”
+  es: «Quemasteis Cendrebourg.» Asiente despacio. «Sí que sois hijos míos.»
+  de: „Ihr habt Cendrebourg niedergebrannt.“ Er nickt langsam. „Ihr seid wahrlich meine Kinder.“
+  ja: 「サンドルブールを焼いたな」ゆっくりとうなずく。「やはり、お前たちは私の子だ」
 - fr: « Morwenna. » Il regarde Morra. « Tu as trahi. » Morra soutient son regard. « J'ai choisi. » Il réfléchit. « Oui. C'est peut-être la même chose. »
+  en: “Morwenna.” He looks at Morra. “You betrayed me.” Morra holds his gaze. “I chose.” He thinks. “Yes. Perhaps it is the same thing.”
+  es: «Morwenna.» Mira a Morra. «Me traicionaste.» Morra le sostiene la mirada. «Elegí.» Él reflexiona. «Sí. Quizá sea lo mismo.»
+  de: „Morwenna.“ Er sieht Morra an. „Du hast mich verraten.“ Morra hält seinem Blick stand. „Ich habe gewählt.“ Er überlegt. „Ja. Vielleicht ist es dasselbe.“
+  ja: 「モルウェンナ」モッラを見る。「裏切ったな」モッラは目をそらさない。「選んだのだ」彼は考え込む。「そうか。同じことかもしれんな」
 - fr: "« Maintenant, je vais faire ce que l'Ordre m'a appris : je vais vous utiliser. Vos vies vont déchirer le Voile pour de bon, et les Cendres recouvriront tout. Ce sera juste. » Il lève son épée. « Défendez-vous. »"
+  en: "“Now I am going to do what the Order taught me: I am going to use you. Your lives will tear the Veil for good, and the Ashes will cover everything. It will be fair.” He raises his sword. “Defend yourselves.”"
+  es: "«Ahora voy a hacer lo que me enseñó la Orden: voy a utilizaros. Vuestras vidas desgarrarán el Velo para siempre, y las Cenizas lo cubrirán todo. Será justo.» Alza su espada. «Defendeos.»"
+  de: "„Nun werde ich tun, was der Orden mich gelehrt hat: Ich werde euch benutzen. Eure Leben werden den Schleier endgültig zerreißen, und die Asche wird alles bedecken. Das wird gerecht sein.“ Er hebt sein Schwert. „Verteidigt euch.“"
+  ja: 「では、教団に教わったとおりにしよう。お前たちを利用する。その命でヴェールは完全に裂け、灰がすべてを覆う。それで公平だ」剣を構えた。「身を守れ」
 - fr: « Nous ne sommes pas tes enfants. » Combattre.
+  en: “We are not your children.” Fight.
+  es: «No somos tus hijos.» Luchar.
+  de: „Wir sind nicht deine Kinder.“ Kämpfen.
+  ja: 「お前の子ではない」戦う。
 - fr: « Tu n'as pas à faire ça. Nous connaissons ton histoire. » (Charisme, difficulté 34)
+  en: “You don't have to do this. We know your story.” (Charisma, difficulty 34)
+  es: «No tienes por qué hacerlo. Conocemos tu historia.» (Carisma, dificultad 34)
+  de: „Du musst das nicht tun. Wir kennen deine Geschichte.“ (Charisma, Schwierigkeit 34)
+  ja: 「こんなことをする必要はない。あなたの物語は知っている」（魅力、難易度34）
 - fr: Orvan s'arrête. Sa main tremble sur son épée. « Mon histoire… » Pendant une seconde, c'est un jeune homme perdu qui vous regarde. Puis la couronne s'embrase. « Six cents ans ne s'effacent pas avec des mots. Mais… je me souviendrai que vous avez essayé. »
+  en: Orvan stops. His hand trembles on his sword. “My story…” For a second, it is a lost young man who looks at you. Then the crown blazes up. “Six hundred years cannot be erased with words. But… I will remember that you tried.”
+  es: Orvan se detiene. Le tiembla la mano sobre la espada. «Mi historia…» Durante un segundo, es un joven perdido quien os mira. Luego la corona se inflama. «Seiscientos años no se borran con palabras. Pero… recordaré que lo intentasteis.»
+  de: Orvan hält inne. Seine Hand am Schwert zittert. „Meine Geschichte …“ Eine Sekunde lang sieht euch ein verlorener junger Mann an. Dann lodert die Krone auf. „Sechshundert Jahre löscht man nicht mit Worten aus. Aber … ich werde mich erinnern, dass ihr es versucht habt.“
+  ja: オルヴァンの動きが止まる。剣を持つ手が震えていた。「私の、物語……」ほんの一瞬、途方に暮れた若者がこちらを見ていた。だが冠が燃え上がる。「六百年は、言葉では消えぬ。だが……試みてくれたことは、覚えておこう」
 - fr: "Orvan vous écrase. Il lève son épée… et un torrent de feu le renverse : Ysoria, en forme de dragonne, a traversé le plafond. « On ne touche pas à ma famille ! »"
+  en: "Orvan crushes you. He raises his sword… and a torrent of fire knocks him down: Ysoria, in dragon form, has come through the ceiling. “Nobody touches my family!”"
+  es: "Orvan os aplasta. Alza su espada… y un torrente de fuego lo derriba: Ysoria, en forma de dragona, ha atravesado el techo. «¡A mi familia no se la toca!»"
+  de: "Orvan schmettert euch nieder. Er hebt sein Schwert … und ein Feuerstrom reißt ihn um: Ysoria ist in Drachengestalt durch die Decke gebrochen. „Niemand rührt meine Familie an!“"
+  ja: オルヴァンに叩き伏せられる。剣が振り上げられ……炎の奔流が彼をなぎ倒した。竜の姿のイゾリアが、天井を突き破ってきたのだ。「私の家族に手を出すな！」
 - fr: Orvan vous écrase… mais vos compagnes vous relèvent, toutes ensemble, et le repoussent contre son trône.
+  en: Orvan crushes you… but your companions lift you up, all together, and push him back against his throne.
+  es: Orvan os aplasta… pero vuestras compañeras os levantan, todas juntas, y lo empujan contra su trono.
+  de: Orvan schmettert euch nieder … doch eure Gefährtinnen helfen euch auf, alle gemeinsam, und drängen ihn gegen seinen Thron zurück.
+  ja: オルヴァンに叩き伏せられる……が、仲間の女たちが力を合わせて助け起こし、彼を玉座まで押し返した。
 - fr: Orvan recule, sa couronne fendue. Il la regarde, puis la jette au sol, où elle se brise. « Assez de cérémonies. » Ses yeux s'allument de violet. Il n'a plus rien d'un roi.
+  en: Orvan falls back, his crown cracked. He looks at it, then throws it to the ground, where it shatters. “Enough ceremony.” His eyes light up violet. There is nothing of a king about him any more.
+  es: Orvan retrocede, con la corona agrietada. La mira y luego la arroja al suelo, donde se rompe. «Basta de ceremonias.» Sus ojos se encienden de violeta. Ya no tiene nada de rey.
+  de: Orvan weicht zurück, seine Krone ist gesprungen. Er betrachtet sie und wirft sie dann zu Boden, wo sie zerbricht. „Genug der Zeremonien.“ Seine Augen leuchten violett auf. Nichts an ihm erinnert mehr an einen König.
+  ja: オルヴァンが退く。冠にひびが入っていた。それを眺め、床に投げ捨てる。冠は砕けた。「儀式は終わりだ」目が紫に燃える。もはや王の面影はどこにもない。
 - fr: Continuer le combat.
+  en: Keep fighting.
+  es: Continuar el combate.
+  de: Weiterkämpfen.
+  ja: 戦い続ける。
 - fr: "Orvan déchaîné vous jette contre les murs, un par un. Puis une lumière dorée vous enveloppe : Elianne, les mains levées, prie de toutes ses forces. Vous vous relevez."
+  en: "Orvan, unleashed, throws you against the walls, one by one. Then a golden light envelops you: Elianne, hands raised, is praying with all her strength. You get back up."
+  es: "Orvan, desatado, os lanza contra las paredes, uno a uno. Luego una luz dorada os envuelve: Elianne, con las manos alzadas, reza con todas sus fuerzas. Os volvéis a levantar."
+  de: "Der entfesselte Orvan schleudert euch einen nach dem anderen gegen die Wände. Dann umhüllt euch ein goldenes Licht: Elianne betet mit erhobenen Händen aus Leibeskräften. Ihr steht wieder auf."
+  ja: 解き放たれたオルヴァンに、一人また一人と壁へ叩きつけられる。そのとき、金色の光に包まれた。エリアンヌが両手を掲げ、全身全霊で祈っている。もう一度、立ち上がる。
 - fr: "Orvan déchaîné vous jette contre les murs. Mais quelque chose vous relève : la voix de tous ceux que vous avez aidés depuis quinze ans. Vous vous relevez."
+  en: "Orvan, unleashed, throws you against the walls. But something lifts you up: the voice of everyone you have helped for fifteen years. You get back up."
+  es: "Orvan, desatado, os lanza contra las paredes. Pero algo os levanta: la voz de todos aquellos a quienes habéis ayudado en quince años. Os volvéis a levantar."
+  de: "Der entfesselte Orvan schleudert euch gegen die Wände. Doch etwas richtet euch auf: die Stimmen all derer, denen ihr in fünfzehn Jahren geholfen habt. Ihr steht wieder auf."
+  ja: 解き放たれたオルヴァンに、壁へ叩きつけられる。だが、何かが支えてくれた。十五年の間に助けた、すべての人々の声だ。もう一度、立ち上がる。
 - fr: Orvan tombe à genoux. Puis il rit, et se laisse glisser en arrière, dans la déchirure, sous le trône. La lumière violette l'avale.
+  en: Orvan falls to his knees. Then he laughs, and lets himself slide backwards, into the tear, beneath the throne. The violet light swallows him.
+  es: Orvan cae de rodillas. Luego ríe y se deja resbalar hacia atrás, al desgarro, bajo el trono. La luz violeta se lo traga.
+  de: Orvan fällt auf die Knie. Dann lacht er und lässt sich rückwärts in den Riss unter dem Thron gleiten. Das violette Licht verschlingt ihn.
+  ja: オルヴァンが膝をつく。やがて笑い、玉座の下の裂け目へ、後ろ向きに身を滑らせた。紫の光が、彼を呑み込む。
 - fr: La déchirure s'ouvre en grand. Au milieu, une silhouette de lumière, reliée au Voile par mille fils. Orvan. Le cœur du Voile. S'il tombe, le Voile tombe avec lui… ou se recoud.
+  en: The tear opens wide. In the middle, a figure of light, tied to the Veil by a thousand threads. Orvan. The heart of the Veil. If he falls, the Veil falls with him… or is mended.
+  es: El desgarro se abre de par en par. En medio, una silueta de luz, unida al Velo por mil hilos. Orvan. El corazón del Velo. Si cae, el Velo cae con él… o se recose.
+  de: Der Riss klafft weit auf. In der Mitte eine Gestalt aus Licht, durch tausend Fäden mit dem Schleier verbunden. Orvan. Das Herz des Schleiers. Wenn er fällt, fällt der Schleier mit ihm … oder er näht sich wieder zusammen.
+  ja: 裂け目が大きく開く。その真ん中に、千の糸でヴェールとつながった光の人影。オルヴァン。ヴェールの心臓だ。彼が倒れれば、ヴェールもともに落ちる……あるいは、縫い合わさる。
 - fr: "Ilyssë hurle par-dessus le vent : « Les fils ! Ne coupez pas les fils, coupez ce qui les tient ! »"
+  en: "Ilyssë screams over the wind: “The threads! Don't cut the threads, cut what's holding them!”"
+  es: "Ilyssë grita por encima del viento: «¡Los hilos! ¡No cortéis los hilos, cortad lo que los sujeta!»"
+  de: "Ilyssë schreit gegen den Wind an: „Die Fäden! Schneidet nicht die Fäden durch, sondern das, was sie hält!“"
+  ja: 風に負けじとイリッセが叫ぶ。「糸よ！糸を切ってはだめ、糸をつかんでいるものを切って！」
 - fr: Plonger dans la déchirure.
+  en: Plunge into the tear.
+  es: Lanzarse al desgarro.
+  de: Sich in den Riss stürzen.
+  ja: 裂け目へ飛び込む。
 - fr: La lumière vous rejette. Mais tous les fils du Voile se tournent vers vous, à la fois. Vous venez de l'autre côté, vous aussi. Vous pouvez les tenir. Vous les tenez.
+  en: The light casts you out. But all the threads of the Veil turn towards you, at once. You come from the other side too. You can hold them. You are holding them.
+  es: La luz os rechaza. Pero todos los hilos del Velo se vuelven hacia vosotros, a la vez. Vosotros también venís del otro lado. Podéis sostenerlos. Los sostenéis.
+  de: Das Licht stößt euch zurück. Doch alle Fäden des Schleiers wenden sich euch zu, alle zugleich. Auch ihr kommt von der anderen Seite. Ihr könnt sie halten. Ihr haltet sie.
+  ja: 光にはじき返される。だが、ヴェールの糸がすべて、一斉にこちらを向いた。自分たちもまた、向こう側から来た。この糸を持てる。今、持っている。
 - fr: La lumière s'éteint. Orvan est là, à genoux sur le sol d'obsidienne, redevenu un homme. Un homme maigre, aux cheveux blancs, qui a l'air d'avoir vingt ans et six cents ans à la fois.
+  en: The light goes out. Orvan is there, on his knees on the obsidian floor, a man once more. A thin man with white hair, who looks twenty and six hundred years old at the same time.
+  es: La luz se apaga. Orvan está ahí, de rodillas en el suelo de obsidiana, convertido de nuevo en un hombre. Un hombre delgado, de pelo blanco, que parece tener veinte años y seiscientos a la vez.
+  de: Das Licht erlischt. Orvan kniet auf dem Obsidianboden, wieder ein Mensch. Ein hagerer Mann mit weißem Haar, der zugleich wie zwanzig und wie sechshundert aussieht.
+  ja: 光が消える。オルヴァンは黒曜石の床にひざまずき、人間に戻っていた。白髪の、痩せた男。二十歳にも、六百歳にも見える。
 - fr: « C'est fini. » Il regarde ses mains, qui ne brûlent plus. « Je ne sais plus qui je suis sans la colère. » Il lève les yeux vers vous. « À vous de décider. Vous êtes les derniers Appelés. Ce monde est à vous. »
+  en: “It's over.” He looks at his hands, which no longer burn. “I don't know who I am without the anger.” He raises his eyes to you. “It's for you to decide. You are the last Summoned. This world is yours.”
+  es: «Se acabó.» Se mira las manos, que ya no arden. «Ya no sé quién soy sin la ira.» Levanta los ojos hacia vosotros. «Os toca decidir. Sois los últimos Llamados. Este mundo es vuestro.»
+  de: „Es ist vorbei.“ Er betrachtet seine Hände, die nicht mehr brennen. „Ich weiß nicht mehr, wer ich ohne den Zorn bin.“ Er blickt zu euch auf. „Ihr entscheidet. Ihr seid die letzten Gerufenen. Diese Welt gehört euch.“
+  ja: 「終わった」もう燃えていない手を見つめる。「怒りをなくした私が誰なのか、分からない」目を上げた。「決めるのはお前たちだ。最後の召喚者よ。この世界は、お前たちのものだ」
 - fr: Au loin, dans les cellules, un bruit de chaînes qui tombent. Puis une voix de jeune fille qui rit.
+  en: Far away, in the cells, the sound of chains falling. Then a young girl's voice, laughing.
+  es: A lo lejos, en las celdas, un ruido de cadenas que caen. Luego, una voz de muchacha que ríe.
+  de: In der Ferne, in den Zellen, das Klirren fallender Ketten. Dann die Stimme eines Mädchens, das lacht.
+  ja: 遠くの独房で、鎖の落ちる音がした。それから、若い娘の笑い声。
 - fr: L'épargner. « Tu as assez souffert. »
+  en: Spare him. “You have suffered enough.”
+  es: Perdonarlo. «Ya has sufrido bastante.»
+  de: Ihn verschonen. „Du hast genug gelitten.“
+  ja: 助命する。「もう十分に苦しんだ」
 - fr: L'achever. Six cents ans de morts demandent justice.
+  en: Finish him. Six hundred years of dead demand justice.
+  es: Rematarlo. Seiscientos años de muertos exigen justicia.
+  de: Ihn töten. Sechshundert Jahre voller Toter verlangen Gerechtigkeit.
+  ja: とどめを刺す。六百年分の死者が、正義を求めている。
 - fr: Orvan ferme les yeux. Pour la première fois depuis six siècles, il pleure. « Merci. » Il a la voix d'un garçon. « Je m'appelais… Je m'appelle Orvan. »
+  en: Orvan closes his eyes. For the first time in six centuries, he weeps. “Thank you.” He has a boy's voice. “My name was… My name is Orvan.”
+  es: Orvan cierra los ojos. Por primera vez en seis siglos, llora. «Gracias.» Tiene la voz de un muchacho. «Me llamaba… Me llamo Orvan.»
+  de: Orvan schließt die Augen. Zum ersten Mal seit sechs Jahrhunderten weint er. „Danke.“ Er hat die Stimme eines Jungen. „Ich hieß … Ich heiße Orvan.“
+  ja: オルヴァンが目を閉じる。六世紀ぶりに、涙が流れた。「ありがとう」少年の声だった。「俺の名は……俺は、オルヴァンだ」
 - fr: La lame tombe. Le Souverain des Cendres ne se relève pas. Sur son visage, il n'y a ni colère ni peur. Seulement du repos.
+  en: The blade falls. The Ash Sovereign does not rise again. On his face there is neither anger nor fear. Only rest.
+  es: La hoja cae. El Soberano de las Cenizas no vuelve a levantarse. En su rostro no hay ira ni miedo. Solo descanso.
+  de: Die Klinge fällt. Der Aschenherrscher steht nicht wieder auf. In seinem Gesicht ist weder Zorn noch Furcht. Nur Ruhe.
+  ja: 刃が落ちる。灰の君主が再び立つことはなかった。その顔に、怒りも恐れもない。ただ、安らぎだけがあった。
 - fr: Sous le trône, la déchirure palpite, ouverte. Le Voile attend. Le monde attend. Vos compagnes vous regardent. C'est maintenant que tout se décide.
+  en: Beneath the throne, the tear throbs, open. The Veil is waiting. The world is waiting. Your companions are looking at you. This is where everything is decided.
+  es: Bajo el trono, el desgarro palpita, abierto. El Velo espera. El mundo espera. Vuestras compañeras os miran. Es ahora cuando todo se decide.
+  de: Unter dem Thron pulsiert der offene Riss. Der Schleier wartet. Die Welt wartet. Eure Gefährtinnen sehen euch an. Jetzt entscheidet sich alles.
+  ja: 玉座の下で、開いたままの裂け目が脈打っている。ヴェールが待つ。世界が待つ。仲間の女たちが、こちらを見ている。すべてが決まるのは、今だ。
 - fr: "Ilyssë, à genoux devant la fente, les mains pleines de fils de lumière : « Je peux le recoudre. Pour toujours. Plus aucun Appel. Ou… ouvrir une porte, une seule, avant. Vers votre monde. »"
+  en: "Ilyssë, kneeling before the slit, her hands full of threads of light: “I can mend it. For ever. No more Callings. Or… open a door, just one, first. To your world.”"
+  es: "Ilyssë, de rodillas ante la grieta, con las manos llenas de hilos de luz: «Puedo recoserlo. Para siempre. Ninguna Llamada más. O… abrir una puerta, una sola, antes. Hacia vuestro mundo.»"
+  de: "Ilyssë kniet vor dem Spalt, die Hände voller Lichtfäden: „Ich kann ihn zusammennähen. Für immer. Keine Rufe mehr. Oder … vorher eine Tür öffnen, eine einzige. In eure Welt.“"
+  ja: 裂け目の前にひざまずき、光の糸を両手いっぱいに持ったイリッセが言う。「縫い直せるわ。永遠に。召喚はもう起こらない。それとも……その前に一度だけ、扉を開くか。あなたたちの世界への」
 - fr: "Morra, sa sœur contre elle : « Les Cendres ont besoin de quelqu'un. Quelqu'un qui ne les déteste pas. »"
+  en: "Morra, her sister held close: “The Ashes need someone. Someone who doesn't hate them.”"
+  es: "Morra, con su hermana apretada contra ella: «Las Cenizas necesitan a alguien. Alguien que no las odie.»"
+  de: "Morra, ihre Schwester an sich gedrückt: „Die Asche braucht jemanden. Jemanden, der sie nicht hasst.“"
+  ja: 妹を抱き寄せたモッラが言う。「灰には誰かが必要だ。灰を憎まない、誰かがな」
 - fr: Recoudre le Voile pour toujours. Plus jamais d'Appel, plus jamais de Cendres.
+  en: Mend the Veil for ever. No more Callings, no more Ashes.
+  es: Recoser el Velo para siempre. Nunca más Llamadas, nunca más Cenizas.
+  de: Den Schleier für immer wieder zusammennähen. Nie wieder ein Ruf, nie wieder Asche.
+  ja: ヴェールを永遠に縫い直す。召喚も灰も、二度と起こらない。
 - fr: "Proposer la paix à Orvan : qu'il règne sur les Cendres, en paix, avec les démons et l'alliance."
+  en: "Offer Orvan peace: let him reign over the Ashes, in peace, with the demons and the alliance."
+  es: "Proponer la paz a Orvan: que reine sobre las Cenizas, en paz, con los demonios y la alianza."
+  de: "Orvan Frieden anbieten: Er soll in Frieden über die Asche herrschen, mit den Dämonen und dem Bündnis."
+  ja: オルヴァンに和平を申し出る。魔族や同盟とともに、灰の地を平和に治めてもらう。
 - fr: Ouvrir une porte vers votre monde, le temps que chacun choisisse, puis recoudre le Voile.
+  en: Open a door to your world, long enough for everyone to choose, then mend the Veil.
+  es: Abrir una puerta hacia vuestro mundo, el tiempo de que cada cual elija, y luego recoser el Velo.
+  de: Eine Tür in eure Welt öffnen, bis jeder gewählt hat, und dann den Schleier wieder zusammennähen.
+  ja: 元の世界への扉を開き、それぞれが選ぶのを待ってから、ヴェールを縫い直す。
 - fr: Rentrer à Lysmont en vainqueurs. La Couronne et l'Ordre décideront du reste.
+  en: Return to Lysmont as victors. The Crown and the Order will decide the rest.
+  es: Volver a Lysmont como vencedores. La Corona y la Orden decidirán lo demás.
+  de: Als Sieger nach Lysmont zurückkehren. Über den Rest entscheiden die Krone und der Orden.
+  ja: 勝者としてリスモンへ凱旋する。あとは王家と教団が決めることだ。
 - fr: Ilyssë prend les fils. Vous les tenez avec elle, tous ensemble, vous qui venez de l'autre côté. Elianne prie. Le Voile se referme, point par point, comme une plaie qui guérit.
+  en: Ilyssë takes the threads. You hold them with her, all together, you who come from the other side. Elianne prays. The Veil closes, stitch by stitch, like a healing wound.
+  es: Ilyssë toma los hilos. Los sostenéis con ella, todos juntos, vosotros que venís del otro lado. Elianne reza. El Velo se cierra, puntada a puntada, como una herida que sana.
+  de: Ilyssë nimmt die Fäden. Ihr haltet sie mit ihr, alle gemeinsam, ihr, die ihr von der anderen Seite kommt. Elianne betet. Der Schleier schließt sich Stich für Stich, wie eine heilende Wunde.
+  ja: イリッセが糸を取る。向こう側から来た者たちが、皆でともに糸を持つ。エリアンヌが祈る。癒えていく傷のように、ひと針ずつ、ヴェールが閉じていく。
 - fr: Quand c'est fini, il n'y a plus de déchirure. Plus de lumière violette. Au-dessus des Terres Cendrées, pour la première fois depuis six siècles, le ciel devient bleu.
+  en: When it is done, there is no more tear. No more violet light. Above the Ashlands, for the first time in six centuries, the sky turns blue.
+  es: Cuando termina, ya no hay desgarro. Ya no hay luz violeta. Sobre las Tierras Cenicientas, por primera vez en seis siglos, el cielo se vuelve azul.
+  de: Als es vorbei ist, gibt es keinen Riss mehr. Kein violettes Licht mehr. Über den Aschelanden wird der Himmel zum ersten Mal seit sechs Jahrhunderten blau.
+  ja: 終わったとき、裂け目はもうなかった。紫の光もない。灰の大地の空が、六世紀ぶりに青く染まっていく。
 - fr: À Lysmont, l'Ordre est dissous. Le cercle de l'Appel, au Temple du Seuil, est recouvert de terre, et on y plante un pommier. Il n'y aura plus jamais d'Appel.
+  en: In Lysmont, the Order is dissolved. The circle of the Calling, in the Temple of the Threshold, is covered with earth, and an apple tree is planted there. There will never be another Calling.
+  es: En Lysmont, la Orden queda disuelta. El círculo de la Llamada, en el Templo del Umbral, se cubre de tierra, y allí se planta un manzano. Nunca más habrá una Llamada.
+  de: In Lysmont wird der Orden aufgelöst. Der Kreis des Rufs im Tempel der Schwelle wird mit Erde bedeckt, und man pflanzt dort einen Apfelbaum. Es wird nie wieder einen Ruf geben.
+  ja: リスモンでは教団が解散した。境界の神殿の召喚の円は土で覆われ、そこに林檎の木が植えられる。召喚は、もう二度と行われない。
 - fr: Orvan, s'il vit encore, s'installe à Cendrebourg et apprend à cultiver des champignons gris. Il dit que c'est la chose la plus difficile qu'il ait jamais faite.
+  en: Orvan, if he still lives, settles in Cendrebourg and learns to grow grey mushrooms. He says it is the hardest thing he has ever done.
+  es: Orvan, si aún vive, se instala en Cendrebourg y aprende a cultivar setas grises. Dice que es lo más difícil que ha hecho nunca.
+  de: Orvan, falls er noch lebt, lässt sich in Cendrebourg nieder und lernt, graue Pilze zu züchten. Er sagt, es sei das Schwerste, was er je getan habe.
+  ja: オルヴァンは、もし生きていれば、サンドルブールに腰を落ち着け、灰色の茸の育て方を学んでいる。これまでで一番難しい仕事だそうだ。
 - fr: Orvan écoute votre proposition sans vous interrompre. Puis il regarde Morra, Lyss, les dragons qui tournent au-dessus de la Citadelle, les ambassadeurs elfes et nains qui montent l'escalier. « Un royaume. Pas une prison. » Il hoche la tête. « J'essaierai. »
+  en: Orvan listens to your proposal without interrupting. Then he looks at Morra, Lyss, the dragons circling above the Citadel, the elven and dwarven ambassadors climbing the stairs. “A kingdom. Not a prison.” He nods. “I will try.”
+  es: Orvan escucha vuestra propuesta sin interrumpiros. Luego mira a Morra, a Lyss, a los dragones que dan vueltas sobre la Ciudadela, a los embajadores elfos y enanos que suben la escalera. «Un reino. No una prisión.» Asiente. «Lo intentaré.»
+  de: Orvan hört sich euren Vorschlag an, ohne euch zu unterbrechen. Dann blickt er auf Morra, Lyss, die über der Zitadelle kreisenden Drachen, die Gesandten der Elfen und Zwerge, die die Treppe heraufkommen. „Ein Königreich. Kein Gefängnis.“ Er nickt. „Ich werde es versuchen.“
+  ja: オルヴァンは口を挟まず、申し出を聞いた。それからモッラを、リスを、城塞の上を舞う竜を、階段を登ってくるエルフとドワーフの使節を見る。「王国か。牢獄ではなく」うなずいた。「やってみよう」
 - fr: Les Terres Cendrées deviennent un royaume démon, en paix fragile avec le reste du monde. Cendrebourg en devient la première ville libre. Mère Ashka y préside le premier conseil.
+  en: The Ashlands become a demon kingdom, in fragile peace with the rest of the world. Cendrebourg becomes its first free city. Mother Ashka presides over the first council there.
+  es: Las Tierras Cenicientas se convierten en un reino demonio, en frágil paz con el resto del mundo. Cendrebourg pasa a ser su primera ciudad libre. La Madre Ashka preside allí el primer consejo.
+  de: Die Aschelande werden zu einem Dämonenreich, in brüchigem Frieden mit dem Rest der Welt. Cendrebourg wird seine erste freie Stadt. Mutter Ashka leitet dort den ersten Rat.
+  ja: 灰の大地は魔族の王国となり、世界と危うい平和を保つ。サンドルブールは最初の自由都市となり、アシュカ母さんが初めての評議会の議長を務めた。
 - fr: Morra devient l'ambassadrice des Cendres à Lysmont. Elle arrive à sa première audience avec un pain chaud sous le bras. Le roi Edmund, médusé, accepte d'en manger un morceau.
+  en: Morra becomes the ambassador of the Ashes in Lysmont. She arrives at her first audience with a warm loaf under her arm. King Edmund, dumbfounded, agrees to eat a piece.
+  es: Morra se convierte en la embajadora de las Cenizas en Lysmont. Llega a su primera audiencia con un pan caliente bajo el brazo. El rey Edmundo, pasmado, acepta comer un trozo.
+  de: Morra wird Botschafterin der Asche in Lysmont. Zu ihrer ersten Audienz erscheint sie mit einem warmen Brot unter dem Arm. König Edmund ist verblüfft und isst tatsächlich ein Stück.
+  ja: モッラは灰の地の大使としてリスモンに赴く。最初の謁見に、焼きたてのパンを小脇に抱えて現れた。エドマンド王は呆気にとられつつ、ひと切れ口にした。
 - fr: Mais Ilyssë, penchée sur la déchirure entrouverte, fronce les sourcils. « Il y a quelque chose, de l'autre côté. Quelque chose qui regarde par le trou. Ce n'est pas Orvan. Ce n'est pas nous. »
+  en: But Ilyssë, leaning over the half-open tear, frowns. “There's something on the other side. Something looking through the hole. It isn't Orvan. It isn't us.”
+  es: Pero Ilyssë, inclinada sobre el desgarro entreabierto, frunce el ceño. «Hay algo al otro lado. Algo que mira por el agujero. No es Orvan. No somos nosotros.»
+  de: Doch Ilyssë, über den halb offenen Riss gebeugt, runzelt die Stirn. „Da ist etwas auf der anderen Seite. Etwas, das durch das Loch schaut. Es ist nicht Orvan. Wir sind es nicht.“
+  ja: だがイリッセは、わずかに開いた裂け目をのぞき込み、眉をひそめる。「向こう側に、何かいる。穴からこちらを見ている何かが。オルヴァンじゃない。私たちでもないわ」
 - fr: Vous redescendez de la Citadelle en vainqueurs. L'armée de l'alliance plante le drapeau d'Aubeclaire au sommet. La Légion Cendrée se rend, régiment par régiment.
+  en: You come down from the Citadel as victors. The army of the alliance plants the flag of Aubeclaire at the summit. The Ashen Legion surrenders, regiment by regiment.
+  es: Bajáis de la Ciudadela como vencedores. El ejército de la alianza planta la bandera de Aubeclaire en la cima. La Legión Cenicienta se rinde, regimiento a regimiento.
+  de: Als Sieger steigt ihr von der Zitadelle herab. Das Heer des Bündnisses pflanzt die Fahne von Aubeclaire auf die Spitze. Die Aschenlegion ergibt sich, Regiment für Regiment.
+  ja: 勝者として城塞を下りる。同盟軍が頂にオーブクレールの旗を立てた。灰の軍団は、連隊ごとに次々と降伏していく。
 - fr: À Lysmont, on vous accueille sous une pluie de pétales. Le roi Edmund vous décore. Il y a des banquets, des chansons, des statues.
+  en: In Lysmont, you are welcomed under a rain of petals. King Edmund decorates you. There are banquets, songs, statues.
+  es: En Lysmont os reciben bajo una lluvia de pétalos. El rey Edmundo os condecora. Hay banquetes, canciones, estatuas.
+  de: In Lysmont empfängt man euch mit einem Regen aus Blütenblättern. König Edmund zeichnet euch aus. Es gibt Festmähler, Lieder, Statuen.
+  ja: リスモンでは花びらの雨に迎えられる。エドマンド王から勲章を授かり、宴が開かれ、歌が生まれ、像が建った。
 - fr: Et au Temple du Seuil, le cercle de l'Appel se rallume. « Le royaume aura toujours besoin de héros », dit le Grand Prieur. Personne n'ose lui répondre.
+  en: And in the Temple of the Threshold, the circle of the Calling lights up again. “The kingdom will always need heroes,” says the Grand Prior. Nobody dares answer him.
+  es: Y en el Templo del Umbral, el círculo de la Llamada vuelve a encenderse. «El reino siempre necesitará héroes», dice el Gran Prior. Nadie se atreve a responderle.
+  de: Und im Tempel der Schwelle leuchtet der Kreis des Rufs wieder auf. „Das Königreich wird immer Helden brauchen“, sagt der Großprior. Niemand wagt es, ihm zu antworten.
+  ja: そして境界の神殿では、召喚の円に再び光が灯る。「王国はこれからも英雄を必要とする」と大修道院長は言う。言い返す勇気のある者は、いなかった。
 - fr: Au-dessus des Terres Cendrées, la déchirure ne s'est pas refermée. Elle s'effrite, lentement, et de nouvelles fissures apparaissent, chaque année un peu plus nombreuses. De nouveaux Appelés arriveront. Peut-être bientôt.
+  en: Above the Ashlands, the tear has not closed. It is crumbling, slowly, and new cracks appear, a few more each year. New Summoned will arrive. Perhaps soon.
+  es: Sobre las Tierras Cenicientas, el desgarro no se ha cerrado. Se desmorona, despacio, y aparecen nuevas grietas, cada año un poco más numerosas. Llegarán nuevos Llamados. Quizá pronto.
+  de: Über den Aschelanden hat sich der Riss nicht geschlossen. Er bröckelt langsam, und neue Spalten erscheinen, jedes Jahr ein paar mehr. Neue Gerufene werden kommen. Vielleicht schon bald.
+  ja: 灰の大地の上空で、裂け目は閉じていない。ゆっくりと崩れ、年ごとに新しいひびが増えていく。新たな召喚者がやって来るだろう。おそらく、近いうちに。
 - fr: "Ilyssë tire sur les fils, doucement, comme on ouvre un rideau. La déchirure s'élargit et, au milieu, apparaît une porte. Derrière, flou comme sous l'eau : un ciel orange, des toits plats, des lumières alignées. Votre monde."
+  en: "Ilyssë pulls on the threads, gently, the way one opens a curtain. The tear widens and, in the middle, a door appears. Behind it, blurred as if under water: an orange sky, flat roofs, lights in rows. Your world."
+  es: "Ilyssë tira de los hilos, con suavidad, como quien abre una cortina. El desgarro se ensancha y, en medio, aparece una puerta. Detrás, borroso como bajo el agua: un cielo naranja, tejados planos, luces alineadas. Vuestro mundo."
+  de: "Ilyssë zieht sacht an den Fäden, wie man einen Vorhang öffnet. Der Riss wird breiter, und in der Mitte erscheint eine Tür. Dahinter, verschwommen wie unter Wasser: ein orangefarbener Himmel, flache Dächer, Lichterreihen. Eure Welt."
+  ja: カーテンを開けるように、イリッセが糸をそっと引く。裂け目が広がり、真ん中に扉が現れた。その奥に、水の底のようにぼやけて見える、橙色の空、平らな屋根、並んだ灯り。元の世界だ。
 - fr: « Elle restera ouverte un mois. Ensuite, je la recoudrai, pour toujours. » Elle détourne les yeux. « Chacun de vous doit choisir. Rester, ou partir. Personne ne choisira à votre place. »
+  en: “It will stay open for a month. Then I will mend it, for ever.” She looks away. “Each of you must choose. To stay, or to leave. No one will choose for you.”
+  es: «Permanecerá abierta un mes. Después la recoseré, para siempre.» Aparta la mirada. «Cada uno de vosotros debe elegir. Quedarse, o partir. Nadie elegirá en vuestro lugar.»
+  de: „Sie bleibt einen Monat offen. Dann nähe ich sie zu, für immer.“ Sie wendet den Blick ab. „Jeder von euch muss wählen. Bleiben oder gehen. Niemand wird für euch wählen.“
+  ja: 「ひと月の間、開いておくわ。そのあとは縫い閉じる。永遠に」目をそらす。「一人ひとりが選ばなければならないの。残るか、帰るか。誰も代わりには選べない」
 - fr: Ce soir-là, au Camp de l'Aube, personne ne dort. On parle bas. On se regarde beaucoup.
+  en: That evening, at the Camp of Dawn, nobody sleeps. People speak in low voices. They look at each other a lot.
+  es: Esa noche, en el Campamento del Alba, nadie duerme. Se habla en voz baja. Hay muchas miradas.
+  de: In dieser Nacht schläft im Lager der Morgenröte niemand. Man spricht leise. Man sieht einander viel an.
+  ja: その夜、暁の陣営では誰も眠らなかった。声をひそめて語り、何度も顔を見合わせた。
 - fr: Trois mois plus tard. Printemps 1030. Le monde a changé. Voici ce que sont devenus ceux qui ont marché avec vous.
+  en: Three months later. Spring 1030. The world has changed. Here is what became of those who walked with you.
+  es: Tres meses después. Primavera de 1030. El mundo ha cambiado. Esto es lo que ha sido de quienes caminaron con vosotros.
+  de: Drei Monate später. Frühling 1030. Die Welt hat sich verändert. Das ist aus denen geworden, die mit euch gegangen sind.
+  ja: 三か月後。1030年、春。世界は変わった。ともに歩んだ者たちの、その後を語ろう。
 - fr: Aveline de Castelroc devient maréchale du Mur reconstruit. Sur la porte nord de Valgrane, rebâtie, on a gravé le nom de son père, et sous le sien, celui de ses compagnons.
+  en: Aveline de Castelroc becomes marshal of the rebuilt Wall. On the restored north gate of Valgrane, her father's name has been engraved and, beneath it, those of his companions.
+  es: Aveline de Castelroc se convierte en mariscala del Muro reconstruido. En la puerta norte de Valgrane, reedificada, se ha grabado el nombre de su padre y, debajo, los de sus compañeros.
+  de: Aveline de Castelroc wird Marschallin des wiederaufgebauten Walls. In das neu errichtete Nordtor von Valgrane hat man den Namen ihres Vaters gemeißelt und darunter die seiner Gefährten.
+  ja: アヴリーヌ・ド・カステルロックは、再建された壁の元帥となった。建て直されたヴァルグランの北門には父の名が、その下には父の仲間たちの名が刻まれている。
 - fr: Aveline reste capitaine de la garde royale. Elle n'a jamais su la vérité sur Valgrane. Parfois, elle va s'asseoir dans les ruines, et elle attend une réponse qui ne vient pas.
+  en: Aveline remains captain of the royal guard. She never learned the truth about Valgrane. Sometimes she goes and sits in the ruins, and waits for an answer that does not come.
+  es: Aveline sigue siendo capitana de la guardia real. Nunca supo la verdad sobre Valgrane. A veces va a sentarse en las ruinas, y espera una respuesta que no llega.
+  de: Aveline bleibt Hauptmann der königlichen Garde. Die Wahrheit über Valgrane hat sie nie erfahren. Manchmal setzt sie sich in die Ruinen und wartet auf eine Antwort, die nicht kommt.
+  ja: アヴリーヌは近衛隊長のままだ。ヴァルグランの真実を知ることはなかった。時おり廃墟に座り、来ることのない答えを待っている。
 - fr: Séraphine siège au conseil de son père, et change une loi par semaine. La première interdit de traiter quiconque comme une arme. Aldric, guéri, apprend à jardiner sous les pommiers du château.
+  en: Séraphine sits on her father's council and changes one law a week. The first forbids treating anyone as a weapon. Aldric, cured, is learning to garden beneath the castle apple trees.
+  es: Serafina forma parte del consejo de su padre y cambia una ley por semana. La primera prohíbe tratar a nadie como un arma. Aldric, curado, aprende jardinería bajo los manzanos del castillo.
+  de: Séraphine sitzt im Rat ihres Vaters und ändert jede Woche ein Gesetz. Das erste verbietet, irgendjemanden wie eine Waffe zu behandeln. Der geheilte Aldric lernt unter den Apfelbäumen des Schlosses gärtnern.
+  ja: セラフィーヌは父の評議会に加わり、週にひとつずつ法を改めている。最初の法は、何人をも武器として扱うことを禁じるものだった。癒えたアルドリックは、城の林檎の木の下で庭仕事を覚えている。
 - fr: Séraphine siège au conseil de son père, et change une loi par semaine. Chaque printemps, elle va déposer des fleurs sous un pommier, derrière le Mur.
+  en: Séraphine sits on her father's council and changes one law a week. Every spring, she lays flowers under an apple tree, behind the Wall.
+  es: Serafina forma parte del consejo de su padre y cambia una ley por semana. Cada primavera va a dejar flores bajo un manzano, detrás del Muro.
+  de: Séraphine sitzt im Rat ihres Vaters und ändert jede Woche ein Gesetz. Jeden Frühling legt sie Blumen unter einen Apfelbaum hinter dem Wall.
+  ja: セラフィーヌは父の評議会に加わり、週にひとつずつ法を改めている。春になるたび、壁の裏手の林檎の木の下に花を供えに行く。
 - fr: Séraphine siège au conseil de son père. Le jour de la fin de la guerre, une lettre est arrivée, sans signature, avec un dessin de pommier. Elle l'a gardée.
+  en: Séraphine sits on her father's council. On the day the war ended, a letter arrived, unsigned, with a drawing of an apple tree. She has kept it.
+  es: Serafina forma parte del consejo de su padre. El día en que acabó la guerra llegó una carta, sin firma, con el dibujo de un manzano. La ha guardado.
+  de: Séraphine sitzt im Rat ihres Vaters. Am Tag, als der Krieg endete, kam ein Brief ohne Unterschrift, mit der Zeichnung eines Apfelbaums. Sie hat ihn aufbewahrt.
+  ja: セラフィーヌは父の評議会に加わった。戦が終わった日、差出人の名のない手紙が届く。林檎の木の絵が添えてあった。今も大切にしている。
 - fr: Kaya, rang S, retourne chez les Lunecroc et devient la plus jeune cheffe de leur histoire. Elle passe la moitié de l'année à chasser les monstres pour la Guilde, et l'autre à se disputer avec les anciens.
+  en: Kaya, rank S, returns to the Mooncrests and becomes the youngest chief in their history. She spends half the year hunting monsters for the Guild, and the other half arguing with the elders.
+  es: Kaya, rango S, vuelve con los Colmillo de Luna y se convierte en la jefa más joven de su historia. Pasa la mitad del año cazando monstruos para el Gremio, y la otra discutiendo con los ancianos.
+  de: Kaya, Rang S, kehrt zu den Mondzahns zurück und wird die jüngste Anführerin ihrer Geschichte. Die eine Hälfte des Jahres jagt sie Monster für die Gilde, die andere streitet sie mit den Ältesten.
+  ja: Sランクのカヤはルヌクロ族へ戻り、史上最年少の族長となった。一年の半分はギルドの魔物狩り、残り半分は長老たちとの口げんかだ。
 - fr: Kaya continue de grimper les rangs de la Guilde, un contrat à la fois. Elle y arrivera. Elle y arrive toujours.
+  en: Kaya keeps climbing the ranks of the Guild, one contract at a time. She'll get there. She always does.
+  es: Kaya sigue subiendo de rango en el Gremio, contrato a contrato. Lo conseguirá. Siempre lo consigue.
+  de: Kaya steigt weiter in den Rängen der Gilde auf, einen Auftrag nach dem anderen. Sie wird es schaffen. Sie schafft es immer.
+  ja: カヤは依頼をひとつずつこなし、ギルドのランクを上げ続けている。きっとやり遂げる。いつだって、そうだった。
 - fr: "Elianne devient prieure d'un Ordre reconstruit, sans secrets. Son premier sermon tient en une phrase : « La Lumière n'a pas besoin qu'on mente pour elle. »"
+  en: "Elianne becomes prioress of a rebuilt Order, without secrets. Her first sermon is a single sentence: “The Light does not need anyone to lie for it.”"
+  es: "Elianne se convierte en priora de una Orden reconstruida, sin secretos. Su primer sermón cabe en una frase: «La Luz no necesita que nadie mienta por ella.»"
+  de: "Elianne wird Priorin eines erneuerten Ordens ohne Geheimnisse. Ihre erste Predigt besteht aus einem einzigen Satz: „Das Licht braucht niemanden, der für es lügt.“"
+  ja: エリアンヌは、秘密を捨てて生まれ変わった教団の修道院長となった。最初の説教は、ただ一言。「光のために、嘘をつく必要はありません」
 - fr: Elianne a quitté l'Ordre. Elle soigne gratuitement, dans un dispensaire au pied du Mur, où viennent des humains, des elfes, des nains et des démons.
+  en: Elianne has left the Order. She heals people for free, in a dispensary at the foot of the Wall, where humans, elves, dwarves and demons come.
+  es: Elianne ha dejado la Orden. Cura gratis, en un dispensario al pie del Muro, adonde acuden humanos, elfos, enanos y demonios.
+  de: Elianne hat den Orden verlassen. Sie heilt umsonst in einer Krankenstube am Fuß des Walls, zu der Menschen, Elfen, Zwerge und Dämonen kommen.
+  ja: エリアンヌは教団を離れた。壁のふもとの診療所で、無償で人々を癒している。人間も、エルフも、ドワーフも、魔族も訪れる。
 - fr: Nadja ouvre la Maison Kesh, la première maison de commerce honnête de Qarzim. Enfin, honnête à quatre-vingts pour cent. Elle devient très riche, très vite.
+  en: Nadja opens the House of Kesh, the first honest trading house in Qarzim. Well, eighty per cent honest. She becomes very rich, very quickly.
+  es: Nadja abre la Casa Kesh, la primera casa de comercio honrada de Qarzim. Bueno, honrada al ochenta por ciento. Se hace muy rica, muy deprisa.
+  de: Nadja eröffnet das Haus Kesh, das erste ehrliche Handelshaus von Qarzim. Na ja, zu achtzig Prozent ehrlich. Sie wird sehr schnell sehr reich.
+  ja: ナジャはカルジム初の正直な商会、ケシュ商会を開いた。まあ、八割くらいは正直な商会だ。あっという間に、大金持ちになった。
 - fr: Ilyssë est rappelée à Ithrael, où la Reine-Sève lui offre une chaire à la Bibliothèque des Racines. Son premier livre s'intitule « Comment recoudre un monde ». Il est très mal relié. Il se vend très bien.
+  en: Ilyssë is called back to Ithrael, where the Sap Queen offers her a chair at the Library of Roots. Her first book is entitled “How to Mend a World”. It is very badly bound. It sells very well.
+  es: Ilyssë es llamada de vuelta a Ithrael, donde la Reina Savia le ofrece una cátedra en la Biblioteca de las Raíces. Su primer libro se titula «Cómo recoser un mundo». Está muy mal encuadernado. Se vende muy bien.
+  de: Ilyssë wird nach Ithrael zurückgerufen, wo ihr die Saftkönigin einen Lehrstuhl an der Bibliothek der Wurzeln anbietet. Ihr erstes Buch heißt „Wie man eine Welt wieder zusammennäht“. Es ist sehr schlecht gebunden. Es verkauft sich sehr gut.
+  ja: イリッセはイスレールに呼び戻され、樹液の女王から根の図書館の教授の座を贈られた。最初の著書は『世界の縫い直し方』。製本はひどいが、とてもよく売れている。
 - fr: Les dragons reviennent dans le ciel du monde. Ysoria et le petit Atchoum survolent les villes au printemps, et les enfants leur font signe.
+  en: The dragons return to the skies of the world. In spring, Ysoria and little Achoo fly over the cities, and the children wave to them.
+  es: Los dragones vuelven al cielo del mundo. En primavera, Ysoria y el pequeño Achís sobrevuelan las ciudades, y los niños los saludan.
+  de: Die Drachen kehren an den Himmel der Welt zurück. Im Frühling fliegen Ysoria und der kleine Hatschi über die Städte, und die Kinder winken ihnen.
+  ja: 竜が世界の空に帰ってきた。春になると、イゾリアと小さなハクションが街の上を飛び、子どもたちが手を振る。
 - fr: "Les dragons retournent dormir dans l'Archipel. Ysoria, elle, ne dort pas : elle a promis de surveiller les humains. Elle prend son rôle très au sérieux."
+  en: "The dragons go back to sleep in the Archipelago. But Ysoria is not asleep: she promised to keep an eye on the humans. She takes her role very seriously."
+  es: "Los dragones vuelven a dormir en el Archipiélago. Ysoria, en cambio, no duerme: prometió vigilar a los humanos. Se toma muy en serio su papel."
+  de: "Die Drachen kehren zum Schlafen in den Archipel zurück. Ysoria aber schläft nicht: Sie hat versprochen, auf die Menschen aufzupassen. Sie nimmt ihre Aufgabe sehr ernst."
+  ja: 竜は群島へ戻り、再び眠りについた。だがイゾリアは眠らない。人間を見張ると約束したのだ。その役目を、大まじめに務めている。
 - fr: Morra et Lyss vivent ensemble, pour la première fois en deux siècles. Lyss veut tout voir, tout goûter, tout apprendre. Morra la suit partout en grognant, et ne l'a jamais vue aussi heureuse.
+  en: Morra and Lyss live together, for the first time in two centuries. Lyss wants to see everything, taste everything, learn everything. Morra follows her everywhere, grumbling, and has never seen her so happy.
+  es: Morra y Lyss viven juntas, por primera vez en dos siglos. Lyss quiere verlo todo, probarlo todo, aprenderlo todo. Morra la sigue a todas partes refunfuñando, y nunca la ha visto tan feliz.
+  de: Morra und Lyss leben zusammen, zum ersten Mal seit zwei Jahrhunderten. Lyss will alles sehen, alles kosten, alles lernen. Morra folgt ihr brummend überallhin und hat sie noch nie so glücklich gesehen.
+  ja: モッラとリスは、二世紀ぶりに一緒に暮らしている。リスは何でも見たがり、食べたがり、知りたがる。モッラはぶつぶつ言いながらどこへでもついて行く。こんなに幸せそうな妹は、見たことがなかった。
 - fr: Sur le Mur d'Aube, on a gravé le nom de la Maréchale Ilsabet Corvin, tombée à la porte centrale.
+  en: On the Dawnwall, the name of Marshal Ilsabet Corvin, fallen at the central gate, has been engraved.
+  es: En el Muro del Alba se ha grabado el nombre de la Mariscala Ilsabet Corvin, caída en la puerta central.
+  de: In den Morgenwall wurde der Name von Marschallin Ilsabet Corvin gemeißelt, die am Mitteltor gefallen ist.
+  ja: 暁の壁には、中央門に散ったイルザベット・コルヴァン元帥の名が刻まれた。
 - fr: À Ithrael, on a planté un arbre pour le capitaine Vaelor. Les archers elfes le saluent en passant.
+  en: In Ithrael, a tree has been planted for Captain Vaelor. The elven archers salute it as they pass.
+  es: En Ithrael se ha plantado un árbol por el capitán Vaelor. Los arqueros elfos lo saludan al pasar.
+  de: In Ithrael hat man für Hauptmann Vaelor einen Baum gepflanzt. Die Elfenschützen grüßen ihn im Vorbeigehen.
+  ja: イスレールでは、ヴァエロル隊長のために木が植えられた。エルフの弓兵は、通りかかるたびに敬礼する。
 - fr: Et vous ? Votre histoire n'est pas finie. Elle ne fait que commencer autrement.
+  en: And you? Your story is not over. It is only beginning in another way.
+  es: ¿Y vosotros? Vuestra historia no ha terminado. Solo empieza de otra manera.
+  de: Und ihr? Eure Geschichte ist nicht zu Ende. Sie beginnt nur auf andere Weise.
+  ja: そして、召喚者たちは？物語は終わっていない。別の形で、始まるだけだ。
 - fr: FIN DE LA SAISON 1.
+  en: END OF SEASON 1.
+  es: FIN DE LA TEMPORADA 1.
+  de: ENDE VON STAFFEL 1.
+  ja: シーズン1、完結。
 - fr: "Aurore 1029 : au sommet de la Citadelle d'Obsidienne, {groupe} affrontent Orvan, le Souverain des Cendres. La saison 1 s'achève."
+  en: "Aurora 1029: at the summit of the Obsidian Citadel, {groupe} face Orvan, the Ash Sovereign. Season 1 comes to an end."
+  es: "Aurora de 1029: en la cima de la Ciudadela de Obsidiana, {groupe} se enfrentan a Orvan, el Soberano de las Cenizas. La temporada 1 llega a su fin."
+  de: "Morgenrot 1029: An der Spitze der Obsidianzitadelle stellen sich {groupe} Orvan, dem Aschenherrscher. Staffel 1 geht zu Ende."
+  ja: 1029年曙月：黒曜石の城塞の頂で、{groupe}が灰の君主オルヴァンと対決する。シーズン1、終幕。

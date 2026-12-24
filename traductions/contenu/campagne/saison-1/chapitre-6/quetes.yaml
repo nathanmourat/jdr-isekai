@@ -1,36 +1,112 @@
 # Textes de content/campagne/saison-1/chapitre-6/quetes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chapitre 6 — Le Souverain des Cendres
+  en: Chapter 6 — The Ash Sovereign
+  es: Capítulo 6 — El Soberano de las Cenizas
+  de: Kapitel 6 — Der Aschenherrscher
+  ja: 第6章 — 灰の君主
 - fr: La porte des Terres Cendrées est ouverte. Au bout de la route, la Citadelle d'Obsidienne, et Orvan, le Souverain, qui vous attend depuis six cents ans.
+  en: The gate of the Ashlands is open. At the end of the road, the Obsidian Citadel, and Orvan, the Sovereign, who has been waiting for you for six hundred years.
+  es: La puerta de las Tierras Cenicientas está abierta. Al final del camino, la Ciudadela de Obsidiana, y Orvan, el Soberano, que os espera desde hace seiscientos años.
+  de: Das Tor der Aschelande steht offen. Am Ende des Weges die Obsidianzitadelle und Orvan, der Herrscher, der seit sechshundert Jahren auf euch wartet.
+  ja: 灰の大地の門は開いた。道の果てには黒曜石の城塞。そして六百年待ち続けてきた君主、オルヴァンがいる。
 - fr: Rejoindre l'État-major de Fort-Aube pour franchir la porte (Germinal 1027).
+  en: Go to the Fort-Aube Headquarters to pass through the gate (Germinal 1027).
+  es: Acudir al Estado Mayor de Fort-Aube para cruzar la puerta (Germinal de 1027).
+  de: Sich im Hauptquartier von Fort-Aube einfinden, um das Tor zu durchschreiten (Keimmond 1027).
+  ja: 門を越えるため、フォール＝オーブの司令部へ行く（1027年芽吹月）。
 - fr: Approcher du village de Cendrebourg (Brumaire 1027).
+  en: Approach the village of Cendrebourg (Brumaire 1027).
+  es: Acercarse al pueblo de Cendrebourg (Brumario de 1027).
+  de: Sich dem Dorf Cendrebourg nähern (Nebelmond 1027).
+  ja: サンドルブールの村に近づく（1027年霧月）。
 - fr: Traverser la Forêt pétrifiée (Solaire 1028).
+  en: Cross the Petrified Forest (Solar 1028).
+  es: Atravesar el Bosque petrificado (Solar de 1028).
+  de: Den Versteinerten Wald durchqueren (Sonnenmond 1028).
+  ja: 石化した森を抜ける（1028年陽月）。
 - fr: Entrer dans la Citadelle d'Obsidienne (Floréal 1029).
+  en: Enter the Obsidian Citadel (Floreal 1029).
+  es: Entrar en la Ciudadela de Obsidiana (Floreal de 1029).
+  de: Die Obsidianzitadelle betreten (Blütenmond 1029).
+  ja: 黒曜石の城塞に入る（1029年花月）。
 - fr: Monter au sommet de la Citadelle et affronter Orvan (Aurore 1029).
+  en: Climb to the summit of the Citadel and face Orvan (Aurora 1029).
+  es: Subir a la cima de la Ciudadela y enfrentarse a Orvan (Aurora de 1029).
+  de: Zur Spitze der Zitadelle hinaufsteigen und sich Orvan stellen (Morgenrot 1029).
+  ja: 城塞の頂に登り、オルヴァンと対決する（1029年曙月）。
 - fr: Saison 1 terminée.
+  en: Season 1 complete.
+  es: Temporada 1 terminada.
+  de: Staffel 1 abgeschlossen.
+  ja: シーズン1、完。
 - fr: Le dragon gris
-- fr: Au Lac de lave, un dragon mort depuis mille ans s'est relevé. Ysoria dit que c'est son arrière-grand-oncle. Elle veut qu'il se repose.
+  en: The Grey Dragon
+  es: El dragón gris
+  de: Der graue Drache
+  ja: 灰色の竜
+- fr: Au Lac de lave, un dragon mort depuis mille ans s'est relevé. Ysoria dit que c'est son arrière-arrière-grand-père. Elle veut qu'il se repose.
+  en: At the Lake of Lava, a dragon dead for a thousand years has risen. Ysoria says it is her great-great-grandfather. She wants him to rest.
+  es: En el Lago de lava se ha levantado un dragón muerto hace mil años. Ysoria dice que es su tatarabuelo. Quiere que descanse.
+  de: Am Lavasee hat sich ein seit tausend Jahren toter Drache erhoben. Ysoria sagt, es sei ihr Ururgroßvater. Sie will, dass er Ruhe findet.
+  ja: 溶岩の湖で、千年前に死んだ竜が起き上がった。イゾリアの高祖父だという。安らかに眠らせてやりたいそうだ。
 - fr: Écouter Ysoria, à la Tente des Braves.
+  en: Listen to Ysoria at the Tent of the Brave.
+  es: Escuchar a Ysoria, en la Tienda de los Valientes.
+  de: Ysoria im Zelt der Tapferen anhören.
+  ja: 勇者たちの天幕でイゾリアの話を聞く。
 - fr: Rendre le repos au dragon gris, au Lac de lave.
+  en: Lay the grey dragon to rest at the Lake of Lava.
+  es: Devolver el descanso al dragón gris, en el Lago de lava.
+  de: Dem grauen Drachen am Lavasee die Ruhe zurückgeben.
+  ja: 溶岩の湖で灰色の竜を眠らせる。
 - fr: Les prêtres oubliés
   en: The Forgotten Priests
   es: Los sacerdotes olvidados
   de: Die vergessenen Priester
   ja: 忘れられた司祭たち
 - fr: Une patrouille a trouvé des robes de l'Ordre, très anciennes, au Col des Soupirs. Leurs propriétaires ne sont jamais rentrés. Ils sont toujours là-bas.
+  en: A patrol has found very old robes of the Order at the Pass of Sighs. Their owners never went home. They are still up there.
+  es: Una patrulla ha encontrado túnicas de la Orden, muy antiguas, en el Paso de los Suspiros. Sus dueños nunca volvieron. Siguen allí.
+  de: Eine Patrouille hat am Pass der Seufzer uralte Roben des Ordens gefunden. Ihre Besitzer sind nie heimgekehrt. Sie sind noch immer dort.
+  ja: 巡回兵が、ため息の峠でとても古い教団の法衣を見つけた。持ち主たちは帰らなかった。今も、そこにいる。
 - fr: Écouter la Sergente Valka, au comptoir de la Guilde.
   en: Listen to Sergeant Valka at the Guild office.
   es: Escuchar a la sargento Valka, en la oficina del Gremio.
   de: Feldwebel Valka im Gildenkontor anhören.
   ja: ギルド支部でヴァルカ軍曹の話を聞く。
 - fr: Monter au Col des Soupirs.
+  en: Climb to the Pass of Sighs.
+  es: Subir al Paso de los Suspiros.
+  de: Zum Pass der Seufzer hinaufsteigen.
+  ja: ため息の峠に登る。
 - fr: Faire votre rapport à Valka.
   en: Report to Valka.
   es: Informar a Valka.
   de: Valka Bericht erstatten.
   ja: ヴァルカに報告する。
 - fr: Les enfants de Cendrebourg
+  en: The Children of Cendrebourg
+  es: Los niños de Cendrebourg
+  de: Die Kinder von Cendrebourg
+  ja: サンドルブールの子どもたち
 - fr: Les gardes d'obsidienne ont emmené cinq enfants de Cendrebourg vers le Puits de cendre, pour en faire des soldats.
+  en: The obsidian guards have taken five children of Cendrebourg to the Ash Well, to turn them into soldiers.
+  es: Los guardias de obsidiana se han llevado a cinco niños de Cendrebourg al Pozo de ceniza, para convertirlos en soldados.
+  de: Die Obsidianwachen haben fünf Kinder aus Cendrebourg zum Aschenschacht gebracht, um Soldaten aus ihnen zu machen.
+  ja: 黒曜石の番兵が、サンドルブールの子ども五人を灰の縦穴へ連れ去った。兵士に仕立てるためだ。
 - fr: Écouter Mère Ashka, à Cendrebourg.
+  en: Listen to Mother Ashka in Cendrebourg.
+  es: Escuchar a la Madre Ashka, en Cendrebourg.
+  de: Mutter Ashka in Cendrebourg anhören.
+  ja: サンドルブールでアシュカ母さんの話を聞く。
 - fr: Descendre au Puits de cendre.
+  en: Go down into the Ash Well.
+  es: Bajar al Pozo de ceniza.
+  de: In den Aschenschacht hinabsteigen.
+  ja: 灰の縦穴に下りる。
 - fr: Ramener les enfants à Cendrebourg.
+  en: Bring the children back to Cendrebourg.
+  es: Llevar a los niños de vuelta a Cendrebourg.
+  de: Die Kinder nach Cendrebourg zurückbringen.
+  ja: 子どもたちをサンドルブールへ連れ帰る。

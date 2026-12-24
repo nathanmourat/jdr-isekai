@@ -22,7 +22,7 @@ quetes:
     chapitre: 6
     niveau: 35
     region: terres-cendrees
-    resume: "Au Lac de lave, un dragon mort depuis mille ans s'est relevé. Ysoria dit que c'est son arrière-grand-oncle. Elle veut qu'il se repose."
+    resume: "Au Lac de lave, un dragon mort depuis mille ans s'est relevé. Ysoria dit que c'est son arrière-arrière-grand-père. Elle veut qu'il se repose."
     etapes:
       - { id: ysoria, objectif: "Écouter Ysoria, à la Tente des Braves.", scene: sq-dragon-ysoria, lieu: camp-tentes }
       - { id: lac, objectif: "Rendre le repos au dragon gris, au Lac de lave.", scene: sq-dragon-lac, lieu: lac-de-lave, niveau: 36 }

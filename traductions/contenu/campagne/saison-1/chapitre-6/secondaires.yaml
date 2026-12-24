@@ -1,49 +1,197 @@
 # Textes de content/campagne/saison-1/chapitre-6/secondaires.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Le dragon gris
+  en: The Grey Dragon
+  es: El dragón gris
+  de: Der graue Drache
+  ja: 灰色の竜
 - fr: Ysoria n'a pas touché à sa soupe. « Au Lac de lave, il y a un dragon mort qui marche. Gris. Les Cendres l'ont relevé. » Elle serre les poings. « Je connais son odeur. C'est Valdrask. Le grand-père de mon grand-père. »
+  en: Ysoria has not touched her soup. “At the Lake of Lava, a dead dragon is walking. Grey. The Ashes raised him.” She clenches her fists. “I know his scent. It is Valdrask. My grandfather's grandfather.”
+  es: Ysoria no ha tocado su sopa. «En el Lago de lava hay un dragón muerto que camina. Gris. Las Cenizas lo han levantado.» Aprieta los puños. «Conozco su olor. Es Valdrask. El abuelo de mi abuelo.»
+  de: Ysoria hat ihre Suppe nicht angerührt. „Am Lavasee geht ein toter Drache um. Grau. Die Asche hat ihn auferweckt.“ Sie ballt die Fäuste. „Ich kenne seinen Geruch. Es ist Valdrask. Der Großvater meines Großvaters.“
+  ja: イゾリアはスープに手をつけていない。「溶岩の湖に、死んだ竜が歩いている。灰色だ。灰が起き上がらせた」拳を握る。「あの匂いは知っている。ヴァルドラスク。祖父の、そのまた祖父だ」
 - fr: « Il ne sait plus qui il est. Il souffre. » Elle vous regarde. « Chez les dragons, quand un ancien souffre, c'est la famille qui l'aide à partir. Tu es de la famille. Viens. »
+  en: “He no longer knows who he is. He is suffering.” She looks at you. “Among dragons, when an elder suffers, the family helps him to go. You are family. Come.”
+  es: «Ya no sabe quién es. Sufre.» Os mira. «Entre los dragones, cuando un anciano sufre, es la familia quien lo ayuda a partir. Tú eres de la familia. Ven.»
+  de: „Er weiß nicht mehr, wer er ist. Er leidet.“ Sie sieht euch an. „Wenn bei Drachen ein Ältester leidet, hilft ihm die Familie zu gehen. Du gehörst zur Familie. Komm.“
+  ja: 「もう自分が誰かも分からず、苦しんでいる」こちらを見る。「竜の間では、年寄りが苦しむとき、旅立ちを助けるのは家族の役目だ。お前は家族だ。来い」
 - fr: « Je viens avec toi. »
+  en: “I'm coming with you.”
+  es: «Voy contigo.»
+  de: „Ich komme mit dir.“
+  ja: 「一緒に行く」
 - fr: Le repos de Valdrask
+  en: Valdrask's Rest
+  es: El descanso de Valdrask
+  de: Valdrasks Ruhe
+  ja: ヴァルドラスクの眠り
 - fr: Au bord du Lac de lave, un dragon aux ailes trouées se dresse, gris comme la cendre. Ses yeux sont vides. Autour de lui, des ombres du Voile tournent comme des mouches.
+  en: On the shore of the Lake of Lava, a dragon with tattered wings rears up, grey as ash. His eyes are empty. Around him, shades of the Veil circle like flies.
+  es: A orillas del Lago de lava se yergue un dragón de alas agujereadas, gris como la ceniza. Sus ojos están vacíos. A su alrededor, unas sombras del Velo dan vueltas como moscas.
+  de: Am Ufer des Lavasees richtet sich ein Drache mit durchlöcherten Flügeln auf, grau wie Asche. Seine Augen sind leer. Um ihn kreisen Schatten des Schleiers wie Fliegen.
+  ja: 溶岩の湖のほとりに、翼が穴だらけの、灰のように灰色の竜が立ち上がる。目は虚ろだ。ヴェールの影が、蠅のようにそのまわりを飛んでいる。
 - fr: Ysoria s'avance. « Valdrask. C'est moi. Ysoria. » Le dragon gris tourne la tête vers elle. Puis il rugit, et le souffle gris part vers vous.
+  en: Ysoria steps forward. “Valdrask. It's me. Ysoria.” The grey dragon turns his head towards her. Then he roars, and the grey breath comes at you.
+  es: Ysoria avanza. «Valdrask. Soy yo. Ysoria.» El dragón gris vuelve la cabeza hacia ella. Luego ruge, y el aliento gris viene hacia vosotros.
+  de: Ysoria tritt vor. „Valdrask. Ich bin es. Ysoria.“ Der graue Drache wendet ihr den Kopf zu. Dann brüllt er, und der graue Atem kommt auf euch zu.
+  ja: イゾリアが進み出る。「ヴァルドラスク。私だ。イゾリアだ」灰色の竜が顔を向けた。そして吼え、灰色の息がこちらへ押し寄せる。
 - fr: Lui rendre le repos.
+  en: Lay him to rest.
+  es: Devolverle el descanso.
+  de: Ihm die Ruhe zurückgeben.
+  ja: 眠らせてやる。
 - fr: Le dragon gris vous repousse… puis s'arrête, au bord du lac. Ysoria s'est mise entre vous et lui, les bras ouverts. Il la regarde longtemps. Il se couche.
+  en: The grey dragon drives you back… then stops, at the edge of the lake. Ysoria has placed herself between you and him, arms outspread. He looks at her for a long time. He lies down.
+  es: El dragón gris os rechaza… y luego se detiene, a la orilla del lago. Ysoria se ha puesto entre vosotros y él, con los brazos abiertos. Él la mira largo rato. Se tumba.
+  de: Der graue Drache drängt euch zurück … dann hält er am Ufer inne. Ysoria hat sich mit ausgebreiteten Armen zwischen euch und ihn gestellt. Er sieht sie lange an. Er legt sich nieder.
+  ja: 灰色の竜に押し返される……が、湖のほとりで止まった。イゾリアが両腕を広げ、間に立ちはだかっていた。竜は長いこと彼女を見つめ、身を横たえる。
 - fr: Le dragon gris s'allonge au bord du lac, la tête sur ses pattes. Ses yeux se rallument une seconde, dorés, et il regarde Ysoria. Puis ils s'éteignent, doucement, pour de bon.
+  en: The grey dragon stretches out by the lake, his head on his paws. His eyes light up for a second, golden, and he looks at Ysoria. Then they go out, gently, for good.
+  es: El dragón gris se tiende a la orilla del lago, con la cabeza sobre las patas. Sus ojos se encienden un segundo, dorados, y mira a Ysoria. Luego se apagan, suavemente, para siempre.
+  de: Der graue Drache streckt sich am Seeufer aus, den Kopf auf den Pranken. Seine Augen leuchten eine Sekunde lang golden auf, und er sieht Ysoria an. Dann erlöschen sie, sanft, für immer.
+  ja: 灰色の竜は湖のほとりに横たわり、前脚に頭をのせた。一瞬、目に金色の光が戻り、イゾリアを見る。そして静かに、永遠に消えた。
 - fr: Ysoria pose la main sur son museau. « Dors, grand-père. » Elle ne pleure pas. Les dragons ne pleurent pas devant les autres. Mais elle vous prend la main, et la serre très fort.
+  en: Ysoria lays her hand on his muzzle. “Sleep, grandfather.” She does not cry. Dragons do not cry in front of others. But she takes your hand and squeezes it very hard.
+  es: Ysoria le pone la mano en el hocico. «Duerme, abuelo.» No llora. Los dragones no lloran delante de los demás. Pero os toma la mano, y la aprieta muy fuerte.
+  de: Ysoria legt ihm die Hand auf die Schnauze. „Schlaf, Großvater.“ Sie weint nicht. Drachen weinen nicht vor anderen. Aber sie nimmt eure Hand und drückt sie ganz fest.
+  ja: イゾリアが鼻先に手を置く。「眠れ、爺様」泣かない。竜は人前では泣かないのだ。だがこちらの手を取り、とても強く握りしめた。
 - fr: Les prêtres oubliés
   en: The Forgotten Priests
   es: Los sacerdotes olvidados
   de: Die vergessenen Priester
   ja: 忘れられた司祭たち
 - fr: Valka jette sur la table une robe en lambeaux, blanche et or. « L'Ordre. Très vieux modèle. Une patrouille l'a trouvée au Col des Soupirs, avec des dizaines d'autres. Et des voix qui chantent, la nuit. »
+  en: Valka throws a tattered robe onto the table, white and gold. “The Order. A very old style. A patrol found it at the Pass of Sighs, with dozens of others. And voices singing, at night.”
+  es: Valka arroja sobre la mesa una túnica hecha jirones, blanca y dorada. «La Orden. Un modelo muy antiguo. Una patrulla la encontró en el Paso de los Suspiros, con decenas de otras. Y voces que cantan, de noche.»
+  de: Valka wirft eine zerfetzte weiß-goldene Robe auf den Tisch. „Der Orden. Ganz alter Schnitt. Eine Patrouille hat sie am Pass der Seufzer gefunden, mit Dutzenden anderen. Und nachts singen dort Stimmen.“
+  ja: ヴァルカが、白と金のぼろぼろの法衣を卓に投げ出す。「教団のだ。かなり古い型だな。巡回兵がため息の峠で見つけた。同じものが何十枚もあったそうだ。夜になると、歌声がするとも」
 - fr: « Les prêtres qui ont abandonné Orvan, il y a six cents ans… On dit qu'ils sont venus le chercher, plus tard. Pour s'excuser, ou pour finir le travail. Ils ne sont jamais rentrés. »
+  en: “The priests who abandoned Orvan, six hundred years ago… They say they came to look for him later. To apologise, or to finish the job. They never went home.”
+  es: «Los sacerdotes que abandonaron a Orvan, hace seiscientos años… Dicen que vinieron a buscarlo, más tarde. Para disculparse, o para terminar el trabajo. Nunca volvieron.»
+  de: „Die Priester, die Orvan vor sechshundert Jahren zurückgelassen haben … Es heißt, sie seien später gekommen, um ihn zu suchen. Um sich zu entschuldigen oder um die Sache zu Ende zu bringen. Sie sind nie heimgekehrt.“
+  ja: 「六百年前、オルヴァンを見捨てた神官たち……あとになって捜しに来たって話だ。謝るためか、とどめを刺すためか。一人も帰らなかった」
 - fr: « Nous irons au Col des Soupirs. »
+  en: “We'll go to the Pass of Sighs.”
+  es: «Iremos al Paso de los Suspiros.»
+  de: „Wir gehen zum Pass der Seufzer.“
+  ja: 「ため息の峠へ行きます」
 - fr: Le Col des Soupirs
+  en: The Pass of Sighs
+  es: El Paso de los Suspiros
+  de: Der Pass der Seufzer
+  ja: ため息の峠
 - fr: Au Col des Soupirs, le vent pleure entre les falaises. Au milieu du passage, des prêtres morts depuis des siècles chantent une prière à l'envers, autour d'un autel de basalte. Des gardes d'obsidienne les protègent.
+  en: At the Pass of Sighs, the wind weeps between the cliffs. In the middle of the passage, priests dead for centuries chant a prayer backwards around a basalt altar. Obsidian guards protect them.
+  es: En el Paso de los Suspiros, el viento llora entre los acantilados. En medio del paso, unos sacerdotes muertos hace siglos cantan una oración al revés, alrededor de un altar de basalto. Unos guardias de obsidiana los protegen.
+  de: Am Pass der Seufzer weint der Wind zwischen den Felswänden. Mitten auf dem Weg singen seit Jahrhunderten tote Priester rund um einen Basaltaltar ein Gebet rückwärts. Obsidianwachen beschützen sie.
+  ja: ため息の峠では、断崖の間で風が泣いている。道の真ん中で、何百年も前に死んだ神官たちが玄武岩の祭壇を囲み、祈りを逆さに歌っていた。黒曜石の番兵が彼らを守っている。
 - fr: Elianne écoute. Elle pâlit. « C'est la prière du pardon. Ils la chantent à l'envers. Ça fait six cents ans qu'ils demandent pardon, et qu'ils le refusent. »
+  en: Elianne listens. She turns pale. “It's the prayer of forgiveness. They're singing it backwards. For six hundred years they've been asking for forgiveness, and refusing it.”
+  es: Elianne escucha. Palidece. «Es la oración del perdón. La cantan al revés. Llevan seiscientos años pidiendo perdón, y rechazándolo.»
+  de: Elianne lauscht. Sie erbleicht. „Das ist das Gebet der Vergebung. Sie singen es rückwärts. Seit sechshundert Jahren bitten sie um Vergebung und weisen sie zurück.“
+  ja: エリアンヌが耳を澄まし、青ざめる。「赦しの祈りです。逆さに歌っています。六百年も赦しを乞い、それを拒み続けているんです」
 - fr: Interrompre la prière.
+  en: Interrupt the prayer.
+  es: Interrumpir la oración.
+  de: Das Gebet unterbrechen.
+  ja: 祈りをやめさせる。
 - fr: Chanter la prière dans le bon sens, par-dessus la leur. (Esprit, difficulté 36)
+  en: Sing the prayer the right way round, over theirs. (Spirit, difficulty 36)
+  es: Cantar la oración al derecho, por encima de la suya. (Espíritu, dificultad 36)
+  de: Das Gebet richtig herum singen, über ihres hinweg. (Geist, Schwierigkeit 36)
+  ja: 彼らの声に重ね、祈りを正しい向きで歌う。（精神、難易度36）
 - fr: Votre voix monte. Les prêtres s'arrêtent, un par un. Le plus vieux vous regarde, et dans ses orbites vides, quelque chose brille. Puis ils tombent en poussière, et le vent emporte la poussière vers le sud.
+  en: Your voice rises. The priests stop, one by one. The oldest looks at you, and in his empty sockets, something gleams. Then they crumble to dust, and the wind carries the dust southwards.
+  es: Vuestra voz se eleva. Los sacerdotes se detienen, uno a uno. El más viejo os mira, y en sus cuencas vacías brilla algo. Luego se deshacen en polvo, y el viento se lleva el polvo hacia el sur.
+  de: Eure Stimme erhebt sich. Die Priester verstummen, einer nach dem anderen. Der älteste sieht euch an, und in seinen leeren Augenhöhlen glänzt etwas. Dann zerfallen sie zu Staub, und der Wind trägt den Staub nach Süden.
+  ja: 歌声が昇る。神官たちは一人、また一人と黙っていった。最も年老いた者がこちらを見る。空の眼窩に、何かが光った。やがて皆塵となり、風がそれを南へ運んでいく。
 - fr: Les gardes d'obsidienne, eux, n'ont pas besoin de pardon.
+  en: The obsidian guards, however, have no need of forgiveness.
+  es: Los guardias de obsidiana, en cambio, no necesitan perdón.
+  de: Die Obsidianwachen jedoch brauchen keine Vergebung.
+  ja: だが黒曜石の番兵に、赦しは要らない。
 - fr: Les gardes vous repoussent jusqu'à la sortie du col… mais l'autel se brise tout seul, et les liches s'effondrent. Sans prière, plus rien ne les tient debout.
+  en: The guards drive you back to the end of the pass… but the altar breaks by itself, and the liches collapse. Without the prayer, nothing keeps them standing any more.
+  es: Los guardias os hacen retroceder hasta la salida del paso… pero el altar se rompe solo, y los liches se derrumban. Sin oración, ya nada los mantiene en pie.
+  de: Die Wachen drängen euch bis zum Ende des Passes zurück … doch der Altar zerbricht von selbst, und die Liche sinken in sich zusammen. Ohne Gebet hält sie nichts mehr aufrecht.
+  ja: 番兵に峠の出口まで押し返される……が、祭壇がひとりでに砕け、リッチたちは崩れ落ちた。祈りが途絶えれば、彼らを支えるものは何もない。
 - fr: "Sur l'autel brisé, un registre de l'Ordre, écrit il y a six siècles. La dernière page dit : « Nous l'avons trahi. Que quelqu'un, un jour, lui dise que nous le regrettions. »"
+  en: "On the broken altar, a register of the Order, written six centuries ago. The last page says: “We betrayed him. Let someone, one day, tell him that we were sorry.”"
+  es: "Sobre el altar roto, un registro de la Orden, escrito hace seis siglos. La última página dice: «Lo traicionamos. Que alguien, algún día, le diga que lo lamentábamos.»"
+  de: "Auf dem zerbrochenen Altar ein Register des Ordens, vor sechs Jahrhunderten geschrieben. Auf der letzten Seite steht: „Wir haben ihn verraten. Möge ihm eines Tages jemand sagen, dass wir es bereut haben.“"
+  ja: 砕けた祭壇の上に、六世紀前に書かれた教団の記録があった。最後の頁にはこうある。「我らは彼を裏切った。いつの日か誰か、悔いていたと彼に伝えてほしい」
 - fr: Le registre des regrets
+  en: The Register of Regrets
+  es: El registro de los remordimientos
+  de: Das Register der Reue
+  ja: 悔恨の記録
 - fr: Valka lit la dernière page, et ses oreilles se couchent. « Six cents ans pour écrire une phrase. » Elle vous rend le registre. « Gardez-le. Si vous le voyez, là-haut… Vous savez quoi lui dire. »
+  en: Valka reads the last page, and her ears flatten. “Six hundred years to write one sentence.” She hands the register back to you. “Keep it. If you see him, up there… You know what to tell him.”
+  es: Valka lee la última página, y se le agachan las orejas. «Seiscientos años para escribir una frase.» Os devuelve el registro. «Guardadlo. Si lo veis, allá arriba… Ya sabéis qué decirle.»
+  de: Valka liest die letzte Seite, und ihre Ohren legen sich an. „Sechshundert Jahre, um einen Satz zu schreiben.“ Sie gibt euch das Register zurück. „Behaltet es. Wenn ihr ihn da oben seht … Ihr wisst, was ihr ihm sagen müsst.“
+  ja: 最後の頁を読み、ヴァルカの耳が伏せる。「たった一文書くのに、六百年か」記録を返してくる。「持っていけ。上であいつに会ったら……何を言うかは、分かってるな」
 - fr: Les enfants de Cendrebourg
+  en: The Children of Cendrebourg
+  es: Los niños de Cendrebourg
+  de: Die Kinder von Cendrebourg
+  ja: サンドルブールの子どもたち
 - fr: Mère Ashka vous attend à l'entrée du village, appuyée sur son bâton. Elle a l'air d'avoir pris dix ans en une nuit. « Les gardes d'obsidienne sont venus. Ils ont pris cinq enfants. Pour en faire des soldats, au Puits de cendre. »
+  en: Mother Ashka is waiting for you at the entrance to the village, leaning on her stick. She seems to have aged ten years in one night. “The obsidian guards came. They took five children. To make soldiers of them, at the Ash Well.”
+  es: La Madre Ashka os espera a la entrada del pueblo, apoyada en su bastón. Parece haber envejecido diez años en una noche. «Vinieron los guardias de obsidiana. Se llevaron a cinco niños. Para hacer de ellos soldados, en el Pozo de ceniza.»
+  de: Mutter Ashka erwartet euch am Dorfeingang, auf ihren Stock gestützt. Sie wirkt, als wäre sie in einer Nacht um zehn Jahre gealtert. „Die Obsidianwachen waren da. Sie haben fünf Kinder geholt. Um Soldaten aus ihnen zu machen, im Aschenschacht.“
+  ja: 村の入り口で、アシュカ母さんが杖にすがって待っていた。一晩で十も老けたように見える。「黒曜石の番兵が来た。子どもを五人、さらっていきおった。灰の縦穴で、兵士に仕立てるつもりじゃ」
 - fr: « Vous nous avez épargnés. Je n'ai pas le droit de vous demander plus. » Elle baisse la tête. « Je vous le demande quand même. »
+  en: “You spared us. I have no right to ask more of you.” She bows her head. “I am asking all the same.”
+  es: «Nos perdonasteis la vida. No tengo derecho a pediros más.» Baja la cabeza. «Os lo pido de todos modos.»
+  de: „Ihr habt uns verschont. Ich habe kein Recht, euch um mehr zu bitten.“ Sie senkt den Kopf. „Ich bitte euch trotzdem darum.“
+  ja: 「わたしらを見逃してくれた。これ以上を頼む筋合いはない」頭を垂れる。「それでも、頼む」
 - fr: « Nous allons les chercher. »
+  en: “We'll go and get them.”
+  es: «Vamos a buscarlos.»
+  de: „Wir holen sie.“
+  ja: 「助けに行きます」
 - fr: Le Puits de cendre
   en: The Ash Well
   es: El Pozo de ceniza
   de: Der Aschenschacht
   ja: 灰の縦穴
 - fr: Au fond du Puits de cendre, une lumière violette. Cinq petits démons, attachés ensemble, regardent des gardes d'obsidienne graver des runes sur des armures trop grandes pour eux.
+  en: At the bottom of the Ash Well, a violet light. Five little demons, tied together, watch obsidian guards engrave runes on armour far too big for them.
+  es: En el fondo del Pozo de ceniza, una luz violeta. Cinco pequeños demonios, atados juntos, miran cómo unos guardias de obsidiana graban runas en armaduras demasiado grandes para ellos.
+  de: Am Grund des Aschenschachts ein violettes Licht. Fünf kleine Dämonen, aneinandergefesselt, sehen zu, wie Obsidianwachen Runen in Rüstungen gravieren, die viel zu groß für sie sind.
+  ja: 灰の縦穴の底に、紫の光。ひとまとめに縛られた五人の小さな魔族が、大きすぎる鎧に番兵がルーンを刻むのを見つめている。
 - fr: Morra ne dit rien. Elle descend la première, sa faux à la main.
+  en: Morra says nothing. She goes down first, scythe in hand.
+  es: Morra no dice nada. Baja la primera, con la guadaña en la mano.
+  de: Morra sagt nichts. Sie steigt als Erste hinab, die Sense in der Hand.
+  ja: モッラは何も言わない。鎌を手に、真っ先に下りていった。
 - fr: Libérer les enfants.
+  en: Free the children.
+  es: Liberar a los niños.
+  de: Die Kinder befreien.
+  ja: 子どもたちを解放する。
 - fr: Les gardes vous repoussent… mais pendant le combat, le plus grand des enfants a rongé ses liens, puis ceux des autres. Ils grimpent hors du puits comme des chats.
+  en: The guards drive you back… but during the fight, the tallest of the children gnawed through his bonds, then the others'. They climb out of the well like cats.
+  es: Los guardias os rechazan… pero durante el combate, el mayor de los niños ha roído sus ataduras, y luego las de los demás. Trepan fuera del pozo como gatos.
+  de: Die Wachen drängen euch zurück … doch während des Kampfs hat das größte der Kinder seine Fesseln durchgenagt und dann die der anderen. Sie klettern wie Katzen aus dem Schacht.
+  ja: 番兵に押し返される……が、戦いの間に、いちばん大きな子が自分の縄をかじり切り、ほかの子の縄も切っていた。猫のように縦穴をよじ登っていく。
 - fr: Le plus petit des enfants vous tire par la manche. « Vous êtes les humains qui n'ont pas brûlé le village ? » Vous hochez la tête. Il réfléchit, très sérieux. « Merci. » Puis il vous donne une petite fleur grise.
+  en: The smallest of the children tugs at your sleeve. “Are you the humans who didn't burn the village?” You nod. The little one thinks, very seriously. “Thank you.” Then gives you a small grey flower.
+  es: El más pequeño de los niños os tira de la manga. «¿Sois los humanos que no quemaron el pueblo?» Asentís. Reflexiona, muy serio. «Gracias.» Luego os da una florecita gris.
+  de: Das kleinste der Kinder zupft euch am Ärmel. „Seid ihr die Menschen, die das Dorf nicht verbrannt haben?“ Ihr nickt. Es überlegt, ganz ernst. „Danke.“ Dann schenkt es euch eine kleine graue Blume.
+  ja: いちばん小さな子が袖を引く。「村を焼かなかった人間って、あなたたち？」うなずくと、大まじめに考え込んだ。「ありがとう」そして、小さな灰色の花をくれた。
 - fr: Le retour des enfants
+  en: The Return of the Children
+  es: El regreso de los niños
+  de: Die Rückkehr der Kinder
+  ja: 子どもたちの帰還
 - fr: Tout le village vous attend. Quand les enfants courent vers leurs parents, une clameur monte de Cendrebourg, si forte qu'on l'entend jusqu'au Camp de l'Aube.
+  en: The whole village is waiting for you. When the children run to their parents, a cheer rises from Cendrebourg, so loud it can be heard all the way to the Camp of Dawn.
+  es: Todo el pueblo os espera. Cuando los niños corren hacia sus padres, un clamor se alza de Cendrebourg, tan fuerte que se oye hasta en el Campamento del Alba.
+  de: Das ganze Dorf erwartet euch. Als die Kinder zu ihren Eltern laufen, erhebt sich über Cendrebourg ein Jubel, so laut, dass man ihn bis zum Lager der Morgenröte hört.
+  ja: 村じゅうが待っていた。子どもたちが親のもとへ駆け出すと、サンドルブールから歓声が上がる。暁の陣営まで届くほどの大歓声だった。
 - fr: Mère Ashka pose sa main ridée sur votre front, à la manière démone. « Quand cette guerre sera finie, il y aura toujours une place pour vous à Cendrebourg. Toujours. »
+  en: Mother Ashka lays her wrinkled hand on your forehead, the demon way. “When this war is over, there will always be a place for you in Cendrebourg. Always.”
+  es: La Madre Ashka os pone la mano arrugada en la frente, a la manera de los demonios. «Cuando acabe esta guerra, siempre habrá un sitio para vosotros en Cendrebourg. Siempre.»
+  de: Mutter Ashka legt euch nach Dämonenart die runzlige Hand auf die Stirn. „Wenn dieser Krieg vorbei ist, wird in Cendrebourg immer ein Platz für euch sein. Immer.“
+  ja: アシュカ母さんが魔族のやり方で、皺だらけの手を額に置く。「この戦が終わっても、サンドルブールにはお前さんがたの居場所がある。いつまでもな」

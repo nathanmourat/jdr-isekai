@@ -1,17 +1,77 @@
 # Textes de content/campagne/saison-1/chapitre-6/donjon.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: La Citadelle d'Obsidienne
+  en: The Obsidian Citadel
+  es: La Ciudadela de Obsidiana
+  de: Die Obsidianzitadelle
+  ja: 黒曜石の城塞
 - fr: "Des couloirs d'obsidienne polie, où votre reflet marche à côté de vous. Pas de torches : les murs brillent d'une lueur violette, de l'intérieur."
+  en: "Corridors of polished obsidian, where your reflection walks beside you. No torches: the walls glow violet, from within."
+  es: "Pasillos de obsidiana pulida, donde vuestro reflejo camina a vuestro lado. Sin antorchas: las paredes brillan con un resplandor violeta, desde dentro."
+  de: "Gänge aus poliertem Obsidian, in denen euer Spiegelbild neben euch hergeht. Keine Fackeln: Die Wände leuchten violett, von innen heraus."
+  ja: 磨かれた黒曜石の回廊。映った姿が隣を歩いている。松明はない。壁が内側から紫に光っているのだ。
 - fr: Deux chevaliers en armure noire montent la garde devant une porte. Ils tirent l'épée sans un mot.
+  en: Two knights in black armour stand guard before a door. They draw their swords without a word.
+  es: Dos caballeros con armadura negra montan guardia ante una puerta. Desenvainan sin decir palabra.
+  de: Zwei Ritter in schwarzer Rüstung bewachen eine Tür. Wortlos ziehen sie ihre Schwerter.
+  ja: 黒い鎧の騎士が二人、扉の前で見張っている。無言で剣を抜いた。
 - fr: Le coffre d'un officier de la Légion. Des lettres jamais envoyées, et une bourse.
+  en: The chest of a Legion officer. Letters never sent, and a purse.
+  es: El cofre de un oficial de la Legión. Cartas nunca enviadas, y una bolsa.
+  de: Die Truhe eines Offiziers der Legion. Nie abgeschickte Briefe und ein Geldbeutel.
+  ja: 軍団の将校の箱。出されなかった手紙と、財布が入っている。
 - fr: Une armurerie oubliée. Tout est rouillé, sauf une fiole qui brille encore.
+  en: A forgotten armoury. Everything is rusted, except for a flask that still shines.
+  es: Una armería olvidada. Todo está oxidado, salvo un frasco que todavía brilla.
+  de: Eine vergessene Waffenkammer. Alles ist verrostet, bis auf ein Fläschchen, das noch leuchtet.
+  ja: 忘れられた武器庫。すべて錆びついているが、小瓶がひとつだけ、まだ輝いている。
 - fr: Le sol devient un miroir, et votre reflet vous frappe !
+  en: The floor turns into a mirror, and your reflection strikes you!
+  es: El suelo se convierte en un espejo, ¡y vuestro reflejo os golpea!
+  de: Der Boden wird zum Spiegel, und euer Spiegelbild schlägt euch!
+  ja: 床が鏡に変わり、映った自分が殴りかかってくる！
 - fr: Une salle immense. Au centre, un golem d'obsidienne se déplie, veiné de lave.
+  en: An immense hall. In the centre, an obsidian golem unfolds, veined with lava.
+  es: Una sala inmensa. En el centro se despliega un gólem de obsidiana, veteado de lava.
+  de: Eine riesige Halle. In der Mitte entfaltet sich ein Obsidiangolem, von Lava durchädert.
+  ja: 巨大な広間。その中央で、溶岩の筋が走る黒曜石のゴーレムが身を起こす。
 - fr: Des éclats de verre noir tombent du plafond !
+  en: Shards of black glass fall from the ceiling!
+  es: ¡Caen esquirlas de cristal negro del techo!
+  de: Schwarze Glassplitter fallen von der Decke!
+  ja: 黒い硝子の破片が天井から降ってくる！
 - fr: Une salle remplie d'armures de l'Ordre, très anciennes, alignées contre le mur. Personne ne les a portées depuis six cents ans.
+  en: A room full of very old armour of the Order, lined up against the wall. Nobody has worn it for six hundred years.
+  es: Una sala llena de armaduras de la Orden, muy antiguas, alineadas contra la pared. Nadie las ha llevado desde hace seiscientos años.
+  de: Ein Raum voller uralter Rüstungen des Ordens, an der Wand aufgereiht. Seit sechshundert Jahren hat sie niemand getragen.
+  ja: とても古い教団の鎧が、壁際にずらりと並ぶ部屋。六百年、誰も身につけていない。
 - fr: "La chambre d'Orvan. Un lit jamais défait, et sur la table, un objet étrange, de votre monde : une petite boîte en plastique, qui ne fonctionne plus depuis longtemps."
+  en: "Orvan's chamber. A bed never slept in and, on the table, a strange object from your world: a little plastic box that stopped working long ago."
+  es: "La habitación de Orvan. Una cama nunca deshecha y, en la mesa, un objeto extraño, de vuestro mundo: una cajita de plástico que dejó de funcionar hace mucho tiempo."
+  de: "Orvans Kammer. Ein nie benutztes Bett und auf dem Tisch ein seltsamer Gegenstand aus eurer Welt: ein kleines Kästchen aus Plastik, das schon lange nicht mehr funktioniert."
+  ja: オルヴァンの部屋。一度も乱れたことのない寝台。卓の上には、元の世界の奇妙な品があった。プラスチックの小さな箱。とうの昔に動かなくなっている。
 - fr: "Un cercle violet s'allume sous vos pieds : un fragment du Voile !"
+  en: "A violet circle lights up beneath your feet: a fragment of the Veil!"
+  es: "Un círculo violeta se enciende bajo vuestros pies: ¡un fragmento del Velo!"
+  de: "Ein violetter Kreis leuchtet unter euren Füßen auf: ein Splitter des Schleiers!"
+  ja: 足元に紫の円が灯る。ヴェールの破片だ！
 - fr: Un colosse d'obsidienne vous barre la route. À sa ceinture, cent clés qui chantent. « PERSONNE… NE SORT. »
+  en: An obsidian colossus bars your way. At its belt, a hundred singing keys. “NO ONE… LEAVES.”
+  es: Un coloso de obsidiana os cierra el paso. En su cinturón, cien llaves que cantan. «NADIE… SALE.»
+  de: Ein Obsidiankoloss versperrt euch den Weg. An seinem Gürtel hundert singende Schlüssel. „NIEMAND … KOMMT HINAUS.“
+  ja: 黒曜石の巨兵が行く手をふさぐ。腰には、鳴り響く百の鍵。「誰モ……出サヌ」
 - fr: Le trousseau du Geôlier, tombé près des cellules. Cent clés, une par cellule.
+  en: The Jailer's keyring, dropped near the cells. A hundred keys, one per cell.
+  es: El manojo de llaves del Carcelero, caído junto a las celdas. Cien llaves, una por celda.
+  de: Der Schlüsselbund des Kerkermeisters, bei den Zellen heruntergefallen. Hundert Schlüssel, einer pro Zelle.
+  ja: 独房のそばに落ちていた、牢番の鍵束。鍵は百本、独房ひとつにつき一本。
 - fr: "Sur le mur, gravé à la main, maladroitement, dans une langue que vous seuls pouvez lire : « Je veux rentrer chez moi. » La gravure a six cents ans."
+  en: "On the wall, carved by hand, clumsily, in a language only you can read: “I want to go home.” The carving is six hundred years old."
+  es: "En la pared, grabado a mano, con torpeza, en una lengua que solo vosotros podéis leer: «Quiero volver a casa.» La inscripción tiene seiscientos años."
+  de: "An der Wand, ungelenk von Hand eingeritzt, in einer Sprache, die nur ihr lesen könnt: „Ich will nach Hause.“ Die Inschrift ist sechshundert Jahre alt."
+  ja: 壁に、たどたどしく手で刻まれた文字。召喚者にしか読めない言葉だ。「家に帰りたい」刻まれて、六百年になる。
 - fr: Les prisonniers sont toujours enfermés. Il faut trouver les clés du Geôlier.
+  en: The prisoners are still locked up. You must find the Jailer's keys.
+  es: Los prisioneros siguen encerrados. Hay que encontrar las llaves del Carcelero.
+  de: Die Gefangenen sind noch eingesperrt. Ihr müsst die Schlüssel des Kerkermeisters finden.
+  ja: 囚人たちはまだ閉じ込められている。牢番の鍵を見つけなければ。

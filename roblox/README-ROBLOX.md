@@ -477,7 +477,7 @@ Dans Studio :
 
 ### Liste de contrôle — réglages et langues (15/11)
 - [ ] Bouton « ⚙ » de la barre du haut : la fenêtre Réglages s'ouvre (✕, Échap ou clic à côté pour fermer).
-- [ ] Langue : au premier lancement, celle de ton compte Roblox (sinon français). Choisir English / Español / Deutsch / 日本語 : tout se redessine dans la langue choisie ; ce qui n'est pas encore traduit reste en français.
+- [ ] Langue : au premier lancement, celle de ton compte Roblox (sinon français). Choisir English / Español / Deutsch / 日本語 : tout se redessine dans la langue choisie. Toute l'histoire (chapitres 1 à 6 et épilogues) est traduite depuis le 24/12 : signaler toute phrase restée en français.
 - [ ] Invites « E », bulles des habitants, étiquettes au-dessus des têtes : traduites aussi.
 - [ ] Son : 4 curseurs (général, musique et ambiance, effets, interface) ; on peut glisser ou utiliser − / +.
 - [ ] Taille du texte (85 à 130 %) : les panneaux se redessinent plus grands ou plus petits.
