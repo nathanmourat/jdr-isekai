@@ -1,29 +1,137 @@
 # Textes de content/campagne/saison-1/chapitre-1/aveline.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Aveline — La ronde de nuit
+  en: Aveline — The Night Watch
+  es: Aveline — La ronda nocturna
+  de: Aveline — Die Nachtrunde
+  ja: アヴリーヌ — 夜の巡回
 - fr: Vous croisez Aveline pendant sa ronde, une lanterne à la main. « Encore debout ? Les héros ne dorment jamais, c'est ça ? »
+  en: You run into Aveline on her rounds, a lantern in her hand. “Still up? Heroes never sleep, is that it?”
+  es: Te cruzas con Aveline durante su ronda, con una linterna en la mano. «¿Aún en pie? Los héroes nunca duermen, ¿es eso?»
+  de: Du triffst Aveline auf ihrer Runde, eine Laterne in der Hand. „Noch wach? Helden schlafen nie, ist es das?“
+  ja: 灯籠を手に巡回中のアヴリーヌと出くわす。「まだ起きていたのか？英雄は眠らない、というわけか」
 - fr: « Je pourrais vous accompagner. Deux paires d'yeux valent mieux qu'une. »
+  en: “I could come with you. Two pairs of eyes are better than one.”
+  es: «Podría acompañarte. Cuatro ojos ven más que dos.»
+  de: „Ich könnte dich begleiten. Vier Augen sehen mehr als zwei.“
+  ja: 「一緒に行こうか。目は多いほうがいい」
 - fr: « Et vous, capitaine ? Vous ne dormez jamais non plus. »
+  en: “What about you, captain? You never sleep either.”
+  es: «¿Y tú, capitana? Tú tampoco duermes nunca.»
+  de: „Und du, Hauptmann? Du schläfst doch auch nie.“
+  ja: 「隊長こそ。あなたも眠らないんだな」
 - fr: « Ce n'est pas un peu ennuyeux, de tourner en rond toute la nuit ? »
+  en: “Isn't it a bit boring, walking in circles all night?”
+  es: «¿No es un poco aburrido dar vueltas toda la noche?»
+  de: „Ist es nicht ein bisschen langweilig, die ganze Nacht im Kreis zu laufen?“
+  ja: 「一晩中ぐるぐる回るなんて、退屈じゃない？」
 - fr: Elle hésite, puis hoche la tête. Vous marchez longtemps en silence. C'est un silence étonnamment agréable.
+  en: She hesitates, then nods. You walk in silence for a long time. It is a surprisingly pleasant silence.
+  es: Duda y luego asiente. Camináis mucho rato en silencio. Es un silencio sorprendentemente agradable.
+  de: Sie zögert, dann nickt sie. Ihr geht lange schweigend nebeneinander. Es ist ein erstaunlich angenehmes Schweigen.
+  ja: 彼女はためらい、それからうなずく。二人は長いこと黙って歩く。不思議と心地よい沈黙だ。
 - fr: Au détour d'une rue, elle s'arrête net devant une pâtisserie fermée, le nez presque collé à la vitre. Puis elle se reprend. « Je… vérifiais les serrures. »
+  en: Around a corner, she stops dead in front of a closed pastry shop, her nose almost against the glass. Then she pulls herself together. “I… was checking the locks.”
+  es: Al doblar una esquina, se detiene en seco ante una pastelería cerrada, con la nariz casi pegada al cristal. Luego se recompone. «Estaba… comprobando las cerraduras.»
+  de: Hinter einer Ecke bleibt sie abrupt vor einer geschlossenen Konditorei stehen, die Nase fast an der Scheibe. Dann fasst sie sich. „Ich … habe die Schlösser überprüft.“
+  ja: 角を曲がったところで、彼女は閉まった菓子屋の前でぴたりと止まる。鼻先がガラスにくっつきそうだ。はっと我に返る。「その……鍵を確認していただけだ」
 - fr: « Pas beaucoup, non. » Elle regarde vers le nord. « Quand je ferme les yeux, je vois Valgrane. » Elle n'en dit pas plus.
+  en: “Not much, no.” She looks north. “When I close my eyes, I see Valgrane.” She says no more.
+  es: «No mucho, no.» Mira hacia el norte. «Cuando cierro los ojos, veo Valgrane.» No dice nada más.
+  de: „Nicht viel, nein.“ Sie blickt nach Norden. „Wenn ich die Augen schließe, sehe ich Valgrane.“ Mehr sagt sie nicht.
+  ja: 「あまり、な」彼女は北を見る。「目を閉じると、ヴァルグランが見えるんだ」それ以上は語らない。
 - fr: « C'est ce qui permet à la ville de dormir tranquille. » Elle s'éloigne d'un pas raide.
+  en: “It is what lets the city sleep in peace.” She walks away stiffly.
+  es: «Es lo que permite a la ciudad dormir tranquila.» Se aleja con paso rígido.
+  de: „Nur deshalb kann die Stadt ruhig schlafen.“ Mit steifen Schritten geht sie davon.
+  ja: 「そのおかげで町は安心して眠れるのだ」彼女はこわばった足取りで去っていく。
 - fr: Aveline — Leçon d'escrime
+  en: Aveline — Fencing Lesson
+  es: Aveline — Lección de esgrima
+  de: Aveline — Fechtstunde
+  ja: アヴリーヌ — 剣の稽古
 - fr: Dans la cour du château, Aveline vous lance une épée de bois. « Votre garde est catastrophique. Montrez-moi ce que vous savez faire. »
+  en: In the castle courtyard, Aveline tosses you a wooden sword. “Your guard is a disaster. Show me what you can do.”
+  es: En el patio del castillo, Aveline te lanza una espada de madera. «Tu guardia es un desastre. Enséñame lo que sabes hacer.»
+  de: Im Schlosshof wirft dir Aveline ein Holzschwert zu. „Deine Deckung ist eine Katastrophe. Zeig mir, was du kannst.“
+  ja: 城の中庭で、アヴリーヌが木剣を投げてよこす。「構えがひどすぎる。どこまでできるか見せてみろ」
 - fr: Vous battre sérieusement. (Force, difficulté 16)
+  en: Fight in earnest. (Strength, difficulty 16)
+  es: Luchar en serio. (Fuerza, dificultad 16)
+  de: Ernsthaft kämpfen. (Stärke, Schwierigkeit 16)
+  ja: 本気で戦う。（筋力、難易度16）
 - fr: Esquiver et la faire tourner en bourrique. (Agilité, difficulté 16)
+  en: Dodge and run her in circles. (Agility, difficulty 16)
+  es: Esquivar y marearla. (Agilidad, dificultad 16)
+  de: Ausweichen und sie an der Nase herumführen. (Geschick, Schwierigkeit 16)
+  ja: かわし続けて翻弄する。（敏捷、難易度16）
 - fr: "Tricher : lui jeter du sable aux yeux."
+  en: "Cheat: throw sand in her eyes."
+  es: "Hacer trampa: tirarle arena a los ojos."
+  de: "Schummeln: ihr Sand in die Augen werfen."
+  ja: ずるをする：目に砂を投げる。
 - fr: Votre lame de bois s'arrête à un doigt de sa gorge. Elle vous fixe, sidérée… puis éclate de rire. Un vrai rire.
+  en: Your wooden blade stops a finger's breadth from her throat. She stares at you, stunned… then bursts out laughing. A real laugh.
+  es: Tu hoja de madera se detiene a un dedo de su garganta. Te mira, atónita… y se echa a reír. Una risa de verdad.
+  de: Deine Holzklinge hält einen Fingerbreit vor ihrer Kehle. Sie starrt dich verblüfft an … dann lacht sie los. Ein echtes Lachen.
+  ja: 木剣が彼女の喉元、指一本の距離で止まる。彼女は呆然とこちらを見つめ……やがて吹き出す。心からの笑いだ。
 - fr: « Encore. Demain. Même heure. » Ce n'est pas une question.
+  en: “Again. Tomorrow. Same time.” It is not a question.
+  es: «Otra vez. Mañana. A la misma hora.» No es una pregunta.
+  de: „Noch einmal. Morgen. Gleiche Zeit.“ Das ist keine Frage.
+  ja: 「もう一度だ。明日、同じ時間に」質問ではない。
 - fr: Vous voilà sur le dos, sa lame de bois sur votre poitrine. « Pas mal. Pour un débutant. » Elle vous tend la main pour vous relever.
+  en: You end up on your back, her wooden blade on your chest. “Not bad. For a beginner.” She holds out her hand to help you up.
+  es: Acabas de espaldas en el suelo, con su hoja de madera en el pecho. «No está mal. Para alguien que empieza.» Te tiende la mano para levantarte.
+  de: Du liegst auf dem Rücken, ihre Holzklinge auf deiner Brust. „Nicht schlecht. Für den Anfang.“ Sie reicht dir die Hand, um dir aufzuhelfen.
+  ja: 気づけば仰向けで、胸に木剣を突きつけられている。「悪くない。初心者にしてはな」彼女は手を差し伸べ、起こしてくれる。
 - fr: Elle crache le sable, furieuse. « Sur un champ de bataille, peut-être. Ici, c'est une leçon d'honneur. Recommencez quand vous en aurez. »
+  en: She spits out the sand, furious. “On a battlefield, perhaps. Here, this is a lesson in honour. Come back when you have some.”
+  es: Escupe la arena, furiosa. «En un campo de batalla, quizá. Aquí es una lección de honor. Vuelve cuando tengas un poco.»
+  de: Wütend spuckt sie den Sand aus. „Auf dem Schlachtfeld vielleicht. Hier ist das eine Lektion in Ehre. Komm wieder, wenn du welche hast.“
+  ja: 彼女は怒りをあらわに砂を吐き出す。「戦場ならそれもいい。だがここは名誉を学ぶ場だ。身につけてから出直せ」
 - fr: Aveline — Ce qu'on ne dit à personne
+  en: Aveline — What We Tell No One
+  es: Aveline — Lo que no se le cuenta a nadie
+  de: Aveline — Was man niemandem erzählt
+  ja: アヴリーヌ — 誰にも言えないこと
 - fr: Aveline vous attend au fond de la taverne, devant deux chopes qu'elle n'a pas touchées. « Asseyez-vous. J'ai… quelque chose à vous dire. »
+  en: Aveline is waiting for you at the back of the tavern, in front of two mugs she has not touched. “Sit down. I have… something to tell you.”
+  es: Aveline te espera al fondo de la taberna, ante dos jarras que no ha tocado. «Siéntate. Tengo… algo que contarte.»
+  de: Aveline wartet ganz hinten in der Taverne auf dich, vor zwei Krügen, die sie nicht angerührt hat. „Setz dich. Ich muss dir … etwas sagen.“
+  ja: アヴリーヌが酒場の奥で待っている。手つかずのジョッキが二つ。「座ってくれ。話したい……ことがある」
 - fr: « Mon père, Gauvain de Castelroc, commandait Valgrane. On l'a accusé d'avoir ouvert les portes aux Cendres. On l'a exécuté sans procès. »
+  en: “My father, Gauvain de Castelroc, commanded Valgrane. He was accused of opening the gates to the Ashes. He was executed without a trial.”
+  es: «Mi padre, Gauvain de Castelroc, estaba al mando de Valgrane. Lo acusaron de abrir las puertas a las Cenizas. Lo ejecutaron sin juicio.»
+  de: „Mein Vater, Gauvain de Castelroc, befehligte Valgrane. Man warf ihm vor, der Asche die Tore geöffnet zu haben. Man hat ihn ohne Prozess hingerichtet.“
+  ja: 「父、ゴーヴァン・ド・カステルロックはヴァルグランの司令官だった。灰の軍勢に門を開いたと告発され、裁判もなく処刑された」
 - fr: « Je n'ai jamais cru à sa trahison. Mais les archives militaires de Valgrane ont été scellées… par l'Ordre. Pourquoi l'Ordre ? »
+  en: “I never believed in his betrayal. But the military archives of Valgrane were sealed… by the Order. Why the Order?”
+  es: «Nunca creí en su traición. Pero los archivos militares de Valgrane fueron sellados… por la Orden. ¿Por qué la Orden?»
+  de: „Ich habe nie an seinen Verrat geglaubt. Aber die Militärarchive von Valgrane wurden versiegelt … vom Orden. Warum vom Orden?“
+  ja: 「裏切りなど信じたことはない。だがヴァルグランの軍の記録は封印された……教団の手で。なぜ教団なのだ？」
 - fr: « Je vous aiderai à découvrir la vérité. Je vous en fais la promesse. »
+  en: “I will help you find the truth. I promise you.”
+  es: «Te ayudaré a descubrir la verdad. Te lo prometo.»
+  de: „Ich helfe dir, die Wahrheit herauszufinden. Das verspreche ich dir.“
+  ja: 「真実を探す手伝いをする。約束する」
 - fr: « Et si la vérité ne vous plaisait pas ? »
+  en: “And what if you didn't like the truth?”
+  es: «¿Y si la verdad no te gustara?»
+  de: „Und wenn dir die Wahrheit nicht gefällt?“
+  ja: 「もし、真実が望まないものだったら？」
 - fr: Elle vous regarde longtemps. Puis, très doucement, elle pose sa main sur la vôtre. « Merci. » Elle la retire aussitôt, écarlate.
+  en: She looks at you for a long time. Then, very gently, she lays her hand on yours. “Thank you.” She pulls it back at once, scarlet.
+  es: Te mira largo rato. Luego, muy despacio, pone su mano sobre la tuya. «Gracias.» La retira enseguida, roja como un tomate.
+  de: Sie sieht dich lange an. Dann legt sie ganz sanft ihre Hand auf deine. „Danke.“ Sofort zieht sie sie zurück, hochrot.
+  ja: 彼女は長いことこちらを見つめる。それからそっと、手を重ねる。「ありがとう」すぐに手を引っ込め、顔を真っ赤にする。
 - fr: « Alors au moins, je saurai. » Elle lève sa chope. « À la vérité, quelle qu'elle soit. »
+  en: “Then at least I will know.” She raises her mug. “To the truth, whatever it may be.”
+  es: «Entonces, al menos, lo sabré.» Levanta su jarra. «Por la verdad, sea cual sea.»
+  de: „Dann weiß ich es wenigstens.“ Sie hebt ihren Krug. „Auf die Wahrheit, wie sie auch sei.“
+  ja: 「それでも、知ることはできる」彼女はジョッキを掲げる。「真実に。それがどんなものであれ」
 - fr: "(Quête de compagnon « Le Serment brisé » : la suite au chapitre 2.)"
+  en: "(Companion quest “The Broken Oath”: continued in chapter 2.)"
+  es: "(Misión de compañera «El juramento roto»: continúa en el capítulo 2.)"
+  de: "(Gefährtenquest „Der gebrochene Eid“: Fortsetzung in Kapitel 2.)"
+  ja: （仲間クエスト「破られた誓い」：第2章に続く）

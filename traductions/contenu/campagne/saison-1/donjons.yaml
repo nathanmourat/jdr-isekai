@@ -1,16 +1,72 @@
 # Textes de content/campagne/saison-1/donjons.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Crypte de la Fontaine
+  en: Fountain Crypt
+  es: Cripta de la Fuente
+  de: Brunnenkrypta
+  ja: 泉の地下墓所
 - fr: L'air est froid et humide. Quelque part, de l'eau goutte… et quelque chose gratte la pierre.
+  en: The air is cold and damp. Somewhere, water is dripping… and something is scratching at the stone.
+  es: El aire es frío y húmedo. En algún lugar gotea agua… y algo araña la piedra.
+  de: Die Luft ist kalt und feucht. Irgendwo tropft Wasser … und etwas kratzt am Stein.
+  ja: 空気は冷たく湿っている。どこかで水が滴り……何かが石をひっかいている。
 - fr: Des gardes squelettes se dressent dans un cliquetis d'os !
+  en: Skeleton guards rise with a rattle of bones!
+  es: ¡Unos guardias esqueleto se alzan entre un repiqueteo de huesos!
+  de: Skelettwachen erheben sich mit klapperndem Gebein!
+  ja: 骨を鳴らして、骸骨の番人が立ち上がる！
 - fr: Une dalle s'enfonce sous vos pieds !
+  en: A slab sinks beneath your feet!
+  es: ¡Una losa se hunde bajo vuestros pies!
+  de: Eine Platte gibt unter euren Füßen nach!
+  ja: 足元の石板が沈み込む！
 - fr: Un coffre de garde rongé par l'humidité.
+  en: A guard's chest, eaten away by damp.
+  es: Un cofre de guardia carcomido por la humedad.
+  de: Eine von der Feuchtigkeit zerfressene Wachentruhe.
+  ja: 湿気に蝕まれた衛兵の宝箱。
 - fr: Des toiles partout… et des yeux qui brillent dans le noir.
+  en: Webs everywhere… and eyes gleaming in the dark.
+  es: Telarañas por todas partes… y ojos que brillan en la oscuridad.
+  de: Überall Netze … und Augen, die im Dunkeln leuchten.
+  ja: 一面の蜘蛛の巣……闇の中で光る目。
 - fr: Un fil tendu déclenche une pluie de fléchettes !
+  en: A tripwire sets off a rain of darts!
+  es: ¡Un hilo tensado desata una lluvia de dardos!
+  de: Ein gespannter Faden löst einen Pfeilregen aus!
+  ja: 張られた糸に触れ、矢の雨が降る！
 - fr: Un vieux coffre d'offrandes.
+  en: An old offering chest.
+  es: Un viejo cofre de ofrendas.
+  de: Eine alte Opfertruhe.
+  ja: 古い供物の箱。
 - fr: D'autres gardes se relèvent, plus grands, mieux armés.
+  en: More guards rise, taller and better armed.
+  es: Se alzan otros guardias, más altos y mejor armados.
+  de: Weitere Wachen erheben sich, größer und besser bewaffnet.
+  ja: さらに番人が立ち上がる。より大きく、武装も良い。
 - fr: "La fontaine se fend. Une silhouette de pierre ruisselante se détache du mur : le gardien de la crypte !"
+  en: "The fountain cracks open. A dripping figure of stone breaks away from the wall: the guardian of the crypt!"
+  es: "La fuente se resquebraja. Una silueta de piedra chorreante se desprende de la pared: ¡el guardián de la cripta!"
+  de: "Der Brunnen birst. Eine triefende Steingestalt löst sich aus der Wand: der Wächter der Krypta!"
+  ja: 泉が裂ける。水を滴らせた石の影が壁から離れる。墓所の守護者だ！
 - fr: Un râtelier oublié.
+  en: A forgotten weapon rack.
+  es: Un armero olvidado.
+  de: Ein vergessener Waffenständer.
+  ja: 忘れられた武器架。
 - fr: Des ossements de gardes, en cercle autour d'un autel. Tous tournés vers le nord.
+  en: The bones of guards, in a circle around an altar. All facing north.
+  es: Huesos de guardias, en círculo alrededor de un altar. Todos vueltos hacia el norte.
+  de: Gebeine von Wachen, im Kreis um einen Altar. Alle nach Norden gewandt.
+  ja: 祭壇を囲む衛兵の骨。どれも北を向いている。
 - fr: Sur l'autel, une pierre noire marquée d'une rune violette pulse comme un cœur. Le sceau cendré.
+  en: On the altar, a black stone marked with a violet rune pulses like a heart. The ashen seal.
+  es: Sobre el altar, una piedra negra marcada con una runa violeta late como un corazón. El sello ceniciento.
+  de: Auf dem Altar pulsiert ein schwarzer Stein mit einer violetten Rune wie ein Herz. Das Aschensiegel.
+  ja: 祭壇の上で、紫のルーンを刻んだ黒い石が心臓のように脈打つ。灰の印だ。
 - fr: Vous n'avez pas encore trouvé la source des lueurs violettes. Rowena compte sur vous.
+  en: You have not yet found the source of the violet lights. Rowena is counting on you.
+  es: Aún no habéis encontrado el origen de las luces violetas. Rowena cuenta con vosotros.
+  de: Ihr habt die Quelle des violetten Leuchtens noch nicht gefunden. Rowena zählt auf euch.
+  ja: 紫の光の出どころはまだ見つかっていない。ロウェナが頼りにしている。

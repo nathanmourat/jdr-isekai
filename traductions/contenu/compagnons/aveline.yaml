@@ -1,22 +1,102 @@
 # Textes de content/compagnons/aveline.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Aveline de Castelroc
+  en: Aveline de Castelroc
+  es: Aveline de Castelroc
+  de: Aveline de Castelroc
+  ja: アヴリーヌ・ド・カステルロック
 - fr: Capitaine de la garde royale
+  en: Captain of the Royal Guard
+  es: Capitana de la guardia real
+  de: Hauptmann der königlichen Garde
+  ja: 王国近衛隊長
 - fr: Droite, sérieuse, très maladroite dès qu'on parle de sentiments. Gourmande de pâtisseries en secret.
+  en: Upright, serious, and very clumsy as soon as feelings are involved. Secretly fond of pastries.
+  es: Recta, seria, muy torpe en cuanto se habla de sentimientos. Golosa de pasteles en secreto.
+  de: Aufrecht, ernst und sehr unbeholfen, sobald es um Gefühle geht. Heimliche Naschkatze.
+  ja: 実直で真面目、感情の話になるととたんに不器用。実はお菓子に目がない。
 - fr: Son père, chevalier, a été accusé de trahison lors de la chute de Valgrane (1003) et exécuté. Elle est devenue capitaine par son seul mérite, sous les regards méfiants.
+  en: Her father, a knight, was accused of treason at the fall of Valgrane (1003) and executed. She became captain on merit alone, under suspicious eyes.
+  es: Su padre, caballero, fue acusado de traición en la caída de Valgrane (1003) y ejecutado. Ella llegó a capitana solo por sus méritos, bajo miradas de desconfianza.
+  de: Ihr Vater, ein Ritter, wurde beim Fall von Valgrane (1003) des Verrats beschuldigt und hingerichtet. Hauptmann wurde sie allein durch eigenes Verdienst, unter misstrauischen Blicken.
+  ja: 騎士だった父は、ヴァルグラン陥落（1003年）の際に裏切りを疑われ処刑された。疑いの目の中、彼女は実力だけで隊長になった。
 - fr: Prouver l'innocence de son père.
+  en: Prove her father's innocence.
+  es: Demostrar la inocencia de su padre.
+  de: Die Unschuld ihres Vaters beweisen.
+  ja: 父の無実を証明する。
 - fr: « Vous avez donné votre parole. Et vous l'avez reprise. »
+  en: “You gave your word. And you took it back.”
+  es: «Diste tu palabra. Y la retiraste.»
+  de: „Du hast dein Wort gegeben. Und du hast es zurückgenommen.“
+  ja: 「約束したはずだ。それを、破ったな」
 - fr: « Des gens mouraient, et vous avez tourné le dos. »
+  en: “People were dying, and you turned your back.”
+  es: «La gente moría, y tú le diste la espalda.»
+  de: „Menschen starben, und du hast ihnen den Rücken gekehrt.“
+  ja: 「人が死んでいたのに、背を向けたのか」
 - fr: « Avec les Cendres ? Jamais. Plus jamais. »
+  en: “With the Ashes? Never. Never again.”
+  es: «¿Con las Cenizas? Jamás. Nunca más.»
+  de: „Mit der Asche? Niemals. Nie wieder.“
+  ja: 「灰の側につくだと？ありえない。二度と」
 - fr: Charge du serment
+  en: Oath Charge
+  es: Carga del juramento
+  de: Eidsturm
+  ja: 誓いの突撃
 - fr: Une charge au bouclier.
+  en: A shield charge.
+  es: Una carga con el escudo.
+  de: Ein Schildangriff.
+  ja: 盾で突進する。
 - fr: Garde du bouclier
+  en: Shield Guard
+  es: Guardia del escudo
+  de: Schildwacht
+  ja: 盾の守り
 - fr: Protège l'allié le plus blessé.
+  en: Protects the most wounded ally.
+  es: Protege al aliado que esté peor.
+  de: Schützt den am schwersten verletzten Verbündeten.
+  ja: 一番傷ついた味方を守る。
 - fr: Garde partagée
+  en: Shared Guard
+  es: Guardia compartida
+  de: Geteilte Deckung
+  ja: 分かち合う守り
 - fr: 25 % de chances d'intercepter un coup destiné à son héros.
+  en: 25% chance to intercept a blow aimed at her hero.
+  es: 25 % de probabilidad de interceptar un golpe dirigido a su héroe.
+  de: 25 % Chance, einen Schlag gegen ihren Helden abzufangen.
+  ja: 25％の確率で、パートナーのヒーローへの攻撃を受け止める。
 - fr: Formation serrée
+  en: Tight Formation
+  es: Formación cerrada
+  de: Geschlossene Formation
+  ja: 密集陣形
 - fr: +10 % de défense pour tout le groupe.
+  en: +10% defence for the whole group.
+  es: +10 % de defensa para todo el grupo.
+  de: +10 % Verteidigung für die ganze Gruppe.
+  ja: パーティー全員の防御＋10％。
 - fr: Riposte
+  en: Riposte
+  es: Réplica
+  de: Riposte
+  ja: 反撃
 - fr: 25 % de chances de contre-attaquer quand elle est frappée.
+  en: 25% chance to counterattack when she is hit.
+  es: 25 % de probabilidad de contraatacar cuando la golpean.
+  de: 25 % Chance auf einen Gegenangriff, wenn sie getroffen wird.
+  ja: 攻撃を受けたとき、25％の確率で反撃する。
 - fr: Charge des Deux Serments
+  en: Charge of the Two Oaths
+  es: Carga de los Dos Juramentos
+  de: Ansturm der zwei Eide
+  ja: 二つの誓いの突撃
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

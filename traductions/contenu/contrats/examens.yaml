@@ -1,20 +1,92 @@
 # Textes de content/contrats/examens.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Épreuve du rang B
+  en: Rank B Trial
+  es: Prueba de rango B
+  de: Bewährung für Rang B
+  ja: Bランクの試練
 - fr: Une caravane de la Guilde à escorter dans la Marche des Sables, une piste à suivre dans le canyon, puis la championne de l'Arène. La Guilde veut savoir si vous tenez la distance.
+  en: A Guild caravan to escort through the Sand Marches, a trail to follow in the canyon, then the champion of the Arena. The Guild wants to know if you can go the distance.
+  es: Una caravana del Gremio que escoltar por la Marca de las Arenas, un rastro que seguir en el cañón y luego la campeona de la Arena. El Gremio quiere saber si aguantas hasta el final.
+  de: Eine Gildenkarawane durch die Sandmark begleiten, einer Spur in der Schlucht folgen, dann die Meisterin der Arena. Die Gilde will wissen, ob du durchhältst.
+  ja: 砂の辺境でギルドの隊商を護衛し、峡谷で跡を追い、最後は闘技場の王者。最後までやり通せるか、ギルドは見極めたい。
 - fr: Escorter la caravane de la Guilde sur la Route des Caravanes.
+  en: Escort the Guild caravan along the Caravan Road.
+  es: Escoltar la caravana del Gremio por la Ruta de las Caravanas.
+  de: Die Gildenkarawane auf der Karawanenstraße begleiten.
+  ja: 隊商の道でギルドの隊商を護衛する。
 - fr: Six chameaux, des caisses scellées du sceau de la Guilde, et un caravanier qui note tout dans un carnet. Au loin, une tempête de sable se lève.
+  en: Six camels, crates sealed with the Guild's seal, and a caravan leader who writes everything down in a notebook. In the distance, a sandstorm is rising.
+  es: Seis camellos, cajas selladas con el sello del Gremio y un caravanero que lo anota todo en una libreta. A lo lejos se levanta una tormenta de arena.
+  de: Sechs Kamele, Kisten mit dem Siegel der Gilde und ein Karawanenführer, der alles in ein Büchlein notiert. In der Ferne zieht ein Sandsturm auf.
+  ja: ラクダ六頭、ギルドの封印がされた木箱、何でも手帳に書き留める隊商の長。遠くで砂嵐が起こる。
 - fr: Abriter la caravane derrière une dune et attendre.
+  en: Shelter the caravan behind a dune and wait.
+  es: Resguardar la caravana tras una duna y esperar.
+  de: Die Karawane hinter einer Düne in Schutz bringen und warten.
+  ja: 砂丘の陰に隊商を避難させて待つ。
 - fr: La tempête passe au-dessus de vous. Le caravanier note quelque chose dans son carnet.
+  en: The storm passes overhead. The caravan leader jots something down in his notebook.
+  es: La tormenta pasa por encima. El caravanero anota algo en su libreta.
+  de: Der Sturm zieht über euch hinweg. Der Karawanenführer notiert etwas in sein Büchlein.
+  ja: 嵐は頭上を過ぎていった。隊商の長が手帳に何か書き留める。
 - fr: Forcer l'allure pour arriver avant la tempête.
+  en: Pick up the pace to arrive before the storm.
+  es: Forzar la marcha para llegar antes que la tormenta.
+  de: Das Tempo erhöhen, um vor dem Sturm anzukommen.
+  ja: 嵐より先に着くよう急ぐ。
 - fr: Vous arrivez à l'oasis avec du sable jusque dans les oreilles, mais à l'heure. Le caravanier note quelque chose.
+  en: You reach the oasis with sand in your ears, but on time. The caravan leader jots something down.
+  es: Llegas al oasis con arena hasta en las orejas, pero a tiempo. El caravanero anota algo.
+  de: Du erreichst die Oase mit Sand in den Ohren, aber pünktlich. Der Karawanenführer notiert etwas.
+  ja: 耳の中まで砂だらけだが、時間どおりオアシスに着いた。隊商の長が何か書き留める。
 - fr: Retrouver la caisse « perdue » dans le Canyon des Chacals.
+  en: Find the “lost” crate in Jackal Canyon.
+  es: Encontrar la caja «perdida» en el Cañón de los Chacales.
+  de: Die „verlorene“ Kiste in der Schakalschlucht finden.
+  ja: ジャッカル峡谷で「なくなった」木箱を見つける。
 - fr: "Une caisse a disparu pendant la nuit. Des traces partent vers le canyon : des pas d'homme, mêlés à des pas de chacal."
+  en: "A crate vanished during the night. Tracks lead towards the canyon: a man's footprints, mixed with jackal prints."
+  es: "Una caja ha desaparecido durante la noche. Unas huellas van hacia el cañón: pasos de hombre mezclados con pasos de chacal."
+  de: "In der Nacht ist eine Kiste verschwunden. Spuren führen zur Schlucht: Menschenschritte, vermischt mit Schakalspuren."
+  ja: 夜のうちに木箱がひとつ消えた。峡谷へ続く跡は、人の足跡とジャッカルの足跡が入り混じっている。
 - fr: Suivre la piste
+  en: Follow the trail
+  es: Seguir el rastro
+  de: Der Spur folgen
+  ja: 跡を追う
 - fr: La caisse est au fond d'une crevasse, posée exprès. Vous la remontez sans une égratignure.
+  en: The crate is at the bottom of a crevice, put there on purpose. You bring it up without a scratch.
+  es: La caja está en el fondo de una grieta, colocada a propósito. La subes sin un rasguño.
+  de: Die Kiste liegt am Grund einer Spalte, absichtlich dort abgestellt. Du holst sie ohne einen Kratzer herauf.
+  ja: 木箱は、わざと裂け目の底に置かれていた。傷ひとつつけずに引き上げる。
 - fr: Vous glissez dans la crevasse et remontez couvert de bleus. Mais vous avez la caisse.
+  en: You slip into the crevice and climb back up covered in bruises. But you have the crate.
+  es: Resbalas en la grieta y subes lleno de moratones. Pero tienes la caja.
+  de: Du rutschst in die Spalte und kletterst voller blauer Flecken wieder herauf. Aber du hast die Kiste.
+  ja: 裂け目に滑り落ち、あざだらけで這い上がる。だが木箱は手に入れた。
 - fr: Affronter la championne de l'Arène, à Lysmont.
+  en: Face the champion of the Arena in Lysmont.
+  es: Enfrentarse a la campeona de la Arena, en Lysmont.
+  de: In Lysmont gegen die Meisterin der Arena antreten.
+  ja: リスモンで闘技場の王者と対決する。
 - fr: "Sorenne Vif-Argent fait tourner ses deux lames courtes. « Rowena dit que vous êtes prêts. Moi, je dis : montrez-le. »"
+  en: "Sorenne Quicksilver twirls her two short blades. “Rowena says you're ready. I say: prove it.”"
+  es: "Sorenne Azogue hace girar sus dos hojas cortas. «Rowena dice que estáis listos. Yo digo: demostradlo.»"
+  de: "Sorenne Quecksilber lässt ihre beiden kurzen Klingen kreisen. „Rowena sagt, ihr seid bereit. Ich sage: Beweist es.“"
+  ja: 水銀のソレンヌが二本の短剣を回す。「ロウェナは準備ができていると言う。私はこう言う。証明してみせて」
 - fr: Revenir à la Guilde pour la cérémonie.
+  en: Return to the Guild for the ceremony.
+  es: Volver al Gremio para la ceremonia.
+  de: Zur Zeremonie in die Gilde zurückkehren.
+  ja: 式のためギルドに戻る。
 - fr: Tout le hall s'est tu. Dame Rowena tient une carte d'or pâle entre deux doigts.
+  en: The whole hall has fallen silent. Lady Rowena holds a pale gold card between two fingers.
+  es: Toda la sala ha callado. Dama Rowena sostiene una tarjeta de oro pálido entre dos dedos.
+  de: Die ganze Halle ist verstummt. Dame Rowena hält eine blassgoldene Karte zwischen zwei Fingern.
+  ja: 広間が静まり返る。ロウェナ夫人が二本の指で淡い金のカードを掲げている。
 - fr: Recevoir son rang
+  en: Receive your rank
+  es: Recibir el rango
+  de: Den Rang entgegennehmen
+  ja: ランクを授かる

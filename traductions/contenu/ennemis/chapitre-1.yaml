@@ -1,127 +1,627 @@
 # Textes de content/ennemis/chapitre-1.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Golem d'entraînement
+  en: Training Golem
+  es: Gólem de entrenamiento
+  de: Übungsgolem
+  ja: 訓練用ゴーレム
 - fr: Le golem d'argile de l'examen de la Guilde. Il ne frappe pas fort, mais il encaisse.
+  en: The clay golem of the Guild exam. It doesn't hit hard, but it can take a beating.
+  es: El gólem de arcilla del examen del Gremio. No pega fuerte, pero aguanta.
+  de: Der Lehmgolem der Gildenprüfung. Er schlägt nicht hart zu, steckt aber viel ein.
+  ja: ギルド試験用の粘土ゴーレム。攻撃は軽いが、とにかく頑丈。
 - fr: Coup de poing d'argile
+  en: Clay Punch
+  es: Puñetazo de arcilla
+  de: Lehmfaust
+  ja: 粘土の拳
 - fr: abat son poing d'argile sur {cible}
+  en: brings its clay fist down on {cible}
+  es: descarga su puño de arcilla sobre {cible}
+  de: lässt seine Lehmfaust auf {cible} niedersausen
+  ja: 粘土の拳を{cible}に振り下ろす
 - fr: Balayage
+  en: Sweep
+  es: Barrido
+  de: Rundumschlag
+  ja: なぎ払い
 - fr: balaie {cible} d'un large revers du bras
+  en: sweeps {cible} with a wide backhand
+  es: barre a {cible} con un amplio revés del brazo
+  de: fegt {cible} mit einem weiten Armhieb weg
+  ja: 大きく腕を振って{cible}をなぎ払う
 - fr: Loup gris
+  en: Grey Wolf
+  es: Lobo gris
+  de: Grauwolf
+  ja: 灰色狼
 - fr: Grand loup aux yeux jaunes, chasse en meute.
+  en: A large wolf with yellow eyes that hunts in packs.
+  es: Gran lobo de ojos amarillos que caza en manada.
+  de: Großer Wolf mit gelben Augen, jagt im Rudel.
+  ja: 黄色い目の大きな狼。群れで狩りをする。
 - fr: Morsure à la jambe
+  en: Leg Bite
+  es: Mordisco en la pierna
+  de: Biss ins Bein
+  ja: 足への噛みつき
 - fr: bondit et mord {cible} à la jambe
+  en: leaps and bites {cible} on the leg
+  es: salta y muerde a {cible} en la pierna
+  de: springt vor und beißt {cible} ins Bein
+  ja: 飛びかかって{cible}の足に噛みつく
 - fr: Coup de crocs
+  en: Snapping Fangs
+  es: Dentellada
+  de: Zuschnappen
+  ja: 牙
 - fr: referme ses crocs sur le bras de {cible}
+  en: closes its fangs on {cible}'s arm
+  es: cierra los colmillos sobre el brazo de {cible}
+  de: schlägt die Fänge in den Arm von {cible}
+  ja: "{cible}の腕に牙を食い込ませる"
 - fr: Griffes
+  en: Claws
+  es: Garras
+  de: Krallen
+  ja: 爪
 - fr: laboure {cible} d'un coup de griffes
+  en: rakes {cible} with its claws
+  es: desgarra a {cible} de un zarpazo
+  de: zerkratzt {cible} mit den Krallen
+  ja: "{cible}を爪で切り裂く"
 - fr: Morsure sauvage
+  en: Savage Bite
+  es: Mordisco salvaje
+  de: Wilder Biss
+  ja: 猛烈な噛みつき
 - fr: Une morsure qui fait saigner.
+  en: A bite that causes bleeding.
+  es: Un mordisco que hace sangrar.
+  de: Ein Biss, der Blutungen verursacht.
+  ja: 出血させる噛みつき。
 - fr: Gobelin cendré
+  en: Ashen Goblin
+  es: Goblin ceniciento
+  de: Aschengoblin
+  ja: 灰のゴブリン
 - fr: Gobelin à la peau grise, corrompu par les Cendres.
+  en: A grey-skinned goblin, corrupted by the Ashes.
+  es: Goblin de piel gris, corrompido por las Cenizas.
+  de: Grauhäutiger Goblin, von der Asche verdorben.
+  ja: 灰に侵された、灰色の肌のゴブリン。
 - fr: Coup de lance
+  en: Spear Thrust
+  es: Lanzada
+  de: Speerstoß
+  ja: 槍の突き
 - fr: pique {cible} de sa lance rouillée
+  en: stabs {cible} with its rusty spear
+  es: pincha a {cible} con su lanza oxidada
+  de: sticht {cible} mit seinem rostigen Speer
+  ja: 錆びた槍で{cible}を突く
 - fr: Coup bas
+  en: Low Blow
+  es: Golpe bajo
+  de: Tiefschlag
+  ja: 卑怯な一撃
 - fr: frappe {cible} aux genoux en ricanant
+  en: strikes {cible} in the knees with a snigger
+  es: golpea a {cible} en las rodillas, riendo entre dientes
+  de: schlägt {cible} kichernd gegen die Knie
+  ja: せせら笑いながら{cible}の膝を殴る
 - fr: Jet de pierre
+  en: Stone Throw
+  es: Pedrada
+  de: Steinwurf
+  ja: 投石
 - fr: lance une pierre noircie sur {cible}
+  en: throws a blackened stone at {cible}
+  es: lanza una piedra ennegrecida a {cible}
+  de: wirft einen geschwärzten Stein auf {cible}
+  ja: 黒ずんだ石を{cible}に投げつける
 - fr: Squelette de crypte
+  en: Crypt Skeleton
+  es: Esqueleto de cripta
+  de: Gruftskelett
+  ja: 墓所の骸骨
 - fr: Un ancien garde, relevé par un sceau cendré.
+  en: A former guard, raised by an ashen seal.
+  es: Un antiguo guardia, reanimado por un sello ceniciento.
+  de: Eine einstige Wache, von einem Aschensiegel erweckt.
+  ja: 灰の印によって甦った、かつての衛兵。
 - fr: Taille d'épée
+  en: Sword Slash
+  es: Tajo de espada
+  de: Schwerthieb
+  ja: 剣の斬撃
 - fr: taillade {cible} de son épée ébréchée
+  en: slashes {cible} with its chipped sword
+  es: da un tajo a {cible} con su espada mellada
+  de: schlitzt {cible} mit seinem schartigen Schwert
+  ja: 刃こぼれした剣で{cible}を斬る
 - fr: Coup de bouclier
+  en: Shield Bash
+  es: Golpe de escudo
+  de: Schildstoß
+  ja: 盾打ち
 - fr: cogne {cible} avec le bord de son bouclier
+  en: bashes {cible} with the edge of its shield
+  es: golpea a {cible} con el borde del escudo
+  de: rammt {cible} den Schildrand entgegen
+  ja: 盾の縁で{cible}を殴る
 - fr: Araignée géante
+  en: Giant Spider
+  es: Araña gigante
+  de: Riesenspinne
+  ja: 大グモ
 - fr: Grande comme un chien, venimeuse.
+  en: As big as a dog, and venomous.
+  es: Grande como un perro, venenosa.
+  de: Groß wie ein Hund und giftig.
+  ja: 犬ほどの大きさで、毒を持つ。
 - fr: Morsure venimeuse
+  en: Venomous Bite
+  es: Mordisco venenoso
+  de: Giftbiss
+  ja: 毒の牙
 - fr: plante ses crochets dans {cible}
+  en: sinks its fangs into {cible}
+  es: clava sus colmillos en {cible}
+  de: schlägt die Giftklauen in {cible}
+  ja: "{cible}に毒牙を突き立てる"
 - fr: Pattes acérées
+  en: Sharp Legs
+  es: Patas afiladas
+  de: Scharfe Beine
+  ja: 鋭い脚
 - fr: frappe {cible} de ses pattes avant
+  en: strikes {cible} with its front legs
+  es: golpea a {cible} con las patas delanteras
+  de: schlägt mit den Vorderbeinen nach {cible}
+  ja: 前脚で{cible}を打つ
 - fr: Toile collante
+  en: Sticky Web
+  es: Telaraña pegajosa
+  de: Klebriges Netz
+  ja: 粘つく糸
 - fr: Immobilise une cible.
+  en: Immobilises a target.
+  es: Inmoviliza a un objetivo.
+  de: Macht ein Ziel bewegungsunfähig.
+  ja: 対象ひとりの動きを封じる。
 - fr: Bandit
+  en: Bandit
+  es: Bandido
+  de: Bandit
+  ja: 盗賊
 - fr: Un détrousseur de grand chemin.
+  en: A highway robber.
+  es: Un salteador de caminos.
+  de: Ein Wegelagerer.
+  ja: 街道の追いはぎ。
 - fr: Coup de gourdin
+  en: Club Blow
+  es: Garrotazo
+  de: Knüppelschlag
+  ja: 棍棒の一撃
 - fr: assène un coup de gourdin à {cible}
+  en: deals {cible} a blow with a club
+  es: asesta un garrotazo a {cible}
+  de: versetzt {cible} einen Knüppelschlag
+  ja: "{cible}を棍棒で殴る"
 - fr: Coup de couteau
+  en: Knife Jab
+  es: Cuchillada
+  de: Messerstich
+  ja: ナイフ
 - fr: pique {cible} d'un coup de couteau rapide
+  en: jabs {cible} with a quick knife
+  es: pincha a {cible} de una cuchillada rápida
+  de: sticht {cible} blitzschnell mit dem Messer
+  ja: 素早くナイフで{cible}を刺す
 - fr: Coup d'épaule
+  en: Shoulder Barge
+  es: Empujón de hombro
+  de: Schulterstoß
+  ja: 肩当て
 - fr: bouscule {cible} d'un coup d'épaule
+  en: shoves {cible} with a shoulder
+  es: empuja a {cible} con el hombro
+  de: rempelt {cible} mit der Schulter an
+  ja: "{cible}に肩からぶつかる"
 - fr: Coup sournois
+  en: Sneaky Strike
+  es: Golpe traicionero
+  de: Hinterhältiger Schlag
+  ja: 不意打ち
 - fr: Frappe une cible affaiblie.
+  en: Strikes a weakened target.
+  es: Golpea a un objetivo debilitado.
+  de: Trifft ein geschwächtes Ziel.
+  ja: 弱った対象を狙う。
 - fr: Cultiste des Cendres
+  en: Ash Cultist
+  es: Sectario de las Cenizas
+  de: Aschenkultist
+  ja: 灰の邪教徒
 - fr: Un fanatique qui porte un sceau violet sur la main.
+  en: A fanatic with a violet seal on his hand.
+  es: Un fanático con un sello violeta en la mano.
+  de: Ein Fanatiker mit einem violetten Siegel auf der Hand.
+  ja: 手に紫の印を持つ狂信者。
 - fr: Trait d'ombre
+  en: Shadow Bolt
+  es: Rayo de sombra
+  de: Schattenblitz
+  ja: 影の矢
 - fr: lance un trait d'ombre sur {cible}
+  en: hurls a shadow bolt at {cible}
+  es: lanza un rayo de sombra a {cible}
+  de: schleudert einen Schattenblitz auf {cible}
+  ja: "{cible}に影の矢を放つ"
 - fr: Murmure des Cendres
+  en: Whisper of the Ashes
+  es: Susurro de las Cenizas
+  de: Flüstern der Asche
+  ja: 灰のささやき
 - fr: murmure une malédiction qui glace {cible}
+  en: whispers a curse that chills {cible}
+  es: susurra una maldición que hiela a {cible}
+  de: flüstert einen Fluch, der {cible} erschaudern lässt
+  ja: "{cible}を凍えさせる呪いをささやく"
 - fr: Trait de cendre
+  en: Ash Bolt
+  es: Rayo de ceniza
+  de: Aschenblitz
+  ja: 灰の矢
 - fr: Un trait d'énergie sombre.
+  en: A bolt of dark energy.
+  es: Un rayo de energía oscura.
+  de: Ein Blitz aus dunkler Energie.
+  ja: 闇の力の矢。
 - fr: Soin impie
+  en: Unholy Healing
+  es: Curación impía
+  de: Unheilige Heilung
+  ja: 冒涜の癒し
 - fr: Soigne un allié.
+  en: Heals an ally.
+  es: Cura a un aliado.
+  de: Heilt einen Verbündeten.
+  ja: 味方1人を回復する。
 - fr: Golem de la Fontaine
+  en: Fountain Golem
+  es: Gólem de la Fuente
+  de: Brunnengolem
+  ja: 泉のゴーレム
 - fr: Le gardien de pierre de la crypte, une fontaine dans le dos. Mini-boss.
+  en: The stone guardian of the crypt, with a fountain in its back. Mini-boss.
+  es: El guardián de piedra de la cripta, con una fuente en la espalda. Minijefe.
+  de: Der steinerne Wächter der Krypta, mit einem Brunnen im Rücken. Zwischenboss.
+  ja: 背中に泉を持つ、墓所の石の守護者。中ボス。
 - fr: Poing de pierre
+  en: Stone Fist
+  es: Puño de piedra
+  de: Steinfaust
+  ja: 石の拳
 - fr: écrase son poing de pierre sur {cible}
+  en: crushes {cible} with its stone fist
+  es: aplasta a {cible} con su puño de piedra
+  de: schmettert seine Steinfaust auf {cible}
+  ja: 石の拳を{cible}に叩きつける
 - fr: Jet d'eau sous pression
+  en: Pressurised Water Jet
+  es: Chorro de agua a presión
+  de: Hochdruck-Wasserstrahl
+  ja: 高圧の水流
 - fr: projette un jet d'eau glacée sur {cible}
+  en: sprays {cible} with a jet of icy water
+  es: lanza un chorro de agua helada a {cible}
+  de: schießt einen eisigen Wasserstrahl auf {cible}
+  ja: 冷たい水流を{cible}に噴きつける
 - fr: Piétinement
+  en: Trample
+  es: Pisotón
+  de: Stampfen
+  ja: 踏みつけ
 - fr: piétine le sol et renverse {cible}
+  en: stamps on the ground and knocks {cible} over
+  es: pisotea el suelo y derriba a {cible}
+  de: stampft auf den Boden und wirft {cible} um
+  ja: 地面を踏み鳴らして{cible}を倒す
 - fr: Déferlante
+  en: Surge
+  es: Oleada
+  de: Sturzflut
+  ja: 大波
 - fr: Un torrent d'eau qui frappe tous les adversaires.
+  en: A torrent of water that strikes all opponents.
+  es: Un torrente de agua que golpea a todos los rivales.
+  de: Ein Wasserschwall, der alle Gegner trifft.
+  ja: 敵全体を襲う激流。
 - fr: Source vive
+  en: Living Spring
+  es: Manantial vivo
+  de: Lebendige Quelle
+  ja: 命の泉
 - fr: La fontaine le soigne.
+  en: The fountain heals it.
+  es: La fuente lo cura.
+  de: Der Brunnen heilt ihn.
+  ja: 泉がゴーレムを癒す。
 - fr: Vorthak, émissaire des Cendres
+  en: Vorthak, Emissary of the Ashes
+  es: Vorthak, emisario de las Cenizas
+  de: Vorthak, Gesandter der Asche
+  ja: 灰の使者ヴォルサック
 - fr: Démon en armure noire, épée entourée de flammes violettes. Il s'enfuit s'il est trop blessé.
+  en: A demon in black armour, his sword wreathed in violet flames. He flees if too badly wounded.
+  es: Demonio de armadura negra, con la espada envuelta en llamas violetas. Huye si está demasiado herido.
+  de: Dämon in schwarzer Rüstung, das Schwert von violetten Flammen umgeben. Er flieht, wenn er zu schwer verletzt ist.
+  ja: 黒い鎧の魔族。剣は紫の炎をまとう。深手を負うと逃げ出す。
 - fr: Lame cendrée
+  en: Ashen Blade
+  es: Hoja cenicienta
+  de: Aschenklinge
+  ja: 灰の刃
 - fr: abat sa lame noire sur {cible}
+  en: brings his black blade down on {cible}
+  es: descarga su hoja negra sobre {cible}
+  de: lässt seine schwarze Klinge auf {cible} niedersausen
+  ja: 黒い刃を{cible}に振り下ろす
 - fr: Revers de gantelet
+  en: Gauntlet Backhand
+  es: Revés de guantelete
+  de: Panzerhandschlag
+  ja: 籠手の裏拳
 - fr: frappe {cible} d'un revers de gantelet
+  en: strikes {cible} with the back of his gauntlet
+  es: golpea a {cible} con un revés de su guantelete
+  de: schlägt {cible} mit dem Rücken seines Panzerhandschuhs
+  ja: 籠手の裏拳で{cible}を打つ
 - fr: Flammes violettes
+  en: Violet Flames
+  es: Llamas violetas
+  de: Violette Flammen
+  ja: 紫の炎
 - fr: enveloppe {cible} de flammes violettes
+  en: engulfs {cible} in violet flames
+  es: envuelve a {cible} en llamas violetas
+  de: hüllt {cible} in violette Flammen
+  ja: "{cible}を紫の炎で包む"
 - fr: Lame violette
+  en: Violet Blade
+  es: Hoja violeta
+  de: Violette Klinge
+  ja: 紫の刃
 - fr: Une taille enflammée de feu violet.
+  en: A slash blazing with violet fire.
+  es: Un tajo ardiente de fuego violeta.
+  de: Ein Hieb, der in violettem Feuer lodert.
+  ja: 紫の炎に燃える斬撃。
 - fr: Vague de cendres
+  en: Wave of Ash
+  es: Ola de cenizas
+  de: Aschenwelle
+  ja: 灰の波
 - fr: Une vague de cendres brûlantes sur tout le groupe.
+  en: A wave of burning ash over the whole group.
+  es: Una ola de cenizas ardientes sobre todo el grupo.
+  de: Eine Welle glühender Asche über die ganze Gruppe.
+  ja: 焼けつく灰の波がパーティー全体を襲う。
 - fr: Regard terrifiant
+  en: Terrifying Gaze
+  es: Mirada aterradora
+  de: Furchterregender Blick
+  ja: 恐怖の眼光
 - fr: Peut terrifier tout le groupe.
+  en: Can terrify the whole group.
+  es: Puede aterrorizar a todo el grupo.
+  de: Kann die ganze Gruppe in Angst versetzen.
+  ja: パーティー全体を恐怖させることがある。
 - fr: Sergent Maelric
+  en: Sergeant Maelric
+  es: Sargento Maelric
+  de: Feldwebel Maelric
+  ja: マエルリック軍曹
 - fr: "Examinateur de la Guilde : un vétéran trapu qui frappe du plat de l'épée."
+  en: "A Guild examiner: a stocky veteran who strikes with the flat of his sword."
+  es: "Examinador del Gremio: un veterano fornido que golpea con el plano de la espada."
+  de: "Prüfer der Gilde: ein stämmiger Veteran, der mit der flachen Klinge zuschlägt."
+  ja: ギルドの試験官。剣の腹で打つ、ずんぐりした古参兵。
 - fr: Plat de l'épée
+  en: Flat of the Sword
+  es: Plano de la espada
+  de: Flache Klinge
+  ja: 剣の腹
 - fr: frappe {cible} du plat de l'épée
+  en: strikes {cible} with the flat of his sword
+  es: golpea a {cible} con el plano de la espada
+  de: schlägt {cible} mit der flachen Klinge
+  ja: 剣の腹で{cible}を打つ
 - fr: Feinte basse
+  en: Low Feint
+  es: Finta baja
+  de: Tiefe Finte
+  ja: 下段の牽制
 - fr: feinte, puis touche {cible} à la jambe
+  en: feints, then hits {cible} on the leg
+  es: hace una finta y toca a {cible} en la pierna
+  de: täuscht an und trifft {cible} am Bein
+  ja: 牽制してから{cible}の足を打つ
 - fr: Leçon du sergent
+  en: The Sergeant's Lesson
+  es: Lección del sargento
+  de: Lektion des Feldwebels
+  ja: 軍曹の教え
 - fr: Un enchaînement appuyé, pour voir si le candidat tient debout.
+  en: A solid combination, to see whether the candidate stays standing.
+  es: Una serie de golpes firmes, para ver si el aspirante se tiene en pie.
+  de: Eine wuchtige Schlagfolge, um zu sehen, ob der Prüfling stehen bleibt.
+  ja: 受験者が立っていられるか試す、重い連撃。
 - fr: Capitaine Ysolde Brandefer
+  en: Captain Ysolde Brandefer
+  es: Capitana Ysolde Brandefer
+  de: Hauptmann Ysolde Brandefer
+  ja: イゾルド・ブランドフェール隊長
 - fr: "Examinatrice de la Guilde : rapide, précise, et jamais essoufflée."
+  en: "A Guild examiner: fast, precise, and never out of breath."
+  es: "Examinadora del Gremio: rápida, precisa y nunca sin aliento."
+  de: "Prüferin der Gilde: schnell, präzise und nie außer Atem."
+  ja: ギルドの試験官。速く正確で、決して息を切らさない。
 - fr: Estoc
+  en: Thrust
+  es: Estocada
+  de: Stich
+  ja: 突き
 - fr: porte un estoc net à {cible}
+  en: lands a clean thrust on {cible}
+  es: lanza una estocada limpia a {cible}
+  de: setzt einen sauberen Stich gegen {cible}
+  ja: "{cible}に鋭い突きを決める"
 - fr: Revers
+  en: Backhand
+  es: Revés
+  de: Rückhand
+  ja: 返し斬り
 - fr: surprend {cible} d'un revers
+  en: surprises {cible} with a backhand stroke
+  es: sorprende a {cible} con un revés
+  de: überrascht {cible} mit einer Rückhand
+  ja: 返し斬りで{cible}の虚を突く
 - fr: Coup de pommeau
+  en: Pommel Strike
+  es: Golpe de pomo
+  de: Knaufschlag
+  ja: 柄打ち
 - fr: repousse {cible} d'un coup de pommeau
+  en: pushes {cible} back with a pommel strike
+  es: hace retroceder a {cible} con un golpe de pomo
+  de: stößt {cible} mit einem Knaufschlag zurück
+  ja: 柄打ちで{cible}を押し返す
 - fr: Passe de Brandefer
+  en: Brandefer's Pass
+  es: Pase de Brandefer
+  de: Brandefers Gang
+  ja: ブランドフェールの連携
 - fr: Deux touches enchaînées, trop rapides pour être parées toutes les deux.
+  en: Two linked hits, too fast to parry both.
+  es: Dos toques encadenados, demasiado rápidos para parar los dos.
+  de: Zwei Treffer in Folge, zu schnell, um beide zu parieren.
+  ja: 両方は防ぎきれないほど速い、二連撃。
 - fr: Maître d'armes Corvan Elsterre
+  en: Master-at-Arms Corvan Elsterre
+  es: Maestro de armas Corvan Elsterre
+  de: Waffenmeister Corvan Elsterre
+  ja: 武術師範コルヴァン・エルステール
 - fr: "Le maître d'armes de la Guilde : il ne se bat que contre ceux qui visent le rang C."
+  en: "The Guild's master-at-arms: he only fights those who aim for rank C."
+  es: "El maestro de armas del Gremio: solo lucha contra quienes aspiran al rango C."
+  de: "Der Waffenmeister der Gilde: Er kämpft nur gegen jene, die Rang C anstreben."
+  ja: ギルドの武術師範。Cランクを目指す者としか戦わない。
 - fr: Taille
+  en: Slash
+  es: Tajo
+  de: Hieb
+  ja: 斬撃
 - fr: abat sa lame sur {cible}
+  en: brings his blade down on {cible}
+  es: descarga su hoja sobre {cible}
+  de: lässt seine Klinge auf {cible} niedersausen
+  ja: 刃を{cible}に振り下ろす
 - fr: Charge d'épaule
+  en: Shoulder Charge
+  es: Carga con el hombro
+  de: Schulterramme
+  ja: 肩からの突進
 - fr: percute {cible} de l'épaule
+  en: rams {cible} with his shoulder
+  es: embiste a {cible} con el hombro
+  de: rammt {cible} mit der Schulter
+  ja: 肩から{cible}に激突する
 - fr: Épreuve du maître
+  en: The Master's Trial
+  es: Prueba del maestro
+  de: Prüfung des Meisters
+  ja: 師範の試練
 - fr: Un coup porté de toute sa force, pour clore l'examen.
+  en: A blow struck with all his strength, to end the exam.
+  es: Un golpe dado con todas sus fuerzas, para cerrar el examen.
+  de: Ein Schlag mit aller Kraft, um die Prüfung abzuschließen.
+  ja: 試験を締めくくる、渾身の一撃。
 - fr: Examen du rang E
+  en: Rank E Exam
+  es: Examen de rango E
+  de: Prüfung für Rang E
+  ja: Eランク試験
 - fr: Examen du rang D
+  en: Rank D Exam
+  es: Examen de rango D
+  de: Prüfung für Rang D
+  ja: Dランク試験
 - fr: Examen du rang C
+  en: Rank C Exam
+  es: Examen de rango C
+  de: Prüfung für Rang C
+  ja: Cランク試験
 - fr: Examen de la Guilde
+  en: Guild Exam
+  es: Examen del Gremio
+  de: Gildenprüfung
+  ja: ギルド試験
 - fr: Les loups de la Combe-aux-Saules
+  en: The Wolves of Combe-aux-Saules
+  es: Los lobos de Combe-aux-Saules
+  de: Die Wölfe von Combe-aux-Saules
+  ja: コンブ＝オ＝ソールの狼
 - fr: La louve noire
+  en: The Black She-Wolf
+  es: La loba negra
+  de: Die schwarze Wölfin
+  ja: 黒い母狼
 - fr: Embuscade de gobelins
+  en: Goblin Ambush
+  es: Emboscada de goblins
+  de: Goblinhinterhalt
+  ja: ゴブリンの待ち伏せ
 - fr: Bandits de grand chemin
+  en: Highway Bandits
+  es: Bandidos de los caminos
+  de: Wegelagerer
+  ja: 街道の盗賊
 - fr: Gardes de la crypte
+  en: Guards of the Crypt
+  es: Guardias de la cripta
+  de: Wachen der Krypta
+  ja: 墓所の番人
 - fr: Nid d'araignées
+  en: Spiders' Nest
+  es: Nido de arañas
+  de: Spinnennest
+  ja: クモの巣窟
 - fr: Le Golem de la Fontaine
+  en: The Fountain Golem
+  es: El Gólem de la Fuente
+  de: Der Brunnengolem
+  ja: 泉のゴーレム
 - fr: Les cultistes des Tanneurs
+  en: The Cultists of the Tanners' Quarter
+  es: Los sectarios de los Curtidores
+  de: Die Kultisten des Gerberviertels
+  ja: 皮なめし街の邪教徒
 - fr: Attaque de la Fête des Lanternes
+  en: Attack on the Lantern Festival
+  es: Ataque a la Fiesta de las Linternas
+  de: Angriff auf das Laternenfest
+  ja: 灯籠祭の襲撃
 - fr: Vorthak
+  en: Vorthak
+  es: Vorthak
+  de: Vorthak
+  ja: ヴォルサック
 - fr: Tournoi des écuyers
+  en: The Squires' Tournament
+  es: Torneo de los escuderos
+  de: Knappenturnier
+  ja: 従士の武芸大会

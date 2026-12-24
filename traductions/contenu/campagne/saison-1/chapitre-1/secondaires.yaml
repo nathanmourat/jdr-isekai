@@ -1,132 +1,652 @@
 # Textes de content/campagne/saison-1/chapitre-1/secondaires.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: "Les loups de la Combe : l'affaire"
+  en: "The Wolves of the Combe: The Job"
+  es: "Los lobos de la Combe: el encargo"
+  de: "Die Wölfe der Combe: Der Fall"
+  ja: コンブの狼：事件
 - fr: « Un fermier de la Combe-aux-Saules, Gareth, perd ses moutons. Il n'a pas de quoi payer un vrai contrat, alors personne n'y va. » Rowena [[te||vous]] regarde par-dessus sa pipe. « Sauf si ça [[t'intéresse||vous intéresse]]. »
+  en: “A farmer from Combe-aux-Saules, Gareth, keeps losing sheep. He can't afford a proper contract, so nobody goes.” Rowena looks at [[you||you all]] over her pipe. “Unless [[you're||you're all]] interested.”
+  es: «Un granjero de Combe-aux-Saules, Gareth, está perdiendo ovejas. No puede pagar un contrato de verdad, así que nadie va.» Rowena [[te||os]] mira por encima de su pipa. «A menos que [[te interese||os interese]].»
+  de: „Einem Bauern aus Combe-aux-Saules, Gareth, verschwinden die Schafe. Einen richtigen Auftrag kann er nicht bezahlen, also geht niemand hin.“ Rowena sieht [[dich||euch]] über ihre Pfeife hinweg an. „Es sei denn, [[du hast||ihr habt]] Interesse.“
+  ja: 「コンブ＝オ＝ソールの農夫ガレスが羊をやられてる。まともな依頼料が払えないから、誰も行かない」ロウェナがパイプ越しにこちらを見る。「[[あんた||あんたたち]]に興味があれば別だがね」
 - fr: « [[J'y vais||On y va]]. »
+  en: “[[I'll go||We'll go]].”
+  es: «[[Voy yo||Vamos nosotros]].»
+  de: „[[Ich gehe||Wir gehen]] hin.“
+  ja: 「行くよ」
 - fr: « La ferme est au sud-ouest, à l'entrée de la Combe. Et [[reviens||revenez]] me dire comment ça s'est fini. »
+  en: “The farm is to the south-west, at the edge of the Combe. And come back to tell me how it ended.”
+  es: «La granja está al suroeste, a la entrada de la Combe. Y [[vuelve||volved]] a contarme cómo ha acabado.»
+  de: „Der Hof liegt im Südwesten, am Eingang der Combe. Und [[komm||kommt]] zurück und [[erzähl||erzählt]] mir, wie es ausgegangen ist.“
+  ja: 「農場は南西、谷の入り口だ。どうなったか、戻って聞かせておくれ」
 - fr: "Les loups de la Combe : la ferme de Gareth"
+  en: "The Wolves of the Combe: Gareth's Farm"
+  es: "Los lobos de la Combe: la granja de Gareth"
+  de: "Die Wölfe der Combe: Gareths Hof"
+  ja: コンブの狼：ガレスの農場
 - fr: « Trois moutons cette semaine ! Et hier, ma petite Rose a vu des yeux jaunes à la lisière. » Gareth tord son chapeau de paille entre ses mains.
+  en: “Three sheep this week! And yesterday my little Rose saw yellow eyes at the edge of the woods.” Gareth wrings his straw hat in his hands.
+  es: «¡Tres ovejas esta semana! Y ayer mi pequeña Rose vio unos ojos amarillos en la linde del bosque.» Gareth retuerce su sombrero de paja entre las manos.
+  de: „Drei Schafe diese Woche! Und gestern hat meine kleine Rose gelbe Augen am Waldrand gesehen.“ Gareth knetet seinen Strohhut in den Händen.
+  ja: 「今週だけで三頭だ！昨日はうちのローズが、森の際で黄色い目を見たって言うんだ」ガレスは麦わら帽子を両手で握りしめる。
 - fr: « Les traces partent de l'enclos vers les ronces, là-bas. Moi, je n'ose plus y aller. »
+  en: “The tracks lead from the pen to the brambles over there. Me, I don't dare go near anymore.”
+  es: «Las huellas van del cercado a las zarzas, allí. Yo ya no me atrevo a ir.»
+  de: „Die Spuren führen vom Pferch zu den Brombeeren da drüben. Ich traue mich da nicht mehr hin.“
+  ja: 「足跡は囲いからあっちの茨へ続いてる。おらはもう、怖くて近づけねえ」
 - fr: "Les loups de la Combe : les traces"
+  en: "The Wolves of the Combe: The Tracks"
+  es: "Los lobos de la Combe: las huellas"
+  de: "Die Wölfe der Combe: Die Spuren"
+  ja: コンブの狼：足跡
 - fr: À la lisière, la terre est retournée. Des empreintes larges comme une main… et d'autres, toutes petites, à côté.
+  en: At the edge of the woods, the earth is churned up. Prints as wide as a hand… and others beside them, very small.
+  es: En la linde, la tierra está revuelta. Huellas anchas como una mano… y otras, muy pequeñas, al lado.
+  de: Am Waldrand ist die Erde aufgewühlt. Abdrücke, breit wie eine Hand … und daneben andere, ganz kleine.
+  ja: 森の際の土が掘り返されている。手のひらほどの大きな足跡……その隣に、とても小さな足跡。
 - fr: Suivre les grandes empreintes.
+  en: Follow the large prints.
+  es: Seguir las huellas grandes.
+  de: Den großen Abdrücken folgen.
+  ja: 大きな足跡を追う。
 - fr: Regarder de plus près les petites.
+  en: Take a closer look at the small ones.
+  es: Mirar más de cerca las pequeñas.
+  de: Die kleinen genauer ansehen.
+  ja: 小さな足跡をよく見る。
 - fr: "La piste est franche : elle file droit vers un énorme saule, au fond de la Combe."
+  en: "The trail is clear: it runs straight to a huge willow at the bottom of the Combe."
+  es: "El rastro es claro: va directo a un sauce enorme, al fondo de la Combe."
+  de: "Die Fährte ist deutlich: Sie führt geradewegs zu einer riesigen Weide am Grund der Combe."
+  ja: 跡ははっきりしている。谷の奥の巨大な柳へ、まっすぐ続いている。
 - fr: "Des louveteaux. La meute ne chasse pas par plaisir : elle nourrit ses petits. La piste mène à un énorme saule, au fond de la Combe."
+  en: "Wolf cubs. The pack does not hunt for pleasure: it is feeding its young. The trail leads to a huge willow at the bottom of the Combe."
+  es: "Lobeznos. La manada no caza por placer: alimenta a sus crías. El rastro lleva a un sauce enorme, al fondo de la Combe."
+  de: "Wolfswelpen. Das Rudel jagt nicht zum Vergnügen: Es füttert seine Jungen. Die Fährte führt zu einer riesigen Weide am Grund der Combe."
+  ja: 狼の子だ。群れは楽しみで狩っているのではない。子を養っているのだ。跡は谷の奥の巨大な柳へ続いている。
 - fr: "Les loups de la Combe : le vieux saule"
+  en: "The Wolves of the Combe: The Old Willow"
+  es: "Los lobos de la Combe: el viejo sauce"
+  de: "Die Wölfe der Combe: Die alte Weide"
+  ja: コンブの狼：老いた柳
 - fr: "Une tanière s'ouvre sous les racines du vieux saule. Des grognements… et des gémissements plus aigus : des louveteaux."
+  en: "A den opens beneath the roots of the old willow. Growls… and higher-pitched whimpers: wolf cubs."
+  es: "Una guarida se abre bajo las raíces del viejo sauce. Gruñidos… y gemidos más agudos: lobeznos."
+  de: "Unter den Wurzeln der alten Weide öffnet sich ein Bau. Knurren … und helleres Winseln: Wolfswelpen."
+  ja: 老いた柳の根元に巣穴が口を開けている。唸り声……そして、もっと高い鳴き声。狼の子だ。
 - fr: Attaquer la meute.
+  en: Attack the pack.
+  es: Atacar a la manada.
+  de: Das Rudel angreifen.
+  ja: 群れを攻撃する。
 - fr: Utiliser votre don pour parler à la louve. (Langue universelle)
+  en: Use your gift to talk to the she-wolf. (Universal Tongue)
+  es: Usar tu don para hablar con la loba. (Lengua universal)
+  de: Deine Gabe nutzen, um mit der Wölfin zu sprechen. (Universalsprache)
+  ja: 天賦を使って母狼と話す。（万国の言葉）
 - fr: Effrayer la meute avec du feu et du bruit pour la faire partir. (Force, difficulté 16)
+  en: Scare the pack away with fire and noise. (Strength, difficulty 16)
+  es: Asustar a la manada con fuego y ruido para que se vaya. (Fuerza, dificultad 16)
+  de: Das Rudel mit Feuer und Lärm vertreiben. (Stärke, Schwierigkeit 16)
+  ja: 火と大きな音で群れを追い払う。（筋力、難易度16）
 - fr: "La louve vous écoute, babines retroussées. Puis, lentement, elle comprend : les fermiers, les pièges, les bois plus au sud où le gibier abonde."
+  en: "The she-wolf listens, lips curled. Then, slowly, she understands: the farmers, the traps, the woods further south where game is plentiful."
+  es: "La loba os escucha, enseñando los dientes. Luego, poco a poco, comprende: los granjeros, las trampas, los bosques más al sur, donde abunda la caza."
+  de: "Die Wölfin hört zu, die Lefzen hochgezogen. Dann versteht sie langsam: die Bauern, die Fallen, die Wälder weiter südlich, wo es reichlich Wild gibt."
+  ja: 母狼は牙をむきながら聞いている。やがて、ゆっくりと理解する。農夫のこと、罠のこと、獲物の多い南の森のこと。
 - fr: À l'aube, la meute est partie. Gareth n'en croit pas ses yeux.
+  en: By dawn, the pack is gone. Gareth can't believe his eyes.
+  es: Al alba, la manada se ha ido. Gareth no da crédito a sus ojos.
+  de: Im Morgengrauen ist das Rudel fort. Gareth traut seinen Augen nicht.
+  ja: 夜明けには、群れは去っていた。ガレスは自分の目が信じられない。
 - fr: "Torches, cris, casseroles : la meute détale vers le sud avec ses petits. Aucun sang versé."
+  en: "Torches, shouts, saucepans: the pack bolts south with its cubs. No blood spilled."
+  es: "Antorchas, gritos, cacerolas: la manada huye hacia el sur con sus crías. Sin derramar sangre."
+  de: "Fackeln, Geschrei, Kochtöpfe: Das Rudel flieht mit seinen Jungen nach Süden. Kein Blut ist geflossen."
+  ja: 松明、叫び声、鍋の音。群れは子を連れて南へ逃げていく。血は一滴も流れなかった。
 - fr: La meute est décimée. Les louveteaux s'enfuient dans les fourrés.
+  en: The pack is decimated. The cubs flee into the thickets.
+  es: La manada ha sido diezmada. Los lobeznos huyen a la maleza.
+  de: Das Rudel ist aufgerieben. Die Welpen fliehen ins Dickicht.
+  ja: 群れは壊滅した。子狼たちは茂みへ逃げていく。
 - fr: Les loups vous repoussent. Gareth vous traîne jusqu'à sa ferme et vous soigne avec une soupe épaisse. « On réessaiera. »
+  en: The wolves drive you back. Gareth drags you to his farm and patches you up with a thick soup. “We'll try again.”
+  es: Los lobos os rechazan. Gareth os arrastra hasta su granja y os cura con una sopa espesa. «Ya lo intentaremos otra vez.»
+  de: Die Wölfe schlagen euch zurück. Gareth schleppt euch auf seinen Hof und päppelt euch mit einer dicken Suppe auf. „Wir versuchen es noch mal.“
+  ja: 狼たちに押し返される。ガレスが農場まで引きずって帰り、濃いスープで介抱してくれる。「またやってみりゃいいさ」
 - fr: Le calme revient sur la Combe. Il reste à prévenir Gareth… et Rowena, à la Guilde.
+  en: Calm returns to the Combe. Now Gareth must be told… and Rowena, at the Guild.
+  es: La calma vuelve a la Combe. Falta avisar a Gareth… y a Rowena, en el Gremio.
+  de: In der Combe kehrt wieder Ruhe ein. Nun müssen Gareth … und Rowena in der Gilde Bescheid wissen.
+  ja: 谷に静けさが戻る。あとはガレスに知らせ……ギルドのロウェナに報告するだけだ。
 - fr: "Les loups de la Combe : le compte rendu"
+  en: "The Wolves of the Combe: The Report"
+  es: "Los lobos de la Combe: el informe"
+  de: "Die Wölfe der Combe: Der Bericht"
+  ja: コンブの狼：報告
 - fr: « Alors, ces loups ? »
+  en: “So, those wolves?”
+  es: «¿Y bien, esos lobos?»
+  de: „Also, was ist mit den Wölfen?“
+  ja: 「で、狼はどうなった？」
 - fr: « Partis sans une goutte de sang ? » Elle hausse un sourcil. « C'est rare, ça. Et ça me plaît. »
+  en: “Gone without a drop of blood?” She raises an eyebrow. “That's rare. And I like it.”
+  es: «¿Se han ido sin una gota de sangre?» Enarca una ceja. «Eso es raro. Y me gusta.»
+  de: „Weg, ohne einen Tropfen Blut?“ Sie zieht eine Augenbraue hoch. „Das ist selten. Und es gefällt mir.“
+  ja: 「血を一滴も流さずに？」彼女は片眉を上げる。「珍しいね。気に入ったよ」
 - fr: Gareth a fait le chemin jusqu'à la Guilde, son chapeau à la main. « Merci, du fond du cœur. Tenez, c'est pas grand-chose, mais c'est honnête. »
+  en: Gareth has come all the way to the Guild, hat in hand. “Thank you, from the bottom of my heart. Here, it isn't much, but it's honest.”
+  es: Gareth ha venido hasta el Gremio, sombrero en mano. «Gracias, de todo corazón. Tomad, no es gran cosa, pero es honrado.»
+  de: Gareth ist den ganzen Weg zur Gilde gekommen, den Hut in der Hand. „Danke, von ganzem Herzen. Hier, es ist nicht viel, aber es ist ehrlich verdient.“
+  ja: ガレスが帽子を手に、はるばるギルドまで来ていた。「本当にありがとう。これ、大したもんじゃねえが、まっとうに稼いだもんだ」
 - fr: Le marchand de reliques
+  en: The Relic Merchant
+  es: El mercader de reliquias
+  de: Der Reliquienhändler
+  ja: 聖遺物売り
 - fr: « Approchez, approchez ! Orlan Cassebrune, colporteur de merveilles ! » Il brandit un petit os jauni, posé sur un coussin de velours mité. « Ceci, [[{{mon ami|mon amie}}||{{groupe:mes amis|mes amies|mes amis}}]], est un os authentique de Saint Aldebrand, le Premier Appelé ! Il guérit les fièvres et porte chance aux aventuriers. Cent pièces seulement ! »
+  en: “Step up, step up! Orlan Cassebrune, peddler of wonders!” He brandishes a small yellowed bone on a moth-eaten velvet cushion. “This, my [[friend||friends]], is a genuine bone of Saint Aldebrand, the First Summoned! It cures fevers and brings luck to adventurers. Only a hundred coins!”
+  es: «¡Acercaos, acercaos! ¡Orlan Cassebrune, vendedor ambulante de maravillas!» Blande un huesecillo amarillento sobre un cojín de terciopelo apolillado. «¡Esto, [[{{amigo mío|amiga mía}}||{{groupe:amigos míos|amigas mías|amigos míos}}]], es un auténtico hueso de San Aldebrand, el Primer Llamado! Cura las fiebres y da suerte a los aventureros. ¡Solo cien monedas!»
+  de: „Tretet näher, tretet näher! Orlan Cassebrune, fahrender Händler für Wunderdinge!“ Er schwenkt einen kleinen vergilbten Knochen auf einem mottenzerfressenen Samtkissen. „Das, [[{{mein Freund|meine Freundin}}||{{groupe:meine Freunde|meine Freundinnen|meine Freunde}}]], ist ein echter Knochen des heiligen Aldebrand, des Ersten Gerufenen! Er heilt Fieber und bringt Abenteurern Glück. Nur hundert Münzen!“
+  ja: 「さあさあ、寄ってらっしゃい！驚異の行商人、オルラン・カスブリュヌだ！」虫食いのビロードの座布団に載せた黄ばんだ小骨を掲げる。「これぞ、最初の召喚者、聖アルデブランの正真正銘の骨！熱病を治し、冒険者に幸運を呼ぶ。たったの百枚だ！」
 - fr: « J'ai aussi un cheveu de la Reine des Brumes. Mais celui-là, je le garde pour moi. »
+  en: “I also have a hair from the Queen of the Mists. But that one I'm keeping for myself.”
+  es: «También tengo un cabello de la Reina de las Brumas. Pero ese me lo quedo yo.»
+  de: „Ich habe auch ein Haar der Nebelkönigin. Aber das behalte ich für mich.“
+  ja: 「霧の女王の髪の毛もある。だが、そいつは俺の宝物でね」
 - fr: Bram lève les yeux au ciel derrière son comptoir. « Ça fait trois semaines qu'il vend des os de poulet. »
+  en: Bram rolls his eyes behind his counter. “He's been selling chicken bones for three weeks.”
+  es: Bram pone los ojos en blanco detrás del mostrador. «Lleva tres semanas vendiendo huesos de pollo.»
+  de: Bram verdreht hinter seinem Tresen die Augen. „Seit drei Wochen verkauft er Hühnerknochen.“
+  ja: ブラムがカウンターの奥で天を仰ぐ。「三週間も鶏の骨を売ってやがる」
 - fr: À la table du fond, Ferrand l'expert lève un sourcil et ne dit rien. Il a l'air de souffrir pour toute la profession.
+  en: At the back table, Ferrand the expert raises an eyebrow and says nothing. He looks as if he were suffering on behalf of the whole profession.
+  es: En la mesa del fondo, Ferrand, el experto, enarca una ceja y no dice nada. Parece sufrir por toda la profesión.
+  de: Am hintersten Tisch hebt der Experte Ferrand eine Augenbraue und sagt nichts. Er scheint für den ganzen Berufsstand zu leiden.
+  ja: 奥の席で鑑定人フェランが片眉を上げ、何も言わない。業界全体を代表して苦しんでいるような顔だ。
 - fr: Examiner la « relique » de près. (Intelligence, difficulté 15)
+  en: Examine the “relic” closely. (Intelligence, difficulty 15)
+  es: Examinar la «reliquia» de cerca. (Inteligencia, dificultad 15)
+  de: Die „Reliquie“ genau untersuchen. (Intelligenz, Schwierigkeit 15)
+  ja: 「聖遺物」をよく調べる。（知力、難易度15）
 - fr: L'acheter. On ne sait jamais.
+  en: Buy it. You never know.
+  es: Comprarla. Nunca se sabe.
+  de: Sie kaufen. Man weiß ja nie.
+  ja: 買う。もしかしたら、もしかする。
 - fr: "Aller prévenir l'Ordre : vendre de fausses reliques est un crime."
+  en: "Go and alert the Order: selling fake relics is a crime."
+  es: "Avisar a la Orden: vender reliquias falsas es un delito."
+  de: "Den Orden verständigen: Falsche Reliquien zu verkaufen ist ein Verbrechen."
+  ja: 教団に知らせる。偽の聖遺物を売るのは罪だ。
 - fr: L'ignorer et retourner à sa bière.
+  en: Ignore him and go back to your beer.
+  es: Ignorarlo y volver a la cerveza.
+  de: Ihn ignorieren und zum Bier zurückkehren.
+  ja: 無視して酒に戻る。
 - fr: "Un os de poulet, verni et gravé à la hâte. [[Tu le brandis||Vous le brandissez]] sous le nez des clients. Rires, huées : Orlan ramasse son coussin et s'enfuit sous les quolibets, en jurant qu'on n'a « aucun respect pour l'histoire »."
+  en: "A chicken bone, varnished and hastily engraved. You wave it under the customers' noses. Laughter, boos: Orlan grabs his cushion and flees amid the jeers, swearing that people have “no respect for history”."
+  es: "Un hueso de pollo, barnizado y grabado deprisa. [[Lo agitas||Lo agitáis]] ante las narices de los clientes. Risas, abucheos: Orlan recoge su cojín y huye entre burlas, jurando que ya no hay «ningún respeto por la historia»."
+  de: "Ein Hühnerknochen, lackiert und hastig graviert. [[Du hältst||Ihr haltet]] ihn den Gästen unter die Nase. Gelächter, Buhrufe: Orlan schnappt sich sein Kissen und flieht unter Spott, wobei er schimpft, man habe „keinen Respekt vor der Geschichte“."
+  ja: ニスを塗り、慌てて彫刻しただけの鶏の骨だ。客たちの鼻先に突きつけると、笑いと野次が起こる。オルランは座布団をつかみ、「歴史への敬意がない」と毒づきながら逃げていく。
 - fr: L'os a l'air… vrai ? [[Tu n'en es pas {{sûr|sûre}}||Vous n'en êtes pas {{groupe:sûrs|sûres|sûrs}}]]. Orlan [[t'adresse||vous adresse]] un clin d'œil satisfait.
+  en: The bone looks… real? You're not sure. Orlan gives you a satisfied wink.
+  es: El hueso parece… ¿auténtico? [[No estás {{seguro|segura}}||No estáis {{groupe:seguros|seguras|seguros}}]]. Orlan [[te||os]] guiña un ojo, satisfecho.
+  de: Der Knochen sieht … echt aus? [[Du bist||Ihr seid]] nicht sicher. Orlan zwinkert [[dir||euch]] zufrieden zu.
+  ja: 骨は……本物に見える？確信が持てない。オルランが満足げに片目をつぶる。
 - fr: Orlan empoche l'or avec un sourire radieux et une révérence un peu trop basse. La relique sent vaguement le poulet rôti.
+  en: Orlan pockets the gold with a radiant smile and a bow that is a little too low. The relic smells faintly of roast chicken.
+  es: Orlan se embolsa el oro con una sonrisa radiante y una reverencia un poco demasiado profunda. La reliquia huele vagamente a pollo asado.
+  de: Orlan steckt das Gold mit strahlendem Lächeln und einer etwas zu tiefen Verbeugung ein. Die Reliquie riecht leicht nach Brathähnchen.
+  ja: オルランは満面の笑みで金をしまい、少々深すぎるお辞儀をする。聖遺物からは、ほのかに焼き鳥の匂いがする。
 - fr: Sœur Elianne arrive en personne, le visage grave. « Ces escrocs salissent la mémoire des Appelés. Merci. » Orlan est emmené par deux gardes, en protestant qu'il est « victime d'un fournisseur malhonnête ».
+  en: Sister Elianne comes in person, her face grave. “These swindlers soil the memory of the Summoned. Thank you.” Orlan is led away by two guards, protesting that he is “the victim of a dishonest supplier”.
+  es: Sor Elianne viene en persona, con el rostro serio. «Estos estafadores ensucian la memoria de los Llamados. Gracias.» Dos guardias se llevan a Orlan, que protesta que es «víctima de un proveedor deshonesto».
+  de: Schwester Elianne kommt persönlich, mit ernster Miene. „Diese Betrüger beschmutzen das Andenken der Gerufenen. Danke.“ Zwei Wachen führen Orlan ab, der beteuert, er sei „Opfer eines unehrlichen Lieferanten“.
+  ja: シスター・エリアンヌが自ら、険しい顔でやって来る。「こうした詐欺師は召喚者の記憶を汚します。ありがとうございました」オルランは「悪徳業者に騙された被害者だ」と訴えながら、衛兵二人に連れていかれる。
 - fr: Orlan hausse les épaules et range son coussin. « Les vraies merveilles attendent toujours leur heure. »
+  en: Orlan shrugs and puts away his cushion. “True wonders always bide their time.”
+  es: Orlan se encoge de hombros y guarda su cojín. «Las verdaderas maravillas siempre esperan su momento.»
+  de: Orlan zuckt mit den Schultern und packt sein Kissen ein. „Wahre Wunder warten immer auf ihre Stunde.“
+  ja: オルランは肩をすくめ、座布団をしまう。「本物の驚異ってのは、いつだって時を待つものさ」
 - fr: Le retour du colporteur
+  en: The Peddler Returns
+  es: El regreso del vendedor ambulante
+  de: Die Rückkehr des Händlers
+  ja: 行商人の帰還
 - fr: « [[{{Mon ami|Mon amie}}||{{groupe:Mes amis|Mes amies|Mes amis}}]] ! » Orlan Cassebrune ouvre grand les bras. « Je n'oublie jamais un visage. Surtout un visage qui m'a déjà fait confiance. »
+  en: “My [[friend||friends]]!” Orlan Cassebrune throws his arms wide. “I never forget a face. Especially a face that has already trusted me.”
+  es: «¡[[{{Amigo mío|Amiga mía}}||{{groupe:Amigos míos|Amigas mías|Amigos míos}}]]!» Orlan Cassebrune abre los brazos de par en par. «Nunca olvido una cara. Sobre todo una cara que ya ha confiado en mí.»
+  de: „[[{{Mein Freund|Meine Freundin}}||{{groupe:Meine Freunde|Meine Freundinnen|Meine Freunde}}]]!“ Orlan Cassebrune breitet die Arme aus. „Ich vergesse nie ein Gesicht. Schon gar nicht eins, das mir schon einmal vertraut hat.“
+  ja: 「我が友よ！」オルラン・カスブリュヌが両腕を広げる。「俺は人の顔を忘れない。一度信じてくれた顔なら、なおさらだ」
 - fr: « Et cet os de saint, il vous porte chance ? Non ? Il faut lui laisser le temps. »
+  en: “And that saint's bone, is it bringing you luck? No? You have to give it time.”
+  es: «¿Y ese hueso de santo, os da suerte? ¿No? Hay que darle tiempo.»
+  de: „Und der Heiligenknochen, bringt er euch Glück? Nein? Man muss ihm Zeit lassen.“
+  ja: 「あの聖人の骨、幸運は来たかい？まだ？そりゃ時間をかけなきゃ」
 - fr: Il déballe un coffret doublé de soie. « Cette fois, c'est du sérieux. La phalange de Saint Aldebrand. L'autre phalange. Il en avait plusieurs, vous savez. »
+  en: He unpacks a silk-lined case. “This time, it's the real thing. The finger bone of Saint Aldebrand. The other finger bone. He had several, you know.”
+  es: Desenvuelve un cofrecillo forrado de seda. «Esta vez va en serio. La falange de San Aldebrand. La otra falange. Tenía varias, ¿sabéis?»
+  de: Er packt ein seidengefüttertes Kästchen aus. „Diesmal ist es ernst. Der Fingerknochen des heiligen Aldebrand. Der andere Fingerknochen. Er hatte ja mehrere.“
+  ja: 絹張りの小箱を取り出す。「今度は本物だ。聖アルデブランの指の骨。もう一本のほうだよ。指はたくさんあるからね」
 - fr: Il déballe un coffret doublé de soie. « Cette fois, c'est du sérieux. Un clou de la Porte d'Aube, arraché la nuit où le Mur a tenu. Il n'en reste presque plus. »
+  en: He unpacks a silk-lined case. “This time, it's the real thing. A nail from the Dawn Gate, torn out the night the Wall held. There are hardly any left.”
+  es: Desenvuelve un cofrecillo forrado de seda. «Esta vez va en serio. Un clavo de la Puerta del Alba, arrancado la noche en que el Muro resistió. Ya casi no quedan.»
+  de: Er packt ein seidengefüttertes Kästchen aus. „Diesmal ist es ernst. Ein Nagel vom Morgentor, herausgerissen in der Nacht, als der Wall standhielt. Es gibt kaum noch welche.“
+  ja: 絹張りの小箱を取り出す。「今度は本物だ。壁が持ちこたえた夜に引き抜かれた、暁の門の釘。もうほとんど残っていない」
 - fr: Il déballe un coffret doublé de soie. « Cette fois, c'est du sérieux. Une larme de Sainte Ysolde, dans sa fiole de cristal. Elle relève les mourants, dit-on. »
+  en: He unpacks a silk-lined case. “This time, it's the real thing. A tear of Saint Ysolde, in its crystal vial. They say it raises the dying.”
+  es: Desenvuelve un cofrecillo forrado de seda. «Esta vez va en serio. Una lágrima de Santa Ysolde, en su frasco de cristal. Dicen que levanta a los moribundos.»
+  de: Er packt ein seidengefüttertes Kästchen aus. „Diesmal ist es ernst. Eine Träne der heiligen Ysolde in ihrem Kristallfläschchen. Sie soll Sterbende wieder aufrichten.“
+  ja: 絹張りの小箱を取り出す。「今度は本物だ。水晶の小瓶に入った聖イゾルドの涙。瀕死の者をも立ち上がらせるそうだ」
 - fr: "Bram, en essuyant une chope : « Il est revenu. Évidemment qu'il est revenu. »"
+  en: "Bram, wiping a mug: “He's back. Of course he's back.”"
+  es: "Bram, secando una jarra: «Ha vuelto. Claro que ha vuelto.»"
+  de: "Bram, einen Krug abwischend: „Er ist wieder da. Natürlich ist er wieder da.“"
+  ja: ジョッキを拭きながらブラムが言う。「戻ってきやがった。そりゃ戻ってくるよな」
 - fr: Examiner la relique de près. (Intelligence, difficulté 15)
+  en: Examine the relic closely. (Intelligence, difficulty 15)
+  es: Examinar la reliquia de cerca. (Inteligencia, dificultad 15)
+  de: Die Reliquie genau untersuchen. (Intelligenz, Schwierigkeit 15)
+  ja: 聖遺物をよく調べる。（知力、難易度15）
 - fr: "[[Tu approches||Vous approchez]] la relique de la lanterne et [[la tournes||la tournez]] lentement entre [[tes||vos]] doigts."
+  en: You bring the relic close to the lantern and turn it slowly between your fingers.
+  es: "[[Acercas||Acercáis]] la reliquia a la linterna y la [[haces||hacéis]] girar despacio entre [[tus||vuestros]] dedos."
+  de: "[[Du hältst||Ihr haltet]] die Reliquie an die Laterne und [[drehst||dreht]] sie langsam zwischen den Fingern."
+  ja: 聖遺物を灯りに近づけ、指の間でゆっくりと回してみる。
 - fr: Ce n'est pas un os de poulet. Le travail est ancien, les gravures sont justes, et quand [[tu la prends||vous la prenez]] en main, une chaleur douce remonte le long du bras.
+  en: It is no chicken bone. The craftsmanship is old, the engravings are right, and when you hold it, a gentle warmth rises along your arm.
+  es: No es un hueso de pollo. El trabajo es antiguo, los grabados son correctos, y cuando [[la coges||la cogéis]], un calor suave sube por el brazo.
+  de: Das ist kein Hühnerknochen. Die Arbeit ist alt, die Gravuren stimmen, und als [[du sie in die Hand nimmst||ihr sie in die Hand nehmt]], steigt eine sanfte Wärme den Arm hinauf.
+  ja: 鶏の骨ではない。古い細工で、刻印も正しい。手に取ると、やわらかな温もりが腕を伝ってくる。
 - fr: Orlan pâlit. « Elle est… vraie ? » Il s'assoit lourdement. « Trente ans de métier, et c'est la première fois. »
+  en: Orlan turns pale. “It's… real?” He sits down heavily. “Thirty years in the trade, and it's the first time.”
+  es: Orlan palidece. «¿Es… auténtica?» Se deja caer en una silla. «Treinta años de oficio, y es la primera vez.»
+  de: Orlan wird blass. „Sie ist … echt?“ Er lässt sich schwer auf den Stuhl fallen. „Dreißig Jahre im Geschäft, und das ist das erste Mal.“
+  ja: オルランが青ざめる。「ほ……本物？」どさりと腰を下ろす。「この道三十年で、初めてだ」
 - fr: L'acheter.
+  en: Buy it.
+  es: Comprarla.
+  de: Sie kaufen.
+  ja: 買う。
 - fr: La lui laisser.
+  en: Leave it with him.
+  es: Dejársela.
+  de: Sie ihm lassen.
+  ja: 彼に返す。
 - fr: Un os de poulet. Encore. Celui-ci a même gardé un peu de sauce. [[Tu le brandis||Vous le brandissez]] devant toute la taverne ; Orlan s'enfuit, et cette fois, on ne le reverra plus.
+  en: A chicken bone. Again. This one even has some sauce left on it. You wave it in front of the whole tavern; Orlan flees, and this time he will not be seen again.
+  es: Un hueso de pollo. Otra vez. Este incluso conserva un poco de salsa. [[Lo agitas||Lo agitáis]] ante toda la taberna; Orlan huye, y esta vez no volveréis a verlo.
+  de: Ein Hühnerknochen. Schon wieder. An diesem klebt sogar noch etwas Soße. [[Du hältst||Ihr haltet]] ihn vor der ganzen Taverne hoch; Orlan flieht, und diesmal kommt er nicht wieder.
+  ja: 鶏の骨だ。またしても。ソースまで残っている。酒場中に見せつけると、オルランは逃げ出し、今度こそ二度と姿を見せなかった。
 - fr: Impossible de trancher. Orlan sourit de toutes ses dents.
+  en: Impossible to tell. Orlan grins from ear to ear.
+  es: Imposible decidirse. Orlan sonríe de oreja a oreja.
+  de: Unmöglich zu sagen. Orlan grinst von einem Ohr zum anderen.
+  ja: 見分けがつかない。オルランは歯を見せて笑っている。
 - fr: L'or change de mains. Orlan compte les pièces deux fois, par principe.
+  en: Gold changes hands. Orlan counts the coins twice, on principle.
+  es: El oro cambia de manos. Orlan cuenta las monedas dos veces, por principio.
+  de: Das Gold wechselt den Besitzer. Orlan zählt die Münzen zweimal, aus Prinzip.
+  ja: 金が手から手へ渡る。オルランは信条として、二度数える。
 - fr: Orlan empoche l'or avec une révérence. La relique sent toujours le poulet.
+  en: Orlan pockets the gold with a bow. The relic still smells of chicken.
+  es: Orlan se embolsa el oro con una reverencia. La reliquia sigue oliendo a pollo.
+  de: Orlan steckt das Gold mit einer Verbeugung ein. Die Reliquie riecht immer noch nach Huhn.
+  ja: オルランはお辞儀をして金をしまう。聖遺物は相変わらず鶏の匂いがする。
 - fr: Orlan emballe l'objet avec un soin qu'on ne lui connaissait pas.
+  en: Orlan wraps the object with a care no one had ever seen in him.
+  es: Orlan envuelve el objeto con un cuidado que nadie le conocía.
+  de: Orlan verpackt den Gegenstand mit einer Sorgfalt, die man an ihm nicht kannte.
+  ja: オルランは、見たこともないほど丁寧に品を包む。
 - fr: « Prenez-en soin. Moi, je n'y croyais pas. »
+  en: “Take care of it. Me, I didn't believe in it.”
+  es: «Cuidadla bien. Yo no me lo creía.»
+  de: „Passt gut darauf auf. Ich selbst habe nicht daran geglaubt.“
+  ja: 「大事にしてくれ。俺は信じちゃいなかったんだ」
 - fr: "Un garçon de salle court chercher l'Ordre. Orlan, lui, ne bouge pas : il commande même une bière."
+  en: "A serving boy runs to fetch the Order. Orlan does not budge: he even orders a beer."
+  es: "Un mozo corre a buscar a la Orden. Orlan ni se mueve: hasta pide una cerveza."
+  de: "Ein Schankjunge läuft los, um den Orden zu holen. Orlan rührt sich nicht: Er bestellt sogar ein Bier."
+  ja: 給仕の少年が教団を呼びに走る。オルランは動じず、エールまで注文する。
 - fr: "« Elle est authentique. » Elianne la tient comme un nouveau-né. « Où l'avez-vous trouvée ? » Orlan bafouille une histoire de grenier. L'Ordre la lui achète à bon prix : il repart ravi, et parfaitement innocent."
+  en: "“It is genuine.” Elianne holds it like a newborn. “Where did you find it?” Orlan stammers a story about an attic. The Order buys it from him at a good price: he leaves delighted, and perfectly innocent."
+  es: "«Es auténtica.» Elianne la sostiene como a un recién nacido. «¿Dónde la encontró?» Orlan balbucea una historia de un desván. La Orden se la compra a buen precio: se marcha encantado y perfectamente inocente."
+  de: "„Sie ist echt.“ Elianne hält sie wie ein Neugeborenes. „Wo haben Sie sie gefunden?“ Orlan stammelt eine Geschichte von einem Dachboden. Der Orden kauft sie ihm zu einem guten Preis ab: Er zieht hocherfreut von dannen, völlig unschuldig."
+  ja: 「本物です」エリアンヌは赤子のように抱く。「どこで見つけたのですか？」オルランは屋根裏がどうのと口ごもる。教団がよい値で買い取り、彼は大喜びで、まったくの無実の身で去っていった。
 - fr: « Je repasserai. Je repasse toujours. »
+  en: “I'll be back. I always come back.”
+  es: «Volveré a pasar. Siempre vuelvo.»
+  de: „Ich komme wieder. Ich komme immer wieder.“
+  ja: 「また来るよ。俺はいつだって戻ってくる」
 - fr: Orlan range son coffret. Dans quelques jours, il repartira vers d'autres marchés.
+  en: Orlan puts away his case. In a few days, he will leave for other markets.
+  es: Orlan guarda su cofrecillo. Dentro de unos días partirá hacia otros mercados.
+  de: Orlan packt sein Kästchen ein. In ein paar Tagen zieht er zu anderen Märkten weiter.
+  ja: オルランは小箱をしまう。数日もすれば、別の市場へ旅立つだろう。
 - fr: "Les disparus des Tanneurs : la plainte"
+  en: "The Missing of the Tanners' Quarter: The Plea"
+  es: "Los desaparecidos de los Curtidores: la denuncia"
+  de: "Die Vermissten des Gerberviertels: Die Klage"
+  ja: 皮なめし街の失踪者：訴え
 - fr: "Les ruelles des Tanneurs sentent l'urine et la teinture. Une mère [[t'agrippe||vous agrippe]] le bras : « Ma fille, Lina. Partie chercher de l'eau il y a trois jours. »"
+  en: "The alleys of the Tanners' Quarter smell of urine and dye. A mother grabs your arm: “My daughter, Lina. She went to fetch water three days ago.”"
+  es: "Las callejuelas de los Curtidores huelen a orina y a tinte. Una madre [[te agarra||os agarra]] del brazo: «Mi hija, Lina. Salió a por agua hace tres días.»"
+  de: "Die Gassen des Gerberviertels riechen nach Urin und Farbe. Eine Mutter packt [[dich||euch]] am Arm: „Meine Tochter, Lina. Vor drei Tagen ist sie Wasser holen gegangen.“"
+  ja: 皮なめし街の路地は尿と染料の臭いがする。ひとりの母親が腕にすがりつく。「娘のリナが。三日前、水を汲みに行ったきりなんです」
 - fr: « La garde ne vient plus ici. Je n'ai que [[toi||vous]]. »
+  en: “The guard doesn't come here anymore. You're all I have.”
+  es: «La guardia ya no viene por aquí. Solo [[te tengo a ti||os tengo a vosotros]].»
+  de: „Die Wache kommt nicht mehr hierher. Ich habe nur noch [[dich||euch]].“
+  ja: 「衛兵はもうここには来ません。頼れるのは[[あなた||あなたたち]]だけなんです」
 - fr: "Les disparus des Tanneurs : la piste"
+  en: "The Missing of the Tanners' Quarter: The Trail"
+  es: "Los desaparecidos de los Curtidores: la pista"
+  de: "Die Vermissten des Gerberviertels: Die Spur"
+  ja: 皮なめし街の失踪者：手がかり
 - fr: Près du puits, un seau renversé. Des traces de pas, une odeur de soufre.
+  en: Near the well, an overturned bucket. Footprints, a smell of sulphur.
+  es: Junto al pozo, un cubo volcado. Huellas de pasos, un olor a azufre.
+  de: Neben dem Brunnen ein umgekippter Eimer. Fußspuren, Schwefelgeruch.
+  ja: 井戸のそばに倒れた桶。足跡と、硫黄の臭い。
 - fr: Et, gravé sur une porte, un symbole violet que [[tu commences||vous commencez]] à connaître.
+  en: And, carved on a door, a violet symbol you are starting to know.
+  es: Y, grabado en una puerta, un símbolo violeta que [[empiezas||empezáis]] a conocer.
+  de: Und in eine Tür geritzt ein violettes Symbol, das [[du allmählich kennst||ihr allmählich kennt]].
+  ja: そして扉に刻まれた、見覚えのある紫の紋章。
 - fr: Suivre la piste de soufre. (Esprit, difficulté 14)
+  en: Follow the trail of sulphur. (Spirit, difficulty 14)
+  es: Seguir el rastro de azufre. (Espíritu, dificultad 14)
+  de: Der Schwefelspur folgen. (Geist, Schwierigkeit 14)
+  ja: 硫黄の跡を追う。（精神、難易度14）
 - fr: Interroger les ivrognes du coin, avec quelques pièces. (Charisme, difficulté 13)
+  en: Question the local drunks, with a few coins. (Charisma, difficulty 13)
+  es: Preguntar a los borrachos del barrio, con unas monedas. (Carisma, dificultad 13)
+  de: Die Säufer der Gegend mit ein paar Münzen befragen. (Charisma, Schwierigkeit 13)
+  ja: 小銭を渡して近所の酔っ払いに聞く。（魅力、難易度13）
 - fr: "La piste mène à une tannerie abandonnée, au bout de la ruelle. Sous la trappe de la cave : des chants étouffés."
+  en: "The trail leads to an abandoned tannery at the end of the alley. Beneath the cellar trapdoor: muffled chanting."
+  es: "El rastro lleva a una curtiduría abandonada, al final de la callejuela. Bajo la trampilla del sótano: cantos ahogados."
+  de: "Die Spur führt zu einer verlassenen Gerberei am Ende der Gasse. Unter der Kellerluke: gedämpfte Gesänge."
+  ja: 跡は路地の突き当たり、廃業した皮なめし場へ続く。地下室の落とし戸の下から、くぐもった歌声。
 - fr: Des heures précieuses sont perdues. À la nuit tombée seulement, quelqu'un parle enfin d'une tannerie abandonnée, au bout de la ruelle.
+  en: Precious hours are lost. Only at nightfall does someone finally mention an abandoned tannery at the end of the alley.
+  es: Se pierden horas preciosas. Solo al caer la noche alguien habla por fin de una curtiduría abandonada, al final de la callejuela.
+  de: Kostbare Stunden gehen verloren. Erst bei Einbruch der Nacht erzählt endlich jemand von einer verlassenen Gerberei am Ende der Gasse.
+  ja: 貴重な時間が失われた。日が暮れてようやく、路地の突き当たりの廃業した皮なめし場のことを誰かが口にする。
 - fr: "Les disparus des Tanneurs : la cave"
+  en: "The Missing of the Tanners' Quarter: The Cellar"
+  es: "Los desaparecidos de los Curtidores: el sótano"
+  de: "Die Vermissten des Gerberviertels: Der Keller"
+  ja: 皮なめし街の失踪者：地下室
 - fr: Au bout de la ruelle, la tannerie abandonnée. Volets cloués, enseigne effacée, et dans la cour, des cuves de trempage à sec où ne pousse plus qu'une mousse noire.
+  en: At the end of the alley stands the abandoned tannery. Shutters nailed shut, sign worn away, and in the yard, dry soaking vats where only black moss still grows.
+  es: Al final de la callejuela, la curtiduría abandonada. Postigos clavados, letrero borrado y, en el patio, cubas de remojo secas donde solo crece un musgo negro.
+  de: Am Ende der Gasse die verlassene Gerberei. Vernagelte Fensterläden, ein verblichenes Schild und im Hof trockene Gerbbottiche, in denen nur noch schwarzes Moos wächst.
+  ja: 路地の突き当たりに廃業した皮なめし場。打ちつけられた鎧戸、消えかけた看板。中庭の干上がった桶には、黒い苔しか生えていない。
 - fr: "Pourtant, le seuil n'a rien d'abandonné : la poussière est couverte de traces de pas, et de deux sillons parallèles, comme si on avait traîné quelqu'un."
+  en: "Yet the threshold is anything but abandoned: the dust is covered in footprints, and in two parallel furrows, as if someone had been dragged."
+  es: "Sin embargo, el umbral no tiene nada de abandonado: el polvo está lleno de pisadas y de dos surcos paralelos, como si hubieran arrastrado a alguien."
+  de: "Doch die Schwelle wirkt gar nicht verlassen: Der Staub ist voller Fußspuren, dazu zwei parallele Rillen, als hätte man jemanden geschleift."
+  ja: だが入り口は使われていないどころではない。埃は足跡だらけで、誰かを引きずったような二本の筋が並んでいる。
 - fr: "Au fond de l'atelier, une trappe de cave. Ses gonds sont graissés de frais. Une odeur monte entre les planches : de la cire, sucrée, presque écœurante. De la cire violette."
+  en: "At the back of the workshop, a cellar trapdoor. Its hinges are freshly greased. A smell rises between the boards: wax, sweet, almost sickening. Violet wax."
+  es: "Al fondo del taller, una trampilla de sótano. Las bisagras están recién engrasadas. Entre las tablas sube un olor: cera, dulce, casi empalagosa. Cera violeta."
+  de: "Hinten in der Werkstatt eine Kellerluke. Die Scharniere sind frisch geschmiert. Zwischen den Brettern steigt ein Geruch auf: Wachs, süß, fast widerlich. Violettes Wachs."
+  ja: 作業場の奥に地下室の落とし戸。蝶番には油が差されたばかりだ。板の隙間から匂いが上がってくる。甘く、むせ返るような蝋の匂い。紫の蝋だ。
 - fr: Sous [[tes||vos]] pieds, très loin, un chant étouffé. Des voix qui répètent la même phrase, encore et encore.
+  en: Beneath your feet, far below, muffled chanting. Voices repeating the same phrase, over and over.
+  es: Bajo [[tus||vuestros]] pies, muy lejos, un canto ahogado. Voces que repiten la misma frase, una y otra vez.
+  de: Unter [[deinen||euren]] Füßen, weit unten, gedämpfter Gesang. Stimmen, die immer wieder denselben Satz wiederholen.
+  ja: 足元のはるか下から、くぐもった歌声。同じ言葉を何度も何度も繰り返す声。
 - fr: Aucun bruit ne monte de la trappe. Un silence trop parfait, celui de quelqu'un qui [[t'attend||vous attend]].
+  en: No sound comes from the trapdoor. A silence too perfect, the silence of someone waiting for you.
+  es: Ningún ruido sube de la trampilla. Un silencio demasiado perfecto, el de alguien que [[te espera||os espera]].
+  de: Kein Laut dringt aus der Luke. Eine zu vollkommene Stille, die Stille von jemandem, der auf [[dich||euch]] wartet.
+  ja: 落とし戸からは物音ひとつしない。完璧すぎる静けさ。誰かが待ち構えている静けさだ。
 - fr: Descendre dans la cave.
+  en: Go down into the cellar.
+  es: Bajar al sótano.
+  de: In den Keller hinabsteigen.
+  ja: 地下室へ下りる。
 - fr: L'échelle grince à chaque barreau. [[Tu retiens ton||Vous retenez votre]] souffle. En bas, la lumière est violette.
+  en: The ladder creaks at every rung. You hold your breath. Below, the light is violet.
+  es: La escalera cruje a cada peldaño. [[Contienes||Contenéis]] la respiración. Abajo, la luz es violeta.
+  de: Die Leiter knarrt bei jeder Sprosse. [[Du hältst||Ihr haltet]] den Atem an. Unten ist das Licht violett.
+  ja: 梯子が一段ごとにきしむ。息を殺す。下の光は紫色だ。
 - fr: "La cave est plus grande que la tannerie elle-même. Des cages de fer le long des murs, des dizaines de bougies violettes fondues en flaques, et sur chaque pierre, le même symbole : un cercle brisé, entouré de flammes."
+  en: "The cellar is larger than the tannery itself. Iron cages along the walls, dozens of violet candles melted into puddles, and on every stone, the same symbol: a broken circle ringed with flames."
+  es: "El sótano es más grande que la propia curtiduría. Jaulas de hierro a lo largo de las paredes, decenas de velas violetas fundidas en charcos y, en cada piedra, el mismo símbolo: un círculo roto rodeado de llamas."
+  de: "Der Keller ist größer als die Gerberei selbst. Eisenkäfige an den Wänden, Dutzende violette Kerzen, zu Pfützen zerlaufen, und auf jedem Stein dasselbe Symbol: ein zerbrochener Kreis, von Flammen umgeben."
+  ja: 地下室は皮なめし場そのものより広い。壁沿いに並ぶ鉄の檻、溶けて水溜まりになった何十本もの紫の蝋燭。そしてすべての石に同じ紋章。炎に囲まれた、欠けた円。
 - fr: Les cultistes sont en plein rituel, dos à l'échelle, et ne [[t'ont pas {{entendu|entendue}}||vous ont pas {{groupe:entendus|entendues|entendus}}]]. Ils chantent dans une langue qui râpe la gorge.
+  en: The cultists are in the middle of a ritual, their backs to the ladder, and have not heard you. They chant in a language that scrapes the throat.
+  es: Los sectarios están en pleno ritual, de espaldas a la escalera, y no [[te han oído||os han oído]]. Cantan en una lengua que raspa la garganta.
+  de: Die Kultisten sind mitten im Ritual, mit dem Rücken zur Leiter, und haben [[dich||euch]] nicht gehört. Sie singen in einer Sprache, die in der Kehle kratzt.
+  ja: 邪教徒たちは儀式の最中で、梯子に背を向けており、こちらに気づいていない。喉を削るような言葉で歌っている。
 - fr: Dans la cage du fond, une jeune fille aux mains tachées de teinture lève la tête. Lina. Vivante.
+  en: In the cage at the back, a young girl with dye-stained hands raises her head. Lina. Alive.
+  es: En la jaula del fondo, una muchacha con las manos manchadas de tinte levanta la cabeza. Lina. Viva.
+  de: Im hintersten Käfig hebt ein Mädchen mit farbbefleckten Händen den Kopf. Lina. Am Leben.
+  ja: 奥の檻で、染料に染まった手の少女が顔を上げる。リナだ。生きている。
 - fr: Un cultiste se retourne pour moucher une bougie, et [[te||vous]] voit. Il a l'air aussi surpris que [[toi||vous]].
+  en: A cultist turns to snuff a candle, and sees you. He looks as surprised as you are.
+  es: Un sectario se gira para apagar una vela y [[te ve||os ve]]. Parece tan sorprendido como [[tú||vosotros]].
+  de: Ein Kultist dreht sich um, um eine Kerze zu löschen, und sieht [[dich||euch]]. Er wirkt genauso überrascht wie [[du||ihr]].
+  ja: 蝋燭の芯を切ろうと振り向いた邪教徒と、目が合う。向こうも同じくらい驚いている。
 - fr: Les bougies brûlent, mais plus personne ne chante. Les cultistes [[t'attendent||vous attendent]] au pied de l'échelle, lames tirées. « Vous en avez mis, du temps. »
+  en: The candles burn, but no one is chanting anymore. The cultists are waiting for you at the foot of the ladder, blades drawn. “You took your time.”
+  es: Las velas arden, pero ya nadie canta. Los sectarios [[te esperan||os esperan]] al pie de la escalera, con las hojas desenvainadas. «Sí que habéis tardado.»
+  de: Die Kerzen brennen, doch niemand singt mehr. Die Kultisten warten mit gezogenen Klingen am Fuß der Leiter auf [[dich||euch]]. „Das hat ja gedauert.“
+  ja: 蝋燭は燃えているが、もう誰も歌っていない。邪教徒たちが刃を抜き、梯子の下で待ち構えている。「ずいぶん遅かったな」
 - fr: Au fond, une cage est ouverte, et les bougies autour d'elle se sont éteintes.
+  en: At the back, one cage is open, and the candles around it have gone out.
+  es: Al fondo hay una jaula abierta, y las velas de alrededor se han apagado.
+  de: Hinten steht ein Käfig offen, und die Kerzen um ihn herum sind erloschen.
+  ja: 奥の檻がひとつ開いていて、その周りの蝋燭は消えている。
 - fr: Lina se jette dans les bras de sa mère en pleurant. Les deux autres disparus sont là aussi, affaiblis mais vivants.
+  en: Lina throws herself into her mother's arms, crying. The two other missing people are there too, weak but alive.
+  es: Lina se arroja llorando a los brazos de su madre. Los otros dos desaparecidos también están ahí, débiles pero vivos.
+  de: Lina fällt ihrer Mutter weinend in die Arme. Auch die beiden anderen Vermissten sind da, geschwächt, aber am Leben.
+  ja: リナが泣きながら母の胸に飛び込む。残る二人の失踪者もいた。弱ってはいるが、生きている。
 - fr: Les cultistes sont vaincus. Deux prisonniers sont sauvés… mais pour Lina, il est trop tard. Sa mère s'effondre.
+  en: The cultists are defeated. Two prisoners are saved… but for Lina, it is too late. Her mother collapses.
+  es: Los sectarios han sido derrotados. Dos prisioneros se salvan… pero para Lina es demasiado tarde. Su madre se derrumba.
+  de: Die Kultisten sind besiegt. Zwei Gefangene sind gerettet … doch für Lina ist es zu spät. Ihre Mutter bricht zusammen.
+  ja: 邪教徒は倒れた。囚われた二人は助かった……だがリナは間に合わなかった。母親が崩れ落ちる。
 - fr: Vous êtes repoussés. Quand la garde investit la cave le lendemain, elle est vide. On ne retrouvera jamais Lina.
+  en: You are driven back. When the guard storms the cellar the next day, it is empty. Lina will never be found.
+  es: Os rechazan. Cuando la guardia irrumpe en el sótano al día siguiente, está vacío. Nunca encontrarán a Lina.
+  de: Ihr werdet zurückgeschlagen. Als die Wache am nächsten Tag den Keller stürmt, ist er leer. Lina wird nie gefunden.
+  ja: 押し返されてしまう。翌日、衛兵が踏み込んだとき、地下室はもぬけの殻だった。リナは二度と見つからなかった。
 - fr: Il faut que la Guilde sache ce qui se cachait sous cette tannerie.
+  en: The Guild must know what was hiding under that tannery.
+  es: El Gremio tiene que saber lo que se escondía bajo esa curtiduría.
+  de: Die Gilde muss erfahren, was sich unter dieser Gerberei verbarg.
+  ja: あの皮なめし場の下に何が隠れていたか、ギルドに知らせなくては。
 - fr: "Les disparus des Tanneurs : le rapport"
+  en: "The Missing of the Tanners' Quarter: The Report"
+  es: "Los desaparecidos de los Curtidores: el informe"
+  de: "Die Vermissten des Gerberviertels: Der Bericht"
+  ja: 皮なめし街の失踪者：報告
 - fr: Rowena écoute sans un mot, puis repose sa pipe. « Des cultistes des Cendres. Dans MA ville. » Elle griffonne un ordre pour la garde.
+  en: Rowena listens without a word, then puts down her pipe. “Ash cultists. In MY city.” She scribbles an order for the guard.
+  es: Rowena escucha sin decir palabra y luego deja la pipa. «Sectarios de las Cenizas. En MI ciudad.» Garabatea una orden para la guardia.
+  de: Rowena hört wortlos zu, dann legt sie ihre Pfeife weg. „Aschenkultisten. In MEINER Stadt.“ Sie kritzelt einen Befehl für die Wache.
+  ja: ロウェナは黙って聞き、パイプを置く。「灰の邪教徒が。この、あたしの町に」衛兵への命令書を書きなぐる。
 - fr: « La petite Lina est rentrée chez elle. C'est grâce à [[toi||vous]]. »
+  en: “Little Lina is back home. Thanks to you.”
+  es: «La pequeña Lina ha vuelto a casa. Gracias a [[ti||vosotros]].»
+  de: „Die kleine Lina ist wieder zu Hause. Dank [[dir||euch]].“
+  ja: 「リナちゃんは家に帰れたよ。[[あんた||あんたたち]]のおかげだ」
 - fr: L'apprenti de l'Ordre
+  en: The Order's Apprentice
+  es: El aprendiz de la Orden
+  de: Der Lehrling des Ordens
+  ja: 教団の見習い
 - fr: « Tobin, mon apprenti, passe ses nuits dans les archives interdites. S'il se fait prendre par le Grand Prieur… » Sœur Elianne se mord la lèvre. « Pouvez-vous lui parler ? »
+  en: “Tobin, my apprentice, spends his nights in the forbidden archives. If the Grand Prior catches him…” Sister Elianne bites her lip. “Could you talk to him?”
+  es: «Tobin, mi aprendiz, pasa las noches en los archivos prohibidos. Si el Gran Prior lo descubre…» Sor Elianne se muerde el labio. «¿Podéis hablar con él?»
+  de: „Tobin, mein Lehrling, verbringt seine Nächte in den verbotenen Archiven. Wenn der Großprior ihn erwischt …“ Schwester Elianne beißt sich auf die Lippe. „Könnt ihr mit ihm reden?“
+  ja: 「見習いのトビンが、毎晩禁書庫に忍び込んでいるのです。大修道院長に見つかったら……」シスター・エリアンヌは唇を噛む。「話してみてもらえませんか？」
 - fr: "Vous trouvez Tobin entre deux rayonnages, une bougie à la main, un vieux registre ouvert. « Regardez ! Les registres de l'Appel. Il manque des pages. Toujours les mêmes : le prix. »"
+  en: "You find Tobin between two shelves, a candle in his hand, an old register open. “Look! The registers of the Calling. Pages are missing. Always the same ones: the price.”"
+  es: "Encontráis a Tobin entre dos estanterías, con una vela en la mano y un viejo registro abierto. «¡Mirad! Los registros de la Llamada. Faltan páginas. Siempre las mismas: el precio.»"
+  de: "Ihr findet Tobin zwischen zwei Regalen, eine Kerze in der Hand, ein altes Register aufgeschlagen. „Seht nur! Die Register des Rufs. Es fehlen Seiten. Immer dieselben: der Preis.“"
+  ja: 書棚の間で、蝋燭を手に古い記録を開いたトビンを見つける。「見て！召喚の記録だ。頁が抜けてる。いつも同じところ、代償の頁が」
 - fr: Lire le registre avec lui.
+  en: Read the register with him.
+  es: Leer el registro con él.
+  de: Mit ihm das Register lesen.
+  ja: 一緒に記録を読む。
 - fr: Le convaincre de remettre le registre en place avant qu'il ne soit trop tard.
+  en: Convince him to put the register back before it is too late.
+  es: Convencerlo de que devuelva el registro a su sitio antes de que sea tarde.
+  de: Ihn überreden, das Register zurückzustellen, bevor es zu spät ist.
+  ja: 手遅れになる前に記録を戻すよう説得する。
 - fr: Le dénoncer au Grand Prieur Auréliath.
+  en: Report him to Grand Prior Auréliath.
+  es: Denunciarlo al Gran Prior Auréliath.
+  de: Ihn beim Großprior Auréliath anzeigen.
+  ja: 大修道院長オレリアスに密告する。
 - fr: "Une seule ligne a échappé au grattoir : « …et pour chaque Appel, le Voile cède d'un fil, et au nord, les Cendres s'en nourrissent. »"
+  en: "A single line escaped the scraper: “…and for each Calling, the Veil gives way by one thread, and in the north, the Ashes feed on it.”"
+  es: "Una sola línea se ha librado del raspador: «…y por cada Llamada, el Velo cede un hilo, y en el norte, las Cenizas se alimentan de él.»"
+  de: "Eine einzige Zeile ist dem Schabmesser entgangen: „… und mit jedem Ruf gibt der Schleier um einen Faden nach, und im Norden nährt sich die Asche davon.“"
+  ja: 削り残された一行だけがあった。「……召喚のたび、ヴェールは一筋ほつれ、北では灰がそれを糧とする」
 - fr: Elianne, derrière vous, a tout entendu. Elle est livide.
+  en: Elianne, behind you, has heard everything. She is deathly pale.
+  es: Elianne, detrás de vosotros, lo ha oído todo. Está lívida.
+  de: Elianne, hinter euch, hat alles gehört. Sie ist kreidebleich.
+  ja: 背後でエリアンヌがすべてを聞いていた。血の気のない顔だ。
 - fr: Tobin soupire et range le registre. « Vous avez raison. Mais un jour, quelqu'un devra savoir. »
+  en: Tobin sighs and puts the register away. “You're right. But one day, someone will have to know.”
+  es: Tobin suspira y guarda el registro. «Tenéis razón. Pero algún día alguien tendrá que saberlo.»
+  de: Tobin seufzt und stellt das Register zurück. „Ihr habt recht. Aber eines Tages wird es jemand wissen müssen.“
+  ja: トビンはため息をつき、記録を戻す。「そうだね。でもいつか、誰かが知らなくちゃいけないんだ」
 - fr: Le Grand Prieur vous remercie chaleureusement. Le lendemain, Tobin a été « envoyé dans un monastère du nord ». Elianne ne vous adresse plus la parole.
+  en: The Grand Prior thanks you warmly. The next day, Tobin has been “sent to a monastery in the north”. Elianne no longer speaks to you.
+  es: El Gran Prior os da las gracias calurosamente. Al día siguiente, a Tobin lo han «enviado a un monasterio del norte». Elianne ya no os dirige la palabra.
+  de: Der Großprior dankt euch herzlich. Am nächsten Tag wurde Tobin „in ein Kloster im Norden geschickt“. Elianne spricht nicht mehr mit euch.
+  ja: 大修道院長は心から礼を述べる。翌日、トビンは「北の修道院へ送られた」。エリアンヌは口をきいてくれなくなった。
 - fr: "Le tournoi des écuyers : l'inscription"
+  en: "The Squires' Tournament: The Entry"
+  es: "El torneo de los escuderos: la inscripción"
+  de: "Das Knappenturnier: Die Anmeldung"
+  ja: 従士の武芸大会：参加登録
 - fr: "Aveline, juge du tournoi, [[t'accueille||vous accueille]]. « Un de nos écuyers s'est cassé la jambe. Il me faut un remplaçant. Et un adversaire coriace pour le finaliste : un mercenaire qui triche. »"
+  en: "Aveline, the tournament judge, welcomes you. “One of our squires has broken his leg. I need a replacement. And a tough opponent for the finalist: a mercenary who cheats.”"
+  es: "Aveline, jueza del torneo, [[te recibe||os recibe]]. «Uno de nuestros escuderos se ha roto la pierna. Necesito un sustituto. Y un rival duro para el finalista: un mercenario que hace trampas.»"
+  de: "Aveline, die Turnierrichterin, empfängt [[dich||euch]]. „Einer unserer Knappen hat sich das Bein gebrochen. Ich brauche Ersatz. Und einen harten Gegner für den Finalisten: einen Söldner, der betrügt.“"
+  ja: 大会の審判アヴリーヌが迎える。「従士のひとりが脚を折った。代役が要る。決勝の相手は手強いぞ。いかさまをする傭兵だ」
 - fr: « Si [[tu gagnes… je t'offre||vous gagnez… je vous offre]] une pâtisserie. » Elle se racle la gorge. « C'est une coutume. »
+  en: “If you win… I'll treat you to a pastry.” She clears her throat. “It is a custom.”
+  es: «Si [[ganas… te invito||ganáis… os invito]] a un pastel.» Carraspea. «Es una costumbre.»
+  de: „Wenn [[du gewinnst … spendiere ich dir||ihr gewinnt … spendiere ich euch]] ein Gebäck.“ Sie räuspert sich. „Das ist Brauch.“
+  ja: 「勝ったら……菓子をおごろう」彼女は咳払いをする。「しきたりだ」
 - fr: « Il traîne sur la place avant chaque combat. [[Va||Allez]] voir comment il s'y prend, puis [[reviens||revenez]] ici. »
+  en: “He hangs around the square before every fight. Go and see how he does it, then come back here.”
+  es: «Merodea por la plaza antes de cada combate. [[Ve||Id]] a ver cómo se las arregla y luego [[vuelve||volved]] aquí.»
+  de: „Vor jedem Kampf treibt er sich auf dem Platz herum. [[Geh und sieh nach||Geht und seht nach]], wie er es anstellt, und [[komm||kommt]] dann wieder her.“
+  ja: 「奴は試合の前、いつも広場をうろついている。手口を確かめてから、ここへ戻ってきてくれ」
 - fr: "Le tournoi des écuyers : le tricheur"
+  en: "The Squires' Tournament: The Cheat"
+  es: "El torneo de los escuderos: el tramposo"
+  de: "Das Knappenturnier: Der Betrüger"
+  ja: 従士の武芸大会：いかさま師
 - fr: Le mercenaire est là, près de la fontaine, entouré de parieurs. Un grand gaillard au sourire trop sûr de lui.
+  en: The mercenary is there, near the fountain, surrounded by gamblers. A big fellow with a smile that is far too sure of itself.
+  es: El mercenario está ahí, junto a la fuente, rodeado de apostadores. Un grandullón con una sonrisa demasiado segura.
+  de: Der Söldner ist da, beim Brunnen, umringt von Wettenden. Ein großer Kerl mit einem allzu selbstsicheren Lächeln.
+  ja: 傭兵は噴水のそばで、賭け客に囲まれている。自信ありげすぎる笑みを浮かべた大男だ。
 - fr: L'observer de loin pendant qu'il s'échauffe.
+  en: Watch him from afar while he warms up.
+  es: Observarlo de lejos mientras calienta.
+  de: Ihn beim Aufwärmen aus der Ferne beobachten.
+  ja: 体をほぐす様子を遠くから観察する。
 - fr: Payer un verre à l'un de ses anciens adversaires.
+  en: Buy a drink for one of his former opponents.
+  es: Invitar a una copa a uno de sus antiguos rivales.
+  de: Einem seiner früheren Gegner einen ausgeben.
+  ja: かつての対戦相手に一杯おごる。
 - fr: "Il glisse quelque chose dans son gant gauche avant chaque passe : une poignée de sable. Maintenant, [[tu sais||vous savez]] d'où viendra le coup bas."
+  en: "He slips something into his left glove before each bout: a handful of sand. Now you know where the low blow will come from."
+  es: "Antes de cada asalto se mete algo en el guante izquierdo: un puñado de arena. Ahora [[ya sabes||ya sabéis]] de dónde vendrá el golpe bajo."
+  de: "Vor jedem Gang steckt er sich etwas in den linken Handschuh: eine Handvoll Sand. Jetzt [[weißt du||wisst ihr]], woher der Tiefschlag kommt."
+  ja: 打ち合いの前に必ず、左の手袋に何かを忍ばせている。ひと握りの砂だ。これで卑怯な手がどこから来るか分かった。
 - fr: « Il vise les yeux. Du sable, toujours de la main gauche. » L'écuyer vide sa chope. « Et il frappe quand on recule. »
+  en: “He goes for the eyes. Sand, always from the left hand.” The squire drains his mug. “And he strikes when you step back.”
+  es: «Va a los ojos. Arena, siempre con la mano izquierda.» El escudero vacía su jarra. «Y golpea cuando retrocedes.»
+  de: „Er zielt auf die Augen. Sand, immer mit der linken Hand.“ Der Knappe leert seinen Krug. „Und er schlägt zu, wenn man zurückweicht.“
+  ja: 「目を狙ってくる。砂だ、必ず左手からな」従士はジョッキを空ける。「で、下がったところを打つ」
 - fr: "Le tournoi des écuyers : le duel"
+  en: "The Squires' Tournament: The Duel"
+  es: "El torneo de los escuderos: el duelo"
+  de: "Das Knappenturnier: Das Duell"
+  ja: 従士の武芸大会：決闘
 - fr: « [[Te||Vous]] voilà. Le finaliste est prêt. » Aveline baisse la voix. « Méfie-toi de sa main gauche. »
+  en: “There you are. The finalist is ready.” Aveline lowers her voice. “Beware of his left hand.”
+  es: «[[Aquí estás||Aquí estáis]]. El finalista está listo.» Aveline baja la voz. «Cuidado con su mano izquierda.»
+  de: „Da [[bist du||seid ihr]] ja. Der Finalist ist bereit.“ Aveline senkt die Stimme. „Vorsicht vor seiner linken Hand.“
+  ja: 「来たな。相手は準備ができている」アヴリーヌが声を落とす。「左手に気をつけろ」
 - fr: Entrer en lice.
+  en: Enter the lists.
+  es: Salir a la liza.
+  de: In die Schranken treten.
+  ja: 試合場に入る。
 - fr: La foule rugit. Le mercenaire, désarmé, est escorté hors de l'arène.
+  en: The crowd roars. The disarmed mercenary is escorted out of the arena.
+  es: La multitud ruge. El mercenario, desarmado, es escoltado fuera de la arena.
+  de: Die Menge tobt. Der entwaffnete Söldner wird aus der Arena geführt.
+  ja: 観衆がどよめく。武器を失った傭兵が闘技場から連れ出されていく。
 - fr: Aveline vous tend un gâteau de Lysmont, les joues roses. « Coutume. C'est la coutume. »
+  en: Aveline hands you a Lysmont cake, her cheeks pink. “Custom. It is the custom.”
+  es: Aveline os tiende un pastel de Lysmont, con las mejillas sonrosadas. «Costumbre. Es la costumbre.»
+  de: Aveline reicht euch mit rosigen Wangen einen Lysmonter Kuchen. „Brauch. Das ist so Brauch.“
+  ja: アヴリーヌが頬を染めてリスモンの菓子を差し出す。「しきたりだ。ただのしきたりだからな」
 - fr: « Il trichait, je l'ai vu. » Aveline fait disqualifier le mercenaire. « Vous vous êtes battus honnêtement. C'est ce qui compte. »
+  en: “He was cheating, I saw it.” Aveline has the mercenary disqualified. “You fought honestly. That is what counts.”
+  es: «Hacía trampas, lo he visto.» Aveline hace descalificar al mercenario. «Habéis luchado con honor. Eso es lo que cuenta.»
+  de: „Er hat betrogen, ich habe es gesehen.“ Aveline lässt den Söldner disqualifizieren. „Ihr habt ehrlich gekämpft. Das ist es, was zählt.“
+  ja: 「いかさまだ、この目で見た」アヴリーヌは傭兵を失格にする。「お前たちは正々堂々と戦った。大事なのはそこだ」
 - fr: Premiers pas au Comptoir
+  en: First Steps at the Counter
+  es: Primeros pasos en el Mostrador
+  de: Erste Schritte im Kontor
+  ja: アルヴィーヌの店での第一歩
 - fr: « Un nouveau visage de la Guilde ! Entrez, entrez. Dame Halvine Corbelet, pour vous servir. Ici, tout a un prix, et le prix est juste. »
+  en: “A new face from the Guild! Come in, come in. Lady Halvine Corbelet, at your service. Everything here has a price, and the price is fair.”
+  es: «¡Una cara nueva del Gremio! Pasad, pasad. Dama Halvine Corbelet, para serviros. Aquí todo tiene un precio, y el precio es justo.»
+  de: „Ein neues Gesicht aus der Gilde! Herein, herein. Dame Halvine Corbelet, zu Diensten. Hier hat alles seinen Preis, und der Preis ist gerecht.“
+  ja: 「ギルドの新顔ね！さあ、入って入って。アルヴィーヌ・コルブレよ、どうぞご贔屓に。ここでは何にでも値段がある。しかも適正価格よ」
 - fr: "« C'est simple : l'onglet Acheter montre ce que je vends, l'onglet Vendre montre ce que vous avez dans votre sac. Je reprends tout à moitié prix, sauf les objets de quête. »"
+  en: "“It's simple: the Buy tab shows what I sell, the Sell tab shows what you have in your bag. I take everything back at half price, except quest items.”"
+  es: "«Es sencillo: la pestaña Comprar muestra lo que vendo, la pestaña Vender muestra lo que lleváis en la bolsa. Lo recompro todo a mitad de precio, salvo los objetos de misión.»"
+  de: "„Ganz einfach: Der Reiter Kaufen zeigt, was ich verkaufe, der Reiter Verkaufen, was ihr in der Tasche habt. Ich nehme alles zum halben Preis zurück, außer Questgegenständen.“"
+  ja: 「簡単よ。『買う』には私の商品、『売る』にはあなたの持ち物が並ぶの。何でも半額で引き取るわ。クエスト用の品は別だけど」
 - fr: "En vous penchant vers le comptoir, vous remarquez quelque chose qui brille entre deux pavés : une vieille breloque de cuivre."
+  en: "Leaning over the counter, you notice something shining between two paving stones: an old copper trinket."
+  es: "Al inclinaros sobre el mostrador, veis algo que brilla entre dos losas: una vieja baratija de cobre."
+  de: "Als ihr euch über den Tresen beugt, seht ihr etwas zwischen zwei Pflastersteinen glänzen: ein altes Schmuckstück aus Kupfer."
+  ja: カウンターに身を乗り出すと、敷石の間で何かが光っている。古い銅の飾りだ。
 - fr: "« Tiens, ça traîne là depuis des semaines. Gardez-la. Achetez-moi d'abord quelque chose d'utile, une petite potion par exemple, puis revendez-moi cette breloque : vous saurez tout faire. »"
+  en: "“Oh, that's been lying there for weeks. Keep it. First buy something useful from me, a little potion for example, then sell me that trinket: then you'll know it all.”"
+  es: "«Vaya, eso lleva semanas ahí tirado. Quedáosla. Primero compradme algo útil, una pocioncita por ejemplo, y luego vendedme esa baratija: así ya sabréis hacerlo todo.»"
+  de: "„Ach, das liegt da schon seit Wochen. Behaltet es. Kauft mir erst etwas Nützliches ab, einen kleinen Trank zum Beispiel, und verkauft mir dann das Schmuckstück: Dann könnt ihr alles.“"
+  ja: 「あら、それ何週間も転がってたの。あげるわ。まず役に立つもの、小さなポーションなんかを買って、それからその飾りを私に売ってみて。それで全部覚えられるから」
 - fr: "Premiers pas au Comptoir : le compte est bon"
+  en: "First Steps at the Counter: All Square"
+  es: "Primeros pasos en el Mostrador: cuentas claras"
+  de: "Erste Schritte im Kontor: Die Rechnung stimmt"
+  ja: アルヴィーヌの店での第一歩：勘定はぴったり
 - fr: "« Acheté, vendu, et sans vous faire rouler : vous apprenez vite. » Elle pousse une petite fiole et quelques pièces vers vous."
+  en: "“Bought, sold, and without getting swindled: you learn fast.” She pushes a small vial and a few coins towards you."
+  es: "«Comprado, vendido, y sin dejaros timar: aprendéis rápido.» Empuja hacia vosotros un frasquito y unas monedas."
+  de: "„Gekauft, verkauft, und ohne euch übers Ohr hauen zu lassen: Ihr lernt schnell.“ Sie schiebt euch ein Fläschchen und ein paar Münzen zu."
+  ja: 「買って、売って、しかも騙されずに。飲み込みが早いわね」彼女は小瓶と硬貨を何枚か、こちらへ押しやる。
 - fr: "« Cadeau de la maison. Revenez quand votre bourse sera plus lourde : j'ai toujours de quoi l'alléger. »"
+  en: "“A gift from the house. Come back when your purse is heavier: I always have something to lighten it.”"
+  es: "«Regalo de la casa. Volved cuando la bolsa os pese más: siempre tengo con qué aligerarla.»"
+  de: "„Ein Geschenk des Hauses. Kommt wieder, wenn euer Beutel schwerer ist: Ich habe immer etwas, um ihn zu erleichtern.“"
+  ja: 「お店からの贈り物よ。財布が重くなったらまたいらっしゃい。軽くするものなら、いつでもあるから」

@@ -1,22 +1,102 @@
 # Textes de content/ennemis/examens.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Sorenne Vif-Argent
+  en: Sorenne Quicksilver
+  es: Sorenne Azogue
+  de: Sorenne Quecksilber
+  ja: 水銀のソレンヌ
 - fr: Ancienne championne de l'Arène, examinatrice du rang B. Deux lames courtes, un sourire tranquille, et pas une goutte de sueur.
+  en: Former champion of the Arena, examiner for rank B. Two short blades, a calm smile, and not a drop of sweat.
+  es: Antigua campeona de la Arena, examinadora del rango B. Dos hojas cortas, una sonrisa tranquila y ni una gota de sudor.
+  de: Frühere Meisterin der Arena, Prüferin für Rang B. Zwei kurze Klingen, ein ruhiges Lächeln und kein Tropfen Schweiß.
+  ja: 闘技場の元王者で、Bランクの試験官。短剣二本に穏やかな笑み、汗ひとつかかない。
 - fr: Double taille
+  en: Double Slash
+  es: Doble tajo
+  de: Doppelhieb
+  ja: 二段斬り
 - fr: croise ses deux lames sur {cible}
+  en: crosses both blades on {cible}
+  es: cruza sus dos hojas sobre {cible}
+  de: kreuzt beide Klingen gegen {cible}
+  ja: 二本の刃を{cible}に交差させる
 - fr: Feinte
+  en: Feint
+  es: Finta
+  de: Finte
+  ja: 牽制
 - fr: trompe {cible} d'une feinte et frappe
+  en: deceives {cible} with a feint and strikes
+  es: engaña a {cible} con una finta y golpea
+  de: täuscht {cible} mit einer Finte und schlägt zu
+  ja: 牽制で{cible}を惑わせ、打つ
 - fr: Danse de vif-argent
+  en: Quicksilver Dance
+  es: Danza de azogue
+  de: Quecksilbertanz
+  ja: 水銀の舞
 - fr: Trois touches, si rapides qu'elles ne font qu'un seul bruit.
+  en: Three hits, so fast they make a single sound.
+  es: Tres toques, tan rápidos que hacen un solo ruido.
+  de: Drei Treffer, so schnell, dass man nur ein einziges Geräusch hört.
+  ja: 音がひとつにしか聞こえないほど速い三連撃。
 - fr: Dame Rowena, maîtresse de la Guilde
+  en: Lady Rowena, Mistress of the Guild
+  es: Dama Rowena, maestra del Gremio
+  de: Dame Rowena, Herrin der Gilde
+  ja: ギルドの長ロウェナ夫人
 - fr: Pour le rang A, c'est la maîtresse de la Guilde elle-même qui descend dans l'arène. Elle a rangé sa pipe. C'est mauvais signe.
+  en: For rank A, the mistress of the Guild herself steps into the arena. She has put away her pipe. That is a bad sign.
+  es: Para el rango A, es la propia maestra del Gremio quien baja a la arena. Ha guardado su pipa. Mala señal.
+  de: Für Rang A steigt die Herrin der Gilde selbst in die Arena. Sie hat ihre Pfeife weggesteckt. Das ist ein schlechtes Zeichen.
+  ja: Aランクの相手は、闘技場に下りてきたギルドの長その人。パイプをしまっている。まずい兆候だ。
 - fr: Lame de la Guilde
+  en: Blade of the Guild
+  es: Hoja del Gremio
+  de: Klinge der Gilde
+  ja: ギルドの刃
 - fr: frappe {cible} d'une épée qui a tout vu
+  en: strikes {cible} with a sword that has seen it all
+  es: golpea a {cible} con una espada que lo ha visto todo
+  de: trifft {cible} mit einem Schwert, das schon alles gesehen hat
+  ja: 歴戦の剣で{cible}を斬る
 - fr: Coup d'expérience
+  en: Blow of Experience
+  es: Golpe de experiencia
+  de: Schlag der Erfahrung
+  ja: 老練の一撃
 - fr: trouve la faille de {cible} du premier coup
+  en: finds {cible}'s weak spot at the first try
+  es: encuentra el punto débil de {cible} a la primera
+  de: findet auf Anhieb die Schwachstelle von {cible}
+  ja: 一発で{cible}の隙を見抜く
 - fr: Leçon de Rowena
+  en: Rowena's Lesson
+  es: Lección de Rowena
+  de: Rowenas Lektion
+  ja: ロウェナの教え
 - fr: « Vous avez laissé une ouverture. » Un seul coup, au bon endroit.
+  en: “You left an opening.” A single blow, in the right place.
+  es: «Has dejado un hueco.» Un solo golpe, en el lugar justo.
+  de: „Du hast eine Lücke gelassen.“ Ein einziger Schlag, an der richtigen Stelle.
+  ja: 「隙があったよ」的確な場所への、ただ一撃。
 - fr: Vieille habitude
+  en: Old Habit
+  es: Vieja costumbre
+  de: Alte Gewohnheit
+  ja: 昔からの癖
 - fr: Elle respire, une seule fois, et se remet en garde.
+  en: She takes a single breath and resumes her guard.
+  es: Respira, una sola vez, y vuelve a ponerse en guardia.
+  de: Sie atmet ein einziges Mal durch und geht wieder in Deckung.
+  ja: たった一度息を整え、また構え直す。
 - fr: Examen du rang B
+  en: Rank B Exam
+  es: Examen de rango B
+  de: Prüfung für Rang B
+  ja: Bランク試験
 - fr: Examen du rang A
+  en: Rank A Exam
+  es: Examen de rango A
+  de: Prüfung für Rang A
+  ja: Aランク試験

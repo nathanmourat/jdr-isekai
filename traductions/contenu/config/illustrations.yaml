@@ -1,8 +1,32 @@
 # Textes de content/config/illustrations.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: L'Appel
+  en: The Calling
+  es: La Llamada
+  de: Der Ruf
+  ja: 召喚
 - fr: Les Routes du Sud
+  en: The Southern Roads
+  es: Los Caminos del Sur
+  de: Die Straßen des Südens
+  ja: 南への道
 - fr: La Forêt qui se souvient
+  en: The Forest That Remembers
+  es: El Bosque que Recuerda
+  de: Der Wald, der sich erinnert
+  ja: 記憶する森
 - fr: Feu et Écailles
+  en: Fire and Scales
+  es: Fuego y Escamas
+  de: Feuer und Schuppen
+  ja: 炎と鱗
 - fr: La Guerre des Cendres
+  en: The War of Ashes
+  es: La Guerra de las Cenizas
+  de: Der Aschenkrieg
+  ja: 灰の戦争
 - fr: Le Souverain des Cendres
+  en: The Ash Sovereign
+  es: El Soberano de las Cenizas
+  de: Der Aschenherrscher
+  ja: 灰の君主

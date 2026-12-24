@@ -1,140 +1,692 @@
 # Textes de content/contrats/chapitre-1.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chasse aux loups
+  en: Wolf Hunt
+  es: Caza de lobos
+  de: Wolfsjagd
+  ja: 狼狩り
 - fr: Des loups rôdent près des bergeries de la Combe.
+  en: Wolves are prowling near the sheepfolds of the Combe.
+  es: Unos lobos merodean cerca de los rediles de la Combe.
+  de: Wölfe streifen um die Schafställe der Combe.
+  ja: コンブの羊小屋の近くを狼がうろついている。
 - fr: Aller à la Combe-aux-Saules.
+  en: Go to Combe-aux-Saules.
+  es: Ir a Combe-aux-Saules.
+  de: Nach Combe-aux-Saules gehen.
+  ja: コンブ＝オ＝ソールへ行く。
 - fr: Un berger vous montre une brebis égorgée près de l'enclos. Des traces larges comme une main partent vers la lisière.
+  en: A shepherd shows you a ewe with its throat torn out near the pen. Tracks as wide as a hand lead towards the woods.
+  es: Un pastor te enseña una oveja degollada junto al cercado. Unas huellas anchas como una mano van hacia la linde.
+  de: Ein Hirte zeigt dir ein gerissenes Schaf neben dem Pferch. Handbreite Spuren führen zum Waldrand.
+  ja: 羊飼いが、囲いのそばで喉を裂かれた羊を見せる。手のひらほどの足跡が森の際へ続いている。
 - fr: Examiner les traces
+  en: Examine the tracks
+  es: Examinar las huellas
+  de: Die Spuren untersuchen
+  ja: 足跡を調べる
 - fr: Suivre les traces jusqu'à la lisière.
+  en: Follow the tracks to the edge of the woods.
+  es: Seguir las huellas hasta la linde.
+  de: Den Spuren bis zum Waldrand folgen.
+  ja: 森の際まで足跡を追う。
 - fr: "À la lisière, les empreintes se séparent : une piste longe les ronces, l'autre descend vers l'eau."
+  en: "At the edge of the woods, the prints split: one trail runs along the brambles, the other goes down to the water."
+  es: "En la linde, las huellas se separan: un rastro bordea las zarzas, el otro baja hacia el agua."
+  de: "Am Waldrand teilen sich die Abdrücke: Eine Fährte führt an den Brombeeren entlang, die andere zum Wasser hinunter."
+  ja: 森の際で足跡は二手に分かれる。一方は茨に沿い、もう一方は水辺へ下っている。
 - fr: Suivre la piste des ronces.
+  en: Follow the bramble trail.
+  es: Seguir el rastro de las zarzas.
+  de: Der Fährte an den Brombeeren folgen.
+  ja: 茨の跡をたどる。
 - fr: "Des touffes de poils gris sont accrochées aux épines : la meute est passée par ici il y a peu."
+  en: "Tufts of grey fur are caught on the thorns: the pack came through here not long ago."
+  es: "Hay mechones de pelo gris enganchados en las espinas: la manada ha pasado por aquí hace poco."
+  de: "Graue Fellbüschel hängen in den Dornen: Das Rudel ist erst vor Kurzem hier durchgekommen."
+  ja: 棘に灰色の毛が絡んでいる。群れは少し前にここを通ったようだ。
 - fr: Descendre vers l'eau.
+  en: Go down to the water.
+  es: Bajar hacia el agua.
+  de: Zum Wasser hinuntergehen.
+  ja: 水辺へ下りる。
 - fr: "Des empreintes fraîches dans la boue : la meute vient boire ici chaque soir."
+  en: "Fresh prints in the mud: the pack comes to drink here every evening."
+  es: "Huellas frescas en el barro: la manada viene a beber aquí cada noche."
+  de: "Frische Abdrücke im Schlamm: Das Rudel kommt jeden Abend zum Trinken hierher."
+  ja: 泥に新しい足跡。群れは毎晩ここへ水を飲みに来る。
 - fr: Remonter le ruisseau aux Saules.
+  en: Go up the Willow Stream.
+  es: Remontar el arroyo de los Sauces.
+  de: Dem Weidenbach flussaufwärts folgen.
+  ja: 柳の小川をさかのぼる。
 - fr: Sur l'autre rive, une carcasse de lièvre à moitié dévorée. Le vent tourne.
+  en: On the far bank, a half-eaten hare carcass. The wind is turning.
+  es: En la otra orilla, el cadáver de una liebre a medio devorar. El viento cambia.
+  de: Am anderen Ufer liegt ein halb gefressener Hase. Der Wind dreht.
+  ja: 対岸に、半分食われた野ウサギ。風向きが変わる。
 - fr: Avancer sous le vent, sans bruit.
+  en: Move downwind, without a sound.
+  es: Avanzar a sotavento, sin hacer ruido.
+  de: Gegen den Wind anschleichen, ohne ein Geräusch.
+  ja: 風下から、音を立てずに進む。
 - fr: Les loups ne vous sentiront pas venir.
+  en: The wolves will not smell you coming.
+  es: Los lobos no te olerán llegar.
+  de: Die Wölfe werden dich nicht wittern.
+  ja: 狼に匂いで気づかれることはない。
 - fr: Laisser un morceau de viande séchée comme appât.
+  en: Leave a piece of dried meat as bait.
+  es: Dejar un trozo de carne seca como cebo.
+  de: Ein Stück Trockenfleisch als Köder auslegen.
+  ja: 干し肉を餌に置く。
 - fr: "Un hurlement répond au loin, vers le vieux saule : vous savez où aller."
+  en: "A howl answers in the distance, towards the old willow: now you know where to go."
+  es: "Un aullido responde a lo lejos, hacia el viejo sauce: ya sabes adónde ir."
+  de: "In der Ferne antwortet ein Heulen, bei der alten Weide: Jetzt weißt du, wohin."
+  ja: 遠く、老いた柳の方から遠吠えが返ってくる。行き先は決まった。
 - fr: Trouver la meute au vieux saule creux.
+  en: Find the pack at the old hollow willow.
+  es: Encontrar a la manada en el viejo sauce hueco.
+  de: Das Rudel bei der alten hohlen Weide finden.
+  ja: うろのある老いた柳で群れを見つける。
 - fr: Sous les racines du vieux saule, des yeux jaunes s'allument un à un.
+  en: Beneath the roots of the old willow, yellow eyes light up one by one.
+  es: Bajo las raíces del viejo sauce, se encienden ojos amarillos uno a uno.
+  de: Unter den Wurzeln der alten Weide leuchten gelbe Augen auf, eines nach dem anderen.
+  ja: 老いた柳の根元で、黄色い目がひとつ、またひとつと光る。
 - fr: Revenir à la Guilde toucher la récompense.
+  en: Return to the Guild to collect the reward.
+  es: Volver al Gremio a cobrar la recompensa.
+  de: Zur Gilde zurückkehren und die Belohnung abholen.
+  ja: ギルドに戻って報酬を受け取る。
 - fr: Rowena compte les crocs que vous posez sur le comptoir et hoche la tête. « Propre. »
+  en: Rowena counts the fangs you lay on the counter and nods. “Clean work.”
+  es: Rowena cuenta los colmillos que dejas en el mostrador y asiente. «Limpio.»
+  de: Rowena zählt die Fänge, die du auf den Tresen legst, und nickt. „Saubere Arbeit.“
+  ja: カウンターに置いた牙をロウェナが数え、うなずく。「いい仕事だ」
 - fr: Toucher la récompense
+  en: Collect the reward
+  es: Cobrar la recompensa
+  de: Belohnung abholen
+  ja: 報酬を受け取る
 - fr: Cueillette de lune-sauge
+  en: Moonsage Gathering
+  es: Recolección de salvia lunar
+  de: Mondsalbei sammeln
+  ja: 月セージ摘み
 - fr: Trouver de la lune-sauge pour l'apothicaire (test d'Esprit).
+  en: Find moonsage for the apothecary (Spirit check).
+  es: Encontrar salvia lunar para la boticaria (prueba de Espíritu).
+  de: Mondsalbei für die Apotheke finden (Geist-Probe).
+  ja: 薬師のために月セージを見つける（精神判定）。
 - fr: Monter aux collines à lune-sauge.
+  en: Climb to the moonsage hills.
+  es: Subir a las colinas de la salvia lunar.
+  de: Zu den Mondsalbeihügeln hinaufsteigen.
+  ja: 月セージの丘へ登る。
 - fr: Les collines sont couvertes d'herbes qui se ressemblent toutes. Où chercher ?
+  en: The hills are covered in herbs that all look alike. Where to look?
+  es: Las colinas están cubiertas de hierbas que se parecen todas. ¿Dónde buscar?
+  de: Die Hügel sind voller Kräuter, die alle gleich aussehen. Wo suchen?
+  ja: 丘は似たような草ばかり。どこを探す？
 - fr: À l'ombre des rochers.
+  en: In the shade of the rocks.
+  es: A la sombra de las rocas.
+  de: Im Schatten der Felsen.
+  ja: 岩陰。
 - fr: L'herbe y est plus haute, et certaines tiges ont un reflet d'argent.
+  en: The grass is taller there, and some of the stems have a silvery sheen.
+  es: Allí la hierba es más alta, y algunos tallos tienen un reflejo plateado.
+  de: Dort ist das Gras höher, und manche Stängel schimmern silbern.
+  ja: 草の丈が高く、何本かの茎が銀色に光っている。
 - fr: Près des sources.
+  en: Near the springs.
+  es: Cerca de los manantiales.
+  de: Bei den Quellen.
+  ja: 泉のそば。
 - fr: Entre les joncs, quelques feuilles argentées tremblent.
+  en: Among the rushes, a few silvery leaves tremble.
+  es: Entre los juncos tiemblan algunas hojas plateadas.
+  de: Zwischen den Binsen zittern ein paar silbrige Blätter.
+  ja: 葦の間で、銀色の葉が何枚か揺れている。
 - fr: Reconnaître la vraie lune-sauge.
+  en: Recognise the true moonsage.
+  es: Reconocer la verdadera salvia lunar.
+  de: Den echten Mondsalbei erkennen.
+  ja: 本物の月セージを見分ける。
 - fr: Deux plantes presque jumelles poussent côte à côte. L'une soigne, l'autre rend malade.
+  en: Two nearly identical plants grow side by side. One heals, the other makes you sick.
+  es: Dos plantas casi gemelas crecen una junto a otra. Una cura, la otra enferma.
+  de: Zwei fast gleiche Pflanzen wachsen nebeneinander. Die eine heilt, die andere macht krank.
+  ja: そっくりな二つの草が並んで生えている。一方は薬、もう一方は毒だ。
 - fr: Cueillir avec soin
+  en: Pick carefully
+  es: Recoger con cuidado
+  de: Sorgfältig pflücken
+  ja: 慎重に摘む
 - fr: Vous reconnaissez l'odeur poivrée de la lune-sauge.
+  en: You recognise the peppery smell of moonsage.
+  es: Reconoces el olor a pimienta de la salvia lunar.
+  de: Du erkennst den pfeffrigen Duft des Mondsalbeis.
+  ja: 胡椒のような香り。間違いなく月セージだ。
 - fr: "Vous rapportez un plein sac de fausse sauge : l'apothicaire soupire."
+  en: "You bring back a sack full of false sage: the apothecary sighs."
+  es: "Traes un saco lleno de falsa salvia: en la botica suspiran."
+  de: "Du bringst einen Sack voll falschem Salbei zurück: In der Apotheke wird geseufzt."
+  ja: 持ち帰った袋の中身は偽セージばかり。薬師がため息をつく。
 - fr: Rapporter la lune-sauge à la Guilde.
+  en: Bring the moonsage back to the Guild.
+  es: Llevar la salvia lunar al Gremio.
+  de: Den Mondsalbei zur Gilde bringen.
+  ja: 月セージをギルドへ届ける。
 - fr: L'apothicaire vous attend au comptoir, sa balance déjà prête.
+  en: The apothecary is waiting at the counter, scales at the ready.
+  es: En el mostrador te esperan, con la balanza de boticario ya lista.
+  de: Am Tresen wartet man schon auf dich, die Apothekerwaage steht bereit.
+  ja: 薬師が天秤を用意して、カウンターで待っている。
 - fr: Gobelins sur la route du nord
+  en: Goblins on the North Road
+  es: Goblins en el camino del norte
+  de: Goblins auf der Nordstraße
+  ja: 北街道のゴブリン
 - fr: Des gobelins cendrés attaquent les charrettes.
+  en: Ashen goblins are attacking the carts.
+  es: Unos goblins cenicientos atacan las carretas.
+  de: Aschengoblins überfallen die Karren.
+  ja: 灰のゴブリンが荷車を襲っている。
 - fr: Aller sur la route du nord.
+  en: Go to the north road.
+  es: Ir al camino del norte.
+  de: Zur Nordstraße gehen.
+  ja: 北街道へ行く。
 - fr: Une charrette renversée, des sacs éventrés, des traces de petits pieds griffus dans le fossé.
+  en: An overturned cart, ripped sacks, the prints of small clawed feet in the ditch.
+  es: Una carreta volcada, sacos destripados, huellas de pequeños pies con garras en la cuneta.
+  de: Ein umgestürzter Karren, aufgeschlitzte Säcke, Spuren kleiner Krallenfüße im Graben.
+  ja: 横転した荷車、裂けた袋、溝には爪のある小さな足跡。
 - fr: Suivre les traces dans le fossé.
+  en: Follow the prints in the ditch.
+  es: Seguir las huellas de la cuneta.
+  de: Den Spuren im Graben folgen.
+  ja: 溝の足跡を追う。
 - fr: Elles mènent à un bosquet d'où monte une fumée maigre.
+  en: They lead to a copse from which thin smoke rises.
+  es: Llevan a un bosquecillo del que sube un humo ralo.
+  de: Sie führen zu einem Wäldchen, aus dem dünner Rauch aufsteigt.
+  ja: 足跡は、細い煙の上がる茂みへ続いている。
 - fr: Se cacher et attendre la prochaine attaque.
+  en: Hide and wait for the next attack.
+  es: Esconderse y esperar el próximo ataque.
+  de: Sich verstecken und auf den nächsten Überfall warten.
+  ja: 隠れて次の襲撃を待つ。
 - fr: Au crépuscule, des ricanements montent du bosquet voisin.
+  en: At dusk, sniggering rises from the nearby copse.
+  es: Al anochecer, se oyen risitas en el bosquecillo cercano.
+  de: In der Dämmerung dringt Gekicher aus dem nahen Wäldchen.
+  ja: 夕暮れ、近くの茂みからせせら笑いが聞こえてくる。
 - fr: Débusquer les gobelins du bosquet.
+  en: Flush the goblins out of the copse.
+  es: Sacar a los goblins del bosquecillo.
+  de: Die Goblins aus dem Wäldchen aufscheuchen.
+  ja: 茂みからゴブリンを追い出す。
 - fr: Ils vous ont vu. Les lances se dressent.
+  en: They have seen you. The spears go up.
+  es: Te han visto. Las lanzas se alzan.
+  de: Sie haben dich gesehen. Die Speere richten sich auf.
+  ja: 見つかった。槍が一斉に構えられる。
 - fr: « La route est de nouveau sûre ? Bien. » Rowena pousse une bourse vers vous.
+  en: “The road is safe again? Good.” Rowena pushes a purse towards you.
+  es: «¿El camino vuelve a ser seguro? Bien.» Rowena empuja una bolsa hacia ti.
+  de: „Die Straße ist wieder sicher? Gut.“ Rowena schiebt dir einen Beutel zu.
+  ja: 「街道はまた安全になったかい？よし」ロウェナが財布を押しやる。
 - fr: Médiation au marché
+  en: Mediation at the Market
+  es: Mediación en el mercado
+  de: Vermittlung auf dem Markt
+  ja: 市場の仲裁
 - fr: Calmer une dispute entre deux marchands (test de Charisme).
+  en: Settle a dispute between two merchants (Charisma check).
+  es: Calmar una disputa entre dos mercaderes (prueba de Carisma).
+  de: Einen Streit zwischen zwei Händlern schlichten (Charisma-Probe).
+  ja: 商人二人の口論を収める（魅力判定）。
 - fr: Aller au marché de Lysmont.
+  en: Go to Lysmont market.
+  es: Ir al mercado de Lysmont.
+  de: Zum Markt von Lysmont gehen.
+  ja: リスモンの市場へ行く。
 - fr: Un drapier et un épicier se disputent le même emplacement. Chacun jure qu'il était là le premier.
+  en: A draper and a grocer are fighting over the same pitch. Each swears he was there first.
+  es: Un pañero y un tendero se disputan el mismo puesto. Cada uno jura que llegó primero.
+  de: Ein Tuchhändler und ein Krämer streiten um denselben Standplatz. Jeder schwört, er sei zuerst da gewesen.
+  ja: 織物商と食料品商が同じ場所を争っている。どちらも自分が先だと言い張る。
 - fr: Écouter d'abord le drapier.
+  en: Listen to the draper first.
+  es: Escuchar primero al pañero.
+  de: Zuerst den Tuchhändler anhören.
+  ja: まず織物商の話を聞く。
 - fr: Il a un reçu… daté de l'an dernier.
+  en: He has a receipt… dated last year.
+  es: Tiene un recibo… con fecha del año pasado.
+  de: Er hat eine Quittung … vom letzten Jahr.
+  ja: 領収書がある……去年の日付だ。
 - fr: Écouter d'abord l'épicier.
+  en: Listen to the grocer first.
+  es: Escuchar primero al tendero.
+  de: Zuerst den Krämer anhören.
+  ja: まず食料品商の話を聞く。
 - fr: Il a des témoins… qui sont tous ses cousins.
+  en: He has witnesses… all of them his cousins.
+  es: Tiene testigos… y todos son primos suyos.
+  de: Er hat Zeugen … alles seine Vettern.
+  ja: 証人がいる……全員いとこだ。
 - fr: Trouver un accord entre les deux marchands.
+  en: Find an agreement between the two merchants.
+  es: Encontrar un acuerdo entre los dos mercaderes.
+  de: Eine Einigung zwischen den beiden Händlern finden.
+  ja: 二人の商人の折り合いをつける。
 - fr: La foule s'amasse. Il faut une solution que les deux puissent accepter sans perdre la face.
+  en: A crowd is gathering. You need a solution both can accept without losing face.
+  es: Se junta una multitud. Hace falta una solución que ambos puedan aceptar sin quedar mal.
+  de: Eine Menge sammelt sich. Es braucht eine Lösung, die beide annehmen können, ohne das Gesicht zu verlieren.
+  ja: 人だかりができてきた。二人とも面目を保てる解決策が要る。
 - fr: Proposer un accord
+  en: Propose an agreement
+  es: Proponer un acuerdo
+  de: Eine Einigung vorschlagen
+  ja: 折衷案を出す
 - fr: "Un jour sur deux chacun : ils se serrent la main en bougonnant."
+  en: "Every other day each: they shake hands, grumbling."
+  es: "Un día cada uno: se dan la mano refunfuñando."
+  de: "Jeder jeden zweiten Tag: Murrend geben sie sich die Hand."
+  ja: 一日交代。二人はぶつくさ言いながら握手する。
 - fr: "Le ton monte, un étal se renverse : la garde disperse tout le monde."
+  en: "Tempers rise, a stall is knocked over: the guard sends everyone away."
+  es: "El tono sube, se vuelca un puesto: la guardia dispersa a todo el mundo."
+  de: "Der Ton wird lauter, ein Stand kippt um: Die Wache schickt alle fort."
+  ja: 口論は激しくなり、屋台がひっくり返る。衛兵が全員を追い散らした。
 - fr: Les deux marchands ont déjà fait porter leur paiement à la Guilde.
+  en: The two merchants have already had their payment sent to the Guild.
+  es: Los dos mercaderes ya han enviado su pago al Gremio.
+  de: Die beiden Händler haben ihre Zahlung schon zur Gilde bringen lassen.
+  ja: 二人の商人は、もうギルドに代金を届けていた。
 - fr: Bandits de grand chemin
+  en: Highway Bandits
+  es: Bandidos de los caminos
+  de: Wegelagerer
+  ja: 街道の盗賊
 - fr: Escorter une caravane jusqu'au gué de Valmont.
+  en: Escort a caravan to Valmont Ford.
+  es: Escoltar una caravana hasta el vado de Valmont.
+  de: Eine Karawane bis zur Furt von Valmont begleiten.
+  ja: ヴァルモンの浅瀬まで隊商を護衛する。
 - fr: Rejoindre la caravane sur la place de Lysmont.
+  en: Join the caravan on Lysmont square.
+  es: Reunirse con la caravana en la plaza de Lysmont.
+  de: Die Karawane auf dem Platz von Lysmont treffen.
+  ja: リスモンの広場で隊商と合流する。
 - fr: Trois chariots bâchés, des mules nerveuses, un caravanier qui regarde sans cesse par-dessus son épaule.
+  en: Three covered wagons, nervous mules, a caravan leader who keeps glancing over his shoulder.
+  es: Tres carros con toldo, mulas nerviosas, un caravanero que no deja de mirar por encima del hombro.
+  de: Drei Planwagen, nervöse Maultiere, ein Karawanenführer, der ständig über die Schulter blickt.
+  ja: 幌馬車が三台、落ち着かないラバ、しきりに後ろを振り返る隊商の長。
 - fr: Prendre la route
+  en: Set off
+  es: Ponerse en camino
+  de: Aufbrechen
+  ja: 出発する
 - fr: Escorter la caravane jusqu'au gué de Valmont.
+  en: Escort the caravan to Valmont Ford.
+  es: Escoltar la caravana hasta el vado de Valmont.
+  de: Die Karawane bis zur Furt von Valmont begleiten.
+  ja: 隊商をヴァルモンの浅瀬まで護衛する。
 - fr: "Le gué est en vue. Les berges sont hautes : l'endroit rêvé pour une embuscade."
+  en: "The ford is in sight. The banks are high: a perfect spot for an ambush."
+  es: "El vado está a la vista. Las orillas son altas: el lugar soñado para una emboscada."
+  de: "Die Furt ist in Sicht. Die Ufer sind hoch: der ideale Ort für einen Hinterhalt."
+  ja: 浅瀬が見えてきた。両岸は高い。待ち伏せにはうってつけだ。
 - fr: Partir en éclaireur.
+  en: Scout ahead.
+  es: Adelantarse a explorar.
+  de: Vorausgehen und die Lage erkunden.
+  ja: 先に偵察に出る。
 - fr: Vous repérez des silhouettes couchées dans les roseaux.
+  en: You spot figures lying in the reeds.
+  es: Distingues siluetas tumbadas entre los juncos.
+  de: Du entdeckst Gestalten, die im Schilf liegen.
+  ja: 葦の中に伏せた人影を見つける。
 - fr: Rester près des chariots.
+  en: Stay close to the wagons.
+  es: Quedarse cerca de los carros.
+  de: Bei den Wagen bleiben.
+  ja: 馬車のそばにいる。
 - fr: Vous gardez les mules calmes. Un sifflement part des roseaux.
+  en: You keep the mules calm. A whistle comes from the reeds.
+  es: Mantienes tranquilas a las mulas. Un silbido sale de los juncos.
+  de: Du hältst die Maultiere ruhig. Aus dem Schilf ertönt ein Pfiff.
+  ja: ラバをなだめていると、葦の中から口笛が響く。
 - fr: Repousser les bandits au gué.
+  en: Drive back the bandits at the ford.
+  es: Rechazar a los bandidos en el vado.
+  de: Die Banditen an der Furt zurückschlagen.
+  ja: 浅瀬で盗賊を撃退する。
 - fr: « La bourse ou la vie ! » Ils sortent des roseaux, l'eau jusqu'aux genoux.
+  en: “Your money or your life!” They come out of the reeds, knee-deep in water.
+  es: «¡La bolsa o la vida!» Salen de los juncos, con el agua hasta las rodillas.
+  de: „Geld oder Leben!“ Sie kommen aus dem Schilf, bis zu den Knien im Wasser.
+  ja: 「金か命か！」膝まで水に浸かりながら、葦の中から現れる。
 - fr: Le caravanier a laissé une lettre de remerciement et la prime convenue.
+  en: The caravan leader has left a thank-you letter and the agreed payment.
+  es: El caravanero ha dejado una carta de agradecimiento y la prima acordada.
+  de: Der Karawanenführer hat einen Dankesbrief und die vereinbarte Prämie hinterlassen.
+  ja: 隊商の長が、礼状と約束の報酬を残していった。
 - fr: Le nid sous la crypte
+  en: The Nest Beneath the Crypt
+  es: El nido bajo la cripta
+  de: Das Nest unter der Krypta
+  ja: 地下墓所の下の巣
 - fr: Nettoyer un nid d'araignées géantes.
+  en: Clear out a nest of giant spiders.
+  es: Limpiar un nido de arañas gigantes.
+  de: Ein Nest von Riesenspinnen ausräumen.
+  ja: 大グモの巣を片づける。
 - fr: Descendre au nid, sous la Crypte de la Fontaine.
+  en: Go down to the nest beneath the Fountain Crypt.
+  es: Bajar al nido, bajo la Cripta de la Fuente.
+  de: Zum Nest unter der Brunnenkrypta hinabsteigen.
+  ja: 泉の地下墓所の下にある巣へ下りる。
 - fr: Le boyau est tapissé de toiles épaisses comme des draps. Quelque chose remue au fond.
+  en: The tunnel is lined with webs as thick as sheets. Something stirs at the far end.
+  es: El túnel está tapizado de telarañas gruesas como sábanas. Algo se mueve al fondo.
+  de: Der Gang ist mit Netzen ausgekleidet, dick wie Laken. Hinten bewegt sich etwas.
+  ja: 通路は敷布のように厚い蜘蛛の巣で覆われている。奥で何かが動く。
 - fr: Brûler les toiles pour dégager le passage.
+  en: Burn the webs to clear the way.
+  es: Quemar las telarañas para abrir paso.
+  de: Die Netze verbrennen, um den Weg freizumachen.
+  ja: 巣を焼いて道を開く。
 - fr: Les toiles se consument en crépitant. Le fond du boyau s'agite.
+  en: The webs burn away with a crackle. The end of the tunnel stirs.
+  es: Las telarañas arden crepitando. El fondo del túnel se agita.
+  de: Die Netze verbrennen knisternd. Hinten im Gang wird es unruhig.
+  ja: 巣がぱちぱちと燃え尽きる。通路の奥がざわめく。
 - fr: Avancer en les écartant à la lame.
+  en: Move forward, parting them with your blade.
+  es: Avanzar apartándolas con la hoja.
+  de: Vorrücken und sie mit der Klinge zerteilen.
+  ja: 刃でかき分けて進む。
 - fr: Vous progressez lentement. Des fils vibrent sous vos pas.
+  en: You advance slowly. Threads vibrate under your feet.
+  es: Avanzas despacio. Unos hilos vibran bajo tus pasos.
+  de: Du kommst langsam voran. Fäden vibrieren unter deinen Schritten.
+  ja: ゆっくり進む。足元で糸が震える。
 - fr: Détruire le nid.
+  en: Destroy the nest.
+  es: Destruir el nido.
+  de: Das Nest zerstören.
+  ja: 巣を破壊する。
 - fr: Huit yeux, puis seize, puis davantage.
+  en: Eight eyes, then sixteen, then more.
+  es: Ocho ojos, luego dieciséis, luego más.
+  de: Acht Augen, dann sechzehn, dann noch mehr.
+  ja: 八つの目、十六の目、さらに増えていく。
 - fr: Rowena fronce le nez. « Lavez-vous. Ensuite, la prime. »
+  en: Rowena wrinkles her nose. “Wash first. Then you get the bounty.”
+  es: Rowena arruga la nariz. «Lávate. Luego, la prima.»
+  de: Rowena rümpft die Nase. „Erst waschen. Dann die Prämie.“
+  ja: ロウェナが鼻にしわを寄せる。「まず洗っておいで。報酬はそれからだ」
 - fr: Rats dans les égouts
+  en: Rats in the Sewers
+  es: Ratas en las alcantarillas
+  de: Ratten in der Kanalisation
+  ja: 下水道のネズミ
 - fr: Les égouts sous la place de Lysmont grouillent de rats géants et de gelées.
+  en: The sewers beneath Lysmont square are crawling with giant rats and jellies.
+  es: Las alcantarillas bajo la plaza de Lysmont están plagadas de ratas gigantes y gelatinas.
+  de: In der Kanalisation unter dem Platz von Lysmont wimmelt es von Riesenratten und Glibbern.
+  ja: リスモンの広場の下の下水道に、大ネズミとゼリーがうようよしている。
 - fr: Descendre dans les égouts de Lysmont.
+  en: Go down into the sewers of Lysmont.
+  es: Bajar a las alcantarillas de Lysmont.
+  de: In die Kanalisation von Lysmont hinabsteigen.
+  ja: リスモンの下水道へ下りる。
 - fr: Deux galeries partent de l'escalier. À gauche, des couinements. À droite, un clapotis gluant.
+  en: Two tunnels lead off from the stairs. On the left, squeaking. On the right, a sticky lapping.
+  es: De la escalera salen dos galerías. A la izquierda, chillidos. A la derecha, un chapoteo viscoso.
+  de: Von der Treppe gehen zwei Gänge ab. Links Quieken. Rechts ein klebriges Plätschern.
+  ja: 階段から通路が二本。左からは鳴き声、右からはねばつく水音。
 - fr: Prendre à gauche.
+  en: Go left.
+  es: Ir a la izquierda.
+  de: Nach links gehen.
+  ja: 左へ行く。
 - fr: Des dizaines de petits yeux rouges reculent devant votre torche… puis s'arrêtent.
+  en: Dozens of little red eyes back away from your torch… then stop.
+  es: Decenas de ojillos rojos retroceden ante tu antorcha… y luego se detienen.
+  de: Dutzende kleine rote Augen weichen vor deiner Fackel zurück … dann bleiben sie stehen.
+  ja: 何十もの小さな赤い目が松明から後ずさり……そして止まる。
 - fr: Prendre à droite.
+  en: Go right.
+  es: Ir a la derecha.
+  de: Nach rechts gehen.
+  ja: 右へ行く。
 - fr: Une masse translucide glisse le long du mur, et les rats la suivent.
+  en: A translucent mass slides along the wall, and the rats follow it.
+  es: Una masa translúcida se desliza por la pared, y las ratas la siguen.
+  de: Eine durchscheinende Masse gleitet die Wand entlang, und die Ratten folgen ihr.
+  ja: 半透明の塊が壁を滑り、ネズミたちが後に続く。
 - fr: Nettoyer la galerie.
+  en: Clear the tunnel.
+  es: Limpiar la galería.
+  de: Den Gang säubern.
+  ja: 通路を掃除する。
 - fr: Ils sont plus gros que des chats. Et ils ont faim.
+  en: They are bigger than cats. And they are hungry.
+  es: Son más grandes que gatos. Y tienen hambre.
+  de: Sie sind größer als Katzen. Und sie haben Hunger.
+  ja: 猫より大きい。しかも腹を空かせている。
 - fr: « Les égouts ? Déjà ? » Rowena a presque l'air impressionnée.
+  en: “The sewers? Already?” Rowena looks almost impressed.
+  es: «¿Las alcantarillas? ¿Ya?» Rowena parece casi impresionada.
+  de: „Die Kanalisation? Schon fertig?“ Rowena wirkt fast beeindruckt.
+  ja: 「下水道？もう終わったのかい？」ロウェナが少し感心したような顔をする。
 - fr: Les sangliers des champs
+  en: The Boars of the Fields
+  es: Los jabalíes de los campos
+  de: Die Eber der Felder
+  ja: 畑のイノシシ
 - fr: Deux sangliers ravagent les champs de blé au nord de la capitale.
+  en: Two boars are ravaging the wheat fields north of the capital.
+  es: Dos jabalíes arrasan los trigales al norte de la capital.
+  de: Zwei Eber verwüsten die Weizenfelder nördlich der Hauptstadt.
+  ja: 二頭のイノシシが王都の北の麦畑を荒らしている。
 - fr: Aller aux champs de blé du nord.
+  en: Go to the northern wheat fields.
+  es: Ir a los trigales del norte.
+  de: Zu den nördlichen Weizenfeldern gehen.
+  ja: 北の麦畑へ行く。
 - fr: Le blé est couché en larges sillons. Le fermier vous montre une haie défoncée.
+  en: The wheat is flattened in wide furrows. The farmer shows you a broken hedge.
+  es: El trigo está tumbado en anchos surcos. El granjero te enseña un seto destrozado.
+  de: Der Weizen ist in breiten Bahnen niedergedrückt. Der Bauer zeigt dir eine zerstörte Hecke.
+  ja: 麦が幅広くなぎ倒されている。農夫が壊れた生け垣を見せる。
 - fr: Se poster près de la haie.
+  en: Keep watch by the hedge.
+  es: Apostarse junto al seto.
+  de: Sich an der Hecke auf die Lauer legen.
+  ja: 生け垣のそばで見張る。
 - fr: Vers le soir, la haie tremble.
+  en: Towards evening, the hedge shakes.
+  es: Al caer la tarde, el seto tiembla.
+  de: Gegen Abend erzittert die Hecke.
+  ja: 夕方、生け垣が揺れる。
 - fr: Suivre les sillons jusqu'à la mare.
+  en: Follow the furrows to the pond.
+  es: Seguir los surcos hasta la charca.
+  de: Den Bahnen bis zum Tümpel folgen.
+  ja: なぎ倒された跡を池まで追う。
 - fr: Deux masses sombres se vautrent dans la boue.
+  en: Two dark shapes are wallowing in the mud.
+  es: Dos masas oscuras se revuelcan en el barro.
+  de: Zwei dunkle Massen suhlen sich im Schlamm.
+  ja: 黒い巨体が二つ、泥の中を転げ回っている。
 - fr: Chasser les sangliers.
+  en: Hunt the boars.
+  es: Cazar los jabalíes.
+  de: Die Eber jagen.
+  ja: イノシシを狩る。
 - fr: Ils grattent le sol, tête basse. Ils vont charger.
+  en: They paw the ground, heads low. They are about to charge.
+  es: Escarban el suelo, con la cabeza gacha. Van a embestir.
+  de: Sie scharren mit gesenktem Kopf. Gleich greifen sie an.
+  ja: 頭を下げて地面をかいている。来るぞ。
 - fr: Le fermier a fait porter des provisions en plus de la prime.
+  en: The farmer has sent provisions on top of the payment.
+  es: El granjero ha enviado provisiones además de la prima.
+  de: Der Bauer hat zusätzlich zur Prämie Vorräte bringen lassen.
+  ja: 農夫は報酬に加えて食料も届けてくれた。
 - fr: La grotte aux chauves-souris
+  en: The Bat Cave
+  es: La cueva de los murciélagos
+  de: Die Fledermaushöhle
+  ja: コウモリの洞窟
 - fr: "Des mineurs refusent de retourner au travail : la grotte est infestée."
+  en: "Miners refuse to go back to work: the cave is infested."
+  es: "Unos mineros se niegan a volver al trabajo: la cueva está infestada."
+  de: "Bergleute weigern sich, wieder an die Arbeit zu gehen: Die Höhle ist verseucht."
+  ja: 鉱夫たちが仕事に戻りたがらない。洞窟がコウモリだらけなのだ。
 - fr: Aller à la grotte des mineurs.
+  en: Go to the miners' cave.
+  es: Ir a la cueva de los mineros.
+  de: Zur Höhle der Bergleute gehen.
+  ja: 鉱夫の洞窟へ行く。
 - fr: Les mineurs attendent dehors, pioches posées. Du plafond de la galerie pendent des grappes sombres.
+  en: The miners are waiting outside, picks laid down. Dark clusters hang from the ceiling of the tunnel.
+  es: Los mineros esperan fuera, con los picos en el suelo. Del techo de la galería cuelgan racimos oscuros.
+  de: Die Bergleute warten draußen, die Hacken abgelegt. Von der Stollendecke hängen dunkle Trauben.
+  ja: 鉱夫たちはつるはしを置き、外で待っている。坑道の天井から黒い房がぶら下がっている。
 - fr: Entrer avec une torche.
+  en: Go in with a torch.
+  es: Entrar con una antorcha.
+  de: Mit einer Fackel hineingehen.
+  ja: 松明を持って入る。
 - fr: "La lumière les réveille d'un coup : un nuage d'ailes."
+  en: "The light wakes them all at once: a cloud of wings."
+  es: "La luz los despierta de golpe: una nube de alas."
+  de: "Das Licht weckt sie auf einen Schlag: eine Wolke aus Flügeln."
+  ja: 光で一斉に目を覚ました。翼の雲だ。
 - fr: Entrer dans le noir, sans un bruit.
+  en: Go in in the dark, without a sound.
+  es: Entrar a oscuras, sin un ruido.
+  de: Im Dunkeln hineingehen, ohne ein Geräusch.
+  ja: 暗闇の中、音もなく入る。
 - fr: Vous arrivez sous la colonie avant qu'elle ne s'éveille.
+  en: You get beneath the colony before it wakes.
+  es: Llegas bajo la colonia antes de que despierte.
+  de: Du bist unter der Kolonie, bevor sie erwacht.
+  ja: 群れが目を覚ます前に、その真下までたどり着く。
 - fr: Chasser la colonie.
+  en: Drive out the colony.
+  es: Expulsar a la colonia.
+  de: Die Kolonie vertreiben.
+  ja: 群れを追い払う。
 - fr: Des cris stridents résonnent sous la voûte.
+  en: Shrill cries echo beneath the vault.
+  es: Unos chillidos estridentes resuenan bajo la bóveda.
+  de: Schrille Schreie hallen durch das Gewölbe.
+  ja: 甲高い叫びが天井に響く。
 - fr: Les mineurs sont retournés au travail. La prime est prête.
+  en: The miners have gone back to work. The bounty is ready.
+  es: Los mineros han vuelto al trabajo. La prima está lista.
+  de: Die Bergleute sind wieder an der Arbeit. Die Prämie liegt bereit.
+  ja: 鉱夫たちは仕事に戻った。報酬の用意もできている。
 - fr: Épreuve du rang C
+  en: Rank C Trial
+  es: Prueba de rango C
+  de: Bewährung für Rang C
+  ja: Cランクの試練
 - fr: "Escorter, enquêter, puis affronter le maître d'armes : la Guilde veut voir tout ce que vous savez faire."
+  en: "Escort, investigate, then face the master-at-arms: the Guild wants to see everything you can do."
+  es: "Escoltar, investigar y luego enfrentarse al maestro de armas: el Gremio quiere ver todo lo que sabes hacer."
+  de: "Begleiten, ermitteln und dann gegen den Waffenmeister antreten: Die Gilde will alles sehen, was du kannst."
+  ja: 護衛し、調査し、最後は武術師範と対決。ギルドは実力のすべてを見たがっている。
 - fr: Escorter le chariot de la Guilde sur la route du nord.
+  en: Escort the Guild's wagon on the north road.
+  es: Escoltar el carro del Gremio por el camino del norte.
+  de: Den Wagen der Gilde auf der Nordstraße begleiten.
+  ja: 北街道でギルドの馬車を護衛する。
 - fr: Un chariot bâché, deux mules, et un cocher qui ne dit pas ce qu'il transporte. À mi-chemin, un arbre barre la route.
+  en: A covered wagon, two mules, and a driver who won't say what he is carrying. Halfway there, a tree blocks the road.
+  es: Un carro con toldo, dos mulas y un cochero que no dice qué transporta. A medio camino, un árbol corta el paso.
+  de: Ein Planwagen, zwei Maultiere und ein Kutscher, der nicht verrät, was er befördert. Auf halbem Weg versperrt ein Baum die Straße.
+  ja: 幌馬車、ラバ二頭、積み荷を明かさない御者。道の半ばで、倒木が行く手をふさいでいる。
 - fr: Dégager l'arbre en gardant un œil sur les fossés.
+  en: Clear the tree while keeping an eye on the ditches.
+  es: Apartar el árbol sin perder de vista las cunetas.
+  de: Den Baum wegräumen und dabei die Gräben im Auge behalten.
+  ja: 溝に気を配りながら木をどける。
 - fr: Rien ne bouge. Le cocher note quelque chose dans un carnet.
+  en: Nothing moves. The driver jots something down in a notebook.
+  es: Nada se mueve. El cochero anota algo en una libreta.
+  de: Nichts rührt sich. Der Kutscher notiert etwas in ein Büchlein.
+  ja: 何も動かない。御者が手帳に何か書き留める。
 - fr: Faire le tour par le champ, chariot compris.
+  en: Go around through the field, wagon and all.
+  es: Rodear por el campo, con carro y todo.
+  de: Mitsamt dem Wagen über das Feld ausweichen.
+  ja: 馬車ごと畑を回り込む。
 - fr: Les mules protestent, mais le chariot passe. Le cocher note quelque chose dans un carnet.
+  en: The mules protest, but the wagon gets through. The driver jots something down in a notebook.
+  es: Las mulas protestan, pero el carro pasa. El cochero anota algo en una libreta.
+  de: Die Maultiere protestieren, aber der Wagen kommt durch. Der Kutscher notiert etwas in ein Büchlein.
+  ja: ラバは不満げだが、馬車は通り抜けた。御者が手帳に何か書き留める。
 - fr: Retrouver le colis « volé » dans le quartier des Tanneurs.
+  en: Find the “stolen” parcel in the Tanners' Quarter.
+  es: Encontrar el paquete «robado» en el Barrio de los Curtidores.
+  de: Das „gestohlene“ Paket im Gerberviertel finden.
+  ja: 皮なめし街で「盗まれた」荷物を見つける。
 - fr: "Le colis du chariot a disparu pendant la nuit. Les traces mènent aux ruelles des Tanneurs : à vous de trouver qui ment."
+  en: "The parcel vanished from the wagon during the night. The trail leads to the alleys of the Tanners' Quarter: it's up to you to find out who is lying."
+  es: "El paquete del carro ha desaparecido durante la noche. El rastro lleva a las callejuelas de los Curtidores: te toca averiguar quién miente."
+  de: "Das Paket ist in der Nacht vom Wagen verschwunden. Die Spuren führen in die Gassen des Gerberviertels: Finde heraus, wer lügt."
+  ja: 夜のうちに馬車の荷物が消えた。跡は皮なめし街の路地へ。誰が嘘をついているのか、突き止めよう。
 - fr: Mener l'enquête
+  en: Investigate
+  es: Investigar
+  de: Ermittlungen aufnehmen
+  ja: 調査する
 - fr: "Le « voleur » est un commis de la Guilde : tout était arrangé, et vous l'avez compris."
+  en: "The “thief” is a Guild clerk: it was all staged, and you worked it out."
+  es: "El «ladrón» es un empleado del Gremio: todo estaba preparado, y lo has descubierto."
+  de: "Der „Dieb“ ist ein Gehilfe der Gilde: Alles war arrangiert, und du hast es durchschaut."
+  ja: 「泥棒」はギルドの職員だった。すべて仕組まれた試験だと見抜いた。
 - fr: Vous accusez la mauvaise personne. La Guilde vous fera repasser l'épreuve.
+  en: You accuse the wrong person. The Guild will make you retake the trial.
+  es: Acusas a la persona equivocada. El Gremio te hará repetir la prueba.
+  de: Du beschuldigst die falsche Person. Die Gilde lässt dich die Bewährung wiederholen.
+  ja: 無実の人を責めてしまった。試練はやり直しだ。
 - fr: Affronter le maître d'armes à l'arène.
+  en: Face the master-at-arms in the arena.
+  es: Enfrentarse al maestro de armas en la arena.
+  de: In der Arena gegen den Waffenmeister antreten.
+  ja: 闘技場で武術師範と対決する。
 - fr: Corvan Elsterre vous attend au centre du sable, l'épée déjà tirée. « Dernière partie. Montrez-moi. »
+  en: Corvan Elsterre is waiting in the middle of the sand, sword already drawn. “Last part. Show me.”
+  es: Corvan Elsterre te espera en el centro de la arena, con la espada ya desenvainada. «Última parte. Demuéstramelo.»
+  de: Corvan Elsterre wartet mitten im Sand auf dich, das Schwert schon gezogen. „Letzter Teil. Zeig es mir.“
+  ja: コルヴァン・エルステールが砂の中央で、すでに剣を抜いて待っている。「最後の試験だ。見せてみろ」
 - fr: Revenir à la Guilde pour la cérémonie.
+  en: Return to the Guild for the ceremony.
+  es: Volver al Gremio para la ceremonia.
+  de: Zur Zeremonie in die Gilde zurückkehren.
+  ja: 式のためギルドに戻る。
 - fr: Tout le hall s'est tu. Dame Rowena tient une carte d'argent entre deux doigts.
+  en: The whole hall has fallen silent. Lady Rowena holds a silver card between two fingers.
+  es: Toda la sala ha callado. Dama Rowena sostiene una tarjeta de plata entre dos dedos.
+  de: Die ganze Halle ist verstummt. Dame Rowena hält eine silberne Karte zwischen zwei Fingern.
+  ja: 広間が静まり返る。ロウェナ夫人が二本の指で銀のカードを掲げている。
 - fr: Recevoir son rang
+  en: Receive your rank
+  es: Recibir el rango
+  de: Den Rang entgegennehmen
+  ja: ランクを授かる

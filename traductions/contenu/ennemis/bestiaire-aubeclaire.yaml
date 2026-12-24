@@ -1,35 +1,167 @@
 # Textes de content/ennemis/bestiaire-aubeclaire.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Gelée verte
+  en: Green Jelly
+  es: Gelatina verde
+  de: Grüner Glibber
+  ja: グリーンゼリー
 - fr: Petite gelée verte qui rebondit. Inoffensive… en petit nombre.
+  en: A small, bouncing green jelly. Harmless… in small numbers.
+  es: Pequeña gelatina verde que rebota. Inofensiva… en pequeñas cantidades.
+  de: Kleiner grüner Glibber, der herumhüpft. Harmlos … in kleiner Zahl.
+  ja: 跳ねる小さな緑のゼリー。無害……数が少なければ。
 - fr: Éclaboussure acide
+  en: Acid Splash
+  es: Salpicadura ácida
+  de: Säurespritzer
+  ja: 酸の飛沫
 - fr: éclabousse {cible} d'une giclée acide
+  en: splashes {cible} with a spurt of acid
+  es: salpica a {cible} con un chorro ácido
+  de: bespritzt {cible} mit einem Schwall Säure
+  ja: "{cible}に酸を浴びせる"
 - fr: Engloutissement
+  en: Engulf
+  es: Engullimiento
+  de: Umschließen
+  ja: まとわりつき
 - fr: s'étale sur les jambes de {cible}
+  en: spreads over {cible}'s legs
+  es: se extiende sobre las piernas de {cible}
+  de: breitet sich über die Beine von {cible} aus
+  ja: "{cible}の足にべっとりまとわりつく"
 - fr: Rat géant
+  en: Giant Rat
+  es: Rata gigante
+  de: Riesenratte
+  ja: 大ネズミ
 - fr: Rat brun de la taille d'un chat, queue rose.
+  en: A brown rat the size of a cat, with a pink tail.
+  es: Rata parda del tamaño de un gato, con la cola rosa.
+  de: Braune Ratte, so groß wie eine Katze, mit rosa Schwanz.
+  ja: 猫ほどもある茶色いネズミ。尻尾はピンク色。
 - fr: Morsure
+  en: Bite
+  es: Mordisco
+  de: Biss
+  ja: 噛みつき
 - fr: mord {cible} au mollet
+  en: bites {cible} on the calf
+  es: muerde a {cible} en la pantorrilla
+  de: beißt {cible} in die Wade
+  ja: "{cible}のふくらはぎに噛みつく"
 - fr: Griffure
+  en: Scratch
+  es: Arañazo
+  de: Kratzer
+  ja: ひっかき
 - fr: griffe {cible} en lui grimpant dessus
+  en: scratches {cible} while climbing all over them
+  es: araña a {cible} mientras se le sube encima
+  de: kratzt {cible} und klettert dabei an {cible} hoch
+  ja: "{cible}によじ登りながらひっかく"
 - fr: Morsure infectée
+  en: Infected Bite
+  es: Mordisco infectado
+  de: Infizierter Biss
+  ja: 病の牙
 - fr: Une morsure qui peut empoisonner.
+  en: A bite that can poison.
+  es: Un mordisco que puede envenenar.
+  de: Ein Biss, der vergiften kann.
+  ja: 毒を与えることがある噛みつき。
 - fr: Chauve-souris des cavernes
+  en: Cave Bat
+  es: Murciélago de las cavernas
+  de: Höhlenfledermaus
+  ja: 洞窟コウモリ
 - fr: Rapide et difficile à toucher.
+  en: Fast and hard to hit.
+  es: Rápido y difícil de golpear.
+  de: Schnell und schwer zu treffen.
+  ja: 素早く、当てにくい。
 - fr: Piqué
+  en: Dive
+  es: Picado
+  de: Sturzflug
+  ja: 急降下
 - fr: fond en piqué sur {cible}
+  en: dives at {cible}
+  es: se lanza en picado sobre {cible}
+  de: stürzt sich auf {cible}
+  ja: "{cible}めがけて急降下する"
 - fr: Morsure au cou
+  en: Neck Bite
+  es: Mordisco en el cuello
+  de: Biss in den Hals
+  ja: 首への噛みつき
 - fr: mord {cible} au cou avant de s'envoler
+  en: bites {cible} on the neck before flying off
+  es: muerde a {cible} en el cuello antes de alzar el vuelo
+  de: beißt {cible} in den Hals und fliegt davon
+  ja: "{cible}の首に噛みつき、飛び去る"
 - fr: Cri ultrasonique
+  en: Ultrasonic Shriek
+  es: Chillido ultrasónico
+  de: Ultraschallschrei
+  ja: 超音波の叫び
 - fr: Peut étourdir une cible.
+  en: Can stun a target.
+  es: Puede aturdir a un objetivo.
+  de: Kann ein Ziel betäuben.
+  ja: 対象を気絶させることがある。
 - fr: Sanglier des plaines
+  en: Plains Boar
+  es: Jabalí de las llanuras
+  de: Steppeneber
+  ja: 平原イノシシ
 - fr: Sanglier brun aux défenses blanches. Il charge.
+  en: A brown boar with white tusks. It charges.
+  es: Jabalí pardo de colmillos blancos. Embiste.
+  de: Brauner Eber mit weißen Hauern. Er greift im Sturm an.
+  ja: 白い牙の茶色いイノシシ。突進してくる。
 - fr: Coup de boutoir
+  en: Ram
+  es: Embestida
+  de: Rammstoß
+  ja: 頭突き
 - fr: charge {cible} tête baissée
+  en: charges {cible} head down
+  es: carga contra {cible} con la cabeza gacha
+  de: rammt {cible} mit gesenktem Kopf
+  ja: 頭を下げて{cible}に突っ込む
 - fr: Coup de défenses
+  en: Tusk Strike
+  es: Golpe de colmillos
+  de: Hauerstoß
+  ja: 牙の一撃
 - fr: embroche presque {cible} de ses défenses
+  en: nearly skewers {cible} with its tusks
+  es: casi ensarta a {cible} con los colmillos
+  de: spießt {cible} beinahe mit den Hauern auf
+  ja: "{cible}を牙で串刺しにしかける"
 - fr: Charge
+  en: Charge
+  es: Carga
+  de: Sturmangriff
+  ja: 突進
 - fr: Une charge brutale.
+  en: A brutal charge.
+  es: Una carga brutal.
+  de: Ein brutaler Sturmangriff.
+  ja: 荒々しい突進。
 - fr: Les égouts de Lysmont
+  en: The Sewers of Lysmont
+  es: Las alcantarillas de Lysmont
+  de: Die Kanalisation von Lysmont
+  ja: リスモンの下水道
 - fr: La grotte aux chauves-souris
+  en: The Bat Cave
+  es: La cueva de los murciélagos
+  de: Die Fledermaushöhle
+  ja: コウモリの洞窟
 - fr: Les sangliers des champs
+  en: The Boars of the Fields
+  es: Los jabalíes de los campos
+  de: Die Eber der Felder
+  ja: 畑のイノシシ

@@ -1,36 +1,172 @@
 # Textes de content/ennemis/invocations.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Loup spectral
+  en: Spectral Wolf
+  es: Lobo espectral
+  de: Geisterwolf
+  ja: 霊狼
 - fr: Morsure spectrale
+  en: Spectral Bite
+  es: Mordisco espectral
+  de: Geisterbiss
+  ja: 霊狼の牙
 - fr: traverse {cible} d'une morsure glacée
+  en: pierces {cible} with an icy bite
+  es: atraviesa a {cible} con un mordisco helado
+  de: durchdringt {cible} mit einem eisigen Biss
+  ja: 凍てつく牙で{cible}を貫く
 - fr: Griffes d'éther
+  en: Ether Claws
+  es: Garras de éter
+  de: Ätherkrallen
+  ja: エーテルの爪
 - fr: lacère {cible} de ses griffes translucides
+  en: lacerates {cible} with its translucent claws
+  es: lacera a {cible} con sus garras translúcidas
+  de: zerfetzt {cible} mit seinen durchscheinenden Krallen
+  ja: 透きとおる爪で{cible}を引き裂く
 - fr: Golem de pierre
+  en: Stone Golem
+  es: Gólem de piedra
+  de: Steingolem
+  ja: ストーンゴーレム
 - fr: Poing de pierre
+  en: Stone Fist
+  es: Puño de piedra
+  de: Steinfaust
+  ja: 石の拳
 - fr: écrase son poing sur {cible}
+  en: crushes {cible} with its fist
+  es: aplasta a {cible} con el puño
+  de: schmettert seine Faust auf {cible}
+  ja: 拳を{cible}に叩きつける
 - fr: Bousculade
+  en: Shove
+  es: Empellón
+  de: Rempler
+  ja: 体当たり
 - fr: bouscule {cible} de tout son poids
+  en: shoves {cible} with all its weight
+  es: empuja a {cible} con todo su peso
+  de: rempelt {cible} mit seinem ganzen Gewicht an
+  ja: 全体重で{cible}にぶつかる
 - fr: Grondement
+  en: Rumble
+  es: Rugido
+  de: Grollen
+  ja: 地鳴り
 - fr: Provoque tous les ennemis.
+  en: Taunts all enemies.
+  es: Provoca a todos los enemigos.
+  de: Provoziert alle Feinde.
+  ja: 敵全体を挑発する。
 - fr: Feu follet
+  en: Will-o'-the-Wisp
+  es: Fuego fatuo
+  de: Irrlicht
+  ja: 鬼火
 - fr: Flammèche
+  en: Flamelet
+  es: Llamita
+  de: Flämmchen
+  ja: 小さな炎
 - fr: crache une flammèche sur {cible}
+  en: spits a flamelet at {cible}
+  es: escupe una llamita a {cible}
+  de: spuckt ein Flämmchen auf {cible}
+  ja: "{cible}に小さな炎を吐く"
 - fr: Étincelles
+  en: Sparks
+  es: Chispas
+  de: Funken
+  ja: 火花
 - fr: crible {cible} d'étincelles
+  en: showers {cible} with sparks
+  es: acribilla a {cible} a chispas
+  de: übersät {cible} mit Funken
+  ja: "{cible}に火花を浴びせる"
 - fr: Colosse de pierre
+  en: Stone Colossus
+  es: Coloso de piedra
+  de: Steinkoloss
+  ja: 石の巨像
 - fr: Poing du colosse
+  en: Fist of the Colossus
+  es: Puño del coloso
+  de: Faust des Kolosses
+  ja: 巨像の拳
 - fr: abat un poing énorme sur {cible}
+  en: brings a huge fist down on {cible}
+  es: descarga un puño enorme sobre {cible}
+  de: lässt eine riesige Faust auf {cible} niedersausen
+  ja: 巨大な拳を{cible}に振り下ろす
 - fr: Écrasement
+  en: Crush
+  es: Aplastamiento
+  de: Zermalmen
+  ja: 踏み潰し
 - fr: tente d'écraser {cible} sous son pied
+  en: tries to crush {cible} underfoot
+  es: intenta aplastar a {cible} bajo su pie
+  de: versucht, {cible} unter seinem Fuß zu zermalmen
+  ja: "{cible}を足で踏み潰そうとする"
 - fr: Tourelle mécanique
+  en: Mechanical Turret
+  es: Torreta mecánica
+  de: Mechanischer Geschützturm
+  ja: 機械砲台
 - fr: Carreau
+  en: Bolt
+  es: Virote
+  de: Bolzen
+  ja: ボルト
 - fr: tire un carreau sur {cible}
+  en: fires a bolt at {cible}
+  es: dispara un virote a {cible}
+  de: schießt einen Bolzen auf {cible}
+  ja: "{cible}にボルトを撃つ"
 - fr: Rafale de billes
+  en: Hail of Pellets
+  es: Ráfaga de bolas
+  de: Kugelhagel
+  ja: 鉄球の連射
 - fr: crible {cible} de billes d'acier
+  en: riddles {cible} with steel pellets
+  es: acribilla a {cible} con bolas de acero
+  de: durchsiebt {cible} mit Stahlkugeln
+  ja: "{cible}に鋼の球を浴びせる"
 - fr: Wyrm ancestral
+  en: Ancestral Wyrm
+  es: Sierpe ancestral
+  de: Uralter Wyrm
+  ja: 古のワーム
 - fr: Crocs de braise
+  en: Ember Fangs
+  es: Colmillos de brasa
+  de: Glutfänge
+  ja: 熾火の牙
 - fr: referme ses crocs brûlants sur {cible}
+  en: closes its burning fangs on {cible}
+  es: cierra sus colmillos ardientes sobre {cible}
+  de: schlägt seine glühenden Fänge in {cible}
+  ja: 燃える牙を{cible}に食い込ませる
 - fr: Coup de queue
+  en: Tail Swipe
+  es: Coletazo
+  de: Schwanzhieb
+  ja: 尾の一撃
 - fr: balaie {cible} d'un coup de queue écailleuse
+  en: sweeps {cible} with its scaly tail
+  es: barre a {cible} con su cola escamosa
+  de: fegt {cible} mit seinem Schuppenschwanz weg
+  ja: 鱗の尾で{cible}をなぎ払う
 - fr: Souffle ancestral
+  en: Ancestral Breath
+  es: Aliento ancestral
+  de: Uralter Odem
+  ja: 古の息吹
 - fr: Un torrent de flammes sur tous les ennemis.
+  en: A torrent of flames over all enemies.
+  es: Un torrente de llamas sobre todos los enemigos.
+  de: Ein Flammenstrom über alle Feinde.
+  ja: 敵全体を襲う炎の奔流。

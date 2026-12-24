@@ -55,12 +55,16 @@ const page = await navigateur.newPage({ viewport: { width: 1280, height: 900 } }
 page.on('pageerror', (e) => erreurs.push(e.message));
 
 // ── Un combat par classe
+/** Le combat est dessiné (héros et calque de race) : on l'attend vraiment, le chargement dépend de la machine. */
+const combatAffiche = () => page.waitForFunction(() => (window.__velmarisCombat?.calques() ?? []).length > 0, null, { timeout: 30000 });
+
 for (const [i, classe] of Object.keys(c.classes).entries()) {
   const race = RACES[i % RACES.length];
   const fichier = sauvegardeCombat(classe, race, CONTRATS[i % CONTRATS.length]);
   await page.goto(url);
   await page.locator('input[type="file"]').setInputFiles(fichier);
   await page.locator('section.combat canvas').waitFor({ timeout: 10000 });
+  await combatAffiche();
   await page.waitForTimeout(2500); // chargement des planches et entrée des combattants
   await page.locator('section.combat').screenshot({ path: join(dossier, `combat-${classe}-${race}.png`) });
   console.log(`✔ combat : ${classe} (${race})`);
@@ -94,6 +98,7 @@ for (const [i, classe] of Object.keys(c.classes).entries()) {
     await page.goto(url);
     await page.locator('input[type="file"]').setInputFiles(fichier);
     await page.locator('section.combat canvas').waitFor({ timeout: 10000 });
+  await combatAffiche();
     await page.waitForTimeout(2500);
     await verifierCalques(`${classe} ${race}`);
     if (race === 'nain') await page.locator('section.combat canvas').screenshot({ path: join(dossierCalques, `nain-${classe}.png`) });
@@ -108,6 +113,7 @@ if (existsSync('assets/personnages/races/nain/calque-combat-f.png')) {
     await page.goto(url);
     await page.locator('input[type="file"]').setInputFiles(fichier);
     await page.locator('section.combat canvas').waitFor({ timeout: 10000 });
+  await combatAffiche();
     await page.waitForTimeout(2500);
     await verifierCalques(`${classe} naine`);
     await page.locator('section.combat canvas').screenshot({ path: join(dossierCalques, `naine-${classe}.png`) });

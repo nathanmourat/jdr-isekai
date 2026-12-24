@@ -76,3 +76,22 @@ Outils : `npm run traductions:extraire`, `npm run traductions:rapport`, `npm run
 Auréliath = 大修道院長オレリアス ; Aveline de Castelroc = アヴリーヌ・ド・カステルロック ; Rowena = ロウェナ ; Kaya Lunecroc = Kaya Mooncrest / Kaya Colmillo de Luna / Kaya Mondzahn / カヤ・ルヌクロ ;
 Séraphine = Serafina (es) / セラフィーヌ ; Edmund IV = Edmundo IV (es) / エドマンド4世 ; Elianne = エリアンヌ ; Vorthak = ヴォルサック ; Bram = ブラム ; Halvine = アルヴィーヌ ;
 Ferrand = フェラン ; Orlan = オルラン ; Barnoul Kestrin = バルヌール・ケストラン ; Tobin = トビン ; Gareth = ガレス ; Orlo = オルロ ; Cassian = カシアン ; Pipa = ピパ ; Gauvain = ゴーヴァン.
+
+## Noms ajoutés le 24/12 (monde et saison 1)
+| Français | English | Español | Deutsch | 日本語 |
+|---|---|---|---|---|
+| quartier des Tanneurs | Tanners' Quarter | Barrio de los Curtidores | Gerberviertel | 皮なめし街 |
+| Le Comptoir de Halvine | Halvine's Counter | el Mostrador de Halvine | Halvines Kontor | アルヴィーヌの店 |
+| Premier Appelé / Appel | First Summoned / Calling | Primer Llamado / Llamada | Erster Gerufener / Ruf | 最初の召喚者 / 召喚 |
+| cultiste / les Cendres / la Légion | cultist / the Ashes / the Legion | sectario / las Cenizas / la Legión | Kultist / die Asche / die Legion | 邪教徒 / 灰 / 軍団 |
+| Guilde de la Rose des Vents | Guild of the Compass Rose | Gremio de la Rosa de los Vientos | Gilde der Windrose | 風の薔薇ギルド |
+| la Concorde | the Concord | la Concordia | die Konkordia | 協和会 |
+| Route des Caravanes / Canyon des Chacals | Caravan Road / Jackal Canyon | Ruta de las Caravanas / Cañón de los Chacales | Karawanenstraße / Schakalschlucht | 隊商の道 / ジャッカル峡谷 |
+| Oasis Bleue / Ruines de Sel | Blue Oasis / Salt Ruins | Oasis Azul / Ruinas de Sal | Blaue Oase / Salzruinen | 青のオアシス / 塩の遺跡 |
+| Mère Ziyane / Mère Brisac | Mother Ziyane / Mother Brisac | Madre Ziyane / Madre Brisac | Mutter Ziyane / Mutter Brisac | ジヤーヌ母さん / ブリザック母さん |
+| Ithrael / la Clairière | Ithrael / the Glade | Ithrael / el Claro | Ithrael / die Lichtung | イスレール / 森の広場 |
+| Mille Marches / Grande Forge | Thousand Steps / Great Forge | los Mil Escalones / la Gran Forja | Tausend Stufen / Große Schmiede | 千の階 / 大鍛冶場 |
+| Phare noyé / Corsa la Rouge | Drowned Lighthouse / Corsa the Red | Faro ahogado / Corsa la Roja | Ertrunkener Leuchtturm / Corsa die Rote | 沈んだ灯台 / 赤のコルサ |
+| la Maréchale / la Citadelle | the Marshal / the Citadel | la Mariscala / la Ciudadela | die Marschallin / die Zitadelle | 元帥 / 城塞 |
+| la Passeuse / les Douze | the Ferrywoman / the Twelve | la Barquera / los Doce | die Fährfrau / die Zwölf | 渡し守 / 十二神 |
+| Fenna-aux-Dés / Tharvos, le Cœur-Battant | Fenna of the Dice / the Beating Heart | Fenna la de los Dados / el Corazón Palpitante | Würfel-Fenna / das Schlagende Herz | 賽のフェンナ / 鼓動の神タルヴォス |

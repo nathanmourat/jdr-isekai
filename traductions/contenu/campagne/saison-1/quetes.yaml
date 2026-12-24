@@ -1,45 +1,217 @@
 # Textes de content/campagne/saison-1/quetes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chapitre 1 — L'Appel
+  en: Chapter 1 — The Calling
+  es: Capítulo 1 — La Llamada
+  de: Kapitel 1 — Der Ruf
+  ja: 第1章 — 召喚
 - fr: Invoqués ou revenus d'une autre vie, vous voici à Lysmont. Survivez, entrez à la Guilde, et découvrez ce que la Couronne attend de vous.
+  en: Summoned, or returned from another life, here you are in Lysmont. Survive, join the Guild, and find out what the Crown expects of you.
+  es: Invocados o regresados de otra vida, aquí estáis, en Lysmont. Sobrevivid, entrad en el Gremio y descubrid lo que la Corona espera de vosotros.
+  de: "Beschworen oder aus einem anderen Leben zurückgekehrt: Nun seid ihr in Lysmont. Überlebt, tretet der Gilde bei und findet heraus, was die Krone von euch erwartet."
+  ja: 召喚された者も、前世から戻った者も、今はリスモンにいる。生き延び、ギルドに入り、王家が何を望んでいるのかを突き止めよう。
 - fr: Écouter le Grand Prieur au Temple du Seuil.
+  en: Listen to the Grand Prior at the Temple of the Threshold.
+  es: Escuchar al Gran Prior en el Templo del Umbral.
+  de: Den Großprior im Tempel der Schwelle anhören.
+  ja: 境界の神殿で大修道院長の話を聞く。
 - fr: Passer l'examen d'entrée de la Guilde.
+  en: Pass the Guild entrance exam.
+  es: Superar el examen de ingreso del Gremio.
+  de: Die Aufnahmeprüfung der Gilde bestehen.
+  ja: ギルドの入会試験に合格する。
 - fr: Explorer la Crypte de la Fontaine (Brumaire 1013).
+  en: Explore the Fountain Crypt (Brumaire 1013).
+  es: Explorar la Cripta de la Fuente (Brumario de 1013).
+  de: Die Brunnenkrypta erkunden (Nebelmond 1013).
+  ja: 泉の地下墓所を探索する（1013年霧月）。
 - fr: Assister à la Fête des Lanternes (15 Floréal 1014).
+  en: Attend the Lantern Festival (15 Floreal 1014).
+  es: Asistir a la Fiesta de las Linternas (15 de Floreal de 1014).
+  de: Das Laternenfest besuchen (15. Blütenmond 1014).
+  ja: 灯籠祭に参加する（1014年花月15日）。
 - fr: Répondre à la convocation du roi (Nivôse 1014).
+  en: Answer the king's summons (Nivose 1014).
+  es: Acudir a la convocatoria del rey (Nivoso de 1014).
+  de: Der Vorladung des Königs folgen (Schneemond 1014).
+  ja: 王の招集に応じる（1014年雪月）。
 - fr: Chapitre terminé.
+  en: Chapter complete.
+  es: Capítulo terminado.
+  de: Kapitel abgeschlossen.
+  ja: 章クリア。
 - fr: Premiers pas au Comptoir
+  en: First Steps at the Counter
+  es: Primeros pasos en el Mostrador
+  de: Erste Schritte im Kontor
+  ja: アルヴィーヌの店での第一歩
 - fr: Dame Halvine vous montre comment acheter et vendre dans sa boutique.
+  en: Lady Halvine shows you how to buy and sell in her shop.
+  es: Dama Halvine os enseña a comprar y vender en su tienda.
+  de: Dame Halvine zeigt euch, wie man in ihrem Laden kauft und verkauft.
+  ja: アルヴィーヌが店での売り買いを教えてくれる。
 - fr: Acheter un objet utile au Comptoir de Halvine (une petite potion de soin, par exemple).
+  en: Buy something useful at Halvine's Counter (a small healing potion, for example).
+  es: Comprar un objeto útil en el Mostrador de Halvine (una pequeña poción de curación, por ejemplo).
+  de: Etwas Nützliches in Halvines Kontor kaufen (zum Beispiel einen kleinen Heiltrank).
+  ja: アルヴィーヌの店で役立つ品を買う（小さな回復ポーションなど）。
 - fr: Vendre la breloque cabossée (onglet « Vendre » de la boutique).
+  en: Sell the dented trinket (“Sell” tab of the shop).
+  es: Vender la baratija abollada (pestaña «Vender» de la tienda).
+  de: Das verbeulte Schmuckstück verkaufen (Reiter „Verkaufen“ im Laden).
+  ja: へこんだ飾りを売る（店の「売る」タブ）。
 - fr: Retourner parler à Dame Halvine.
+  en: Go back and talk to Lady Halvine.
+  es: Volver a hablar con Dama Halvine.
+  de: Noch einmal mit Dame Halvine sprechen.
+  ja: もう一度アルヴィーヌと話す。
 - fr: Les loups de la Combe-aux-Saules
+  en: The Wolves of Combe-aux-Saules
+  es: Los lobos de Combe-aux-Saules
+  de: Die Wölfe von Combe-aux-Saules
+  ja: コンブ＝オ＝ソールの狼
 - fr: Gareth le fermier perd ses moutons, et sa fille n'ose plus sortir.
+  en: Gareth the farmer keeps losing sheep, and his daughter no longer dares go outside.
+  es: Gareth, el granjero, pierde sus ovejas, y su hija ya no se atreve a salir.
+  de: Dem Bauern Gareth verschwinden die Schafe, und seine Tochter traut sich nicht mehr hinaus.
+  ja: 農夫ガレスの羊が次々と消え、娘は怖くて外に出られない。
 - fr: Prendre l'affaire auprès de Dame Rowena, à la Guilde.
+  en: Take the job from Lady Rowena at the Guild.
+  es: Aceptar el encargo de Dama Rowena, en el Gremio.
+  de: Den Fall bei Dame Rowena in der Gilde annehmen.
+  ja: ギルドでロウェナ夫人から仕事を受ける。
 - fr: Aller voir Gareth à la Combe-aux-Saules.
+  en: Go and see Gareth in Combe-aux-Saules.
+  es: Ir a ver a Gareth a Combe-aux-Saules.
+  de: Gareth in Combe-aux-Saules aufsuchen.
+  ja: コンブ＝オ＝ソールのガレスを訪ねる。
 - fr: Suivre les traces à la lisière de la Combe.
+  en: Follow the tracks at the edge of the Combe.
+  es: Seguir las huellas en la linde de la Combe.
+  de: Den Spuren am Rand der Combe folgen.
+  ja: 谷の際の足跡を追う。
 - fr: Trouver la meute au vieux saule creux.
+  en: Find the pack at the old hollow willow.
+  es: Encontrar a la manada en el viejo sauce hueco.
+  de: Das Rudel bei der alten hohlen Weide finden.
+  ja: うろのある老いた柳で群れを見つける。
 - fr: Revenir à la Guilde raconter la fin de l'affaire.
+  en: Return to the Guild to tell how it ended.
+  es: Volver al Gremio a contar cómo acabó todo.
+  de: Zur Gilde zurückkehren und vom Ausgang berichten.
+  ja: ギルドに戻って顛末を話す。
 - fr: Le marchand de reliques
+  en: The Relic Merchant
+  es: El mercader de reliquias
+  de: Der Reliquienhändler
+  ja: 聖遺物売り
 - fr: Au Chaudron Fêlé, un marchand vend des « os de saint » à prix d'or.
+  en: At the Cracked Cauldron, a merchant is selling “saints' bones” at a premium.
+  es: En el Caldero Rajado, un mercader vende «huesos de santo» a precio de oro.
+  de: Im Gesprungenen Kessel verkauft ein Händler „Heiligenknochen“ zu Wucherpreisen.
+  ja: ひび割れ釜亭で、商人が「聖人の骨」を法外な値で売っている。
 - fr: Approcher le colporteur Orlan Cassebrune à la taverne.
+  en: Approach the peddler Orlan Cassebrune at the tavern.
+  es: Acercarse al vendedor ambulante Orlan Cassebrune en la taberna.
+  de: Den fahrenden Händler Orlan Cassebrune in der Taverne ansprechen.
+  ja: 酒場で行商人オルラン・カスブリュヌに近づく。
 - fr: Les disparus du quartier des Tanneurs
+  en: The Missing of the Tanners' Quarter
+  es: Los desaparecidos del Barrio de los Curtidores
+  de: Die Vermissten des Gerberviertels
+  ja: 皮なめし街の失踪者
 - fr: Trois personnes ont disparu en un mois dans les ruelles des Tanneurs.
+  en: Three people have vanished in a month in the alleys of the Tanners' Quarter.
+  es: Tres personas han desaparecido en un mes en las callejuelas de los Curtidores.
+  de: In den Gassen des Gerberviertels sind in einem Monat drei Menschen verschwunden.
+  ja: 皮なめし街の路地で、ひと月に三人が姿を消した。
 - fr: Écouter les habitants du quartier des Tanneurs.
+  en: Listen to the people of the Tanners' Quarter.
+  es: Escuchar a los vecinos del Barrio de los Curtidores.
+  de: Die Bewohner des Gerberviertels anhören.
+  ja: 皮なめし街の住人の話を聞く。
 - fr: Chercher une piste près du puits des Tanneurs.
+  en: Look for a lead near the Tanners' well.
+  es: Buscar una pista cerca del pozo de los Curtidores.
+  de: Beim Brunnen der Gerber nach einer Spur suchen.
+  ja: 皮なめし街の井戸のそばで手がかりを探す。
 - fr: Fouiller la tannerie abandonnée.
+  en: Search the abandoned tannery.
+  es: Registrar la curtiduría abandonada.
+  de: Die verlassene Gerberei durchsuchen.
+  ja: 廃業した皮なめし場を調べる。
 - fr: Faire son rapport à Dame Rowena, à la Guilde.
+  en: Report to Lady Rowena at the Guild.
+  es: Informar a Dama Rowena, en el Gremio.
+  de: Dame Rowena in der Gilde Bericht erstatten.
+  ja: ギルドのロウェナ夫人に報告する。
 - fr: L'apprenti de l'Ordre
+  en: The Order's Apprentice
+  es: El aprendiz de la Orden
+  de: Der Lehrling des Ordens
+  ja: 教団の見習い
 - fr: "Sœur Elianne s'inquiète : son apprenti Tobin passe ses nuits dans les archives interdites."
+  en: "Sister Elianne is worried: her apprentice Tobin spends his nights in the forbidden archives."
+  es: "Sor Elianne está preocupada: su aprendiz Tobin pasa las noches en los archivos prohibidos."
+  de: "Schwester Elianne macht sich Sorgen: Ihr Lehrling Tobin verbringt seine Nächte in den verbotenen Archiven."
+  ja: シスター・エリアンヌは心配している。見習いのトビンが毎晩禁書庫で過ごしているのだ。
 - fr: Parler à Sœur Elianne au Temple du Seuil.
+  en: Talk to Sister Elianne at the Temple of the Threshold.
+  es: Hablar con Sor Elianne en el Templo del Umbral.
+  de: Mit Schwester Elianne im Tempel der Schwelle sprechen.
+  ja: 境界の神殿でシスター・エリアンヌと話す。
 - fr: Le tournoi des écuyers
+  en: The Squires' Tournament
+  es: El torneo de los escuderos
+  de: Das Knappenturnier
+  ja: 従士の武芸大会
 - fr: Aveline arbitre le tournoi des écuyers ; il manque un participant… ou un adversaire.
+  en: Aveline is refereeing the squires' tournament; one participant is missing… or an opponent.
+  es: Aveline arbitra el torneo de los escuderos; falta un participante… o un rival.
+  de: Aveline leitet das Knappenturnier; es fehlt ein Teilnehmer … oder ein Gegner.
+  ja: アヴリーヌが従士の武芸大会の審判を務める。参加者が一人……あるいは相手が一人足りない。
 - fr: Se présenter à l'arène.
+  en: Report to the arena.
+  es: Presentarse en la arena.
+  de: Sich in der Arena melden.
+  ja: 闘技場へ行く。
 - fr: Observer le mercenaire tricheur sur la place de Lysmont.
+  en: Observe the cheating mercenary on Lysmont square.
+  es: Observar al mercenario tramposo en la plaza de Lysmont.
+  de: Den betrügerischen Söldner auf dem Platz von Lysmont beobachten.
+  ja: リスモンの広場でいかさま傭兵を観察する。
 - fr: Retourner à l'arène pour le duel.
+  en: Return to the arena for the duel.
+  es: Volver a la arena para el duelo.
+  de: Zum Duell in die Arena zurückkehren.
+  ja: 決闘のため闘技場に戻る。
 - fr: Le Serment brisé
+  en: The Broken Oath
+  es: El juramento roto
+  de: Der gebrochene Eid
+  ja: 破られた誓い
 - fr: Le père d'Aveline a été exécuté pour trahison après la chute de Valgrane. Elle n'y a jamais cru.
+  en: Aveline's father was executed for treason after the fall of Valgrane. She never believed it.
+  es: El padre de Aveline fue ejecutado por traición tras la caída de Valgrane. Ella nunca lo creyó.
+  de: Avelines Vater wurde nach dem Fall von Valgrane wegen Hochverrats hingerichtet. Sie hat nie daran geglaubt.
+  ja: アヴリーヌの父は、ヴァルグラン陥落後に反逆罪で処刑された。彼女は一度もそれを信じていない。
 - fr: Gagner la confiance d'Aveline (palier « Proche »).
+  en: Earn Aveline's trust (“Close” tier).
+  es: Ganarse la confianza de Aveline (nivel «Cercana»).
+  de: Avelines Vertrauen gewinnen (Stufe „Vertraute“).
+  ja: アヴリーヌの信頼を得る（「親しい仲」の段階）。
 - fr: Trouver un moyen d'accéder aux archives militaires de Valgrane (avec l'aide de Séraphine, au chapitre 2).
+  en: Find a way into the military archives of Valgrane (with Séraphine's help, in chapter 2).
+  es: Encontrar la forma de acceder a los archivos militares de Valgrane (con ayuda de Serafina, en el capítulo 2).
+  de: Einen Weg in die Militärarchive von Valgrane finden (mit Séraphines Hilfe, in Kapitel 2).
+  ja: ヴァルグランの軍の記録を見る方法を探す（第2章、セラフィーヌの協力で）。
 - fr: Découvrir pourquoi l'Ordre a scellé le dossier de Valgrane (chapitre 4).
+  en: Find out why the Order sealed the Valgrane file (chapter 4).
+  es: Descubrir por qué la Orden selló el expediente de Valgrane (capítulo 4).
+  de: Herausfinden, warum der Orden die Akte Valgrane versiegelt hat (Kapitel 4).
+  ja: 教団がヴァルグランの記録を封印した理由を突き止める（第4章）。
 - fr: Faire réhabiliter Gauvain de Castelroc (chapitre 5).
+  en: Clear the name of Gauvain de Castelroc (chapter 5).
+  es: Rehabilitar a Gauvain de Castelroc (capítulo 5).
+  de: Gauvain de Castelroc rehabilitieren lassen (Kapitel 5).
+  ja: ゴーヴァン・ド・カステルロックの名誉を回復する（第5章）。

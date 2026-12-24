@@ -1,67 +1,327 @@
 # Textes de content/campagne/saison-1/chapitre-1/quetes-monde.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Les veuves de Valgrane
+  en: The Widows of Valgrane
+  es: Las viudas de Valgrane
+  de: Die Witwen von Valgrane
+  ja: ヴァルグランの未亡人たち
 - fr: Depuis la chute de Valgrane, les veuves des soldats ne touchent plus leur pension. Personne au château ne sait pourquoi.
+  en: Since the fall of Valgrane, the soldiers' widows have stopped receiving their pension. No one at the castle knows why.
+  es: Desde la caída de Valgrane, las viudas de los soldados ya no cobran su pensión. Nadie en el castillo sabe por qué.
+  de: Seit dem Fall von Valgrane bekommen die Soldatenwitwen keine Pension mehr. Niemand im Schloss weiß, warum.
+  ja: ヴァルグラン陥落以来、兵士の未亡人たちに年金が支払われていない。城の誰も理由を知らない。
 - fr: Écouter Dame Rowena, à la Guilde.
+  en: Listen to Lady Rowena at the Guild.
+  es: Escuchar a Dama Rowena, en el Gremio.
+  de: Dame Rowena in der Gilde anhören.
+  ja: ギルドでロウェナ夫人の話を聞く。
 - fr: Demander l'aide de la princesse Séraphine, au château.
+  en: Ask Princess Séraphine for help at the castle.
+  es: Pedir ayuda a la princesa Serafina, en el castillo.
+  de: Prinzessin Séraphine im Schloss um Hilfe bitten.
+  ja: 城でセラフィーヌ王女に協力を頼む。
 - fr: Retrouver les veuves sur la place de Lysmont.
+  en: Meet the widows on Lysmont square.
+  es: Reunirse con las viudas en la plaza de Lysmont.
+  de: Die Witwen auf dem Platz von Lysmont treffen.
+  ja: リスモンの広場で未亡人たちに会う。
 - fr: Raconter la fin de l'affaire à Dame Rowena.
+  en: Tell Lady Rowena how the affair ended.
+  es: Contarle a Dama Rowena cómo acabó el asunto.
+  de: Dame Rowena vom Ausgang der Sache berichten.
+  ja: 事の顛末をロウェナ夫人に報告する。
 - fr: La lanterne noire
+  en: The Black Lantern
+  es: La linterna negra
+  de: Die schwarze Laterne
+  ja: 黒い灯籠
 - fr: Depuis l'attaque de la Fête des Lanternes, des silhouettes encapuchonnées descendent la nuit sous le quartier des Tanneurs.
+  en: Since the attack on the Lantern Festival, hooded figures have been going down beneath the Tanners' Quarter at night.
+  es: Desde el ataque a la Fiesta de las Linternas, unas siluetas encapuchadas bajan de noche al subsuelo del Barrio de los Curtidores.
+  de: Seit dem Angriff auf das Laternenfest steigen nachts vermummte Gestalten unter das Gerberviertel hinab.
+  ja: 灯籠祭の襲撃以来、夜になると頭巾姿の影が皮なめし街の地下へ下りていく。
 - fr: Écouter Bram, au Chaudron Fêlé.
+  en: Listen to Bram at the Cracked Cauldron.
+  es: Escuchar a Bram, en el Caldero Rajado.
+  de: Bram im Gesprungenen Kessel anhören.
+  ja: ひび割れ釜亭でブラムの話を聞く。
 - fr: Descendre dans les égouts sous les Tanneurs.
+  en: Go down into the sewers beneath the Tanners' Quarter.
+  es: Bajar a las alcantarillas bajo los Curtidores.
+  de: In die Kanalisation unter dem Gerberviertel hinabsteigen.
+  ja: 皮なめし街の下水道に下りる。
 - fr: Trouver la cache des porteurs de la lanterne noire.
+  en: Find the hideout of the bearers of the black lantern.
+  es: Encontrar el escondite de los portadores de la linterna negra.
+  de: Das Versteck der Träger der schwarzen Laterne finden.
+  ja: 黒い灯籠を持つ者たちの隠れ家を見つける。
 - fr: Montrer la lettre à Dame Rowena, à la Guilde.
+  en: Show the letter to Lady Rowena at the Guild.
+  es: Enseñarle la carta a Dama Rowena, en el Gremio.
+  de: Dame Rowena in der Gilde den Brief zeigen.
+  ja: ギルドのロウェナ夫人に手紙を見せる。
 - fr: Registre des pensions
+  en: Pension Ledger
+  es: Registro de pensiones
+  de: Pensionsregister
+  ja: 年金台帳
 - fr: Un registre du Trésor royal. Depuis 1004, la ligne « Pensions de Valgrane » est barrée et remplacée par « Contribution au Temple du Seuil ».
+  en: A ledger from the royal Treasury. Since 1004, the line “Valgrane Pensions” has been crossed out and replaced with “Contribution to the Temple of the Threshold”.
+  es: Un registro del Tesoro real. Desde 1004, la línea «Pensiones de Valgrane» está tachada y sustituida por «Contribución al Templo del Umbral».
+  de: Ein Register der königlichen Schatzkammer. Seit 1004 ist die Zeile „Pensionen von Valgrane“ durchgestrichen und durch „Beitrag an den Tempel der Schwelle“ ersetzt.
+  ja: 王室財務の台帳。1004年以降、「ヴァルグラン年金」の行が消され、「境界の神殿への寄進」に書き換えられている。
 - fr: Lanterne noire
+  en: Black Lantern
+  es: Linterna negra
+  de: Schwarze Laterne
+  ja: 黒い灯籠
 - fr: Une lanterne de fer peinte en noir. Sa flamme est violette et ne chauffe pas.
+  en: An iron lantern painted black. Its flame is violet and gives no heat.
+  es: Una linterna de hierro pintada de negro. Su llama es violeta y no calienta.
+  de: Eine schwarz bemalte Eisenlaterne. Ihre Flamme ist violett und wärmt nicht.
+  ja: 黒く塗られた鉄の灯籠。炎は紫色で、熱を持たない。
 - fr: "Les veuves de Valgrane : la pétition"
+  en: "The Widows of Valgrane: The Petition"
+  es: "Las viudas de Valgrane: la petición"
+  de: "Die Witwen von Valgrane: Die Bittschrift"
+  ja: ヴァルグランの未亡人たち：嘆願書
 - fr: Rowena pose une feuille froissée sur le comptoir. Quarante noms, certains écrits d'une main tremblante, d'autres juste une croix. « Les veuves des soldats tombés à Valgrane. Ça fait neuf ans qu'elles ne touchent plus leur pension. Neuf ans. »
+  en: Rowena lays a crumpled sheet on the counter. Forty names, some written with a trembling hand, others just a cross. “The widows of the soldiers who fell at Valgrane. They haven't seen their pension in nine years. Nine years.”
+  es: Rowena deja una hoja arrugada en el mostrador. Cuarenta nombres, algunos escritos con mano temblorosa, otros solo una cruz. «Las viudas de los soldados caídos en Valgrane. Llevan nueve años sin cobrar su pensión. Nueve años.»
+  de: Rowena legt ein zerknittertes Blatt auf den Tresen. Vierzig Namen, manche mit zitternder Hand geschrieben, andere nur ein Kreuz. „Die Witwen der Soldaten, die in Valgrane gefallen sind. Seit neun Jahren bekommen sie keine Pension mehr. Neun Jahre.“
+  ja: ロウェナがくしゃくしゃの紙をカウンターに置く。四十の名前。震える字もあれば、×印だけのものもある。「ヴァルグランで死んだ兵の未亡人たちさ。もう九年も年金をもらっていない。九年だよ」
 - fr: « La Guilde ne se mêle pas des affaires de la Couronne. C'est notre règle. » Elle tapote la pile de contrats. « Mais [[tu es nouveau||vous êtes nouveaux]], personne au château ne connaît [[ta tête||vos têtes]]. Et un contrat, c'est un contrat. »
+  en: “The Guild stays out of the Crown's business. That's our rule.” She taps the pile of contracts. “But [[you're new||you're all new]], and no one at the castle knows [[your face||your faces]]. And a contract is a contract.”
+  es: «El Gremio no se mete en los asuntos de la Corona. Es nuestra regla.» Da unos golpecitos en la pila de contratos. «Pero [[acabas de llegar||acabáis de llegar]], y en el castillo nadie conoce [[tu cara||vuestras caras]]. Y un contrato es un contrato.»
+  de: „Die Gilde mischt sich nicht in die Angelegenheiten der Krone ein. Das ist unsere Regel.“ Sie klopft auf den Stapel Aufträge. „Aber [[du bist neu||ihr seid neu]], und im Schloss kennt niemand [[dein Gesicht||eure Gesichter]]. Und Auftrag ist Auftrag.“
+  ja: 「ギルドは王家の問題に首を突っ込まない。それが掟だ」彼女は依頼書の束を指で叩く。「だが[[あんた||あんたたち]]は新顔で、城の誰にも顔を知られていない。それに、依頼は依頼さ」
 - fr: Aveline a pâli. « Valgrane… Mon père y commandait. Si ces femmes ont faim, c'est aussi à cause de son nom. »
+  en: Aveline has turned pale. “Valgrane… My father commanded it. If those women are hungry, it is also because of his name.”
+  es: Aveline ha palidecido. «Valgrane… Mi padre estaba al mando. Si esas mujeres pasan hambre, también es por culpa de su nombre.»
+  de: Aveline ist blass geworden. „Valgrane … Mein Vater hatte dort das Kommando. Wenn diese Frauen hungern, dann auch wegen seines Namens.“
+  ja: アヴリーヌの顔が青ざめている。「ヴァルグラン……父が指揮していた場所だ。あの人たちが飢えているのは、父の名のせいでもある」
 - fr: « On s'en occupe. »
+  en: “We'll handle it.”
+  es: «Nos ocupamos nosotros.»
+  de: „Wir kümmern uns darum.“
+  ja: 「引き受けよう」
 - fr: « Le Trésor est au château. La princesse Séraphine a la réputation de lire les registres que personne ne lit. Commencez par elle. »
+  en: “The Treasury is at the castle. Princess Séraphine is known for reading the ledgers no one else reads. Start with her.”
+  es: «El Tesoro está en el castillo. Dicen que la princesa Serafina lee los registros que nadie lee. Empezad por ella.»
+  de: „Die Schatzkammer ist im Schloss. Prinzessin Séraphine steht im Ruf, die Register zu lesen, die sonst niemand liest. Fangt bei ihr an.“
+  ja: 「財務は城の中だ。セラフィーヌ王女は、誰も読まない台帳を読むことで有名でね。まずあの子に当たりな」
 - fr: "Les veuves de Valgrane : le registre du Trésor"
+  en: "The Widows of Valgrane: The Treasury Ledger"
+  es: "Las viudas de Valgrane: el registro del Tesoro"
+  de: "Die Witwen von Valgrane: Das Register der Schatzkammer"
+  ja: ヴァルグランの未亡人たち：財務の台帳
 - fr: Séraphine écoute sans vous interrompre, ce qui est rare. Puis elle jette un coup d'œil vers les gardes et baisse la voix. « Les pensions de Valgrane ? Je croyais qu'elles étaient payées. Mon père le croit aussi, j'en suis sûre. »
+  en: Séraphine listens without interrupting, which is rare. Then she glances at the guards and lowers her voice. “The Valgrane pensions? I thought they were being paid. So does my father, I am sure of it.”
+  es: Serafina escucha sin interrumpiros, cosa rara. Luego echa un vistazo a los guardias y baja la voz. «¿Las pensiones de Valgrane? Creía que se pagaban. Mi padre también lo cree, estoy segura.»
+  de: Séraphine hört zu, ohne euch zu unterbrechen, was selten ist. Dann wirft sie einen Blick zu den Wachen und senkt die Stimme. „Die Pensionen von Valgrane? Ich dachte, sie würden gezahlt. Mein Vater glaubt das auch, da bin ich sicher.“
+  ja: セラフィーヌは珍しく、口を挟まずに聞く。それから衛兵のほうをちらりと見て声を落とす。「ヴァルグランの年金？払われているものと思っていました。父もそう信じているはずです」
 - fr: Un sourire espiègle. « Les archives du Trésor ferment au coucher du soleil. Moi, j'en ai la clé depuis mes douze ans. Ne le répétez pas. »
+  en: A mischievous smile. “The Treasury archives close at sunset. I've had the key since I was twelve. Don't tell anyone.”
+  es: Una sonrisa traviesa. «Los archivos del Tesoro cierran al ponerse el sol. Yo tengo la llave desde los doce años. No se lo contéis a nadie.»
+  de: Ein schelmisches Lächeln. „Die Archive der Schatzkammer schließen bei Sonnenuntergang. Ich habe den Schlüssel, seit ich zwölf bin. Verratet es niemandem.“
+  ja: いたずらっぽい笑み。「財務の書庫は日没で閉まります。でもわたくし、十二の頃から鍵を持っているんです。内緒ですよ」
 - fr: Fouiller les registres avec elle. (Intelligence, difficulté 16)
+  en: Search the ledgers with her. (Intelligence, difficulty 16)
+  es: Buscar en los registros con ella. (Inteligencia, dificultad 16)
+  de: Mit ihr die Register durchsuchen. (Intelligenz, Schwierigkeit 16)
+  ja: 一緒に台帳を調べる。（知力、難易度16）
 - fr: "Au milieu de la nuit, entre deux piles poussiéreuses, vous la trouvez : l'année 1004. La ligne « Pensions de Valgrane » est barrée d'un trait net. Juste en dessous, de la même main : « Contribution au Temple du Seuil — préparation des Appels »."
+  en: "In the middle of the night, between two dusty piles, you find it: the year 1004. The line “Valgrane Pensions” is crossed out with one clean stroke. Just below, in the same hand: “Contribution to the Temple of the Threshold — preparation of the Callings”."
+  es: "En plena noche, entre dos pilas polvorientas, lo encontráis: el año 1004. La línea «Pensiones de Valgrane» está tachada de un trazo limpio. Justo debajo, con la misma letra: «Contribución al Templo del Umbral — preparación de las Llamadas»."
+  de: "Mitten in der Nacht findet ihr es zwischen zwei staubigen Stapeln: das Jahr 1004. Die Zeile „Pensionen von Valgrane“ ist sauber durchgestrichen. Direkt darunter, in derselben Handschrift: „Beitrag an den Tempel der Schwelle — Vorbereitung der Rufe“."
+  ja: 真夜中、埃だらけの山の間でついに見つける。1004年の台帳だ。「ヴァルグラン年金」の行が一本線で消されている。そのすぐ下に、同じ筆跡で「境界の神殿への寄進 — 召喚の準備」。
 - fr: Séraphine relit trois fois. « On a pris l'argent des veuves… pour payer vos invocations. » Elle serre le registre contre elle. « Je veux savoir qui a signé ça. »
+  en: Séraphine reads it three times. “They took the widows' money… to pay for your summonings.” She hugs the ledger to her chest. “I want to know who signed this.”
+  es: Serafina lo relee tres veces. «Se quedaron el dinero de las viudas… para pagar vuestras invocaciones.» Aprieta el registro contra el pecho. «Quiero saber quién firmó esto.»
+  de: Séraphine liest es dreimal. „Man hat das Geld der Witwen genommen … um eure Beschwörungen zu bezahlen.“ Sie drückt das Register an sich. „Ich will wissen, wer das unterschrieben hat.“
+  ja: セラフィーヌは三度読み返す。「未亡人たちのお金で……あなたたちの召喚をまかなったのですね」台帳を胸に抱きしめる。「誰が署名したのか、知りたいです」
 - fr: "Les colonnes de chiffres se mélangent. C'est Séraphine qui trouve, à l'aube, l'année 1004 : la ligne « Pensions de Valgrane » barrée, remplacée par « Contribution au Temple du Seuil — préparation des Appels »."
+  en: "The columns of figures blur together. It is Séraphine who finds it, at dawn: the year 1004, the line “Valgrane Pensions” crossed out and replaced with “Contribution to the Temple of the Threshold — preparation of the Callings”."
+  es: "Las columnas de cifras se mezclan. Es Serafina quien encuentra, al alba, el año 1004: la línea «Pensiones de Valgrane» tachada y sustituida por «Contribución al Templo del Umbral — preparación de las Llamadas»."
+  de: "Die Zahlenkolonnen verschwimmen. Séraphine ist es, die im Morgengrauen das Jahr 1004 findet: die Zeile „Pensionen von Valgrane“ durchgestrichen, ersetzt durch „Beitrag an den Tempel der Schwelle — Vorbereitung der Rufe“."
+  ja: 数字の列がごちゃごちゃに見えてくる。夜明けに見つけたのはセラフィーヌだった。1004年、「ヴァルグラン年金」の行が消され、「境界の神殿への寄進 — 召喚の準備」に書き換えられている。
 - fr: « On a pris l'argent des veuves pour payer les Appels. » Elle vous tend le registre. « Allez les voir. Moi, je dois réfléchir à ce que je vais dire à mon père. »
+  en: “They took the widows' money to pay for the Callings.” She hands you the ledger. “Go and see them. I have to think about what I will say to my father.”
+  es: «Se quedaron el dinero de las viudas para pagar las Llamadas.» Os tiende el registro. «Id a verlas. Yo tengo que pensar en lo que le voy a decir a mi padre.»
+  de: „Man hat das Geld der Witwen genommen, um die Rufe zu bezahlen.“ Sie reicht euch das Register. „Geht zu ihnen. Ich muss überlegen, was ich meinem Vater sage.“
+  ja: 「未亡人たちのお金で召喚をまかなったのですね」彼女は台帳を差し出す。「会いに行ってあげてください。わたくしは、父に何と言うか考えなくては」
 - fr: "Les veuves de Valgrane : la place"
+  en: "The Widows of Valgrane: The Square"
+  es: "Las viudas de Valgrane: la plaza"
+  de: "Die Witwen von Valgrane: Der Platz"
+  ja: ヴァルグランの未亡人たち：広場
 - fr: Les veuves se retrouvent chaque semaine près de la fontaine, pour partager ce qu'elles ont. La plus âgée, Mère Odile, a gardé le manteau de son mari. Elle regarde le registre longtemps, sans rien dire.
+  en: The widows meet every week by the fountain to share what they have. The eldest, Mother Odile, has kept her husband's coat. She looks at the ledger for a long time without a word.
+  es: Las viudas se reúnen cada semana junto a la fuente para compartir lo que tienen. La más anciana, Madre Odile, conserva el abrigo de su marido. Mira el registro largo rato, sin decir nada.
+  de: Die Witwen treffen sich jede Woche am Brunnen, um zu teilen, was sie haben. Die Älteste, Mutter Odile, trägt noch den Mantel ihres Mannes. Sie sieht das Register lange an, ohne etwas zu sagen.
+  ja: 未亡人たちは毎週、噴水のそばに集まり、持ち寄ったものを分け合っている。最年長のオディール婆さんは夫の外套を今も着ている。台帳を長いこと見つめ、何も言わない。
 - fr: « Alors c'est ça. Nos hommes sont morts sur le Mur, et leur solde a servi à en appeler d'autres. » Elle relève la tête vers vous, sans colère. « Ce n'est pas votre faute, vous. Vous non plus, on ne vous a pas demandé votre avis. »
+  en: “So that's it. Our men died on the Wall, and their pay was used to call others.” She looks up at you, without anger. “It isn't your fault. No one asked for your opinion either.”
+  es: «Así que era eso. Nuestros hombres murieron en el Muro, y su paga sirvió para llamar a otros.» Levanta la cabeza hacia vosotros, sin rabia. «No es culpa vuestra. A vosotros tampoco os pidieron vuestra opinión.»
+  de: „Das ist es also. Unsere Männer sind auf dem Wall gestorben, und ihr Sold hat andere hergerufen.“ Sie sieht euch ohne Zorn an. „Ihr könnt nichts dafür. Euch hat man auch nicht gefragt.“
+  ja: 「そういうことかい。うちの人たちは壁で死んで、その給金で別の人を呼んだんだね」彼女は顔を上げる。怒りはない。「あんたたちのせいじゃないよ。あんたたちだって、望んで来たわけじゃないんだろう」
 - fr: Lire le registre à voix haute, devant toute la place.
+  en: Read the ledger aloud in front of the whole square.
+  es: Leer el registro en voz alta, ante toda la plaza.
+  de: Das Register laut vor dem ganzen Platz vorlesen.
+  ja: 広場の皆の前で台帳を読み上げる。
 - fr: "{groupe} révèle sur la place de Lysmont que l'argent des veuves de Valgrane finance les Appels."
+  en: On Lysmont square, {groupe} reveals that the money of the widows of Valgrane is funding the Callings.
+  es: "{groupe} revela en la plaza de Lysmont que el dinero de las viudas de Valgrane financia las Llamadas."
+  de: "{groupe} enthüllt auf dem Platz von Lysmont, dass das Geld der Witwen von Valgrane die Rufe finanziert."
+  ja: "{groupe}がリスモンの広場で、ヴァルグランの未亡人の金が召喚に使われていると明かす。"
 - fr: Confier le registre à Séraphine, pour qu'elle plaide au Conseil du roi.
+  en: Entrust the ledger to Séraphine, so she can plead before the King's Council.
+  es: Confiar el registro a Serafina, para que lo defienda ante el Consejo del rey.
+  de: Das Register Séraphine anvertrauen, damit sie im Rat des Königs dafür spricht.
+  ja: 台帳をセラフィーヌに託し、王の評議会で訴えてもらう。
 - fr: Donner de votre poche, en attendant mieux. (20 or)
+  en: Give from your own pocket, until something better comes. (20 gold)
+  es: Dar de vuestro bolsillo, a la espera de algo mejor. (20 de oro)
+  de: Aus eigener Tasche geben, bis es besser wird. (20 Gold)
+  ja: ひとまず自腹を切る。（20 G）
 - fr: La foule grossit à chaque ligne. Un marchand crache par terre. Un garde s'éloigne, l'air gêné. Le soir même, tout Lysmont en parle, et deux prêtres du Temple traversent la place sans oser lever les yeux.
+  en: The crowd grows with every line. A merchant spits on the ground. A guard walks off, looking embarrassed. That very evening, all Lysmont is talking about it, and two priests of the Temple cross the square without daring to look up.
+  es: La multitud crece con cada línea. Un mercader escupe al suelo. Un guardia se aleja, incómodo. Esa misma noche todo Lysmont habla de ello, y dos sacerdotes del Templo cruzan la plaza sin atreverse a levantar la vista.
+  de: Mit jeder Zeile wächst die Menge. Ein Händler spuckt auf den Boden. Eine Wache geht verlegen davon. Noch am selben Abend spricht ganz Lysmont davon, und zwei Priester des Tempels überqueren den Platz, ohne aufzublicken.
+  ja: 一行読むごとに人だかりが増えていく。商人が地面に唾を吐く。衛兵が気まずそうに離れていく。その晩にはリスモン中の噂になり、神殿の司祭二人が目も上げずに広場を横切っていった。
 - fr: Mère Odile hoche la tête. « Une princesse qui lit les registres… On aura tout vu. » Une semaine plus tard, un héraut annonce que les pensions de Valgrane seront « réexaminées ». Ce n'est pas une victoire. Mais ce n'est plus le silence.
+  en: Mother Odile nods. “A princess who reads ledgers… Now I've seen everything.” A week later, a herald announces that the Valgrane pensions will be “re-examined”. It is not a victory. But it is no longer silence.
+  es: Madre Odile asiente. «Una princesa que lee registros… Lo que hay que ver.» Una semana después, un heraldo anuncia que las pensiones de Valgrane serán «revisadas». No es una victoria. Pero ya no es el silencio.
+  de: Mutter Odile nickt. „Eine Prinzessin, die Register liest … Dass ich das noch erlebe.“ Eine Woche später verkündet ein Herold, die Pensionen von Valgrane würden „erneut geprüft“. Es ist kein Sieg. Aber es ist auch kein Schweigen mehr.
+  ja: オディール婆さんがうなずく。「台帳を読む王女様とはねえ……長生きはするもんだ」一週間後、触れ役がヴァルグランの年金を「再検討する」と告げる。勝利ではない。だが、もう沈黙でもない。
 - fr: Mère Odile refuse d'abord, puis accepte « pour les petits ». Elle garde le registre caché sous son manteau. « Un jour, quelqu'un devra rendre des comptes. Ce jour-là, on aura la preuve. »
+  en: Mother Odile refuses at first, then accepts “for the little ones”. She keeps the ledger hidden under her coat. “One day, someone will have to answer for this. When that day comes, we'll have the proof.”
+  es: Madre Odile se niega al principio, y luego acepta «por los pequeños». Guarda el registro escondido bajo el abrigo. «Algún día alguien tendrá que rendir cuentas. Ese día tendremos la prueba.»
+  de: Mutter Odile lehnt erst ab, dann nimmt sie an, „für die Kleinen“. Das Register behält sie unter ihrem Mantel versteckt. „Eines Tages wird sich jemand verantworten müssen. Dann haben wir den Beweis.“
+  ja: オディール婆さんは初め断り、それから「子どもたちのために」と受け取る。台帳は外套の下に隠したままだ。「いつか誰かが責任を取る日が来る。その日のための証拠さ」
 - fr: "Les veuves de Valgrane : le rapport"
+  en: "The Widows of Valgrane: The Report"
+  es: "Las viudas de Valgrane: el informe"
+  de: "Die Witwen von Valgrane: Der Bericht"
+  ja: ヴァルグランの未亡人たち：報告
 - fr: Rowena écoute, mâchonnant sa pipe éteinte. « Vous avez fait du bruit sur la place. Le château va s'en souvenir. Moi aussi. » Elle a presque l'air fière.
+  en: Rowena listens, chewing on her unlit pipe. “You made some noise on that square. The castle will remember it. So will I.” She looks almost proud.
+  es: Rowena escucha, mordisqueando su pipa apagada. «Habéis hecho ruido en la plaza. El castillo se acordará. Y yo también.» Casi parece orgullosa.
+  de: Rowena hört zu und kaut auf ihrer erloschenen Pfeife. „Ihr habt auf dem Platz Lärm gemacht. Das Schloss wird sich daran erinnern. Ich auch.“ Sie sieht beinahe stolz aus.
+  ja: ロウェナは火の消えたパイプを噛みながら聞く。「広場でひと騒ぎ起こしたね。城は忘れないよ。あたしもね」どこか誇らしげだ。
 - fr: « La princesse au Conseil… Malin. Si ça marche, on dira que c'est son idée. Si ça rate, on dira que c'est la vôtre. Bienvenue en politique. »
+  en: “The princess at the Council… Clever. If it works, they'll say it was her idea. If it fails, they'll say it was yours. Welcome to politics.”
+  es: «La princesa en el Consejo… Astuto. Si funciona, dirán que fue idea suya. Si sale mal, dirán que fue vuestra. Bienvenidos a la política.»
+  de: „Die Prinzessin im Rat … Schlau. Klappt es, war es ihre Idee. Geht es schief, war es eure. Willkommen in der Politik.“
+  ja: 「王女を評議会に、か……賢いね。うまくいけば王女の手柄、失敗すればあんたたちのせい。政治の世界へようこそ」
 - fr: « De votre poche ? » Elle secoue la tête, mais elle sourit. « La Guilde vous rembourse. Ne le dites à personne, j'ai une réputation de radine. »
+  en: “From your own pocket?” She shakes her head, but she is smiling. “The Guild will pay you back. Don't tell anyone, I have a reputation as a skinflint.”
+  es: «¿De vuestro bolsillo?» Niega con la cabeza, pero sonríe. «El Gremio os lo devuelve. No se lo digáis a nadie, tengo fama de tacaña.»
+  de: „Aus eigener Tasche?“ Sie schüttelt den Kopf, aber sie lächelt. „Die Gilde erstattet es euch. Sagt es niemandem, ich habe einen Ruf als Geizhals.“
+  ja: 「自腹で？」彼女は首を振るが、笑っている。「ギルドが返すよ。誰にも言うんじゃないよ。ケチで通ってるんだから」
 - fr: Aveline vous attend à la porte. « Merci. Mon père aurait voulu qu'on s'occupe d'elles avant de s'occuper de lui. »
+  en: Aveline is waiting for you at the door. “Thank you. My father would have wanted them looked after before himself.”
+  es: Aveline os espera en la puerta. «Gracias. Mi padre habría querido que nos ocupáramos de ellas antes que de él.»
+  de: Aveline wartet an der Tür auf euch. „Danke. Mein Vater hätte gewollt, dass man sich um sie kümmert, bevor man sich um ihn kümmert.“
+  ja: アヴリーヌが戸口で待っている。「ありがとう。父も、自分のことより先にあの人たちを助けてほしいと願ったはずだ」
 - fr: "La lanterne noire : la rumeur"
+  en: "The Black Lantern: The Rumour"
+  es: "La linterna negra: el rumor"
+  de: "Die schwarze Laterne: Das Gerücht"
+  ja: 黒い灯籠：噂
 - fr: Bram essuie la même chope depuis cinq minutes. « Depuis la Fête, la ville ne dort plus. Et le petit Nello, le ramoneur, raconte des choses. Des capuches, la nuit, qui descendent dans les égouts sous les Tanneurs. Avec une lanterne noire. Une flamme violette. »
+  en: Bram has been wiping the same mug for five minutes. “Since the Festival, the city doesn't sleep. And little Nello, the chimney sweep, tells stories. Hoods, at night, going down into the sewers under the Tanners'. With a black lantern. A violet flame.”
+  es: Bram lleva cinco minutos secando la misma jarra. «Desde la Fiesta, la ciudad ya no duerme. Y el pequeño Nello, el deshollinador, cuenta cosas. Capuchas, de noche, que bajan a las alcantarillas bajo los Curtidores. Con una linterna negra. Una llama violeta.»
+  de: Bram wischt seit fünf Minuten denselben Krug ab. „Seit dem Fest schläft die Stadt nicht mehr. Und der kleine Nello, der Schornsteinfeger, erzählt Sachen. Kapuzen, nachts, die in die Kanalisation unter den Gerbern steigen. Mit einer schwarzen Laterne. Violette Flamme.“
+  ja: ブラムは五分前から同じジョッキを拭いている。「祭り以来、町は眠れねえ。煙突掃除のネロ坊が言うんだ。夜になると頭巾の連中が、皮なめし街の下水道に下りていくって。黒い灯籠を持ってな。紫の炎だ」
 - fr: « Les gardes ont ri. Moi, j'ai vu la même couleur le soir où ce démon a brûlé la place. Je ne ris pas. »
+  en: “The guards laughed. But I saw that same colour the night that demon burned the square. I'm not laughing.”
+  es: «Los guardias se rieron. Yo vi ese mismo color la noche en que aquel demonio quemó la plaza. Yo no me río.»
+  de: „Die Wachen haben gelacht. Aber ich habe dieselbe Farbe an dem Abend gesehen, als dieser Dämon den Platz niederbrannte. Ich lache nicht.“
+  ja: 「衛兵どもは笑った。だが俺は、あの魔族が広場を焼いた夜に同じ色を見たんだ。俺は笑わねえ」
 - fr: « On descend voir. »
+  en: “We're going down to see.”
+  es: «Bajamos a ver.»
+  de: „Wir steigen runter und sehen nach.“
+  ja: 「下りて確かめてくる」
 - fr: « Prenez une torche. Et quand vous remonterez, la première tournée est pour moi. »
+  en: “Take a torch. And when you come back up, the first round is on me.”
+  es: «Llevaos una antorcha. Y cuando subáis, la primera ronda la pago yo.»
+  de: „Nehmt eine Fackel mit. Und wenn ihr wieder hochkommt, geht die erste Runde auf mich.“
+  ja: 「松明を持っていけ。戻ってきたら、最初の一杯はおごりだ」
 - fr: "La lanterne noire : les égouts"
+  en: "The Black Lantern: The Sewers"
+  es: "La linterna negra: las alcantarillas"
+  de: "Die schwarze Laterne: Die Kanalisation"
+  ja: 黒い灯籠：下水道
 - fr: Une eau noire jusqu'aux chevilles, une odeur de cuir pourri. Sur les pierres, des gouttes de cire violette, comme un chemin. Quelque chose de gros bouge dans l'obscurité, et ce n'est pas un cultiste.
+  en: Black water up to your ankles, a smell of rotten leather. On the stones, drops of violet wax, like a trail. Something big moves in the dark, and it is no cultist.
+  es: Agua negra hasta los tobillos, un olor a cuero podrido. Sobre las piedras, gotas de cera violeta, como un camino. Algo grande se mueve en la oscuridad, y no es un sectario.
+  de: Schwarzes Wasser bis zu den Knöcheln, Geruch nach fauligem Leder. Auf den Steinen Tropfen violetten Wachses, wie eine Spur. Etwas Großes regt sich im Dunkeln, und es ist kein Kultist.
+  ja: 足首まである黒い水、腐った革の臭い。石の上に紫の蝋の雫が道しるべのように続く。暗闇で何か大きなものが動く。邪教徒ではない。
 - fr: Les gouttes de cire mènent à une grille rouillée, sciée récemment. Derrière, une lueur violette.
+  en: The drops of wax lead to a rusty grate, sawn through recently. Behind it, a violet glow.
+  es: Las gotas de cera llevan a una reja oxidada, serrada hace poco. Detrás, un resplandor violeta.
+  de: Die Wachstropfen führen zu einem rostigen Gitter, das erst kürzlich durchgesägt wurde. Dahinter ein violetter Schein.
+  ja: 蝋の雫は、最近切られたばかりの錆びた鉄格子へと続く。その奥に紫の光。
 - fr: "La lanterne noire : la cache"
+  en: "The Black Lantern: The Hideout"
+  es: "La linterna negra: el escondite"
+  de: "Die schwarze Laterne: Das Versteck"
+  ja: 黒い灯籠：隠れ家
 - fr: "Une ancienne citerne, transformée en chapelle. Des bougies violettes, un autel fait de caisses, et deux silhouettes qui se retournent d'un bond. « Les Appelés ! Le Premier nous l'avait dit : ils viendront. »"
+  en: "An old cistern turned into a chapel. Violet candles, an altar made of crates, and two figures who spin round. “The Summoned! The First told us: they will come.”"
+  es: "Una antigua cisterna convertida en capilla. Velas violetas, un altar hecho de cajas y dos siluetas que se giran de un salto. «¡Los Llamados! El Primero nos lo había dicho: vendrán.»"
+  de: "Eine alte Zisterne, zur Kapelle umgebaut. Violette Kerzen, ein Altar aus Kisten und zwei Gestalten, die herumfahren. „Die Gerufenen! Der Erste hat es uns gesagt: Sie werden kommen.“"
+  ja: 礼拝堂に改造された古い貯水槽。紫の蝋燭、木箱を積んだ祭壇、そしてはっと振り向く二つの影。「召喚者だ！始まりの御方のお言葉どおり、来たか」
 - fr: Les cultistes s'enfuient par un boyau trop étroit pour vous suivre. Dans leur précipitation, ils ont laissé la lanterne… et une lettre à moitié brûlée.
+  en: The cultists flee through a passage too narrow for you to follow. In their haste, they left the lantern behind… and a half-burnt letter.
+  es: Los sectarios huyen por un conducto demasiado estrecho para que podáis seguirlos. Con las prisas han dejado la linterna… y una carta medio quemada.
+  de: Die Kultisten fliehen durch einen Gang, der zu eng ist, um ihnen zu folgen. In der Eile haben sie die Laterne zurückgelassen … und einen halb verbrannten Brief.
+  ja: 邪教徒たちは、追えないほど狭い穴から逃げていく。慌てていたのか、灯籠と……半分焼けた手紙を残していった。
 - fr: "Sur l'autel, la lanterne noire brûle toujours, sans chaleur. À côté, une lettre à moitié brûlée : « … chaque Appel ouvre la porte un peu plus. Que l'Ordre continue d'appeler. Le Premier attend, et il a de la patience. »"
+  en: "On the altar, the black lantern still burns, without heat. Beside it, a half-burnt letter: “… each Calling opens the door a little wider. Let the Order keep calling. The First is waiting, and he is patient.”"
+  es: "En el altar, la linterna negra sigue ardiendo, sin calor. Al lado, una carta medio quemada: «… cada Llamada abre la puerta un poco más. Que la Orden siga llamando. El Primero espera, y tiene paciencia.»"
+  de: "Auf dem Altar brennt noch immer die schwarze Laterne, ohne Wärme. Daneben ein halb verbrannter Brief: „… jeder Ruf öffnet die Tür ein wenig weiter. Soll der Orden weiter rufen. Der Erste wartet, und er hat Geduld.“"
+  ja: 祭壇では黒い灯籠が、熱もなく燃え続けている。傍らに半分焼けた手紙。「……召喚のたびに扉は少しずつ開く。教団には召喚を続けさせよ。始まりの御方は待っておられる。忍耐強く」
 - fr: "Sous Lysmont, {groupe} trouve une lettre du culte cendré : « chaque Appel ouvre la porte un peu plus »."
+  en: "Beneath Lysmont, {groupe} finds a letter from the ash cult: “each Calling opens the door a little wider”."
+  es: "Bajo Lysmont, {groupe} encuentra una carta del culto de las cenizas: «cada Llamada abre la puerta un poco más»."
+  de: "Unter Lysmont findet {groupe} einen Brief des Aschenkults: „jeder Ruf öffnet die Tür ein wenig weiter“."
+  ja: リスモンの地下で、{groupe}が灰の邪教の手紙を見つける。「召喚のたびに扉は少しずつ開く」
 - fr: "La lanterne noire : la lettre"
+  en: "The Black Lantern: The Letter"
+  es: "La linterna negra: la carta"
+  de: "Die schwarze Laterne: Der Brief"
+  ja: 黒い灯籠：手紙
 - fr: Rowena lit la lettre deux fois, puis la pose loin de la lanterne, comme si elle allait mordre. « Le Premier. Les vieux livres de la Guilde parlent d'un Premier Appelé, mort en héros il y a six cents ans. Les cultistes adorent un mort ? Ou quelqu'un se sert de son nom ? »
+  en: Rowena reads the letter twice, then puts it down well away from the lantern, as if it might bite. “The First. The Guild's old books mention a First Summoned, who died a hero six hundred years ago. Cultists worshipping a dead man? Or is someone using his name?”
+  es: Rowena lee la carta dos veces y la deja lejos de la linterna, como si fuera a morder. «El Primero. Los viejos libros del Gremio hablan de un Primer Llamado, muerto como un héroe hace seiscientos años. ¿Los sectarios adoran a un muerto? ¿O alguien usa su nombre?»
+  de: Rowena liest den Brief zweimal, dann legt sie ihn weit weg von der Laterne, als könnte er beißen. „Der Erste. Die alten Bücher der Gilde erzählen von einem Ersten Gerufenen, der vor sechshundert Jahren als Held starb. Kultisten beten einen Toten an? Oder benutzt jemand seinen Namen?“
+  ja: ロウェナは手紙を二度読み、噛みつかれるとでもいうように灯籠から遠ざけて置く。「始まりの、ねえ。ギルドの古い本に、六百年前に英雄として死んだ最初の召喚者の話がある。邪教徒が死人を崇めてるのか？それとも誰かがその名を騙っているのか？」
 - fr: « Je vais en parler au Conseil de la Guilde. Seulement au Conseil. » Elle vous regarde. « Et vous, vous en parlez à qui ? »
+  en: “I'll take it to the Guild Council. Only the Council.” She looks at you. “And you, who will you tell?”
+  es: «Hablaré de esto con el Consejo del Gremio. Solo con el Consejo.» Os mira. «¿Y vosotros, a quién se lo vais a contar?»
+  de: „Ich werde es dem Rat der Gilde vorlegen. Nur dem Rat.“ Sie sieht euch an. „Und ihr, wem sagt ihr es?“
+  ja: 「ギルドの評議会に話すよ。評議会だけにね」彼女はこちらを見る。「で、あんたたちは誰に話すんだい？」
 - fr: « À personne. On garde ça entre nous et la Guilde. »
+  en: “No one. It stays between us and the Guild.”
+  es: «A nadie. Queda entre nosotros y el Gremio.»
+  de: „Niemandem. Das bleibt unter uns und der Gilde.“
+  ja: 「誰にも。ギルドとの間だけの話にする」
 - fr: « À Sœur Elianne. Elle cherche la vérité, elle aussi. »
+  en: “Sister Elianne. She is looking for the truth too.”
+  es: «A Sor Elianne. Ella también busca la verdad.»
+  de: „Schwester Elianne. Auch sie sucht die Wahrheit.“
+  ja: 「シスター・エリアンヌに。彼女も真実を求めている」
 - fr: Plus tard, au Temple, Elianne lit la lettre dans un coin de la nef. Ses mains tremblent un peu. « Chaque Appel ouvre la porte… Non. C'est un mensonge de cultistes. Forcément. » Elle vous la rend. Elle ne l'oubliera pas.
+  en: Later, at the Temple, Elianne reads the letter in a corner of the nave. Her hands tremble a little. “Each Calling opens the door… No. It's a cultists' lie. It must be.” She gives it back to you. She will not forget it.
+  es: Más tarde, en el Templo, Elianne lee la carta en un rincón de la nave. Le tiemblan un poco las manos. «Cada Llamada abre la puerta… No. Es una mentira de sectarios. Seguro.» Os la devuelve. No la olvidará.
+  de: Später, im Tempel, liest Elianne den Brief in einer Ecke des Kirchenschiffs. Ihre Hände zittern leicht. „Jeder Ruf öffnet die Tür … Nein. Das ist eine Lüge der Kultisten. Das muss es sein.“ Sie gibt ihn euch zurück. Vergessen wird sie ihn nicht.
+  ja: 後日、神殿の片隅でエリアンヌが手紙を読む。手がかすかに震えている。「召喚のたびに扉が開く……いいえ。邪教徒の嘘です。きっとそう」手紙を返す。だが、忘れることはないだろう。
 - fr: « Bon travail. Et n'allumez jamais cette lanterne chez vous. »
+  en: “Good work. And never light that lantern at home.”
+  es: «Buen trabajo. Y no encendáis nunca esa linterna en casa.»
+  de: „Gute Arbeit. Und zündet diese Laterne niemals bei euch zu Hause an.“
+  ja: 「いい仕事だった。その灯籠、間違っても家で灯すんじゃないよ」

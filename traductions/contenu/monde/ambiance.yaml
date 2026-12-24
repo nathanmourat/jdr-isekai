@@ -1,94 +1,462 @@
 # Textes de content/monde/ambiance.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Belle journée pour la saison, pas vrai ?
+  en: Lovely day for the season, isn't it?
+  es: Bonito día para la época, ¿verdad?
+  de: Schöner Tag für die Jahreszeit, nicht wahr?
+  ja: この季節にしちゃいい天気だね。
 - fr: Le pain a encore augmenté. Deux sous de plus, cette semaine.
+  en: Bread has gone up again. Two more pennies this week.
+  es: El pan ha vuelto a subir. Dos cuartos más esta semana.
+  de: Das Brot ist schon wieder teurer. Zwei Groschen mehr diese Woche.
+  ja: パンがまた値上がりだ。今週だけで銅貨二枚も。
 - fr: Ce sont eux, les Appelés ? Ils ont l'air… normaux.
+  en: Is that them, the Summoned? They look… normal.
+  es: ¿Son esos, los Llamados? Parecen… normales.
+  de: Das sind sie, die Gerufenen? Die sehen … normal aus.
+  ja: あれが召喚者？なんだか……普通だね。
 - fr: On dit que l'Ordre les a fait venir d'un autre monde. Brr.
+  en: They say the Order brought them from another world. Brr.
+  es: Dicen que la Orden los trajo de otro mundo. Brr.
+  de: Man sagt, der Orden hat sie aus einer anderen Welt geholt. Brr.
+  ja: 教団が別の世界から呼んだんだって。ぶるっ。
 - fr: Il paraît que le Temple prépare une grande cérémonie.
+  en: I hear the Temple is preparing a great ceremony.
+  es: Parece que el Templo prepara una gran ceremonia.
+  de: Der Tempel bereitet wohl eine große Zeremonie vor.
+  ja: 神殿が大きな儀式を準備しているらしい。
 - fr: La Guilde recrute. Faut juste survivre à l'examen…
+  en: The Guild is recruiting. You just have to survive the exam…
+  es: El Gremio busca gente. Solo hay que sobrevivir al examen…
+  de: Die Gilde sucht Leute. Man muss nur die Prüfung überleben …
+  ja: ギルドが人を募ってる。試験で死ななきゃいいだけさ……。
 - fr: Les nouveaux de la Guilde ont battu le golem d'entraînement, il paraît !
+  en: The new Guild members beat the training golem, I hear!
+  es: ¡Los nuevos del Gremio han vencido al gólem de entrenamiento, por lo visto!
+  de: Die Neuen in der Gilde haben den Übungsgolem besiegt, hört man!
+  ja: ギルドの新人が訓練用ゴーレムを倒したらしいぞ！
 - fr: Personne ne descend dans la Crypte de la Fontaine. Personne de sensé, en tout cas.
+  en: Nobody goes down into the Fountain Crypt. Nobody sensible, anyway.
+  es: Nadie baja a la Cripta de la Fuente. Nadie sensato, al menos.
+  de: In die Brunnenkrypta geht niemand. Jedenfalls niemand mit Verstand.
+  ja: 泉の地下墓所には誰も下りないよ。まともな奴はね。
 - fr: Ils sont revenus de la crypte avec un sceau tout noir. Ça ne me dit rien qui vaille.
+  en: They came back from the crypt with a pitch-black seal. I don't like it one bit.
+  es: Volvieron de la cripta con un sello negrísimo. No me gusta nada.
+  de: Sie sind mit einem pechschwarzen Siegel aus der Krypta zurückgekommen. Das gefällt mir gar nicht.
+  ja: 墓所から真っ黒な印を持ち帰ったそうだ。嫌な予感がする。
 - fr: Vivement la Fête des Lanternes !
+  en: I can't wait for the Lantern Festival!
+  es: ¡Qué ganas de que llegue la Fiesta de las Linternas!
+  de: Wenn doch nur schon Laternenfest wäre!
+  ja: 灯籠祭が待ち遠しい！
 - fr: Un démon, en pleine fête… J'en fais encore des cauchemars.
+  en: A demon, right in the middle of the festival… I still have nightmares about it.
+  es: Un demonio, en plena fiesta… Todavía tengo pesadillas.
+  de: Ein Dämon, mitten im Fest … Ich habe immer noch Albträume davon.
+  ja: 祭りの真っ最中に魔族だなんて……今でも夢に見るよ。
 - fr: Rentrez vite, la nuit tombe.
+  en: Hurry home, night is falling.
+  es: Volved pronto a casa, cae la noche.
+  de: Geht schnell heim, es wird Nacht.
+  ja: 早くお帰り、日が暮れるよ。
 - fr: "*bâille* Encore une longue journée demain."
+  en: "*yawns* Another long day tomorrow."
+  es: "*bosteza* Mañana, otro día largo."
+  de: "*gähnt* Morgen wird wieder ein langer Tag."
+  ja: "*あくび* 明日も長い一日だ。"
 - fr: Circulez. Rien à voir.
+  en: Move along. Nothing to see here.
+  es: Circulen. No hay nada que ver.
+  de: Weitergehen. Hier gibt es nichts zu sehen.
+  ja: 立ち止まるな。見るものはない。
 - fr: "Ordre du roi : pas d'armes dégainées dans les rues."
+  en: "King's orders: no drawn weapons in the streets."
+  es: "Orden del rey: nada de armas desenvainadas en las calles."
+  de: "Befehl des Königs: keine gezogenen Waffen auf den Straßen."
+  ja: 王のご命令だ。通りで武器を抜くな。
 - fr: Restez dans la lumière des lanternes, la nuit.
+  en: Stay in the lantern light at night.
+  es: De noche, quedaos a la luz de las linternas.
+  de: Bleibt nachts im Schein der Laternen.
+  ja: 夜は灯りの届く場所にいろ。
 - fr: On a doublé les rondes depuis l'attaque des cultistes.
+  en: We've doubled the patrols since the cultist attack.
+  es: Hemos doblado las rondas desde el ataque de los sectarios.
+  de: Seit dem Angriff der Kultisten haben wir die Wachgänge verdoppelt.
+  ja: 邪教徒の襲撃以来、巡回を倍にしている。
 - fr: Le roi compte sur vous. Faites honneur à la couronne.
+  en: The king is counting on you. Do the crown proud.
+  es: El rey cuenta con vosotros. Honrad a la corona.
+  de: Der König zählt auf euch. Macht der Krone Ehre.
+  ja: 王はお前たちに期待しておられる。王家の名に恥じぬようにな。
 - fr: Pommes de la Combe ! Croquantes et sucrées !
+  en: Apples from the Combe! Crisp and sweet!
+  es: ¡Manzanas de la Combe! ¡Crujientes y dulces!
+  de: Äpfel aus der Combe! Knackig und süß!
+  ja: コンブのリンゴだよ！シャキシャキで甘いよ！
 - fr: Tissus de Valgrane, la plus belle laine du royaume !
+  en: Cloth from Valgrane, the finest wool in the kingdom!
+  es: ¡Telas de Valgrane, la mejor lana del reino!
+  de: Stoffe aus Valgrane, die schönste Wolle des Königreichs!
+  ja: ヴァルグランの織物、王国一の毛織りだよ！
 - fr: Épices du Sud, rapportées par la dernière caravane !
+  en: Spices from the South, brought by the last caravan!
+  es: ¡Especias del Sur, traídas por la última caravana!
+  de: Gewürze aus dem Süden, mit der letzten Karawane gekommen!
+  ja: 南の香辛料、この前の隊商が運んできたばかりだ！
 - fr: Une potion de soin, aventurier ? Ça peut sauver une vie !
+  en: A healing potion, adventurer? It could save a life!
+  es: ¿Una poción de curación, aventurero? ¡Puede salvar una vida!
+  de: Ein Heiltrank, Abenteurer? Der kann Leben retten!
+  ja: 回復ポーションはどうだい、冒険者さん？命が助かるかもよ！
 - fr: Que la Lumière Sereine guide vos pas.
+  en: May the Serene Light guide your steps.
+  es: Que la Luz Serena guíe vuestros pasos.
+  de: Möge das Heitere Licht eure Schritte leiten.
+  ja: 静謐なる光が、あなたの歩みを導きますように。
 - fr: Silence, s'il vous plaît. C'est l'heure de la méditation.
+  en: Silence, please. It is the hour of meditation.
+  es: Silencio, por favor. Es la hora de la meditación.
+  de: Ruhe, bitte. Es ist die Stunde der Meditation.
+  ja: お静かに。瞑想の時間です。
 - fr: Qui veut un contrat facile ? Des rats dans ma cave, rien de bien méchant…
+  en: Who wants an easy contract? Rats in my cellar, nothing too nasty…
+  es: ¿Quién quiere un contrato fácil? Ratas en mi sótano, nada grave…
+  de: Wer will einen leichten Auftrag? Ratten in meinem Keller, nichts Schlimmes …
+  ja: 楽な依頼はどうだい？地下室のネズミだよ、大したことない……。
 - fr: Rang C à vingt ans ! Moi, à vingt ans, je trayais des chèvres.
+  en: Rank C at twenty! When I was twenty, I was milking goats.
+  es: ¡Rango C a los veinte! Yo, a los veinte, ordeñaba cabras.
+  de: Rang C mit zwanzig! Ich habe mit zwanzig Ziegen gemolken.
+  ja: 二十歳でCランク！俺が二十歳の頃は山羊の乳を搾ってたよ。
 - fr: Bram ! Une autre chope !
+  en: Bram! Another pint!
+  es: ¡Bram! ¡Otra jarra!
+  de: Bram! Noch einen Krug!
+  ja: ブラム！もう一杯！
 - fr: Le marchand d'os de saint ? Arnaque, je vous dis.
+  en: The saint's bone merchant? A swindle, I tell you.
+  es: ¿El mercader de huesos de santo? Un timo, os lo digo yo.
+  de: Der Händler mit den Heiligenknochen? Betrug, sag ich euch.
+  ja: 聖人の骨売り？詐欺だよ、詐欺。
 - fr: Bien fait pour Orlan. Vendre des os de poulet comme reliques…
+  en: Serves Orlan right. Selling chicken bones as relics…
+  es: Le está bien empleado a Orlan. Vender huesos de pollo como reliquias…
+  de: Geschieht Orlan recht. Hühnerknochen als Reliquien verkaufen …
+  ja: オルランの自業自得さ。鶏の骨を聖遺物だなんて……。
 - fr: Le colporteur aux os de saint ? Parti vers d'autres marchés. Il a laissé une ardoise de trois bières chez Bram.
+  en: The peddler with the saints' bones? Off to other markets. He left a tab of three beers with Bram.
+  es: ¿El vendedor de huesos de santo? Se fue a otros mercados. Le dejó a Bram tres cervezas sin pagar.
+  de: Der Händler mit den Heiligenknochen? Weitergezogen. Bei Bram stehen noch drei Bier auf seinem Deckel.
+  ja: 聖人の骨の行商人？よその市場へ行ったよ。ブラムにビール三杯のツケを残してね。
 - fr: 🎵 Au bord de la Fontaine, j'ai perdu ma chopine… 🎵
+  en: 🎵 Down by the Fountain, I lost my pint… 🎵
+  es: 🎵 Al borde de la Fuente perdí mi jarra… 🎵
+  de: 🎵 Am Brunnen vor der Krypta verlor ich meinen Krug … 🎵
+  ja: 🎵 泉のほとりで、ジョッキをなくした…… 🎵
 - fr: Encore des loups cette nuit… Gareth a perdu trois moutons.
+  en: Wolves again last night… Gareth has lost three sheep.
+  es: Otra vez lobos esta noche… Gareth ha perdido tres ovejas.
+  de: Heute Nacht schon wieder Wölfe … Gareth hat drei Schafe verloren.
+  ja: 昨夜もまた狼が……ガレスは羊を三頭やられたよ。
 - fr: Plus un hurlement depuis que les aventuriers sont passés. Merci à eux !
+  en: Not a single howl since the adventurers came through. Bless them!
+  es: Ni un aullido desde que pasaron los aventureros. ¡Gracias a ellos!
+  de: Kein Heulen mehr, seit die Abenteurer da waren. Dank sei ihnen!
+  ja: 冒険者が来てから、遠吠えひとつ聞こえない。ありがたいねえ！
 - fr: Encore quelqu'un a disparu dans les ruelles. On n'ose plus sortir le soir.
+  en: Someone else has vanished in the alleys. We don't dare go out at night anymore.
+  es: Ha desaparecido otra persona en las callejuelas. Ya no nos atrevemos a salir de noche.
+  de: Schon wieder ist jemand in den Gassen verschwunden. Man traut sich abends nicht mehr raus.
+  ja: また路地で人が消えた。もう夜は怖くて出られないよ。
 - fr: La petite Lina est rentrée saine et sauve. Quel soulagement !
+  en: Little Lina came home safe and sound. What a relief!
+  es: La pequeña Lina ha vuelto sana y salva. ¡Qué alivio!
+  de: Die kleine Lina ist heil wieder da. Was für eine Erleichterung!
+  ja: リナちゃんが無事に帰ってきた。本当によかった！
 - fr: Le tournoi des écuyers, ça, c'est du spectacle !
+  en: The squires' tournament, now that's a show!
+  es: ¡El torneo de los escuderos, eso sí que es un espectáculo!
+  de: Das Knappenturnier, das ist mal ein Spektakel!
+  ja: 従士の武芸大会、あれこそ見ものだよ！
 - fr: La cour reçoit sur rendez-vous. Ou sur convocation du roi.
+  en: The court receives by appointment. Or by royal summons.
+  es: La corte recibe con cita previa. O por convocatoria del rey.
+  de: Der Hof empfängt nach Vereinbarung. Oder auf Vorladung des Königs.
+  ja: 宮廷への謁見は予約制だ。もしくは王の招集で。
 - fr: Quelle chaleur… Même les chameaux se plaignent.
+  en: This heat… Even the camels are complaining.
+  es: Qué calor… Hasta los camellos se quejan.
+  de: Diese Hitze … Sogar die Kamele beschweren sich.
+  ja: 暑いなあ……ラクダまで文句を言ってる。
 - fr: Cristaux d'éther ! Contre la fatigue, contre la tristesse, contre tout !
+  en: Ether crystals! For tiredness, for sadness, for everything!
+  es: ¡Cristales de éter! ¡Contra el cansancio, contra la tristeza, contra todo!
+  de: Ätherkristalle! Gegen Müdigkeit, gegen Traurigkeit, gegen alles!
+  ja: エーテルの結晶だよ！疲れにも、悲しみにも、何にでも効くよ！
 - fr: La Concorde fixe les prix, et nous, on paie.
+  en: The Concord sets the prices, and we pay.
+  es: La Concordia fija los precios, y nosotros pagamos.
+  de: Die Konkordia setzt die Preise fest, und wir zahlen.
+  ja: 値段を決めるのは協和会、払うのはあたしら。
 - fr: Les Lunecroc ont perdu leurs terres pour les mines. Pauvres gens.
+  en: The Mooncrests lost their lands to the mines. Poor people.
+  es: Los Colmillo de Luna perdieron sus tierras por las minas. Pobre gente.
+  de: Die Mondzahns haben ihr Land an die Minen verloren. Arme Leute.
+  ja: ルヌクロの一族は鉱山に土地を奪われた。気の毒に。
 - fr: Les loups du désert ont repris une part des mines ! On n'avait jamais vu ça.
+  en: The desert wolves have taken back a share of the mines! Never seen anything like it.
+  es: ¡Los lobos del desierto han recuperado una parte de las minas! Nunca se había visto.
+  de: Die Wüstenwölfe haben sich einen Teil der Minen zurückgeholt! So etwas gab es noch nie.
+  ja: 砂漠の狼たちが鉱山の取り分を取り戻した！こんなことは初めてだ。
 - fr: La princesse est sous bonne garde. On ne la touchera pas deux fois.
+  en: The princess is well guarded. Nobody will touch her twice.
+  es: La princesa está bien protegida. No la tocarán dos veces.
+  de: Die Prinzessin wird gut bewacht. Zweimal rührt sie keiner an.
+  ja: 王女の警護は万全だ。二度と手出しはさせん。
 - fr: Un banquet à la Résidence d'Aubeclaire, en Ardent ! Tout le monde y sera.
+  en: A banquet at the Aubeclaire Residence, in Ardent! Everyone will be there.
+  es: ¡Un banquete en la Residencia de Aubeclaire, en Ardiente! Todo el mundo estará allí.
+  de: Ein Bankett in der Residenz von Aubeclaire, im Glutmond! Alle werden da sein.
+  ja: 灼熱月にオーブクレール公館で晩餐会だって！みんな来るよ。
 - fr: On dit que les Appelés sont revenus vivants des Ruines de Sel. Personne ne revient des Ruines.
+  en: They say the Summoned came back alive from the Salt Ruins. Nobody comes back from the Ruins.
+  es: Dicen que los Llamados volvieron vivos de las Ruinas de Sal. Nadie vuelve de las Ruinas.
+  de: Die Gerufenen sollen lebend aus den Salzruinen zurückgekehrt sein. Niemand kehrt aus den Ruinen zurück.
+  ja: 召喚者たちが塩の遺跡から生きて戻ったそうだ。あそこから戻った者などいないのに。
 - fr: L'eau de l'Oasis Bleue est revenue. Mère Ziyane offre la tournée !
+  en: The water of the Blue Oasis is back. Mother Ziyane is buying a round!
+  es: Ha vuelto el agua del Oasis Azul. ¡Madre Ziyane invita a una ronda!
+  de: Das Wasser der Blauen Oase ist zurück. Mutter Ziyane gibt eine Runde aus!
+  ja: 青のオアシスに水が戻った。ジヤーヌ母さんのおごりだ！
 - fr: La nuit, le désert est froid comme une tombe. Gardez une couverture.
+  en: At night, the desert is cold as a grave. Keep a blanket.
+  es: De noche, el desierto es frío como una tumba. Llevad una manta.
+  de: Nachts ist die Wüste kalt wie ein Grab. Haltet eine Decke bereit.
+  ja: 夜の砂漠は墓みたいに冷える。毛布を持っておいき。
 - fr: Des humains, à Ithrael… La Reine devient bien patiente.
+  en: Humans in Ithrael… The Queen is growing very patient.
+  es: Humanos en Ithrael… La Reina se está volviendo muy paciente.
+  de: Menschen in Ithrael … Die Königin wird recht geduldig.
+  ja: イスレールに人間が……女王様もずいぶん気長になられた。
 - fr: Ce sont eux qui ont défendu la Clairière pendant la Nuitlongue.
+  en: They are the ones who defended the Glade during Longnight.
+  es: Son ellos quienes defendieron el Claro durante la Nochelarga.
+  de: Sie waren es, die in der Langnacht die Lichtung verteidigt haben.
+  ja: 長夜月に森の広場を守ったのは、あの人たちだ。
 - fr: Une graine contre une chanson ! Une bonne chanson, hein.
+  en: A seed for a song! A good song, mind you.
+  es: ¡Una semilla por una canción! Una buena canción, ¿eh?
+  de: Ein Samenkorn für ein Lied! Ein gutes Lied, wohlgemerkt.
+  ja: 歌一曲で種をひとつ！いい歌じゃなきゃ駄目だよ。
 - fr: Ilyssë Vaëlnor est revenue… On dit que la Reine lui a pardonné.
+  en: Ilyssë Vaëlnor is back… They say the Queen has forgiven her.
+  es: Ilyssë Vaëlnor ha vuelto… Dicen que la Reina la ha perdonado.
+  de: Ilyssë Vaëlnor ist zurück … Die Königin soll ihr verziehen haben.
+  ja: イリッセ・ヴァエルノールが戻った……女王様がお許しになったそうだ。
 - fr: Ne suivez jamais les lumières bleues. Jamais.
+  en: Never follow the blue lights. Never.
+  es: No sigáis nunca las luces azules. Nunca.
+  de: Folgt niemals den blauen Lichtern. Niemals.
+  ja: 青い光を追ってはいけない。決して。
 - fr: La Légion rôde sous les arbres. Gardez votre arc à portée de main.
+  en: The Legion prowls beneath the trees. Keep your bow at hand.
+  es: La Legión ronda bajo los árboles. Tened el arco a mano.
+  de: Die Legion schleicht unter den Bäumen umher. Haltet euren Bogen griffbereit.
+  ja: 木々の下を軍団がうろついている。弓を手元に置いておけ。
 - fr: La nuit, les arbres chantent. Écoutez bien.
+  en: At night, the trees sing. Listen closely.
+  es: De noche, los árboles cantan. Escuchad bien.
+  de: Nachts singen die Bäume. Hört gut hin.
+  ja: 夜、木々は歌う。耳を澄ましてごらん。
 - fr: Des humains à Ardenclume. Qu'ils essuient leurs bottes.
+  en: Humans in Ardenclume. They'd better wipe their boots.
+  es: Humanos en Ardenclume. Que se limpien las botas.
+  de: Menschen in Ardenclume. Die sollen sich die Stiefel abputzen.
+  ja: アルダンクリュームに人間か。靴の泥は落としてもらうぞ。
 - fr: Ce sont eux qui sont descendus jusqu'au fond des Mille Marches. Respect.
+  en: They're the ones who went down to the bottom of the Thousand Steps. Respect.
+  es: Son los que bajaron hasta el fondo de los Mil Escalones. Respeto.
+  de: Das sind die, die bis ans Ende der Tausend Stufen gestiegen sind. Respekt.
+  ja: 千の階を底まで下りた連中だ。大したもんだ。
 - fr: Une lame d'Ardenclume, c'est pour la vie ! La vôtre, de préférence.
+  en: A blade from Ardenclume is for life! Yours, preferably.
+  es: ¡Una hoja de Ardenclume es para toda la vida! La vuestra, a ser posible.
+  de: Eine Klinge aus Ardenclume hält ein Leben lang! Vorzugsweise eures.
+  ja: アルダンクリュームの刃は一生ものだ！できればあんたの一生な。
 - fr: Le feu de la Grande Forge est tiède… Mauvais présage.
+  en: The fire of the Great Forge is lukewarm… A bad omen.
+  es: El fuego de la Gran Forja está tibio… Mal presagio.
+  de: Das Feuer der Großen Schmiede ist nur noch lau … Ein schlechtes Omen.
+  ja: 大鍛冶場の火がぬるい……不吉な兆しだ。
 - fr: Encore une chanson ! La quarante-septième ! On ne compte qu'à partir de trois !
+  en: Another song! The forty-seventh! We only start counting at three!
+  es: ¡Otra canción! ¡La cuadragésima séptima! ¡Solo se cuenta a partir de tres!
+  de: Noch ein Lied! Das siebenundvierzigste! Gezählt wird erst ab drei!
+  ja: もう一曲！四十七曲目だ！三曲目からしか数えんがな！
 - fr: On dit que Grumli laisse un tonneau aux kobolds, chaque mois. Drôle d'époque.
+  en: They say Grumli leaves a barrel for the kobolds every month. Strange times.
+  es: Dicen que Grumli les deja un barril a los kobolds cada mes. Qué época más rara.
+  de: Grumli soll den Kobolden jeden Monat ein Fass hinstellen. Seltsame Zeiten.
+  ja: グルムリが毎月コボルドに樽を置いてやるそうだ。妙な時代になったもんだ。
 - fr: La nuit, les marteaux ne s'arrêtent jamais. On s'y habitue. Ou pas.
+  en: At night, the hammers never stop. You get used to it. Or not.
+  es: De noche, los martillos no paran nunca. Uno se acostumbra. O no.
+  de: Nachts hören die Hämmer nie auf. Man gewöhnt sich daran. Oder auch nicht.
+  ja: 夜も槌の音はやまない。慣れるさ。慣れない奴もいるがな。
 - fr: Le rhum des Brumes guérit tout. Sauf la soif.
+  en: Mist rum cures everything. Except thirst.
+  es: El ron de las Brumas lo cura todo. Menos la sed.
+  de: Nebelrum heilt alles. Außer Durst.
+  ja: 霧の島のラムは何でも治す。喉の渇き以外はな。
 - fr: Corsa la Rouge a perdu sa jambe contre un requin. Ou un dragon. Ça dépend du jour.
+  en: Corsa the Red lost her leg to a shark. Or a dragon. Depends on the day.
+  es: Corsa la Roja perdió la pierna contra un tiburón. O un dragón. Depende del día.
+  de: Corsa die Rote hat ihr Bein an einen Hai verloren. Oder an einen Drachen. Je nach Tag.
+  ja: 赤のコルサは鮫に脚をやられた。いや、竜だったか。日によって違うんだ。
 - fr: Une dragonne d'or a survolé le port ! J'en ai lâché mon filet.
+  en: A golden dragoness flew over the harbour! I dropped my net.
+  es: ¡Una dragona dorada sobrevoló el puerto! Se me cayó la red.
+  de: Eine goldene Drachin ist über den Hafen geflogen! Mir ist glatt das Netz aus der Hand gefallen.
+  ja: 金色の雌竜が港の上を飛んだんだ！思わず網を落としちまった。
 - fr: Le Phare noyé s'est encore allumé hier soir. Restez loin de cette lumière verte.
+  en: The Drowned Lighthouse lit up again last night. Stay away from that green light.
+  es: El Faro ahogado volvió a encenderse anoche. No os acerquéis a esa luz verde.
+  de: Der Ertrunkene Leuchtturm hat gestern Abend wieder geleuchtet. Haltet euch von dem grünen Licht fern.
+  ja: 昨夜また沈んだ灯台に灯がともった。あの緑の光には近づくな。
 - fr: Le petit Tobby est rentré du Phare ! Le vieux Brann n'a jamais été aussi gentil.
+  en: Little Tobby came back from the Lighthouse! Old Brann has never been so kind.
+  es: ¡El pequeño Tobby ha vuelto del Faro! El viejo Brann nunca había sido tan amable.
+  de: Der kleine Tobby ist vom Leuchtturm zurück! Der alte Brann war noch nie so freundlich.
+  ja: トビー坊やが灯台から帰ってきた！ブラン爺さんがあんなに優しいのは初めてだ。
 - fr: Tout ce que la mer rapporte ! Ne demandez pas d'où ça vient.
+  en: Everything the sea brings in! Don't ask where it comes from.
+  es: ¡Todo lo que trae el mar! No preguntéis de dónde sale.
+  de: Alles, was das Meer anschwemmt! Fragt nicht, woher es kommt.
+  ja: 海からの贈り物なら何でもあるよ！出どころは聞かないでくれ。
 - fr: La brume monte la nuit. Les cloches des navires sonnent toutes seules.
+  en: The mist rises at night. The ships' bells ring by themselves.
+  es: La bruma sube de noche. Las campanas de los barcos suenan solas.
+  de: Nachts steigt der Nebel auf. Die Schiffsglocken läuten von allein.
+  ja: 夜になると霧が出る。船の鐘がひとりでに鳴るんだ。
 - fr: Quarante mille, qu'ils disent. On verra bien combien rentrent chez eux.
+  en: Forty thousand, they say. We'll see how many go home.
+  es: Cuarenta mil, dicen. Ya veremos cuántos vuelven a casa.
+  de: Vierzigtausend, heißt es. Mal sehen, wie viele wieder heimkommen.
+  ja: 四万だとさ。何人が家に帰れることやら。
 - fr: Le Mur a une brèche, mais nous, on est toujours debout.
+  en: The Wall has a breach, but we're still standing.
+  es: El Muro tiene una brecha, pero nosotros seguimos en pie.
+  de: Der Wall hat eine Bresche, aber wir stehen noch.
+  ja: 壁には穴が開いたが、俺たちはまだ立ってる。
 - fr: La soupe de Mère Brisac, c'est la seule chose qui ne change pas dans cette guerre.
+  en: Mother Brisac's soup is the only thing that never changes in this war.
+  es: La sopa de Madre Brisac es lo único que no cambia en esta guerra.
+  de: Mutter Brisacs Suppe ist das Einzige, was sich in diesem Krieg nicht ändert.
+  ja: ブリザック母さんのスープだけは、この戦争でも変わらない。
 - fr: La Maréchale ne dort jamais. On dit qu'elle se repose en regardant les cartes.
+  en: The Marshal never sleeps. They say she rests by looking at maps.
+  es: La Mariscala no duerme nunca. Dicen que descansa mirando los mapas.
+  de: Die Marschallin schläft nie. Man sagt, sie erholt sich beim Kartenlesen.
+  ja: 元帥は決して眠らない。地図を眺めて休むんだとさ。
 - fr: Ils ont gravé le nom de la Maréchale sur la porte. Elle l'a tenue jusqu'au bout.
+  en: They carved the Marshal's name on the gate. She held it to the very end.
+  es: Han grabado el nombre de la Mariscala en la puerta. La defendió hasta el final.
+  de: Sie haben den Namen der Marschallin ins Tor gemeißelt. Sie hat es bis zuletzt gehalten.
+  ja: 門に元帥の名が刻まれた。最後まで守り抜いたんだ。
 - fr: Chaque armure a un nom ! Celle-ci, c'est Berthe. Elle a sauvé six soldats.
+  en: Every suit of armour has a name! This one is Bertha. She has saved six soldiers.
+  es: ¡Cada armadura tiene un nombre! Esta es Berta. Ha salvado a seis soldados.
+  de: Jede Rüstung hat einen Namen! Das hier ist Berta. Sie hat sechs Soldaten gerettet.
+  ja: 鎧には一つひとつ名前があるんだ！こいつはベルト。兵士を六人救った。
 - fr: Un dragon dort sur la colline. Il ronfle. Personne n'ose le réveiller.
+  en: A dragon is sleeping on the hill. It's snoring. Nobody dares wake it.
+  es: Un dragón duerme en la colina. Ronca. Nadie se atreve a despertarlo.
+  de: Auf dem Hügel schläft ein Drache. Er schnarcht. Keiner traut sich, ihn zu wecken.
+  ja: 丘で竜が寝ている。いびきまでかいて。誰も起こす勇気がない。
 - fr: Ce sont eux, les rangs S ! J'ai vu l'épreuve. Incroyable.
+  en: That's them, the S ranks! I saw the trial. Incredible.
+  es: ¡Son ellos, los de rango S! Vi la prueba. Increíble.
+  de: Das sind sie, die S-Ränge! Ich habe die Bewährung gesehen. Unglaublich.
+  ja: あれがSランクだ！試練を見たぞ。信じられなかった。
 - fr: La nuit, on voit les feux de la Légion, au nord. Des milliers.
+  en: At night you can see the Legion's fires to the north. Thousands of them.
+  es: De noche se ven las hogueras de la Legión, al norte. Miles.
+  de: Nachts sieht man im Norden die Feuer der Legion. Tausende.
+  ja: 夜になると北に軍団の火が見える。何千もだ。
 - fr: Il ne fait jamais nuit, ici. Le ciel reste couleur de braise. On dort mal.
+  en: It never gets dark here. The sky stays the colour of embers. We sleep badly.
+  es: Aquí nunca es de noche. El cielo sigue color de brasa. Se duerme mal.
+  de: Hier wird es nie Nacht. Der Himmel bleibt glutrot. Man schläft schlecht.
+  ja: ここには夜が来ない。空はずっと熾火の色だ。よく眠れやしない。
 - fr: Mère Brisac a suivi l'armée jusqu'ici. Rien ne l'arrête. Même pas les Cendres.
+  en: Mother Brisac followed the army all the way here. Nothing stops her. Not even the Ashes.
+  es: Madre Brisac ha seguido al ejército hasta aquí. Nada la detiene. Ni siquiera las Cenizas.
+  de: Mutter Brisac ist dem Heer bis hierher gefolgt. Nichts hält sie auf. Nicht einmal die Asche.
+  ja: ブリザック母さんは軍についてここまで来た。何にも止められない。灰にさえもな。
 - fr: De l'obsidienne gratuite partout ! Le paradis des forgerons !
+  en: Free obsidian everywhere! A blacksmith's paradise!
+  es: ¡Obsidiana gratis por todas partes! ¡El paraíso de los herreros!
+  de: Überall kostenloser Obsidian! Das Paradies der Schmiede!
+  ja: 黒曜石がただで取り放題！鍛冶屋の楽園だ！
 - fr: Les enfants démons de Cendrebourg sont venus voir les dragons. Ils n'ont pas peur, eux.
+  en: The demon children of Cendrebourg came to see the dragons. They aren't afraid.
+  es: Los niños demonio de Cendrebourg han venido a ver los dragones. Ellos no tienen miedo.
+  de: Die Dämonenkinder aus Cendrebourg sind gekommen, um die Drachen zu sehen. Die haben keine Angst.
+  ja: サンドルブールの魔族の子らが竜を見に来たよ。あの子たちは怖がらないんだ。
 - fr: La Citadelle… On dit que sa porte a toujours été ouverte. Ça fait encore plus peur.
+  en: The Citadel… They say its gate has always been open. That's even scarier.
+  es: La Ciudadela… Dicen que su puerta siempre ha estado abierta. Eso da aún más miedo.
+  de: Die Zitadelle … Ihr Tor soll schon immer offen gestanden haben. Das macht noch mehr Angst.
+  ja: 城塞……その門はずっと開いたままだったそうだ。かえって恐ろしい。
 - fr: C'est fini. C'est vraiment fini. Le ciel est bleu, au-dessus des Cendres.
+  en: It's over. It's really over. The sky is blue above the Ashes.
+  es: Se acabó. De verdad se acabó. El cielo es azul sobre las Cenizas.
+  de: Es ist vorbei. Es ist wirklich vorbei. Über der Asche ist der Himmel blau.
+  ja: 終わった。本当に終わったんだ。灰の地の空が青い。
 - fr: Des ambassadeurs démons, au camp ! Et personne ne sort l'épée. Drôle d'époque.
+  en: Demon ambassadors, in the camp! And nobody draws a sword. Strange times.
+  es: ¡Embajadores demonios, en el campamento! Y nadie saca la espada. Qué época más rara.
+  de: Dämonische Botschafter, im Lager! Und keiner zieht das Schwert. Seltsame Zeiten.
+  ja: 陣営に魔族の使節だって！しかも誰も剣を抜かない。妙な時代だ。
 - fr: Ma grand-mère disait que la Fête des Lanternes était pour la Passeuse, celle qui porte la lanterne des morts. Avant que l'Ordre ne la reprenne.
+  en: My grandmother used to say the Lantern Festival was for the Ferrywoman, who carries the lantern of the dead. Before the Order took it over.
+  es: Mi abuela decía que la Fiesta de las Linternas era para la Barquera, la que lleva la linterna de los muertos. Antes de que la Orden se la quedara.
+  de: Meine Großmutter sagte, das Laternenfest sei für die Fährfrau, die die Laterne der Toten trägt. Bevor der Orden es übernahm.
+  ja: 祖母が言ってたよ、灯籠祭は死者の灯籠を運ぶ「渡し守」のためのものだったって。教団のものになる前はね。
 - fr: Les caravaniers jurent par Tharvos, le Cœur-Battant. Moi, je jure par mes bottes.
+  en: The caravaners swear by Tharvos, the Beating Heart. Me, I swear by my boots.
+  es: Los caravaneros juran por Tharvos, el Corazón Palpitante. Yo juro por mis botas.
+  de: Die Karawanenleute schwören bei Tharvos, dem Schlagenden Herzen. Ich schwöre bei meinen Stiefeln.
+  ja: 隊商の連中は「鼓動の神」タルヴォスに誓う。俺は自分のブーツに誓うね。
 - fr: Douze dieux, et pas un pour m'aider à payer mon loyer.
+  en: Twelve gods, and not one to help me pay my rent.
+  es: Doce dioses, y ni uno que me ayude a pagar el alquiler.
+  de: Zwölf Götter, und keiner hilft mir, die Miete zu zahlen.
+  ja: 神様が十二柱もいて、家賃を助けてくれるのは一柱もいやしない。
 - fr: Trois dés, dont un sans face… Fenna-aux-Dés me boude, ce soir.
+  en: Three dice, one of them with no faces… Fenna of the Dice is sulking tonight.
+  es: Tres dados, uno de ellos sin caras… Fenna la de los Dados está enfurruñada conmigo esta noche.
+  de: Drei Würfel, einer davon ohne Augen … Würfel-Fenna schmollt heute Abend mit mir.
+  ja: 賽が三つ、ひとつは目がない……今夜は賽のフェンナに嫌われてるな。
 - fr: "Saint Aldebrand, le Premier Appelé… Drôle de saint : personne ne connaît son visage."
+  en: "Saint Aldebrand, the First Summoned… A strange saint: nobody knows his face."
+  es: "San Aldebrand, el Primer Llamado… Qué santo más raro: nadie conoce su rostro."
+  de: "Der heilige Aldebrand, der Erste Gerufene … Ein seltsamer Heiliger: Niemand kennt sein Gesicht."
+  ja: 聖アルデブラン、最初の召喚者……変わった聖人だよ。誰も顔を知らないんだから。
 - fr: Pourquoi « Temple du Seuil » ? Plus personne ne s'en souvient. Une vieille histoire de porte, je crois.
+  en: Why “Temple of the Threshold”? Nobody remembers anymore. An old story about a door, I think.
+  es: ¿Por qué «Templo del Umbral»? Ya nadie se acuerda. Una vieja historia de una puerta, creo.
+  de: Warum „Tempel der Schwelle“? Das weiß keiner mehr. Eine alte Geschichte über ein Tor, glaube ich.
+  ja: なぜ「境界の神殿」かって？もう誰も覚えてない。昔の、扉か何かの話だったかな。
 - fr: Les Douze servent la Lumière. Priez-les si vous voulez, mais remerciez la Lumière.
+  en: The Twelve serve the Light. Pray to them if you wish, but thank the Light.
+  es: Los Doce sirven a la Luz. Rezadles si queréis, pero dad gracias a la Luz.
+  de: Die Zwölf dienen dem Licht. Betet zu ihnen, wenn ihr wollt, aber dankt dem Licht.
+  ja: 十二神は光に仕えるもの。祈るのは自由ですが、感謝は光に捧げなさい。
 - fr: Un contrat signé devant la Rose des Vents, c'est sacré. Même Oraëlle n'y trouverait rien à redire.
+  en: A contract signed before the Compass Rose is sacred. Even Oraëlle would find nothing to object to.
+  es: Un contrato firmado ante la Rosa de los Vientos es sagrado. Ni Oraëlle le pondría pegas.
+  de: Ein Vertrag, der vor der Windrose unterzeichnet wurde, ist heilig. Nicht einmal Oraëlle hätte etwas daran auszusetzen.
+  ja: 風の薔薇の前で交わした契約は神聖だ。オラエルだって文句はつけられまい。
