@@ -609,9 +609,14 @@ export const zFondCombat = z.object({
 export type FondCombat = z.infer<typeof zFondCombat>;
 export const zFondsCombat = z.record(z.string(), zFondCombat);
 
+/** « #rgb » à « #rrggbbaa » (sans expression régulière : le traducteur Luau de Roblox les refuse, même dans ce fichier). */
+function couleurHexa(t: string): boolean {
+  return t.length >= 4 && t.length <= 9 && t.startsWith('#') && [...t.slice(1)].every((c) => '0123456789abcdefABCDEF'.includes(c));
+}
+
 /** Effets d'un portrait animé de dialogue (content/config/portraits.yaml). Affichage seulement. */
 export const zEffetsPortrait = z.object({
-  lueur: z.string().regex(/^#[0-9a-fA-F]{3,8}$/, 'couleur attendue au format "#rrggbb"').nullable().default(null),
+  lueur: z.string().refine(couleurHexa, 'couleur attendue au format "#rrggbb"').nullable().default(null),
   particules: z.enum(['lucioles', 'braises', 'magie', 'neige', 'ombre']).nullable().default(null),
 });
 export type EffetsPortrait = z.infer<typeof zEffetsPortrait>;

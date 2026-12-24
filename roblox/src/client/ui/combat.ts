@@ -255,7 +255,9 @@ export function vueCombat(calque: Frame, cle: string, redessiner: () => void) {
 function contexte(combat: Combat, acteur: Combattant): ContexteIA {
 	const etat = jeu.etat!;
 	const heros = acteur.herosId !== undefined ? etat.heros[acteur.herosId] : undefined;
-	return { contenu: CONTENU, combat, acteur: acteur.id, heros, grimoire: heros?.grimoire ?? {} };
+	const pseudos: Record<string, string> = {};
+	for (const [, j] of pairs(etat.joueurs)) if (j.herosId !== undefined) pseudos[j.herosId] = j.pseudo;
+	return { contenu: CONTENU, combat, acteur: acteur.id, heros, grimoire: heros?.grimoire ?? {}, pseudos };
 }
 
 /** « Proposer mon action » : texte libre compris par l'IA maison, 3 propositions impossibles par tour au plus. */
@@ -277,6 +279,10 @@ function menuProposer(parent: Instance, cle: string, combat: Combat, acteur: Com
 		if (rep.compteCommeEssai) affichage.essais.set(cleEssais, essais + 1);
 		redessiner();
 	};
+	if (affichage.reprendreSaisie) {
+		affichage.reprendreSaisie = false;
+		task.defer(() => boite.CaptureFocus());
+	}
 	boite.FocusLost.Connect((entree) => {
 		if (entree) proposer();
 	});
@@ -284,8 +290,20 @@ function menuProposer(parent: Instance, cle: string, combat: Combat, acteur: Com
 	texte(parent, trf("Propositions impossibles ce tour-ci : {essais} / {ESSAIS_MAX}", { essais, ESSAIS_MAX }), 12, { couleur: COULEURS.texte2 });
 	const rep = ui.reponse;
 	if (!rep) return;
-	texte(parent, trMoteur(rep.message), 15, { couleur: rep.possible ? COULEURS.vert : COULEURS.rouge });
-	if (rep.proposition && rep.possible) carteProposition(parent, cle, rep.proposition, true, "Valider");
+	// l'IA hésite : elle pose une question, avec 2 ou 3 actions à choisir (ne coûte pas d'essai)
+	const question = rep.question;
+	texte(parent, trMoteur(rep.message), 15, { couleur: rep.possible ? COULEURS.vert : question ? COULEURS.or : COULEURS.rouge });
+	if (question) for (const p of question.options) carteProposition(parent, cle, p, true, tr("Choisir"));
+	if (rep.proposition && rep.possible) carteProposition(parent, cle, rep.proposition, true, tr("Valider"));
+	if (question || rep.possible) {
+		const lc = ligne(parent);
+		bouton(lc, tr("✏ Corriger ma phrase"), () => {
+			ui.reponse = undefined;
+			affichage.reprendreSaisie = true;
+			redessiner();
+		}, { hauteur: 32, taille: 13 });
+		texte(lc, tr("(ne coûte pas d'essai)"), 12, { couleur: COULEURS.texte2, largeur: new UDim(0, 200) });
+	}
 	for (const info of rep.informations) texte(parent, `🔎 ${trMoteur(info)}`, 14);
 	for (const p of rep.alternatives) carteProposition(parent, cle, p, false);
 }

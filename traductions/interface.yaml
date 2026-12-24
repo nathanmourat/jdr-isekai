@@ -420,6 +420,26 @@
   es: "Propuestas imposibles este turno: {essais} / {ESSAIS_MAX}"
   de: "Unmögliche Vorschläge in dieser Runde: {essais} / {ESSAIS_MAX}"
   ja: このターンの不可能な提案：{essais} / {ESSAIS_MAX}
+- fr: Choisir
+  en: Choose
+  es: Elegir
+  de: Wählen
+  ja: 選ぶ
+- fr: Valider
+  en: Confirm
+  es: Confirmar
+  de: Bestätigen
+  ja: 決定
+- fr: ✏ Corriger ma phrase
+  en: ✏ Edit my sentence
+  es: ✏ Corregir mi frase
+  de: ✏ Meinen Satz ändern
+  ja: ✏ 文を書き直す
+- fr: (ne coûte pas d'essai)
+  en: (does not cost a try)
+  es: (no cuesta ningún intento)
+  de: (kostet keinen Versuch)
+  ja: （回数は減りません）
 - fr: Force
   en: Strength
   es: Fuerza
@@ -555,6 +575,11 @@
   es: está pensando…
   de: überlegt …
   ja: 考え中…
+- fr: "<i>C'est la quête de {nom} : à lui ou elle de décider de la suite…</i>"
+  en: "<i>This is {nom}'s quest: they decide what happens next…</i>"
+  es: "<i>Es la misión de {nom}: le toca decidir cómo sigue…</i>"
+  de: "<i>Das ist die Quest von {nom}: Die Entscheidung liegt dort…</i>"
+  ja: <i>これは{nom}のクエスト。続きを決めるのは{nom}だ…</i>
 - fr: ' <font color="#beaf96">[test de {v}]</font>'
   en: ' <font color="#beaf96">[{v} check]</font>'
   es: ' <font color="#beaf96">[prueba de {v}]</font>'
@@ -595,11 +620,6 @@
   es: Votar
   de: Abstimmen
   ja: 投票する
-- fr: Choisir
-  en: Choose
-  es: Elegir
-  de: Wählen
-  ja: 選ぶ
 - fr: "En attente des votes : {v}."
   en: "Waiting for votes: {v}."
   es: "Esperando los votos: {v}."
@@ -830,6 +850,81 @@
   es: Elige un don.
   de: Wähle eine Gabe.
   ja: 天賦を選ぼう。
+- fr: Avec qui pars-tu ? La quête reste la tienne ; ceux qui t'accompagnent gagnent l'XP, l'or et le butin des combats.
+  en: Who are you going with? The quest stays yours; those who come along earn the XP, gold and loot from fights.
+  es: ¿Con quién vas? La misión sigue siendo tuya; quienes te acompañen ganan la XP, el oro y el botín de los combates.
+  de: Mit wem ziehst du los? Die Quest bleibt deine; wer dich begleitet, bekommt EP, Gold und Beute aus den Kämpfen.
+  ja: 誰と行く？クエストはあなたのもの。同行者は経験値、ゴールド、戦闘の戦利品を得る。
+- fr: Partir sans les autres
+  en: Go without the others
+  es: Ir sin los demás
+  de: Ohne die anderen gehen
+  ja: 一人で行く
+- fr: Inviter tout le groupe présent ({n})
+  en: Invite everyone present ({n})
+  es: Invitar a todo el grupo presente ({n})
+  de: Alle Anwesenden einladen ({n})
+  ja: いる仲間を全員誘う（{n}）
+- fr: "Ou choisis certains joueurs :"
+  en: "Or pick some players:"
+  es: "O elige a algunos jugadores:"
+  de: "Oder wähle einzelne Spieler:"
+  ja: または誘う相手を選ぶ：
+- fr: Inviter ({n})
+  en: Invite ({n})
+  es: Invitar ({n})
+  de: Einladen ({n})
+  ja: 誘う（{n}）
+- fr: "📜 <b>{pseudo}</b> t'invite à l'accompagner : <b>« {titre} »</b>. C'est sa quête : les choix lui reviennent."
+  en: "📜 <b>{pseudo}</b> invites you along: <b>“{titre}”</b>. It's their quest: they make the choices."
+  es: "📜 <b>{pseudo}</b> te invita a acompañarle: <b>«{titre}»</b>. Es su misión: las decisiones son suyas."
+  de: "📜 <b>{pseudo}</b> lädt dich ein: <b>„{titre}“</b>. Es ist nicht deine Quest: Die Entscheidungen liegen bei {pseudo}."
+  ja: 📜 <b>{pseudo}</b>から同行の誘い：<b>「{titre}」</b>。選択をするのは{pseudo}だ。
+- fr: Accepter
+  en: Accept
+  es: Aceptar
+  de: Annehmen
+  ja: 承諾
+- fr: Refuser
+  en: Decline
+  es: Rechazar
+  de: Ablehnen
+  ja: 断る
+- fr: accepte ✔
+  en: accepts ✔
+  es: acepta ✔
+  de: nimmt an ✔
+  ja: 参加 ✔
+- fr: refuse
+  en: declines
+  es: rechaza
+  de: lehnt ab
+  ja: 辞退
+- fr: Commencer sans attendre
+  en: Start without waiting
+  es: Empezar sin esperar
+  de: Ohne Warten beginnen
+  ja: 待たずに始める
+- fr: 👥 Le groupe joue « {titre} ». Tu pourras le rejoindre ensuite ({raison}).
+  en: 👥 The group is playing “{titre}”. You can join afterwards ({raison}).
+  es: 👥 El grupo está jugando «{titre}». Podrás unirte después ({raison}).
+  de: 👥 Die Gruppe spielt „{titre}“. Du kannst danach dazustoßen ({raison}).
+  ja: 👥 パーティーは「{titre}」をプレイ中。あとで合流できる（{raison}）。
+- fr: le groupe est en combat
+  en: the group is in combat
+  es: el grupo está en combate
+  de: die Gruppe kämpft gerade
+  ja: パーティーが戦闘中
+- fr: 👥 Le groupe joue « {titre} ».
+  en: 👥 The group is playing “{titre}”.
+  es: 👥 El grupo está jugando «{titre}».
+  de: 👥 Die Gruppe spielt „{titre}“.
+  ja: 👥 パーティーは「{titre}」をプレイ中。
+- fr: Rejoindre la scène
+  en: Join the scene
+  es: Unirse a la escena
+  de: Der Szene beitreten
+  ja: シーンに参加
 - fr: OK
   en: OK
   es: OK
@@ -1155,11 +1250,11 @@
   es: ¿Qué hacer aquí?
   de: Was gibt es hier zu tun?
   ja: ここで何をする？
-- fr: <b>{esc}</b> est-il un homme ou une femme ? (pour accorder les textes)
-  en: Is <b>{esc}</b> a man or a woman? (to adapt the texts)
-  es: ¿<b>{esc}</b> es hombre o mujer? (para adaptar los textos)
-  de: Ist <b>{esc}</b> ein Mann oder eine Frau? (für die Texte)
-  ja: <b>{esc}</b>は男性？女性？（文章を合わせるため）
+- fr: <b>{esc}</b> est-il un homme ou une femme ? Ce choix est définitif (il accorde les textes).
+  en: Is <b>{esc}</b> a man or a woman? This choice is final (the texts adapt to it).
+  es: ¿<b>{esc}</b> es hombre o mujer? Esta elección es definitiva (los textos se adaptan).
+  de: Ist <b>{esc}</b> ein Mann oder eine Frau? Diese Wahl ist endgültig (die Texte richten sich danach).
+  ja: <b>{esc}</b>は男性？女性？この選択は変更できない（文章に反映される）。
 - fr: "⚠ Moins de la moitié de tes PV : soigne-toi avant de te battre (repas à l'auberge, Temple, potion ou ration du sac, ou repos)."
   en: "⚠ Less than half your HP: heal before fighting (meal at the inn, Temple, potion or ration from your bag, or rest)."
   es: "⚠ Menos de la mitad de tus PV: cúrate antes de luchar (comida en la posada, Templo, poción o ración de la bolsa, o descanso)."
@@ -1170,16 +1265,6 @@
   es: 👥 <b>{esc}</b> te invita a su grupo (jugaréis su campaña; tus ganancias te acompañan).
   de: 👥 <b>{esc}</b> lädt dich in die Gruppe ein (ihr spielt deren Kampagne; deine Belohnungen kommen mit).
   ja: 👥 <b>{esc}</b>からパーティーに招待された（相手のキャンペーンを遊び、報酬は持ち帰れる）。
-- fr: Accepter
-  en: Accept
-  es: Aceptar
-  de: Annehmen
-  ja: 承諾
-- fr: Refuser
-  en: Decline
-  es: Rechazar
-  de: Ablehnen
-  ja: 断る
 - fr: 🛏 <b>{esc}</b> propose de dormir <b>{mois} mois</b> à l'auberge.
   en: 🛏 <b>{esc}</b> suggests sleeping <b>{mois} month(s)</b> at the inn.
   es: 🛏 <b>{esc}</b> propone dormir <b>{mois} mes(es)</b> en la posada.
@@ -1255,11 +1340,11 @@
   es: Iniciar
   de: Starten
   ja: 開始
-- fr: "Une scène de groupe implique tous les héros : les choix sont votés."
-  en: "A group scene involves every hero: choices are put to a vote."
-  es: "Una escena de grupo implica a todos los héroes: las decisiones se votan."
-  de: "An einer Gruppenszene nehmen alle Helden teil: Über Entscheidungen wird abgestimmt."
-  ja: パーティーシーンには全ヒーローが参加し、選択は投票で決める。
+- fr: "Une scène de groupe emmène tous les héros libres : les choix sont votés. Un héros occupé la rejoindra ensuite."
+  en: "A group scene takes every hero who is free: choices are voted on. A busy hero can join later."
+  es: "Una escena de grupo reúne a todos los héroes libres: las decisiones se votan. Un héroe ocupado podrá unirse después."
+  de: "Eine Gruppenszene nimmt alle freien Helden mit: Über Entscheidungen wird abgestimmt. Beschäftigte Helden können später dazustoßen."
+  ja: パーティーシーンには手の空いているヒーロー全員が参加し、選択は投票で決まる。忙しいヒーローはあとから合流できる。
 - fr: Pour {esc} seul
   en: For {esc} alone
   es: Solo para {esc}
@@ -2365,3 +2450,15 @@
   es: "🎯 Objetivo: <b>{objectif}</b>. Sigue la <b>flecha dorada</b> hasta <b>{nomCible}</b> y pulsa <b>E</b> delante de la puerta. (El botón «Guiarme» de la barra superior también muestra el camino.){astuce}"
   de: "🎯 Ziel: <b>{objectif}</b>. Folge dem <b>goldenen Pfeil</b> bis <b>{nomCible}</b> und drück dann <b>E</b> an der Tür. (Die Schaltfläche „Führen“ oben zeigt ebenfalls den Weg.){astuce}"
   ja: 🎯 目標：<b>{objectif}</b>。<b>金色の矢印</b>をたどって<b>{nomCible}</b>へ行き、ドアの前で<b>E</b>を押そう。（上部バーの「案内」ボタンでも道がわかる）{astuce}
+- fr: <b>{esc}</b> est-il un homme ou une femme ? (pour accorder les textes)
+  en: Is <b>{esc}</b> a man or a woman? (to adapt the texts)
+  es: ¿<b>{esc}</b> es hombre o mujer? (para adaptar los textos)
+  de: Ist <b>{esc}</b> ein Mann oder eine Frau? (für die Texte)
+  ja: <b>{esc}</b>は男性？女性？（文章を合わせるため）
+  obsolete: true
+- fr: "Une scène de groupe implique tous les héros : les choix sont votés."
+  en: "A group scene involves every hero: choices are put to a vote."
+  es: "Una escena de grupo implica a todos los héroes: las decisiones se votan."
+  de: "An einer Gruppenszene nehmen alle Helden teil: Über Entscheidungen wird abgestimmt."
+  ja: パーティーシーンには全ヒーローが参加し、選択は投票で決める。
+  obsolete: true

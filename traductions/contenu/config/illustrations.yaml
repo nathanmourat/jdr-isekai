@@ -1,0 +1,8 @@
+# Textes de content/config/illustrations.yaml
+# Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
+- fr: L'Appel
+- fr: Les Routes du Sud
+- fr: La Forêt qui se souvient
+- fr: Feu et Écailles
+- fr: La Guerre des Cendres
+- fr: Le Souverain des Cendres

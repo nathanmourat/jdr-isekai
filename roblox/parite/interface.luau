@@ -22,6 +22,9 @@ for _, etat in sortie.points do
 			moteur.joueursDuPari(etat, cle)
 			moteur.partMinimaleDePari(etat, cle, 20)
 			moteur.choixVisibles(contenu, etat, cle)
+			moteur.herosDeScene(etat, cle)
+			moteur.joueursDeScene(etat, cle)
+			moteur.meneurDeScene(etat, cle)
 		end)
 	end
 	for _, entree in etat.combats do
@@ -41,6 +44,12 @@ for _, etat in sortie.points do
 	for _, h in moteur.listeHeros(etat) do
 		essai("prochaineEtape", function() moteur.prochaineEtape(contenu, etat, h.id) end)
 		essai("contrat/etapes", function() moteur.etapeContrat(contenu, etat, h.id); moteur.lieuxDesEtapes(contenu, etat, h.id) end)
+		essai("occupation", function()
+			local raison = moteur.occupationHeros(etat, h.id)
+			moteur.phraseOccupe(etat, h.id, raison or "occupé")
+			moteur.invitablesQuete(etat, h.id)
+			for _, s in contenu.scenes do moteur.queteInvitable(contenu, s) end
+		end)
 		essai("fusions", function() moteur.fusionsPossibles(contenu, h) end)
 		essai("auberge", function() moteur.attenteRepos(etat); moteur.prochaineDateHistoire(contenu, etat); moteur.jourPeutPasser(contenu, etat) end)
 		essai("caracsTotales", function() moteur.caracsTotales(contenu, h) end)

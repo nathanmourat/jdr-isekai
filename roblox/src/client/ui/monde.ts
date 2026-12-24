@@ -7,6 +7,7 @@ import { Players, Workspace } from "@rbxts/services";
 import { CONTENU } from "shared/donnees";
 import { tousLesLieux } from "shared/geo";
 import { ficheObjet, type ActionObjet } from "./objets";
+import { bandeauxQuetes, lancerScene, vueInviter } from "./inviter";
 import {
 	affinite,
 	age,
@@ -112,6 +113,8 @@ export function barreHaut(parent: Frame, redessiner: () => void, allerA: (lieu: 
 		15,
 		{ largeur: new UDim(1, -420) },
 	);
+	// invitations aux quêtes et scène de groupe à rejoindre : toujours visibles, même barre réduite
+	bandeauxQuetes(c, redessiner);
 	// barre réductible (pratique sur téléphone) : une seule ligne quand elle est réduite
 	bouton(l1, affichage.barreReduite ? "▾" : "▴", () => ((affichage.barreReduite = !affichage.barreReduite), redessiner()), { hauteur: 28, taille: 14 });
 	if (affichage.barreReduite) {
@@ -134,7 +137,7 @@ export function barreHaut(parent: Frame, redessiner: () => void, allerA: (lieu: 
 	// héros d'une ancienne campagne : on demande son sexe (accords des textes, test 3)
 	if (h.sexeChoisi === false) {
 		const lsx = ligne(c, 8);
-		texte(lsx, trf("<b>{esc}</b> est-il un homme ou une femme ? (pour accorder les textes)", { esc: esc(h.nom) }), 15, { largeur: new UDim(1, -240), couleur: COULEURS.or });
+		texte(lsx, trf("<b>{esc}</b> est-il un homme ou une femme ? Ce choix est définitif (il accorde les textes).", { esc: esc(h.nom) }), 15, { largeur: new UDim(1, -240), couleur: COULEURS.or });
 		bouton(lsx, tr("Un homme"), () => agir({ type: "changer_sexe", sexe: "m" }), { hauteur: 30, taille: 14 });
 		bouton(lsx, tr("Une femme"), () => agir({ type: "changer_sexe", sexe: "f" }), { hauteur: 30, taille: 14 });
 	}
@@ -200,6 +203,7 @@ export function panneauLateral(parent: Frame, redessiner: () => void, allerA: (l
 		affichage.lieu = undefined;
 		redessiner();
 	};
+	if (vueInviter(parent, redessiner)) return true;
 	if (affichage.lieu !== undefined) {
 		vueLieu(parent, affichage.lieu, fermer, redessiner);
 		return true;
@@ -215,7 +219,7 @@ export function panneauLateral(parent: Frame, redessiner: () => void, allerA: (l
 			vueFiche(parent);
 			break;
 		case "quetes":
-			vueQuetes(parent);
+			vueQuetes(parent, redessiner);
 			break;
 		case "journal":
 			vueJournal(parent);
@@ -233,7 +237,7 @@ export function panneauLateral(parent: Frame, redessiner: () => void, allerA: (l
 			vuePartie(parent, redessiner);
 			break;
 		case "histoire":
-			vueQuetes(parent);
+			vueQuetes(parent, redessiner);
 			break;
 	}
 	return true;
@@ -279,14 +283,14 @@ function vueLieu(parent: Frame, id: string, fermer: () => void, redessiner: () =
 			texte(l, `${s.titre}${q ? trf(" <font color=\"#d9a441\">({v})</font>", { v: q.type === "principale" ? tr("quête principale") : tr("quête") }) : ""}`, 15, { largeur: new UDim(1, -110) });
 			bouton(l, tr("Lancer"), () => agir({ type: "lancer_scene", scene: s.id }), { principal: true, hauteur: 34 });
 		}
-		texte(c, tr("Une scène de groupe implique tous les héros : les choix sont votés."), 13, { couleur: COULEURS.texte2 });
+		texte(c, tr("Une scène de groupe emmène tous les héros libres : les choix sont votés. Un héros occupé la rejoindra ensuite."), 13, { couleur: COULEURS.texte2 });
 	}
 	if (perso.size() > 0) {
 		const c = carte(parent, trf("Pour {esc} seul", { esc: esc(h.nom) }));
 		for (const s of perso) {
 			const l = ligne(c);
 			texte(l, s.titre, 15, { largeur: new UDim(1, -110) });
-			bouton(l, tr("Y aller"), () => agir({ type: "lancer_scene", scene: s.id }), { hauteur: 34 });
+			bouton(l, tr("Y aller"), () => lancerScene(s, redessiner), { hauteur: 34 });
 		}
 	}
 	// étape de contrat qui se joue ici
@@ -623,7 +627,7 @@ function vueFiche(parent: Frame) {
 
 // ───────────────────────────── Quêtes et journal ─────────────────────────────
 
-function vueQuetes(parent: Frame) {
+function vueQuetes(parent: Frame, redessiner: () => void) {
 	const etat = jeu.etat!;
 	let rien = true;
 	for (const terminees of [false, true]) {
@@ -665,7 +669,7 @@ function vueQuetes(parent: Frame) {
 		for (const s of partout) {
 			const l = ligne(c);
 			texte(l, s.titre, 15, { largeur: new UDim(1, -110) });
-			bouton(l, tr("Lancer"), () => agir({ type: "lancer_scene", scene: s.id }), { principal: true, hauteur: 32 });
+			bouton(l, tr("Lancer"), () => lancerScene(s, redessiner), { principal: true, hauteur: 32 });
 		}
 	}
 }

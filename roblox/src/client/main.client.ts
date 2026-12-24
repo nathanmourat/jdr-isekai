@@ -5,7 +5,7 @@
  */
 import { Players, Workspace } from "@rbxts/services";
 import { CONTENU } from "shared/donnees";
-import { noeudCourant } from "shared/moteur";
+import { herosDeScene, noeudCourant } from "shared/moteur";
 import { affichage } from "./local";
 import { attendreCampagne, effacerMessages, jeu, monHeros, surChangement } from "./partie";
 import { afficherArene, cacherArene, definirEquipements } from "./rendu/arene";
@@ -182,18 +182,33 @@ function allerA(lieu: string) {
 	redessiner();
 }
 
-/** Combat à afficher : celui du groupe ou le mien, une fois son introduction lue. */
+/**
+ * Combat à afficher, une fois son introduction lue : le mien, celui du groupe, ou celui d'une quête où je suis invité,
+ * et seulement si mon héros s'y bat (mise à jour 5 : on n'interrompt jamais un joueur occupé).
+ */
 function combatAAfficher(): string | undefined {
 	const etat = jeu.etat!;
 	const h = monHeros()!;
-	for (const k of ["groupe", h.id]) {
+	const cles = [h.id, "groupe"];
+	for (const [k] of pairs(etat.combats)) if (!cles.includes(k as string)) cles.push(k as string);
+	for (const k of cles) {
 		const e = etat.combats[k];
-		if (!e) continue;
+		if (!e || !e.combat.combattants.some((x) => x.id === `h:${h.id}`)) continue;
 		const sc = e.contexte.sceneCle;
 		const intro = sc !== undefined && etat.scenes[sc] !== undefined ? noeudCourant(CONTENU, etat, sc)?.repliques.size() ?? 0 : 0;
 		if (e.contexte.origine !== "scene" || intro === 0 || affichage.combatsVus.has(e.combat.id)) return k;
 	}
 	return undefined;
+}
+
+/** Ma scène individuelle, ou la quête d'un autre héros où je suis invité : une scène en cours d'abord, puis une scène finie. */
+function maScene(): string | undefined {
+	const etat = jeu.etat!;
+	const h = monHeros()!;
+	const miennes: string[] = [];
+	for (const [k, es] of pairs(etat.scenes)) if (k !== "groupe" && es.heros.includes(h.id)) miennes.push(k as string);
+	miennes.sort((a, b) => (a === h.id) !== (b === h.id) ? a === h.id : a < b);
+	return miennes.find((k) => etat.scenes[k].noeud !== "__fin__") ?? miennes[0];
 }
 
 let vuePrecedente = "";
@@ -211,12 +226,13 @@ function redessiner() {
 	const h = monHeros();
 	let vue: string;
 	let combatCle: string | undefined;
+	let sceneCle: string | undefined;
 	if (!etat) vue = "accueil";
 	else if (!h) vue = "creation";
 	else if ((combatCle = combatAAfficher()) !== undefined) vue = "combat";
-	else if (etat.donjon) vue = "donjon";
-	else if (etat.scenes.groupe) vue = "scene-groupe";
-	else if (etat.scenes[h.id]) vue = "scene-moi";
+	else if (etat.donjon && herosDeScene(etat, etat.donjon.sceneCle).includes(h.id)) vue = "donjon";
+	else if (etat.scenes.groupe && herosDeScene(etat, "groupe").includes(h.id)) vue = "scene-groupe";
+	else if ((sceneCle = maScene()) !== undefined) vue = "scene-moi";
 	else if (etat.tempsLibre) vue = "temps-libre";
 	else if (etat.finChapitre !== undefined) vue = "fin-chapitre";
 	else vue = "monde";
@@ -258,7 +274,7 @@ function redessiner() {
 			laterale.Size = etroit ? new UDim2(0.6, 0, 0, 170) : new UDim2(0, 380, 0, 230);
 			afficherDonjon(etat!.donjon!);
 		} else if (vue === "scene-groupe" || vue === "scene-moi") {
-			vueDialogue(pageBas, vue === "scene-groupe" ? "groupe" : h!.id, redessiner);
+			vueDialogue(pageBas, vue === "scene-groupe" ? "groupe" : sceneCle!, redessiner);
 		} else {
 			laterale.Visible = panneauLateral(pageLaterale, redessiner, allerA);
 		}
@@ -306,6 +322,7 @@ function redessiner() {
 surInteraction((lieu, action, pnj) => {
 	if (!jeu.etat || !monHeros()) return;
 	affichage.panneau = undefined;
+	affichage.inviter = undefined;
 	if (action === "entrer") {
 		// bâtiment avec intérieur : on y entre ; sinon, on ouvre simplement le panneau du lieu
 		if (entrerDans(lieu)) {

@@ -9,10 +9,14 @@ import {
 	choixVisibles,
 	conditionScene,
 	joueursAttendusDialogue,
+	joueursDeScene,
 	joueursDuPari,
+	meneurDeScene,
 	miseDuChoix,
 	noeudAffiche,
 	noeudCourant,
+	occupationHeros,
+	phraseOccupe,
 	partMinimaleDePari,
 	partsDeMise,
 	remplacerVariables,
@@ -68,7 +72,11 @@ export function vueDialogue(parent: Frame, cle: string, redessiner: () => void) 
 	const groupe = cle === "groupe";
 	const fini = es.noeud === "__fin__";
 	const combatEnAttente = etat.combats[groupe ? "groupe" : cle] !== undefined;
-	const txt = (t: string) => remplacerVariables(CONTENU, etat, t, es.heros);
+	// quête solo à plusieurs : les textes s'accordent au lanceur, qui seul choisit et avance (mise à jour 5)
+	const txt = (t: string) => remplacerVariables(CONTENU, etat, t, es.heros, undefined, groupe ? undefined : cle);
+	const jeMene = groupe || monHeros()?.id === cle;
+	const meneur = groupe ? meneurDeScene(etat, cle) : undefined;
+	const presents = joueursDeScene(etat, cle);
 
 	const c = carte(parent);
 	texte(c, `${scene.titre}${groupe ? tr("  <font color=\"#beaf96\">· scène de groupe</font>") : ""}`, 20, { gras: true, couleur: COULEURS.or });
@@ -82,6 +90,12 @@ export function vueDialogue(parent: Frame, cle: string, redessiner: () => void) 
 			{ couleur: t.reussi ? COULEURS.vert : COULEURS.rouge },
 		);
 	}
+	// héros occupés au début de la scène : « Kael est en combat, il vous rejoindra. »
+	if (groupe)
+		for (const id of es.enAttente ?? []) {
+			const raison = es.heros.includes(id) ? undefined : occupationHeros(etat, id, cle);
+			if (raison !== undefined) texte(c, `⏳ ${trMoteur(phraseOccupe(etat, id, raison))}`, 14, { couleur: COULEURS.texte2 });
+		}
 	if (vues === 1) for (const m of es.messages) texte(c, `• ${trMoteur(m)}`, 14, { couleur: COULEURS.or });
 	// résultat du dernier vote ou de la dernière réponse, montré 3 secondes
 	const pseudo = (j: string) => esc(etat.joueurs[j]?.pseudo ?? "?");
@@ -181,8 +195,12 @@ export function vueDialogue(parent: Frame, cle: string, redessiner: () => void) 
 		return;
 	}
 	const choix = choixVisibles(CONTENU, etat, cle);
+	if (!jeMene) {
+		if (choix.size() > 0) for (const ch of choix) texte(c, `• ${txt(ch.choix.texte)}`, 15, { couleur: COULEURS.texte2 });
+		texte(c, trf("<i>C'est la quête de {nom} : à lui ou elle de décider de la suite…</i>", { nom: esc(etat.heros[cle]?.nom ?? "?") }), 15, { couleur: COULEURS.texte2 });
+		return;
+	}
 	if (choix.size() > 0) {
-		const presents = etat.ordreJoueurs.filter((j) => etat.joueurs[j].present && etat.joueurs[j].herosId !== undefined);
 		for (const ch of choix) {
 			const l = ligne(c);
 			const votants: string[] = [];
@@ -203,10 +221,9 @@ export function vueDialogue(parent: Frame, cle: string, redessiner: () => void) 
 			texte(c, trf("En attente des votes : {v}.", { v: attente.size() > 0 ? attente.join(", ") : "personne" }), 13, { couleur: COULEURS.texte2 });
 			let nbVotes = 0;
 			for (const [,] of pairs(es.votes)) nbVotes++;
-			if (etat.meneur === jeu.moi && nbVotes > 0) bouton(c, tr("Trancher (meneur)"), () => agir({ type: "trancher", cle }), { hauteur: 32, taille: 14 });
+			if (meneur === jeu.moi && nbVotes > 0) bouton(c, tr("Trancher (meneur)"), () => agir({ type: "trancher", cle }), { hauteur: 32, taille: 14 });
 		}
 	} else if (noeud?.suite !== undefined) {
-		const presents = etat.ordreJoueurs.filter((j) => etat.joueurs[j].present && etat.joueurs[j].herosId !== undefined && es.heros.includes(etat.joueurs[j].herosId!));
 		if (!groupe || presents.size() <= 1) {
 			bouton(c, tr("Continuer"), () => agir({ type: "continuer", cle }), { principal: true });
 			return;
@@ -225,7 +242,7 @@ export function vueDialogue(parent: Frame, cle: string, redessiner: () => void) 
 				minuterie.attenteDepuis = os.clock();
 				task.delay(20.1, redessiner);
 			}
-			if (etat.meneur === jeu.moi && os.clock() - minuterie.attenteDepuis >= 20)
+			if (meneur === jeu.moi && os.clock() - minuterie.attenteDepuis >= 20)
 				bouton(l, tr("Passer quand même (meneur)"), () => agir({ type: "continuer", cle }), { hauteur: 32, taille: 13 });
 		}
 	}

@@ -4,4 +4,5 @@ include/
 *.tsbuildinfo
 parite/tmp/
 rojo.exe
+rojo
 *.rbxl*

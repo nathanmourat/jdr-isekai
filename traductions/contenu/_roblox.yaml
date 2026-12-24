@@ -1,4 +1,12 @@
 # Textes propres à la version Roblox (ajoutés à l'export)
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Amie fidèle
+  en: Faithful Friend
+  es: Amiga fiel
+  de: Treue Freundin
+  ja: 心からの友
 - fr: Lien indéfectible
+  en: Unbreakable Bond
+  es: Vínculo inquebrantable
+  de: Unzertrennliches Band
+  ja: 永遠の絆

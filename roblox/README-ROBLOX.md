@@ -515,21 +515,20 @@ Le moteur a changé : régénérer `moteur.lua` (`npm run roblox:moteur`, puis `
 - **Tannerie** : nouveau décor de lieu `tannerie-abandonnee` et décor de nœud `tannerie-cave` ; la rencontre `tanneurs-cultistes` a le fond `tannerie-cave`. Une salle de cave pour l'intérieur Roblox serait bienvenue.
 - Interface web seulement (rien à reprendre) : une seule fenêtre ou bulle ouverte à la fois, pastilles rouges et vertes du menu, notifications de 5 secondes.
 
-### À reprendre — mise à jour 5 de la version web (16/11, écrit par la session web)
-**Pas encore fait côté Roblox.** Le moteur a changé : régénérer `moteur.lua` (`npm run roblox:moteur`, puis `npm run roblox:parite`) et le contenu (`npm run roblox:contenu`), puis adapter l'interface Roblox.
-- **Format de sauvegarde v10** (migration 9→10) : deux champs dans l'état de départ, `regleSexeDepuis` et `regleOccupesDepuis` = nombre d'actions déjà jouées. Les actions d'avant se rejouent avec les anciennes règles (même principe que `regleContratsDepuis`). Une partie d'avant le format 10 qui n'est pas migrée (sauvegarde DataStore chargée telle quelle) garde les anciennes règles tant que l'action `format_moteur` (`{ joueur }`) n'a pas été jouée : le serveur doit l'envoyer une fois au chargement si `etat.version < 10` (le web le fait dans `Jeu.ouvrir`). Les examens de rang, contrats, étapes de contrat et soins refusent aussi un héros occupé ailleurs.
-- **Sexe du héros figé (point 8)** : `changer_sexe` n'est plus accepté qu'une fois, pour un héros dont `sexeChoisi` est faux (ancienne partie) ; tout autre envoi est refusé (« Le sexe du héros se choisit à la création et ne change plus »). La fenêtre « Un homme / Une femme » de `client/ui/monde.ts` reste, mais doit dire que le choix est définitif ; ne proposer aucun autre moyen de changer.
-- **Ne jamais interrompre un joueur occupé (point 7, bug « téléporté en plein combat »)** : `lancer_scene` d'une scène de groupe ne prend plus que les héros libres. Nouvelles fonctions du moteur : `occupationHeros(etat, heros, sauf?)` (« en combat », « dans une scène », « dans un donjon », « en train de préparer une quête », « invité à une quête », sinon nil), `phraseOccupe` (« Kael est en combat, il vous rejoindra. »), `herosDeScene`, `joueursDeScene`, `meneurDeScene` (le meneur s'il joue la scène, sinon le premier joueur présent de la scène). `EtatScene.enAttente` liste les héros occupés au départ. Nouvelle action `rejoindre_scene` (`{ joueur, cle: 'groupe' }`) quand on est libre. Votes, « Continuer », trancher et guide du donjon ne concernent que les héros de la scène ; combats et donjon d'une scène n'emmènent que ses héros. **Côté Roblox** : ne jamais téléporter un joueur dans une scène, une arène ou un donjon s'il n'est pas dans `herosDeScene` ; afficher la phrase aux autres ; proposer « Rejoindre la scène » au joueur libéré. Test web : `tests/occupes.test.ts`.
-- **Quêtes solo à plusieurs (point 6)** : `queteInvitable(contenu, scene)` (scène individuelle d'une quête, jamais romantique ; Roblox : jamais romantique de toute façon). Actions `inviter_quete` (`{ joueur, scene, invites: [héros] }`), `repondre_invitation` (`{ joueur, lanceur, accepte }`), `demarrer_quete` (`{ joueur }`, commencer sans attendre : le web l'autorise après 20 s), `annuler_invitation`. `etat.invitations[lanceur] = { scene, lanceur, invites, reponses }`. `invitablesQuete(etat, lanceur)` donne la raison de chaque héros grisé. La scène individuelle garde la clé du lanceur mais `heros` contient les invités ; le lanceur seul choisit et continue ; ses invités gagnent l'XP, l'or gagné et le butin des combats ; avancée et fin de quête, objets, affinité restent au lanceur. `remplacerVariables(..., interroge?, principal?)` : `principal` = le lanceur pour les accords {{masc|fém}}. Un invité quitte une quête finie par `quitter_scene` sans la fermer pour le lanceur. Sur Roblox, les invités sont déjà dans la même campagne (groupe du chef) : prévoir la fenêtre « Seul / Tout le groupe / Certains joueurs » et la demande Accepter / Refuser. Test web : `tests/quetes-solo.test.ts`.
-- **Combattant.sexe** (`'m'`/`'f'`) pour les héros : le web choisit le calque féminin de la race (`calque-combat-f`) ; sur Roblox, rien à faire (avatars).
-- Interface web seulement (rien à reprendre) : soins au Temple animés (décor, sprites, rayon, halo), calques de race synchronisés au corps, étiquettes de nom gardées dans le cadre du combat, pieds des boss posés sur leur nom, image du Golem de la Fontaine (Roblox : modèle 3D à part si le groupe le veut).
+### Repris — mise à jour 5, IA de combat et quêtes du monde (24/12)
+À vérifier dans Studio (**Test → Clients et serveurs**, 2 joueurs, groupe formé) :
+- [ ] un joueur est en combat (contrat) ; l'autre lance une scène de groupe : le premier **reste dans son combat**, et la scène affiche « … est en combat, il vous rejoindra » ;
+- [ ] son combat fini, il voit dans la barre du haut « Le groupe joue « … » » et le bouton **Rejoindre la scène** ; il vote ensuite comme les autres ;
+- [ ] quête « pour un seul héros » (par exemple la boutique de Dame Halvine après l'examen) : la fenêtre **Avec qui pars-tu ?** propose seul, tout le groupe ou certains joueurs (un joueur occupé est grisé, avec la raison) ;
+- [ ] l'invité voit **Accepter / Refuser** ; le lanceur voit les réponses, **Commencer sans attendre** (après 20 s) et **Annuler** ;
+- [ ] pendant la quête, seul le lanceur choisit et continue ; l'invité lit et se bat avec lui ;
+- [ ] combat → **Proposer** : « jtape le loup b », puis une phrase hésitante (« feu ou glace ? ») : l'IA pose une question avec des boutons, sans coûter d'essai ; **Corriger ma phrase** rouvre la saisie ;
+- [ ] les 7 quêtes du monde apparaissent (2 au chapitre 1).
 
-### À reprendre — IA de combat améliorée (18/11, écrit par la session web)
-Le code de `src/ia` est partagé (traduit par TypeScriptToLua) : régénérer, puis adapter l'écran « Proposer mon action » de Roblox.
-- Nouveaux fichiers `src/ia/phrase.ts` (nettoyage SMS, découpage, négations) et `src/ia/cibles.ts` (cibles et alliés) ; modèle réentraîné (`src/ia/modele.json`, 118 Ko).
-- `ContexteIA.pseudos` (facultatif) : pseudo du joueur de chaque héros (`herosId → pseudo`), pour « soigne Pixel ».
-- `Interpretation` a de nouveaux champs : `question` (`{ texte, options: Proposition[] }` : afficher 2 ou 3 boutons, ne compte pas comme un essai), `nonFait` (ce qui n'est pas fait ce tour-ci), `note` (cible choisie sans être nommée), `rapprochement` (action créative expliquée). Le message commence par « J'ai compris : … ».
-- Interface à reprendre : boutons de la question, « Valider » et « Corriger » (sans coût). Le carnet local (`src/ui/carnetIA.ts`) est propre au web.
+Trois bugs corrigés au passage :
+- certaines phrases pouvaient **figer le combat** sur Roblox (une boucle ne finissait jamais dans le moteur traduit) : corrigé dans `outils/plugin-luau.cjs`, et vérifié sur les 448 phrases de test et du banc d'essai ;
+- les retouches automatiques du moteur (`_G.pcall`, `debug.getinfo`) n'étaient plus appliquées : `npm run moteur` s'arrêtait à cause d'une expression régulière dans `src/contenu/schemas.ts`. Un test vérifie maintenant que `moteur.lua` les a bien reçues ;
+- une ancienne sauvegarde refaisait ses migrations à chaque chargement, ce qui repoussait sans cesse les nouvelles règles : la version est maintenant gardée dans la sauvegarde.
 
 ## Publier sur Roblox (quand tout marche)
 
@@ -548,8 +547,8 @@ Une expérience qui n'a pas rempli le questionnaire n'est visible que par toi et
 | `npm run roblox:contenu` | Régénère `contenu.lua` après une modification de `content/` |
 | `npm run roblox:moteur` | Retraduit le moteur en Luau après une modification de `src/moteur/` (nécessite `npm install` à la racine et dans `roblox/`) |
 | `npm run roblox:verifier` | Vérifie que le moteur reste compatible Luau (aussi lancé par `npm test`) |
-| `LUNE=chemin/vers/lune npm run roblox:parite [graine]` | Test de parité web / Roblox avec [Lune](https://github.com/lune-org/lune) (graines : chapitre, alpha, bravo, desordre, contrats, equipement) |
-| `LUNE=… npx tsx scripts/roblox-parite-ia.ts` | Parité de l'IA maison (69 phrases + script) |
+| `LUNE=chemin/vers/lune npm run roblox:parite [graine]` | Test de parité web / Roblox avec [Lune](https://github.com/lune-org/lune) (graines : chapitre, alpha, bravo, desordre, contrats, equipement, saison, quetes) |
+| `LUNE=… npx tsx scripts/roblox-parite-ia.ts` | Parité de l'IA maison (69 phrases, banc d'essai de 379 phrases, script) |
 | `POINTS=0,3,6,… LUNE=… npm run roblox:parite` puis `lune run parite/interface.luau` (dans roblox/) | Appelle sous Lune toutes les fonctions du moteur utilisées par l'interface, sur des états réels |
 
 ### Règles d'écriture du moteur (pour qu'il reste identique en Luau)
@@ -566,6 +565,7 @@ En Luau, `0` et `""` sont « vrais », l'ordre des clés d'une table n'est pas g
 
 `roblox/outils/plugin-luau.cjs` et `roblox/outils/apres-compilation.cjs` corrigent ce que TypeScriptToLua ne gère pas pour Roblox :
 - les opérations sur les bits passent par `bit32` ;
+- `continue` dans une boucle `for (…; i++)` refait bien le `i++` (sinon la boucle ne finit jamais) ;
 - les conditions `a ? b : c` sont mises entre parenthèses (sans elles, la suite du calcul était avalée) ;
 - `debug.getinfo` n'est plus utilisé ;
 - `_G.pcall` et les fonctions de ce type sont remplacés par les fonctions de base.

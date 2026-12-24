@@ -1,0 +1,27 @@
+# Textes de content/campagne/saison-1/chapitre-3/quetes-monde.yaml
+# Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
+- fr: L'Arbre des Noms
+- fr: Des éclaireurs de la Légion coupent les feuilles d'un arbre blanc, près de la Clairière de la Déchirure. Les elfes disent qu'une feuille y pousse pour chaque âme venue de l'autre côté du Voile.
+- fr: Écouter Orsa, au Relais de la Guilde d'Ithrael.
+- fr: Protéger l'Arbre des Noms, à la Clairière de la Déchirure.
+- fr: Faire votre rapport à Orsa.
+- fr: "L'Arbre des Noms : le contrat"
+- fr: Orsa tape du plat de sa hache sur le comptoir. « Contrat bizarre, payé par les elfes, donc bien payé. Des éclaireurs de la Légion rôdent près de la Clairière de la Déchirure. Ils ne tuent personne. Ils coupent des feuilles. »
+- fr: "« Un arbre blanc, l'Arbre des Noms. Les elfes jurent qu'une feuille y pousse chaque fois qu'une âme traverse le Voile. Moi, je suis naine : un arbre, c'est du bois de chauffage. Mais quand la Légion s'intéresse à quelque chose, je m'y intéresse aussi. »"
+- fr: « On prend le contrat. »
+- fr: « Rapportez-moi une de ces feuilles, si elles sont si spéciales. Pour voir. »
+- fr: "L'Arbre des Noms : la clairière"
+- fr: Au bord de la clairière, un arbre au tronc blanc comme de l'os, couvert de milliers de petites feuilles argentées. Trois éclaireurs cendrés coupent les branches basses et rangent les feuilles dans des sacs, une par une, avec soin.
+- fr: « Les feuilles des nouveaux Appelés, souffle l'un d'eux. Le Souverain les veut toutes. » Ils se retournent.
+- fr: Les éclaireurs s'enfuient avec un sac, mais en laissent tomber deux autres. Les feuilles s'éparpillent dans l'herbe, et l'arbre est à vous.
+- fr: "Sur chaque feuille, une écriture fine, comme gravée par la sève : un nom et une date. Des centaines d'Appelés, sur quatre siècles. Et, sur les branches les plus jeunes, des noms que vous connaissez très bien : les vôtres."
+- fr: Ilyssë effleure une feuille du bout des doigts. « L'arbre se souvient de chaque passage. Le Voile, lui, se souvient de chaque déchirure. »
+- fr: Chercher la plus ancienne feuille de l'arbre. (Intelligence, difficulté 22)
+- fr: Ramasser les feuilles tombées et repartir.
+- fr: "Tout au cœur de l'arbre, sur une branche noueuse, une seule feuille porte la date 430 et un nom : Orvan. Le Premier Appelé, « mort en héros » il y a six siècles, d'après tous les livres."
+- fr: Autour de lui, toutes les feuilles des Appelés morts sont devenues grises et sèches. La sienne est toujours verte.
+- fr: Sur l'Arbre des Noms, la feuille d'Orvan, le Premier Appelé, est toujours verte.
+- fr: Vous ramassez les feuilles tombées. Elles sont tièdes, comme une main.
+- fr: "L'Arbre des Noms : le rapport"
+- fr: Orsa retourne une feuille entre ses gros doigts. « Tiède. » Elle la pose très doucement sur le comptoir, ce qui, pour une naine, est un immense compliment. « Bon. Ce n'est peut-être pas du bois de chauffage. »
+- fr: "Puis, plus bas : « Une feuille verte pour un mort de six cents ans ? Si j'étais vous, je ne le raconterais pas au Temple. Pas encore. »"

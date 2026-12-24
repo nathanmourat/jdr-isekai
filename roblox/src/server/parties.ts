@@ -11,7 +11,7 @@
  */
 import { HttpService, Players, TextService } from "@rbxts/services";
 import { CONTENU } from "shared/donnees";
-import { appliquer, deltaHistoire, exporterHeros, pointHistoire, type PointHistoire, FORMAT, jourPeutPasser, nouvellePartie, rejouer, verifierSauvegarde, type Action, type EtatPartie } from "shared/moteur";
+import { appliquer, deltaHistoire, exporterHeros, pointHistoire, type PointHistoire, FORMAT, jourPeutPasser, nouvellePartie, occupationHeros, rejouer, verifierSauvegarde, VERSION_ETAT, type Action, type EtatPartie } from "shared/moteur";
 import { idJoueur, OBJECTIFS_GROUPE, reseau, type ActionJoueur, type EtatGroupe } from "shared/reseau";
 import { chargerEtVerrouiller, enregistrer, type DonneesPartie } from "./stockage";
 
@@ -32,6 +32,9 @@ export class PartieOuverte {
 		if (ok) {
 			donnees.depart = migree.depart;
 			donnees.actions = migree.actions;
+			// la version est gardée dans l'état de départ : sans elle, chaque chargement referait les migrations
+			// et les nouvelles règles (contrats, sexe, joueurs occupés) seraient sans cesse repoussées
+			donnees.depart.version = VERSION_ETAT;
 		} else warn(`[Velmaris] Migration de ${donnees.code} : ${tostring(migree)}`);
 		const res = rejouer(CONTENU, donnees.depart, donnees.actions);
 		if (res.erreurs.size() > 0) warn(`[Velmaris] ${res.erreurs.size()} action(s) ignorée(s) au rechargement de ${donnees.code}`);
@@ -374,7 +377,11 @@ export function quitterGroupe(j: Player, depart = false): string | undefined {
 	const g = groupeDe.get(j);
 	if (!g) return depart ? undefined : "Tu n'es dans aucun groupe.";
 	const campagneChef = campagnePerso.get(g.chef);
-	if (!depart && campagneChef && campagneChef.etat.combats["groupe"] !== undefined) return "Attends la fin du combat pour quitter le groupe.";
+	if (!depart && campagneChef) {
+		const hid = campagneChef.etat.joueurs[idJoueur(j)]?.herosId;
+		// combat du groupe, ou d'une quête où son héros est invité
+		if (campagneChef.etat.combats["groupe"] !== undefined || (hid !== undefined && occupationHeros(campagneChef.etat, hid) === "en combat")) return "Attends la fin du combat pour quitter le groupe.";
+	}
 	if (g.chef === j) {
 		for (const m of [...g.membres]) if (m !== j) rentrer(m, g, false);
 		groupeDe.delete(j);
@@ -415,7 +422,7 @@ export function actionDuJoueur(joueur: Player, brute: ActionJoueur) {
 	// sur Roblox, le héros porte le nom affiché du joueur (déjà filtré par Roblox)
 	if (action.type === "creer_heros" && typeIs(action.heros, "table")) action.heros = { ...(action.heros as object), nom: joueur.DisplayName, portrait: undefined };
 	// rejoindre, renforts et retours : c'est le serveur seul qui les décide
-	if (action.type === "rejoindre" || action.type === "portrait" || action.type === "invite_arrive" || action.type === "heros_retour" || action.type === "cadeau_admin" || action.type === "bonus_connexion" || action.type === "histoire_retour")
+	if (action.type === "rejoindre" || action.type === "portrait" || action.type === "invite_arrive" || action.type === "heros_retour" || action.type === "cadeau_admin" || action.type === "bonus_connexion" || action.type === "histoire_retour" || action.type === "format_moteur")
 		return r.erreur.FireClient(joueur, "Action non disponible sur Roblox.");
 	const err = p.jouer(action);
 	if (err !== undefined) r.erreur.FireClient(joueur, err);

@@ -1,0 +1,26 @@
+# Textes de content/campagne/saison-1/chapitre-5/quetes-monde.yaml
+# Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
+- fr: L'hôpital de la Gamelle
+- fr: Depuis la chute du Mur, la cantine de Mère Brisac est devenue un hôpital. Il n'y a plus de bandages, plus d'onguents, et chaque nuit amène de nouveaux blessés.
+- fr: Écouter Mère Brisac, à la Gamelle.
+- fr: Fouiller l'apothicairerie du village évacué.
+- fr: Rapporter les remèdes à Mère Brisac.
+- fr: "L'hôpital de la Gamelle : les blessés"
+- fr: Les tables de la cantine ont été poussées contre les murs. Des blessés partout, des soldats, des fermiers, deux enfants. Mère Brisac a remplacé sa louche par des ciseaux. « Les chirurgiens sont au rempart. Ici, c'est moi, et ce que j'ai. C'est-à-dire plus rien. »
+- fr: « L'apothicaire du village a été évacué sans ses réserves. Des onguents, des bandes, de l'eau-de-vie de soin. Mais les chiens des Cendres rôdent dans les rues vides. »
+- fr: « On va chercher les remèdes. »
+- fr: "« Faites vite. Et revenez entiers : je n'ai plus de lit. »"
+- fr: "L'hôpital de la Gamelle : le village évacué"
+- fr: "Le village est intact, ce qui le rend plus sinistre encore : du linge sèche toujours aux fenêtres. Devant l'apothicairerie, deux chiens des enfers grattent la porte, attirés par l'odeur des herbes."
+- fr: Les chiens finissent par s'enfuir, blessés, mais ils ont eu le temps de renverser une partie des étagères.
+- fr: Dans la cave, des caisses d'onguents, des rouleaux de bandes, quelques flacons d'eau-de-vie de soin. C'est beaucoup. Ce n'est pas assez pour tout le monde.
+- fr: "L'hôpital de la Gamelle : le triage"
+- fr: Mère Brisac compte les flacons deux fois. Puis elle vous regarde, et pour la première fois, elle a l'air vieille. « Il y en a pour la moitié. La Maréchale veut ses soldats sur le rempart demain. Les familles du village veulent leurs enfants vivants. Moi, je ne choisis pas. Pas cette fois. Choisissez, vous. »
+- fr: "Les soldats d'abord : sans eux, le fort tombe, et tout le monde avec."
+- fr: "Les civils et les enfants d'abord : on se bat pour eux."
+- fr: Utiliser le regard du Seuil pour voir qui peut attendre et qui ne peut pas. (Esprit, difficulté 30)
+- fr: Le lendemain, quarante soldats remontent sur le rempart, pansés de frais. Le soir, trois familles du village ne parlent plus à personne de la Guilde. La guerre fait ses comptes, et ils ne tombent jamais juste.
+- fr: Les enfants guérissent. Les familles pleurent de soulagement. Le lendemain, le rempart est un peu plus vide, et la Maréchale vous regarde passer sans un mot.
+- fr: "Le regard du Seuil se brouille : trop de douleur, trop de visages. Vous choisissez à l'instinct, et l'instinct vous dit : les plus petits d'abord. Les enfants guérissent. Le rempart, lui, devra tenir avec ce qu'il a."
+- fr: "Les fenêtres d'état ne sont pas faites pour ça, mais elles le font : au-dessus de chaque blessé, une lueur, plus ou moins vive. Vous soignez d'abord ceux dont la lueur vacille, quels qu'ils soient. Personne n'est oublié. Pas cette nuit."
+- fr: Mère Brisac vous pose un bol de soupe devant chacun, sans rien demander. « Mangez. Ça, au moins, il y en a pour tout le monde. »

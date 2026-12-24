@@ -14,7 +14,7 @@
  */
 import { Players, ReplicatedStorage, RunService, TweenService, Workspace } from "@rbxts/services";
 import { CONTENU } from "shared/donnees";
-import { caseDonjon, listeHeros, type DonjonDef, type EtatDonjon, type EtatPartie } from "shared/moteur";
+import { caseDonjon, listeHeros, meneurDeScene, type DonjonDef, type EtatDonjon, type EtatPartie } from "shared/moteur";
 import { agir, jeu } from "../partie";
 import { jouer } from "../sons";
 import { tr } from "shared/langue";
@@ -126,8 +126,10 @@ function franchissable(etat: EtatPartie, id: string, x: number, y: number): bool
 export function peutGuider(): boolean {
 	const etat = jeu.etat;
 	if (!etat) return false;
-	const meneurPresent = etat.meneur !== undefined && etat.joueurs[etat.meneur]?.present === true;
-	return etat.meneur === jeu.moi || !meneurPresent;
+	// le meneur du jour peut être occupé ailleurs : c'est alors un joueur du donjon qui guide (mise à jour 5)
+	const guide = etat.donjon ? meneurDeScene(etat, etat.donjon.sceneCle) : etat.meneur;
+	const guidePresent = guide !== undefined && etat.joueurs[guide]?.present === true;
+	return guide === jeu.moi || !guidePresent;
 }
 
 function racine(): BasePart | undefined {

@@ -863,7 +863,8 @@ function appliquerEffetsScene(contenu: Contenu, etat: EtatPartie, cle: string, e
 
 /** Héros qu'on peut inviter à une quête solo, avec la raison quand on ne peut pas (grisé dans l'interface). */
 export function invitablesQuete(etat: EtatPartie, lanceur: string): { heros: string; raison: string | null }[] {
-  return listeHeros(etat).filter((h) => h.id !== lanceur && !h.invite).map((h) => {
+  // un renfort Roblox reparti dans sa campagne (invite, absent) n'est plus du groupe : on ne le propose pas
+  return listeHeros(etat).filter((h) => h.id !== lanceur && !(vrai(h.invite) && !etat.joueurs[h.joueurId]?.present)).map((h) => {
     const present = etat.joueurs[h.joueurId]?.present ?? false;
     return { heros: h.id, raison: !present ? 'absent' : occupationHeros(etat, h.id) };
   });

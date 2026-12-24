@@ -1,0 +1,37 @@
+# Textes de content/campagne/saison-1/chapitre-2/quetes-monde.yaml
+# Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
+- fr: Le cristal qui murmure
+- fr: Maître Ouzram a serti un cristal d'éther dans une dague. Depuis, son client entend des voix et ne dort plus.
+- fr: Écouter Maître Ouzram, au Grand Bazar.
+- fr: Rendre visite à Idris, chez Mère Ziyane, à l'Oasis Bleue.
+- fr: Rapporter le cristal à la veine d'où il vient, dans les mines d'éther.
+- fr: Retourner à l'Oasis Bleue.
+- fr: Cristal murmurant
+- fr: Un éclat d'éther gros comme une noix. La nuit, si on l'approche de l'oreille, on entend une voix lointaine qui pleure dans une langue que seuls les Appelés comprennent.
+- fr: "Le cristal qui murmure : l'armurier"
+- fr: "Ouzram ne vante pas ses lames, aujourd'hui. Il tourne une dague entre ses doigts brûlés : au pommeau, un cristal d'éther pâle. « J'en ai serti des centaines. Celui-ci, je l'ai vendu au jeune Idris, un scribe du Palais. Trois jours après, il me l'a rapporté en tremblant. Il dit que le cristal lui parle. »"
+- fr: « Moi, je n'entends rien. Mais Idris ne dort plus, ne mange plus. Il est chez Mère Ziyane. Je me sens responsable. Allez le voir, et prenez cette maudite dague avec vous. »
+- fr: « On y va. »
+- fr: « Si c'est une malédiction, je rembourse. Si c'est autre chose… je ne veux pas le savoir. »
+- fr: "Le cristal qui murmure : Idris"
+- fr: Mère Ziyane a installé Idris sous les voiles, avec du thé et une couverture. Le jeune scribe a les yeux cernés jusqu'aux joues. « Ne l'approchez pas de moi », souffle-t-il en voyant la dague. « Il pleure toute la nuit. Il appelle quelqu'un. »
+- fr: Écouter le cristal de très près. (Esprit, difficulté 18)
+- fr: "Ne pas écouter : emporter le cristal loin d'Idris."
+- fr: "D'abord, un bruit de vent. Puis une voix, très loin, comme au fond d'un puits. Et vous comprenez chaque mot, parce que c'est votre langue. Celle de votre monde. Quelqu'un pleure, donne un nom de rue que vous connaissez presque, et répète : « Je ne trouve plus la sortie. »"
+- fr: Idris vous regarde, bouche ouverte. « Vous… vous la comprenez ? » Personne d'autre à Qarzim ne pourrait.
+- fr: Kaya a les oreilles plaquées en arrière. « Les anciens disent que l'éther, c'est du ciel cassé. J'ai toujours cru que c'était une façon de parler. »
+- fr: À l'Oasis Bleue, {groupe} entend dans un cristal d'éther une voix de son propre monde.
+- fr: Vous n'entendez qu'un bourdonnement qui vous laisse un mal de crâne. Idris, lui, se détend dès que la dague quitte la pièce. « Rendez-le à la mine. Il veut rentrer chez lui, j'en suis sûr. »
+- fr: "Le cristal qui murmure : la veine"
+- fr: Au fond d'une galerie abandonnée, la veine d'éther brille faiblement, comme une plaie mal refermée. Mais deux hommes de la Concorde montent la garde. « Personne ne touche aux veines sans un sceau du Prévôt. Encore moins pour y rapporter quelque chose. »
+- fr: Les convaincre de vous laisser passer. (Charisme, difficulté 19)
+- fr: Passer de force.
+- fr: Les gardes vous repoussent, puis partent chercher du renfort. Il vous reste quelques instants, seuls devant la veine.
+- fr: Le cristal tremble dans votre main quand vous l'approchez de la paroi. La voix, à l'intérieur, se tait, comme si elle écoutait.
+- fr: Briser le cristal contre la veine, pour que la voix retourne d'où elle vient.
+- fr: Le garder, pour comprendre un jour ce qu'il contient.
+- fr: L'éclat se brise sans bruit. Un souffle froid traverse la galerie, et pendant une seconde, toutes les veines de la mine s'éteignent, puis se rallument. Vous ne saurez jamais si la voix a trouvé la sortie.
+- fr: Vous enveloppez le cristal dans un tissu épais. À travers l'étoffe, la voix continue, très bas. Elle a l'air un peu moins seule.
+- fr: "Le cristal qui murmure : le sommeil d'Idris"
+- fr: « Il a dormi douze heures d'affilée ! » Mère Ziyane rit si fort que ses bracelets tintent. « Et Ouzram a envoyé ça pour vous. Il dit qu'il ne sertira plus jamais d'éther. Pour un armurier de Qarzim, c'est presque un vœu religieux. »
+- fr: Elle baisse la voix. « Combien de cristaux dorment dans les palais de la Concorde, d'après vous ? Et combien pleurent sans que personne les entende ? »

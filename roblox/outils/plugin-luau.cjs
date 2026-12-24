@@ -5,6 +5,9 @@
  *
  * Corrige aussi les conditions « a ? b : c » : traduites en « if a then b else c » sans parenthèses,
  * elles avalaient la suite du calcul (ex. « x * if c then a else b + 0.5 »). On les met entre parenthèses.
+ *
+ * Corrige enfin « for (let i = 0; …; i++) { … continue; … } » : traduite en « while », la boucle sautait le i++
+ * à chaque « continue » et ne finissait jamais (combat figé). On refait l'incrément juste avant le « continue ».
  */
 const ts = require('typescript');
 const lua = require('typescript-to-lua');
@@ -26,9 +29,26 @@ function appel(nom, args, noeud) {
   return lua.createCallExpression(lua.createTableIndexExpression(lua.createIdentifier('bit32'), lua.createStringLiteral(nom)), args, noeud);
 }
 
+/** Boucle visée par un « continue » (la plus proche ; un « switch » entre les deux est signalé, Luau le traite mal). */
+function boucleDe(noeud) {
+  for (let p = noeud.parent; p; p = p.parent) {
+    if (ts.isSwitchStatement(p)) throw new Error(`« continue » dans un « switch » non pris en charge pour Roblox : ${noeud.getSourceFile().fileName}, position ${noeud.pos}`);
+    if (ts.isIterationStatement(p, false)) return p;
+    if (ts.isFunctionLike(p)) return undefined;
+  }
+  return undefined;
+}
+
 /** @type {import('typescript-to-lua').Plugin} */
 module.exports = {
   visitors: {
+    [ts.SyntaxKind.ContinueStatement]: (noeud, contexte) => {
+      const boucle = boucleDe(noeud);
+      const suite = contexte.superTransformStatements(noeud);
+      if (!boucle || !ts.isForStatement(boucle) || !boucle.incrementor) return suite;
+      const increment = contexte.transformStatements(ts.factory.createExpressionStatement(boucle.incrementor));
+      return [...increment, ...suite];
+    },
     [ts.SyntaxKind.BinaryExpression]: (noeud, contexte) => {
       const op = noeud.operatorToken.kind;
       if (COMPOSES.includes(op)) throw new Error(`Opérateur binaire composé non pris en charge pour Roblox (écrire « x = x ^ y ») : ${noeud.getText()}`);

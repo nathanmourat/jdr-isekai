@@ -4,6 +4,7 @@
  * se déclenchent sous ses pieds (client/rendu/donjon3d.ts). Ce panneau montre les messages du donjon.
  */
 import { CONTENU } from "shared/donnees";
+import { meneurDeScene } from "shared/moteur";
 import { jeu } from "../partie";
 import { peutGuider, rejoindreGroupe } from "../rendu/donjon3d";
 import { bouton, carte, COULEURS, esc, texte } from "./kit";
@@ -17,7 +18,7 @@ export function vueDonjon(parent: Frame) {
 		c,
 		peutGuider()
 			? tr("Tu guides le groupe : marche, les événements se déclenchent sous tes pieds (lueur dorée).")
-			: trf("{esc} guide le groupe : la lueur dorée montre où il est.", { esc: esc(etat.joueurs[etat.meneur ?? ""]?.pseudo ?? tr("Le meneur")) }),
+			: trf("{esc} guide le groupe : la lueur dorée montre où il est.", { esc: esc(etat.joueurs[meneurDeScene(etat, dj.sceneCle) ?? ""]?.pseudo ?? tr("Le meneur")) }),
 		14,
 		{ couleur: COULEURS.texte2 },
 	);

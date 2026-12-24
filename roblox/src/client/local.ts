@@ -18,8 +18,12 @@ export const affichage = {
 	/** « combat:tour:acteur » → nombre de propositions impossibles (règle des 3 essais) */
 	essais: new Map<string, number>(),
 	modeCombat: "script" as "script" | "libre",
+	/** Quête solo : « avec qui pars-tu ? » (scène choisie, joueurs cochés). */
+	inviter: undefined as { scene: string; coches: string[] } | undefined,
 	/** Saisie libre en combat, et dernière réponse de l'IA */
 	texteLibre: "",
+	/** Après « Corriger ma phrase » : le curseur revient dans la saisie. */
+	reprendreSaisie: false,
 	/** Réplique affichée dans la scène en cours (clé « scène:nœud ») */
 	replique: { cle: "", vues: 1 },
 	/** Interface repliée (surtout sur téléphone) : panneau latéral, barre du haut, panneaux du combat. */

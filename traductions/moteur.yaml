@@ -136,6 +136,10 @@
   de: Ein Feueratem auf alle Gegner (einmal pro Kampf).
   ja: 敵全体に炎の息を吐く（戦闘ごとに1回）。
 - fr: VIT
+  en: VIT
+  es: VIT
+  de: VIT
+  ja: 体力
 - fr: "Rencontre inconnue : {1}"
   en: "Unknown encounter: {1}"
   es: "Encuentro desconocido: {1}"
@@ -1142,9 +1146,25 @@
   de: richtet einen K.-o.-Verbündeten mit {1} % seiner LP wieder auf
   ja: 戦闘不能の味方をHP{1}%で蘇生
 - fr: AEIOUY
+  en: AEIOUY
+  es: AEIOUY
+  de: AEIOUY
+  ja: AEIOUY
 - fr: Lame
+  en: Blade
+  es: Hoja
+  de: Klinge
+  ja: 刃
 - fr: de l'{1}
+  en: of {1}
+  es: de {1}
+  de: von {1}
+  ja: "{1}の"
 - fr: de la {1}
+  en: of the {1}
+  es: de la {1}
+  de: der {1}
+  ja: "{1}の"
 - fr: compétence de départ {1}
   en: starting skill {1}
   es: habilidad inicial {1}
@@ -1575,6 +1595,46 @@
   es: el héroe
   de: der Held
   ja: ヒーロー
+- fr: Vous êtes {1}
+  en: You are {1}
+  es: Estás {1}
+  de: Du bist {1}
+  ja: 今は{1}だ
+- fr: en combat
+  en: in combat
+  es: en combate
+  de: im Kampf
+  ja: 戦闘中
+- fr: dans un donjon
+  en: in a dungeon
+  es: en una mazmorra
+  de: in einem Verlies
+  ja: ダンジョン探索中
+- fr: dans une scène
+  en: in a scene
+  es: en una escena
+  de: in einer Szene
+  ja: シーンの途中
+- fr: en train de préparer une quête
+  en: preparing a quest
+  es: preparando una misión
+  de: mit einer Questvorbereitung beschäftigt
+  ja: クエストの準備中
+- fr: invité à une quête
+  en: invited to a quest
+  es: con una invitación a una misión
+  de: zu einer Quest eingeladen
+  ja: クエストに招待中
+- fr: "{1} part pour « {2} » avec {3}."
+  en: "{1} sets out for “{2}” with {3}."
+  es: "{1} parte hacia «{2}» con {3}."
+  de: "{1} bricht mit {3} zu „{2}“ auf."
+  ja: "{1}は{3}とともに「{2}」へ出発した。"
+- fr: "{1} est {2}, {3} vous rejoindra."
+  en: "{1} is {2} and will join you."
+  es: "{1} está {2} y se os unirá después."
+  de: "{1} ist {2} und stößt später dazu."
+  ja: "{1}は{2}。あとで合流する。"
 - fr: "Nœud introuvable : {1}"
   en: "Node not found: {1}"
   es: "Nodo no encontrado: {1}"
@@ -1935,6 +1995,16 @@
   es: Esta escena no está disponible
   de: Diese Szene ist nicht verfügbar
   ja: このシーンは利用できない
+- fr: "Vous êtes {1} : terminez d'abord"
+  en: "You are {1}: finish that first"
+  es: "Estás {1}: termina eso primero"
+  de: "Du bist {1}: Bring das zuerst zu Ende"
+  ja: 今は{1}だ。先にそちらを終わらせよう
+- fr: "« {1} » commence : {2}"
+  en: "“{1}” begins: {2}"
+  es: "«{1}» comienza: {2}"
+  de: "„{1}“ beginnt: {2}"
+  ja: 「{1}」が始まる：{2}
 - fr: Vous êtes déjà dans une scène
   en: You're already in a scene
   es: Ya estás en una escena
@@ -1965,6 +2035,11 @@
   es: No tienes suficiente oro para apostar {1} monedas (tienes {2})
   de: Nicht genug Gold, um {1} Münzen zu setzen (du hast {2})
   ja: "{1}G賭けるにはゴールドが足りない（所持{2}）"
+- fr: Votre héros ne joue pas cette scène
+  en: Your hero is not in this scene
+  es: Tu héroe no participa en esta escena
+  de: Dein Held spielt in dieser Szene nicht mit
+  ja: あなたのヒーローはこのシーンに参加していない
 - fr: Personne ne vous pose de question
   en: Nobody is asking you a question
   es: Nadie te está preguntando nada
@@ -2015,11 +2090,81 @@
   es: Nadie ha votado todavía
   de: Noch hat niemand abgestimmt
   ja: まだ誰も投票していない
-- fr: Le sexe du héros ne peut plus changer après le premier mois de jeu
-  en: The hero's sex can no longer change after the first month of play
-  es: El sexo del héroe ya no puede cambiar tras el primer mes de juego
-  de: Das Geschlecht des Helden kann nach dem ersten Spielmonat nicht mehr geändert werden
-  ja: ヒーローの性別はゲーム開始1か月後から変更できない
+- fr: On ne peut rejoindre que la scène du groupe
+  en: You can only join the group's scene
+  es: Solo puedes unirte a la escena del grupo
+  de: Du kannst nur der Gruppenszene beitreten
+  ja: 合流できるのはパーティーのシーンだけ
+- fr: La scène est terminée
+  en: The scene is over
+  es: La escena ha terminado
+  de: Die Szene ist zu Ende
+  ja: このシーンは終わっている
+- fr: Vous jouez déjà cette scène
+  en: You are already in this scene
+  es: Ya estás en esta escena
+  de: Du bist schon in dieser Szene
+  ja: すでにこのシーンに参加している
+- fr: Vous êtes encore {1}
+  en: You are still {1}
+  es: Todavía estás {1}
+  de: Du bist noch {1}
+  ja: まだ{1}だ
+- fr: "Le groupe est en plein combat : vous le rejoindrez juste après"
+  en: "The group is in the middle of a fight: you can join right after"
+  es: "El grupo está en pleno combate: podrás unirte justo después"
+  de: "Die Gruppe steckt mitten im Kampf: Du kannst gleich danach dazustoßen"
+  ja: パーティーは戦闘の真っ最中。終わったらすぐ合流できる
+- fr: "{1} rejoint le groupe dans « {2} »."
+  en: "{1} joins the group in “{2}”."
+  es: "{1} se une al grupo en «{2}»."
+  de: "{1} stößt in „{2}“ zur Gruppe."
+  ja: "{1}が「{2}」でパーティーに合流した。"
+- fr: Cette scène se joue seul
+  en: This scene is played alone
+  es: Esta escena se juega a solas
+  de: Diese Szene spielt man allein
+  ja: このシーンは一人用だ
+- fr: Choisissez au moins un joueur (ou partez seul)
+  en: Pick at least one player (or go alone)
+  es: Elige al menos un jugador (o ve a solas)
+  de: Wähle mindestens einen Spieler (oder geh allein)
+  ja: 少なくとも一人選ぼう（または一人で行こう）
+- fr: Héros inconnu
+  en: Unknown hero
+  es: Héroe desconocido
+  de: Unbekannter Held
+  ja: 不明なヒーロー
+- fr: "{1} ne peut pas venir : {2}"
+  en: "{1} cannot come: {2}"
+  es: "{1} no puede venir: {2}"
+  de: "{1} kann nicht mitkommen: {2}"
+  ja: "{1}は来られない：{2}"
+- fr: Cette invitation n'existe plus
+  en: This invitation no longer exists
+  es: Esta invitación ya no existe
+  de: Diese Einladung gibt es nicht mehr
+  ja: この招待はもう無効だ
+- fr: Vous n'êtes pas invité
+  en: You are not invited
+  es: No tienes invitación
+  de: Du bist nicht eingeladen
+  ja: 招待されていない
+- fr: "{1} ne peut pas accompagner {2} cette fois."
+  en: "{1} cannot go with {2} this time."
+  es: "{1} no puede acompañar a {2} esta vez."
+  de: "{1} kann {2} diesmal nicht begleiten."
+  ja: "{1}は今回、{2}に同行できない。"
+- fr: Aucune invitation en cours
+  en: No invitation in progress
+  es: No hay ninguna invitación en curso
+  de: Keine laufende Einladung
+  ja: 進行中の招待はない
+- fr: Le sexe du héros se choisit à la création et ne change plus
+  en: A hero's sex is chosen at creation and cannot be changed
+  es: El sexo del héroe se elige al crearlo y ya no cambia
+  de: Das Geschlecht des Helden wird bei der Erstellung gewählt und ändert sich nicht mehr
+  ja: ヒーローの性別は作成時に決まり、変更できない
 - fr: Pas pendant un combat
   en: Not during a fight
   es: No durante un combate
@@ -2080,6 +2225,11 @@
   es: "{1} recupera {2} PV ({3}/{4})."
   de: "{1} erhält {2} LP zurück ({3}/{4})."
   ja: "{1}はHPを{2}回復した（{3}/{4}）。"
+- fr: Cette quête doit être menée jusqu'au bout
+  en: This quest must be seen through to the end
+  es: Esta misión debe llevarse hasta el final
+  de: Diese Quest muss zu Ende gebracht werden
+  ja: このクエストは最後までやり遂げなければならない
 - fr: Cette scène doit être menée jusqu'au bout
   en: This scene must be played through to the end
   es: Esta escena debe llevarse hasta el final
@@ -2635,11 +2785,31 @@
   es: Héroe no encontrado
   de: Held nicht gefunden
   ja: ヒーローが見つからない
-- fr: tout le monde
-  en: everyone
-  es: todo el mundo
-  de: alle
-  ja: 全員
+- fr: "faire diversion revient à vous cacher : on vous perd de vue"
+  en: "creating a diversion amounts to hiding: they lose sight of you"
+  es: "distraer equivale a esconderte: te pierden de vista"
+  de: "ablenken heißt, dich zu verstecken: Man verliert dich aus den Augen"
+  ja: 注意をそらすのは「隠れる」と同じ：敵はあなたを見失う
+- fr: gêner la vue ou frapper le visage compte comme viser la tête
+  en: blocking their sight or hitting the face counts as aiming for the head
+  es: tapar la vista o golpear la cara cuenta como apuntar a la cabeza
+  de: die Sicht nehmen oder ins Gesicht schlagen zählt als Zielen auf den Kopf
+  ja: 視界をふさぐ・顔を打つのは「頭を狙う」扱い
+- fr: faire trébucher compte comme viser les jambes
+  en: tripping them counts as aiming for the legs
+  es: hacer tropezar cuenta como apuntar a las piernas
+  de: ein Bein stellen zählt als Zielen auf die Beine
+  ja: 転ばせるのは「脚を狙う」扱い
+- fr: attirer les coups sur vous, c'est une provocation
+  en: drawing blows onto yourself is a taunt
+  es: atraer los golpes hacia ti es una provocación
+  de: Schläge auf dich ziehen ist eine Provokation
+  ja: 攻撃を自分に引きつけるのは「挑発」
+- fr: lancer ou faire tomber un objet sur l'ennemi compte comme une attaque
+  en: throwing or dropping an object on the enemy counts as an attack
+  es: lanzar o dejar caer un objeto sobre el enemigo cuenta como un ataque
+  de: etwas auf den Gegner werfen oder fallen lassen zählt als Angriff
+  ja: 敵に物を投げる・落とすのは「攻撃」扱い
 - fr: "{1} de réussite"
   en: "{1} chance of success"
   es: "{1} de éxito"
@@ -2775,26 +2945,6 @@
   es: El grupo está en apuros.
   de: Die Gruppe steckt in Schwierigkeiten.
   ja: パーティーは劣勢だ。
-- fr: "Compris :"
-  en: "Got it:"
-  es: "Entendido:"
-  de: "Verstanden:"
-  ja: 了解：
-- fr: "Entendu :"
-  en: "Understood:"
-  es: "De acuerdo:"
-  de: "Alles klar:"
-  ja: わかった：
-- fr: "C'est parti :"
-  en: "Here we go:"
-  es: "¡Vamos!:"
-  de: "Los geht's:"
-  ja: いくぞ：
-- fr: "Bien vu :"
-  en: "Good call:"
-  es: "Bien visto:"
-  de: "Gut gesehen:"
-  ja: いい判断：
 - fr: "Impossible :"
   en: "Impossible:"
   es: "Imposible:"
@@ -2810,51 +2960,56 @@
   es: "No es posible:"
   de: "Nicht möglich:"
   ja: できない：
-- fr: Ce n'est pas votre tour.
-  en: It's not your turn.
-  es: No es tu turno.
-  de: Du bist nicht am Zug.
-  ja: あなたの番ではない。
-- fr: Écrivez ce que fait votre personnage.
-  en: Write what your character does.
-  es: Escribe lo que hace tu personaje.
-  de: Schreib, was deine Figur tut.
-  ja: キャラクターの行動を書こう。
-- fr: Je n'ai pas compris l'action.
-  en: I didn't understand the action.
-  es: No he entendido la acción.
-  de: Ich habe die Aktion nicht verstanden.
-  ja: 行動が理解できなかった。
-- fr: rang arrière
-  en: back rank
-  es: fila trasera
-  de: hintere Reihe
-  ja: 後列
-- fr: "Voici ce que vous pouvez faire à la place :"
-  en: "Here's what you can do instead:"
-  es: "Esto es lo que puedes hacer en su lugar:"
-  de: "Das kannst du stattdessen tun:"
-  ja: 代わりにできること：
-- fr: Vous ne connaissez pas « {1} »
-  en: You don't know “{1}”
-  es: No conoces «{1}»
-  de: Du kennst „{1}“ nicht
-  ja: 「{1}」は習得していない
+- fr: Vous avez écrit que vous ne vouliez pas faire ça
+  en: You wrote that you did not want to do that
+  es: Has escrito que no querías hacer eso
+  de: Du hast geschrieben, dass du das nicht tun willst
+  ja: それはしたくないと書いてあった
+- fr: "Je l'interprète ainsi : {1}."
+  en: "I read it this way: {1}."
+  es: "Lo interpreto así: {1}."
+  de: "Ich verstehe es so: {1}."
+  ja: こう解釈した：{1}。
+- fr: "{1} est hors de portée au corps à corps (protégé par le premier rang). Que faites-vous ?"
+  en: "{1} is out of melee reach (protected by the front row). What do you do?"
+  es: "{1} está fuera de alcance cuerpo a cuerpo (lo protege la primera fila). ¿Qué haces?"
+  de: "{1} ist im Nahkampf nicht erreichbar (von der ersten Reihe geschützt). Was tust du?"
+  ja: "{1}には近接攻撃が届かない（前列に守られている）。どうする？"
 - fr: Pour une fusion, nommez deux de vos compétences (ou deux éléments que vous maîtrisez)
   en: For a fusion, name two of your skills (or two elements you master)
   es: Para una fusión, nombra dos de tus habilidades (o dos elementos que domines)
   de: Für eine Fusion nenne zwei deiner Fähigkeiten (oder zwei Elemente, die du beherrschst)
   ja: 融合するには自分のスキルを2つ（または扱える属性を2つ）挙げよう
+- fr: Qui voulez-vous soigner ?
+  en: Who do you want to heal?
+  es: ¿A quién quieres curar?
+  de: Wen willst du heilen?
+  ja: 誰を回復する？
+- fr: Vous n'avez plus de potion
+  en: You have no potions left
+  es: Ya no te quedan pociones
+  de: Du hast keine Tränke mehr
+  ja: ポーションがもうない
 - fr: Vous n'avez ni sort de soin ni potion
   en: You have neither a healing spell nor a potion
   es: No tienes ni hechizo de curación ni poción
   de: Du hast weder Heilzauber noch Trank
   ja: 回復呪文もポーションもない
+- fr: le plus blessé du groupe
+  en: the most wounded in the group
+  es: quien esté peor del grupo
+  de: das am schwersten verletzte Gruppenmitglied
+  ja: パーティーで一番傷ついた仲間
 - fr: Vous n'avez pas de technique pour protéger un allié{1} ; seul un Gardien sacré sait s'interposer
   en: You have no technique to protect an ally{1}; only a sacred Guardian can step in front
   es: No tienes técnica para proteger a un aliado{1}; solo un Guardián sagrado sabe interponerse
   de: Du hast keine Technik, um einen Verbündeten zu schützen{1}; nur ein heiliger Hüter kann sich davorstellen
   ja: 味方を守る技がない{1}。身を挺して守れるのは聖なるガーディアンだけ
+- fr: "Vous ne savez pas provoquer : je le compte comme une attaque, qui attire aussi l'attention."
+  en: "You cannot taunt: I count it as an attack, which also draws attention."
+  es: "No sabes provocar: lo cuento como un ataque, que también llama la atención."
+  de: "Du kannst nicht provozieren: Ich werte es als Angriff, der auch Aufmerksamkeit erregt."
+  ja: 「挑発」は使えない。攻撃として扱う（注意も引ける）。
 - fr: Vous n'avez pas de technique de provocation
   en: You have no taunting technique
   es: No tienes técnica de provocación
@@ -2915,6 +3070,76 @@
   es: Ya estás en la fila {1}
   de: Du bist schon in der Reihe „{1}“
   ja: すでに{1}列にいる
+- fr: Je n'ai pas compris l'action. Essayez par exemple « j'attaque le loup », « je vise la tête », « je lance Javelot de flamme sur le mage » ou « je me cache »
+  en: I didn't understand the action. Try for example “j'attaque le loup”, “je vise la tête” or “je me cache” (French only).
+  es: No he entendido la acción. Prueba por ejemplo «j'attaque le loup», «je vise la tête» o «je me cache» (solo en francés).
+  de: Ich habe die Aktion nicht verstanden. Versuch zum Beispiel „j'attaque le loup“, „je vise la tête“ oder „je me cache“ (nur Französisch).
+  ja: 行動が理解できなかった。例：「j'attaque le loup」「je vise la tête」「je me cache」（フランス語のみ）。
+- fr: Ce n'est pas votre tour.
+  en: It's not your turn.
+  es: No es tu turno.
+  de: Du bist nicht am Zug.
+  ja: あなたの番ではない。
+- fr: Écrivez ce que fait votre personnage.
+  en: Write what your character does.
+  es: Escribe lo que hace tu personaje.
+  de: Schreib, was deine Figur tut.
+  ja: キャラクターの行動を書こう。
+- fr: "Voici trois idées pour ce tour :"
+  en: "Here are three ideas for this turn:"
+  es: "Aquí tienes tres ideas para este turno:"
+  de: "Hier sind drei Ideen für diese Runde:"
+  ja: このターンの案を三つ：
+- fr: "Vous avez dit ce que vous ne vouliez pas faire : dites-moi ce que vous faites à la place."
+  en: "You said what you did not want to do: tell me what you do instead."
+  es: "Has dicho lo que no querías hacer: dime qué haces en su lugar."
+  de: "Du hast gesagt, was du nicht tun willst: Sag mir, was du stattdessen tust."
+  ja: したくないことは分かった。代わりに何をする？
+- fr: Je n'ai pas compris l'action.
+  en: I didn't understand the action.
+  es: No he entendido la acción.
+  de: Ich habe die Aktion nicht verstanden.
+  ja: 行動が理解できなかった。
+- fr: rang arrière
+  en: back rank
+  es: fila trasera
+  de: hintere Reihe
+  ja: 後列
+- fr: l'autre cible ({1})
+  en: the other target ({1})
+  es: el otro objetivo ({1})
+  de: das andere Ziel ({1})
+  ja: もう一方の標的（{1}）
+- fr: "J'ai compris : {1}{2}."
+  en: "Understood: {1}{2}."
+  es: "He entendido: {1}{2}."
+  de: "Verstanden: {1}{2}."
+  ja: 了解：{1}{2}。
+- fr: "Une seule action par tour : {1} {2} ce tour-ci."
+  en: "Only one action per turn: {1} {2} this turn."
+  es: "Solo una acción por turno: {1} {2} en este turno."
+  de: "Nur eine Aktion pro Runde: {1} {2} in dieser Runde."
+  ja: 1ターンに1行動だけ：{1}は今回{2}。
+- fr: ne sont pas faits
+  en: are not done
+  es: no se hacen
+  de: werden nicht ausgeführt
+  ja: 行われない
+- fr: n'est pas fait
+  en: is not done
+  es: no se hace
+  de: wird nicht ausgeführt
+  ja: 行われない
+- fr: "Voici ce que vous pouvez faire à la place :"
+  en: "Here's what you can do instead:"
+  es: "Esto es lo que puedes hacer en su lugar:"
+  de: "Das kannst du stattdessen tun:"
+  ja: 代わりにできること：
+- fr: "Vous hésitez entre deux actions : laquelle ?"
+  en: "You are torn between two actions: which one?"
+  es: "Dudas entre dos acciones: ¿cuál?"
+  de: "Du schwankst zwischen zwei Aktionen: Welche?"
+  ja: 二つの行動で迷っているね。どちらにする？
 - fr: "{1} : {2} % de PV"
   en: "{1}: {2}% HP"
   es: "{1}: {2} % de PV"
@@ -2950,8 +3175,45 @@
   es: " (Ojo del Umbral)"
   de: " (Auge der Schwelle)"
   ja: （境界の眼）
-- fr: Je n'ai pas compris l'action. Essayez par exemple « j'attaque le loup », « je vise la tête », « je lance Javelot de flamme sur le mage » ou « je me cache »
-  en: I didn't understand the action. Try for example “j'attaque le loup”, “je vise la tête” or “je me cache” (French only).
-  es: No he entendido la acción. Prueba por ejemplo «j'attaque le loup», «je vise la tête» o «je me cache» (solo en francés).
-  de: Ich habe die Aktion nicht verstanden. Versuch zum Beispiel „j'attaque le loup“, „je vise la tête“ oder „je me cache“ (nur Französisch).
-  ja: 行動が理解できなかった。例：「j'attaque le loup」「je vise la tête」「je me cache」（フランス語のみ）。
+- fr: Le sexe du héros ne peut plus changer après le premier mois de jeu
+  en: The hero's sex can no longer change after the first month of play
+  es: El sexo del héroe ya no puede cambiar tras el primer mes de juego
+  de: Das Geschlecht des Helden kann nach dem ersten Spielmonat nicht mehr geändert werden
+  ja: ヒーローの性別はゲーム開始1か月後から変更できない
+  obsolete: true
+- fr: tout le monde
+  en: everyone
+  es: todo el mundo
+  de: alle
+  ja: 全員
+  obsolete: true
+- fr: "Compris :"
+  en: "Got it:"
+  es: "Entendido:"
+  de: "Verstanden:"
+  ja: 了解：
+  obsolete: true
+- fr: "Entendu :"
+  en: "Understood:"
+  es: "De acuerdo:"
+  de: "Alles klar:"
+  ja: わかった：
+  obsolete: true
+- fr: "C'est parti :"
+  en: "Here we go:"
+  es: "¡Vamos!:"
+  de: "Los geht's:"
+  ja: いくぞ：
+  obsolete: true
+- fr: "Bien vu :"
+  en: "Good call:"
+  es: "Bien visto:"
+  de: "Gut gesehen:"
+  ja: いい判断：
+  obsolete: true
+- fr: Vous ne connaissez pas « {1} »
+  en: You don't know “{1}”
+  es: No conoces «{1}»
+  de: Du kennst „{1}“ nicht
+  ja: 「{1}」は習得していない
+  obsolete: true

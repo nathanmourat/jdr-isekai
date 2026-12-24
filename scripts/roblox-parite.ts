@@ -2,12 +2,12 @@
  * Test de parité web / Roblox : le robot joue le chapitre 1 en TypeScript, puis le moteur compilé en Luau
  * (roblox/src/shared/moteur.lua) rejoue les mêmes actions sous Lune. Les deux états finaux doivent être identiques.
  *
- * Usage : npm run roblox:parite   (prérequis : `npm run moteur` dans roblox/ et Lune installé)
+ * Usage : npm run roblox:parite   (graines : chapitre, alpha, bravo, desordre, contrats, equipement, saison, quetes ; prérequis : `npm run moteur` dans roblox/ et Lune installé)
  */
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { contenuDisque } from '../src/contenu/node';
-import { appliquer, nouvellePartie } from '../src/moteur/partie';
+import { appliquer, choixVisibles, nouvellePartie, sceneEstDisponible } from '../src/moteur/partie';
 import { dormirHistoire, finirCombats, finirTempsLibre, groupeDeDeux, jouer, jouerPrologues, jouerSceneGroupe, nouvellePartieDeTest } from '../tests/robot';
 
 const lune = process.env.LUNE ?? 'lune';
@@ -57,8 +57,29 @@ if (graine === 'equipement') {
   departEquipe = JSON.parse(JSON.stringify(r.etat));
   debutActions = r.actions.length;
 }
+// graine « quetes » : quête solo à plusieurs et joueur occupé au début d'une scène de groupe (mise à jour 5)
+if (graine === 'quetes') {
+  r.etat.flags['examen-reussi'] = true;
+  departEquipe = JSON.parse(JSON.stringify(r.etat));
+  debutActions = r.actions.length;
+  jouer(c, r, { type: 'inviter_quete', joueur: 'j1', scene: 'sq-boutique', invites: ['h2'] });
+  jouer(c, r, { type: 'repondre_invitation', joueur: 'j2', lanceur: 'h1', accepte: true });
+  jouer(c, r, { type: 'quitter_scene', joueur: 'j2', cle: 'h1' });
+  jouer(c, r, { type: 'quitter_scene', joueur: 'j1', cle: 'h1' });
+  // j2 est dans une scène à lui : la scène de groupe commence sans lui, puis il la rejoint
+  const solo = Object.values(c.scenes).find((x) => x.type === 'individuel' && sceneEstDisponible(c, r.etat, x, 'h2'))!;
+  jouer(c, r, { type: 'lancer_scene', joueur: 'j2', scene: solo.id });
+  jouer(c, r, { type: 'lancer_scene', joueur: 'j1', scene: 'ch1-appel' });
+  if (r.etat.scenes.groupe.heros.includes('h2')) throw new Error('h2 est occupé : il ne devait pas être emmené');
+  for (let k = 0; k < 40 && r.etat.scenes.h2 && r.etat.scenes.h2.noeud !== '__fin__'; k++) {
+    const ch = choixVisibles(c, r.etat, 'h2').find((x) => x.possible);
+    jouer(c, r, ch ? { type: 'choisir', joueur: 'j2', cle: 'h2', index: ch.index } : { type: 'continuer', joueur: 'j2', cle: 'h2' });
+  }
+  jouer(c, r, { type: 'quitter_scene', joueur: 'j2', cle: 'h2' });
+  jouer(c, r, { type: 'rejoindre_scene', joueur: 'j2', cle: 'groupe' });
+}
 if (graine === 'contrats') scenarioContrats();
-if (graine !== 'contrats') for (const s of ['ch1-appel', 'ch1-examen', 'sq-tournoi', 'sq-loups', 'ch1-crypte', 'sq-tanneurs', 'ch1-lanternes', 'ch1-serment']) jouerSceneGroupe(c, r, s);
+if (graine !== 'contrats' && graine !== 'quetes') for (const s of ['ch1-appel', 'ch1-examen', 'sq-tournoi', 'sq-loups', 'ch1-crypte', 'sq-tanneurs', 'ch1-lanternes', 'ch1-serment']) jouerSceneGroupe(c, r, s);
 // graine « saison » : toute la saison 1 (chapitres 2 à 6, jusqu'à la fin)
 if (graine === 'saison') {
   finirTempsLibre(c, r);

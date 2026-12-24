@@ -373,6 +373,8 @@ export interface EtatScene {
 	prets?: string[];
 	resultatVote?: { choix: { texte: string; joueurs: string[] }[]; retenu: number };
 	reponseParole?: { joueur: string; texte: string };
+	/** héros occupés quand la scène de groupe a commencé : ils pourront la rejoindre */
+	enAttente?: string[];
 	/** dernier nœud d'une scène terminée (ses répliques s'affichent avant « Terminer ») */
 	noeudFin?: string;
 }
@@ -419,6 +421,8 @@ export interface DonjonDef {
 }
 
 export interface EtatDonjon {
+	/** scène qui a ouvert le donjon : ses héros l'explorent */
+	sceneCle: string;
 	id: string;
 	x: number;
 	y: number;
@@ -468,6 +472,8 @@ export interface EtatPartie {
 	mouvementsOr: { heros: string; montant: number; raison: string }[];
 	contrats: Record<string, { id: string; etape: number; notes: string[] }>;
 	secondDepart: Record<string, number>;
+	/** quêtes solo à plusieurs : invitation en cours, par héros qui lance la quête */
+	invitations?: Record<string, InvitationQuete>;
 	flags: Record<string, boolean | undefined>;
 	journal: { jour: number; chapitre: number; texte: string }[];
 	dernieresNouvelles: string[];
@@ -475,6 +481,13 @@ export interface EtatPartie {
 	tests?: TestCarac[];
 	rng: Rng;
 	[cle: string]: unknown;
+}
+
+export interface InvitationQuete {
+	scene: string;
+	lanceur: string;
+	invites: string[];
+	reponses: Record<string, boolean | undefined>;
 }
 
 /** Action de jeu (même format que la version web, voir src/moteur/partie.ts). Le serveur remplit `joueur`. */
@@ -539,7 +552,7 @@ export function prochaineEtape(
 // ─── Scènes, lieux, quêtes ───
 export function noeudCourant(contenu: Contenu, etat: EtatPartie, cle: string): Noeud | undefined;
 export function choixVisibles(contenu: Contenu, etat: EtatPartie, cle: string): { choix: Choix; index: number; possible: boolean }[];
-export function remplacerVariables(contenu: Contenu, etat: EtatPartie, texte: string, heros: string[], interroge?: string): string;
+export function remplacerVariables(contenu: Contenu, etat: EtatPartie, texte: string, heros: string[], interroge?: string, principal?: string): string;
 export function miseDuChoix(ch: Choix): number;
 export function jourPeutPasser(contenu: Contenu, etat: EtatPartie): boolean;
 export function prochaineDateHistoire(contenu: Contenu, etat: EtatPartie): { jour: number; raison: string } | undefined;
@@ -570,6 +583,14 @@ export function avertissementEquipement(contenu: Contenu, h: Heros, o: ObjetDef)
 export function exemplaires(heros: Heros[], objet: string): number;
 export function texteEffets(o: ObjetDef): string[];
 export function caseDonjon(contenu: Contenu, id: string, x: number, y: number): string;
+// mise à jour 5 du web : joueurs occupés, quêtes solo à plusieurs
+export function occupationHeros(etat: EtatPartie, herosId: string, sauf?: string): string | undefined;
+export function phraseOccupe(etat: EtatPartie, herosId: string, raison: string): string;
+export function herosDeScene(etat: EtatPartie, cle: string): string[];
+export function joueursDeScene(etat: EtatPartie, cle: string): string[];
+export function meneurDeScene(etat: EtatPartie, cle?: string): string | undefined;
+export function queteInvitable(contenu: Contenu, s: SceneDef): boolean;
+export function invitablesQuete(etat: EtatPartie, lanceur: string): { heros: string; raison?: string }[];
 // rattrapage des tests 3 et 4 du web
 export function joueursAttendusDialogue(etat: EtatPartie, cle: string): string[];
 export function joueursDuPari(etat: EtatPartie, cle: string): string[];
@@ -614,6 +635,8 @@ export interface ContexteIA {
 	acteur: string;
 	heros: Heros | undefined;
 	grimoire: Record<string, Technique>;
+	/** pseudo du joueur de chaque héros (« soigne Pixel ») */
+	pseudos?: Record<string, string>;
 }
 export type ActionProposee =
 	| { kind: "combat"; action: ActionCombat }
@@ -632,6 +655,8 @@ export interface Interpretation {
 	alternatives: Proposition[];
 	compteCommeEssai: boolean;
 	informations: string[];
+	/** l'IA hésite : 2 ou 3 actions au choix, sans coût d'essai */
+	question?: { texte: string; options: Proposition[] };
 }
 export function interpreter(ctx: ContexteIA, texte: string): Interpretation;
 export function propositionsScript(ctx: ContexteIA): Proposition[];
