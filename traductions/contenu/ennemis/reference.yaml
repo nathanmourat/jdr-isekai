@@ -1,44 +1,212 @@
 # Textes de content/ennemis/reference.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Brute de référence
+  en: Reference Brute
+  es: Bruto de referencia
+  de: "Referenz: Schläger"
+  ja: 基準：剛力
 - fr: Coup de massue
+  en: Club Strike
+  es: Golpe de maza
+  de: Keulenschlag
+  ja: 棍棒
 - fr: abat sa massue sur {cible}
+  en: brings its club down on {cible}
+  es: descarga su maza sobre {cible}
+  de: lässt seine Keule auf {cible} niedersausen
+  ja: "{cible}に棍棒を振り下ろす"
 - fr: Coup de poing
+  en: Punch
+  es: Puñetazo
+  de: Faustschlag
+  ja: 殴打
 - fr: envoie son poing dans les côtes de {cible}
+  en: drives a fist into {cible}'s ribs
+  es: lanza un puñetazo a las costillas de {cible}
+  de: rammt {cible} die Faust in die Rippen
+  ja: "{cible}の脇腹に拳を叩き込む"
 - fr: Coup écrasant
+  en: Crushing Blow
+  es: Golpe aplastante
+  de: Zerschmetternder Schlag
+  ja: 粉砕の一撃
 - fr: Un coup lourd.
+  en: A heavy blow.
+  es: Un golpe pesado.
+  de: Ein schwerer Schlag.
+  ja: 重い一撃。
 - fr: Rapide de référence
+  en: Reference Quick
+  es: Rápido de referencia
+  de: "Referenz: Schneller"
+  ja: 基準：俊足
 - fr: Morsure éclair
+  en: Lightning Bite
+  es: Mordisco relámpago
+  de: Blitzbiss
+  ja: 稲妻の牙
 - fr: mord {cible} avant qu'on l'ait vu bouger
+  en: bites {cible} before anyone sees it move
+  es: muerde a {cible} antes de que nadie lo vea moverse
+  de: beißt {cible}, bevor man eine Bewegung sieht
+  ja: 動いたと見えぬうちに{cible}に噛みつく
 - fr: Coup de griffes
+  en: Claw Strike
+  es: Zarpazo
+  de: Krallenhieb
+  ja: 爪の一撃
 - fr: griffe {cible} en passant
+  en: claws {cible} in passing
+  es: araña a {cible} al pasar
+  de: kratzt {cible} im Vorbeilaufen
+  ja: すれ違いざまに{cible}を引っかく
 - fr: Double morsure
+  en: Double Bite
+  es: Doble mordisco
+  de: Doppelbiss
+  ja: 二連の牙
 - fr: Deux morsures rapides.
+  en: Two quick bites.
+  es: Dos mordiscos rápidos.
+  de: Zwei schnelle Bisse.
+  ja: 素早い二連の噛みつき。
 - fr: Mage de référence
+  en: Reference Mage
+  es: Mago de referencia
+  de: "Referenz: Magier"
+  ja: 基準：魔術師
 - fr: Trait arcanique
+  en: Arcane Bolt
+  es: Rayo arcano
+  de: Arkaner Blitz
+  ja: 秘術の矢
 - fr: lance un trait d'énergie sur {cible}
+  en: casts a bolt of energy at {cible}
+  es: lanza un rayo de energía a {cible}
+  de: schleudert einen Energieblitz auf {cible}
+  ja: "{cible}に力の矢を放つ"
 - fr: Éclat de runes
+  en: Rune Burst
+  es: Estallido de runas
+  de: Runenexplosion
+  ja: ルーン炸裂
 - fr: fait éclater une rune devant {cible}
+  en: makes a rune burst in front of {cible}
+  es: hace estallar una runa delante de {cible}
+  de: lässt vor {cible} eine Rune zerplatzen
+  ja: "{cible}の前でルーンを弾けさせる"
 - fr: Boule de feu
+  en: Fireball
+  es: Bola de fuego
+  de: Feuerball
+  ja: 火の玉
 - fr: Une boule de feu.
+  en: A ball of fire.
+  es: Una bola de fuego.
+  de: Ein Feuerball.
+  ja: 火の玉をひとつ。
 - fr: Sbire de référence
+  en: Reference Minion
+  es: Esbirro de referencia
+  de: "Referenz: Scherge"
+  ja: 基準：手下
 - fr: Coup de bâton
+  en: Staff Strike
+  es: Bastonazo
+  de: Stockschlag
+  ja: 杖打ち
 - fr: frappe {cible} de son bâton
+  en: strikes {cible} with a staff
+  es: golpea a {cible} con su bastón
+  de: schlägt {cible} mit dem Stock
+  ja: 杖で{cible}を打つ
 - fr: Coup de pied
+  en: Kick
+  es: Patada
+  de: Fußtritt
+  ja: 蹴り
 - fr: donne un coup de pied à {cible}
+  en: kicks {cible}
+  es: da una patada a {cible}
+  de: tritt {cible}
+  ja: "{cible}を蹴る"
 - fr: Chef de référence (mini-boss)
+  en: Reference Leader (mini-boss)
+  es: Jefe de referencia (minijefe)
+  de: "Referenz: Anführer (Zwischenboss)"
+  ja: 基準：頭目（中ボス）
 - fr: Coup de hache
+  en: Axe Strike
+  es: Hachazo
+  de: Axthieb
+  ja: 斧の一撃
 - fr: abat sa hache sur {cible}
+  en: brings an axe down on {cible}
+  es: descarga su hacha sobre {cible}
+  de: lässt seine Axt auf {cible} niedersausen
+  ja: "{cible}に斧を振り下ろす"
 - fr: Coup de pommeau
+  en: Pommel Strike
+  es: Golpe de pomo
+  de: Knaufschlag
+  ja: 柄打ち
 - fr: frappe {cible} du pommeau de son arme
+  en: strikes {cible} with the weapon's pommel
+  es: golpea a {cible} con el pomo de su arma
+  de: schlägt {cible} mit dem Knauf der Waffe
+  ja: 武器の柄で{cible}を打つ
 - fr: Coup de botte
+  en: Boot Kick
+  es: Golpe de bota
+  de: Stiefeltritt
+  ja: 靴蹴り
 - fr: repousse {cible} d'un coup de botte
+  en: pushes {cible} back with a boot kick
+  es: hace retroceder a {cible} de una patada
+  de: stößt {cible} mit einem Stiefeltritt zurück
+  ja: 靴で{cible}を蹴り返す
 - fr: Balayage
+  en: Sweep
+  es: Barrido
+  de: Rundumschlag
+  ja: なぎ払い
 - fr: Frappe tous les adversaires.
+  en: Strikes all opponents.
+  es: Golpea a todos los adversarios.
+  de: Trifft alle Gegner.
+  ja: 敵全員を攻撃する。
 - fr: Cri de guerre
+  en: War Cry
+  es: Grito de guerra
+  de: Kriegsschrei
+  ja: 鬨の声
 - fr: Augmente ses dégâts.
+  en: Increases its damage.
+  es: Aumenta su daño.
+  de: Erhöht den eigenen Schaden.
+  ja: 与えるダメージが上がる。
 - fr: "Référence : brute"
+  en: "Reference: brute"
+  es: "Referencia: bruto"
+  de: "Referenzkampf: Schläger"
+  ja: 基準戦：剛力
 - fr: "Référence : rapide"
+  en: "Reference: quick"
+  es: "Referencia: rápido"
+  de: "Referenzkampf: Schneller"
+  ja: 基準戦：俊足
 - fr: "Référence : mage"
+  en: "Reference: mage"
+  es: "Referencia: mago"
+  de: "Referenzkampf: Magier"
+  ja: 基準戦：魔術師
 - fr: "Référence : groupe de faibles"
+  en: "Reference: group of weaklings"
+  es: "Referencia: grupo de débiles"
+  de: "Referenzkampf: Gruppe von Schwachen"
+  ja: 基準戦：弱い集団
 - fr: "Référence : mini-boss"
+  en: "Reference: mini-boss"
+  es: "Referencia: minijefe"
+  de: "Referenzkampf: Zwischenboss"
+  ja: 基準戦：中ボス

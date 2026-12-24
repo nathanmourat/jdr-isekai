@@ -1,100 +1,492 @@
 # Textes de content/ennemis/chapitre-5.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Diablotin
+  en: Imp
+  es: Diablillo
+  de: Teufelchen
+  ja: 小悪魔
 - fr: Un petit démon rouge ailé, armé d'une fourche, qui ricane en permanence. Ils arrivent toujours par dizaines.
+  en: A little winged red demon armed with a pitchfork, snickering all the time. They always come by the dozen.
+  es: Un pequeño demonio rojo alado, armado con una horca, que se ríe sin parar. Siempre llegan por decenas.
+  de: Ein kleiner geflügelter roter Dämon mit einer Forke, der ständig kichert. Sie kommen immer zu Dutzenden.
+  ja: 三叉を持ち、羽の生えた小さな赤い悪魔。絶えずせせら笑っている。いつも何十匹もやって来る。
 - fr: Fourche
+  en: Pitchfork
+  es: Horca
+  de: Forke
+  ja: 三叉
 - fr: pique {cible} de sa fourche
+  en: jabs {cible} with its pitchfork
+  es: pincha a {cible} con su horca
+  de: piekst {cible} mit seiner Forke
+  ja: 三叉で{cible}をつつく
 - fr: Boule de feu
+  en: Fireball
+  es: Bola de fuego
+  de: Feuerball
+  ja: 火の玉
 - fr: lance une petite boule de feu sur {cible}
+  en: throws a small fireball at {cible}
+  es: lanza una pequeña bola de fuego a {cible}
+  de: wirft einen kleinen Feuerball auf {cible}
+  ja: "{cible}に小さな火の玉を投げる"
 - fr: Gelée cendrée
+  en: Ash Jelly
+  es: Gelatina cenicienta
+  de: Aschenglibber
+  ja: 灰のゼリー
 - fr: Une gelée de cendre violette, avec des braises à l'intérieur. Elle étouffe ce qu'elle touche.
+  en: A violet ash jelly with embers inside. It smothers whatever it touches.
+  es: Una gelatina de ceniza violeta, con brasas dentro. Asfixia lo que toca.
+  de: Ein violetter Aschenglibber mit Glut im Inneren. Er erstickt, was er berührt.
+  ja: 中に熾火を宿した紫の灰のゼリー。触れたものを窒息させる。
 - fr: Étouffement
+  en: Smother
+  es: Asfixia
+  de: Ersticken
+  ja: 窒息
 - fr: s'enroule autour de {cible}
+  en: wraps itself around {cible}
+  es: se enrosca en torno a {cible}
+  de: schlingt sich um {cible}
+  ja: "{cible}に巻きつく"
 - fr: Projection de cendre
+  en: Ash Spray
+  es: Proyección de ceniza
+  de: Aschenschleuder
+  ja: 灰飛ばし
 - fr: projette de la cendre brûlante sur {cible}
+  en: hurls burning ash at {cible}
+  es: lanza ceniza ardiente a {cible}
+  de: schleudert glühende Asche auf {cible}
+  ja: "{cible}に焼けた灰を飛ばす"
 - fr: Nuage de cendre
+  en: Ash Cloud
+  es: Nube de ceniza
+  de: Aschenwolke
+  ja: 灰の雲
 - fr: La gelée éclate en un nuage qui pique les yeux.
+  en: The jelly bursts into a cloud that stings the eyes.
+  es: La gelatina estalla en una nube que pica en los ojos.
+  de: Der Glibber zerplatzt zu einer Wolke, die in den Augen brennt.
+  ja: ゼリーが弾け、目にしみる雲になる。
 - fr: Chien des enfers
+  en: Hellhound
+  es: Perro infernal
+  de: Höllenhund
+  ja: 地獄の猟犬
 - fr: Un molosse noir à crinière de flammes. Il traque les vivants à l'odeur.
+  en: A black mastiff with a mane of flames. It tracks the living by scent.
+  es: Un moloso negro con melena de llamas. Rastrea a los vivos por el olor.
+  de: Ein schwarzer Molosser mit Flammenmähne. Er spürt die Lebenden am Geruch auf.
+  ja: 炎のたてがみを持つ黒い猛犬。匂いで生者を追う。
 - fr: Crocs ardents
+  en: Blazing Fangs
+  es: Colmillos ardientes
+  de: Glühende Fänge
+  ja: 燃える牙
 - fr: mord {cible} d'une gueule enflammée
+  en: bites {cible} with flaming jaws
+  es: muerde a {cible} con unas fauces en llamas
+  de: beißt {cible} mit flammendem Maul
+  ja: 炎を吐く口で{cible}に噛みつく
 - fr: Bond
+  en: Leap
+  es: Salto
+  de: Sprung
+  ja: 跳びかかり
 - fr: se jette sur {cible}
+  en: pounces on {cible}
+  es: se abalanza sobre {cible}
+  de: stürzt sich auf {cible}
+  ja: "{cible}に襲いかかる"
 - fr: Hurlement infernal
+  en: Infernal Howl
+  es: Aullido infernal
+  de: Höllisches Geheul
+  ja: 地獄の咆哮
 - fr: Un hurlement qui glace le sang.
+  en: A howl that chills the blood.
+  es: Un aullido que hiela la sangre.
+  de: Ein Geheul, das das Blut gefrieren lässt.
+  ja: 血も凍る咆哮。
 - fr: Légionnaire cendré
+  en: Ashen Legionary
+  es: Legionario ceniciento
+  de: Aschenlegionär
+  ja: 灰の軍団兵
 - fr: Un soldat de la Légion en armure noire, bouclier rond et lance. Il avance au pas, comme une machine.
+  en: A soldier of the Legion in black armour, with a round shield and a spear. He marches in step, like a machine.
+  es: Un soldado de la Legión con armadura negra, escudo redondo y lanza. Avanza al paso, como una máquina.
+  de: Ein Soldat der Legion in schwarzer Rüstung, mit Rundschild und Speer. Er rückt im Gleichschritt vor, wie eine Maschine.
+  ja: 黒い鎧に丸盾と槍の軍団兵。機械のように足並みをそろえて進む。
 - fr: Lance noire
+  en: Black Spear
+  es: Lanza negra
+  de: Schwarzer Speer
+  ja: 黒い槍
 - fr: transperce {cible} de sa lance
+  en: pierces {cible} with his spear
+  es: atraviesa a {cible} con su lanza
+  de: durchbohrt {cible} mit seinem Speer
+  ja: 槍で{cible}を貫く
 - fr: Mur de boucliers
+  en: Shield Wall
+  es: Muro de escudos
+  de: Schildwall
+  ja: 盾の壁
 - fr: repousse {cible} d'un coup de bouclier
+  en: pushes {cible} back with a shield bash
+  es: hace retroceder a {cible} de un golpe de escudo
+  de: stößt {cible} mit dem Schild zurück
+  ja: 盾の一撃で{cible}を押し返す
 - fr: Prêtre des Cendres
+  en: Priest of the Ashes
+  es: Sacerdote de las Cenizas
+  de: Priester der Asche
+  ja: 灰の司祭
 - fr: Un cultiste en robe noire, couronné d'os. Il chante, et les démons blessés se relèvent.
+  en: A cultist in a black robe, crowned with bone. He sings, and wounded demons rise again.
+  es: Un sectario de túnica negra, coronado de hueso. Canta, y los demonios heridos vuelven a levantarse.
+  de: Ein Kultist in schwarzer Robe, mit einer Knochenkrone. Er singt, und verwundete Dämonen erheben sich wieder.
+  ja: 黒い衣に骨の冠の邪教徒。彼が歌うと、傷ついた魔族が立ち上がる。
 - fr: Trait d'ombre
+  en: Shadow Bolt
+  es: Rayo de sombra
+  de: Schattenblitz
+  ja: 影の矢
 - fr: lance un trait d'ombre sur {cible}
+  en: hurls a shadow bolt at {cible}
+  es: lanza un rayo de sombra a {cible}
+  de: schleudert einen Schattenblitz auf {cible}
+  ja: "{cible}に影の矢を放つ"
 - fr: Malédiction
+  en: Curse
+  es: Maldición
+  de: Fluch
+  ja: 呪い
 - fr: maudit {cible}
+  en: curses {cible}
+  es: maldice a {cible}
+  de: verflucht {cible}
+  ja: "{cible}を呪う"
 - fr: Chant de cendre
+  en: Ash Chant
+  es: Canto de ceniza
+  de: Aschengesang
+  ja: 灰の詠唱
 - fr: Un chant qui referme les plaies des démons.
+  en: A chant that closes the wounds of demons.
+  es: Un canto que cierra las heridas de los demonios.
+  de: Ein Gesang, der die Wunden der Dämonen schließt.
+  ja: 魔族の傷をふさぐ歌。
 - fr: Capitaine de la Légion
+  en: Legion Captain
+  es: Capitán de la Legión
+  de: Hauptmann der Legion
+  ja: 軍団の隊長
 - fr: Un officier démon en armure à pointes, cape déchirée, épée à deux mains entourée de runes violettes.
+  en: A demon officer in spiked armour, with a torn cape and a two-handed sword ringed with violet runes.
+  es: Un oficial demonio con armadura de púas, capa rasgada y espada a dos manos rodeada de runas violetas.
+  de: Ein Dämonenoffizier in Stachelrüstung mit zerrissenem Umhang und einem von violetten Runen umgebenen Zweihänder.
+  ja: 棘のある鎧に破れたケープ、紫のルーンが巡る両手剣を持つ魔族の将校。
 - fr: Lame runique
+  en: Runeblade
+  es: Hoja rúnica
+  de: Runenklinge
+  ja: ルーンブレイド
 - fr: abat une lame aux runes violettes sur {cible}
+  en: brings a violet-runed blade down on {cible}
+  es: descarga una hoja de runas violetas sobre {cible}
+  de: lässt eine Klinge mit violetten Runen auf {cible} niedersausen
+  ja: "{cible}に紫のルーンの刃を振り下ろす"
 - fr: Coup d'épaule
+  en: Shoulder Barge
+  es: Empujón de hombro
+  de: Schulterstoß
+  ja: 肩当て
 - fr: renverse {cible} d'un coup d'épaule
+  en: knocks {cible} over with a shoulder barge
+  es: derriba a {cible} de un empujón con el hombro
+  de: rammt {cible} mit der Schulter um
+  ja: 体当たりで{cible}を突き倒す
 - fr: Ordre de charge
+  en: Order to Charge
+  es: Orden de carga
+  de: Angriffsbefehl
+  ja: 突撃命令
 - fr: « En avant ! » Ses soldats frappent plus fort.
+  en: “Forward!” His soldiers hit harder.
+  es: «¡Adelante!». Sus soldados golpean más fuerte.
+  de: „Vorwärts!“ Seine Soldaten schlagen härter zu.
+  ja: 「前へ！」部下の兵士の攻撃が強くなる。
 - fr: Colosse de siège
+  en: Siege Colossus
+  es: Coloso de asedio
+  de: Belagerungskoloss
+  ja: 攻城巨兵
 - fr: Un golem d'obsidienne haut comme une tour, veiné de lave, que la Légion pousse contre le Mur. Il ne s'arrête jamais.
+  en: An obsidian golem as tall as a tower, veined with lava, that the Legion drives against the Wall. It never stops.
+  es: Un gólem de obsidiana alto como una torre, veteado de lava, que la Legión empuja contra el Muro. No se detiene nunca.
+  de: Ein turmhoher, von Lava durchzogener Obsidiangolem, den die Legion gegen den Wall treibt. Er bleibt nie stehen.
+  ja: 溶岩の筋が走る、塔のように高い黒曜石のゴーレム。軍団が壁へと押し進める。決して止まらない。
 - fr: Poing d'obsidienne
+  en: Obsidian Fist
+  es: Puño de obsidiana
+  de: Obsidianfaust
+  ja: 黒曜石の拳
 - fr: écrase {cible} d'un poing noir
+  en: crushes {cible} with a black fist
+  es: aplasta a {cible} con un puño negro
+  de: zerschmettert {cible} mit einer schwarzen Faust
+  ja: 黒い拳で{cible}を押しつぶす
 - fr: Coulée de lave
+  en: Lava Flow
+  es: Colada de lava
+  de: Lavastrom
+  ja: 溶岩流
 - fr: laisse couler de la lave sur {cible}
+  en: lets lava drip onto {cible}
+  es: deja caer lava sobre {cible}
+  de: lässt Lava auf {cible} tropfen
+  ja: "{cible}に溶岩を滴らせる"
 - fr: Secousse
+  en: Tremor
+  es: Sacudida
+  de: Erschütterung
+  ja: 激震
 - fr: "Il frappe le sol : tout tremble."
+  en: "It strikes the ground: everything shakes."
+  es: "Golpea el suelo: todo tiembla."
+  de: "Er schlägt auf den Boden: Alles bebt."
+  ja: 地面を打ち、すべてを揺らす。
 - fr: Vorthak, Seigneur de guerre
+  en: Vorthak, Warlord
+  es: Vorthak, Señor de la guerra
+  de: Vorthak, Kriegsherr
+  ja: 戦の王ヴォルサック
 - fr: L'émissaire de la Fête des Lanternes est revenu. Il a grandi, ses cornes aussi. Il commande l'assaut du Mur d'Aube.
+  en: The emissary from the Lantern Festival is back. He has grown, and so have his horns. He commands the assault on the Dawnwall.
+  es: El emisario de la Fiesta de las Linternas ha vuelto. Ha crecido, y sus cuernos también. Dirige el asalto al Muro del Alba.
+  de: Der Gesandte vom Laternenfest ist zurück. Er ist gewachsen, seine Hörner auch. Er führt den Sturm auf den Morgenwall.
+  ja: 灯籠祭の使者が戻ってきた。体も角も大きくなって。暁の壁への攻撃を指揮している。
 - fr: Lame cendrée
+  en: Ashen Blade
+  es: Hoja cenicienta
+  de: Aschenklinge
+  ja: 灰の刃
 - fr: abat sa lame noire sur {cible}
+  en: brings his black blade down on {cible}
+  es: descarga su hoja negra sobre {cible}
+  de: lässt seine schwarze Klinge auf {cible} niedersausen
+  ja: 黒い刃を{cible}に振り下ろす
 - fr: Flammes violettes
+  en: Violet Flames
+  es: Llamas violetas
+  de: Violette Flammen
+  ja: 紫の炎
 - fr: enveloppe {cible} de flammes violettes
+  en: engulfs {cible} in violet flames
+  es: envuelve a {cible} en llamas violetas
+  de: hüllt {cible} in violette Flammen
+  ja: "{cible}を紫の炎で包む"
 - fr: Vague violette
+  en: Violet Wave
+  es: Ola violeta
+  de: Violette Welle
+  ja: 紫の波
 - fr: Une vague de flammes violettes balaie le rempart.
+  en: A wave of violet flames sweeps the rampart.
+  es: Una ola de llamas violetas barre la muralla.
+  de: Eine Welle violetter Flammen fegt über die Mauer.
+  ja: 紫の炎の波が城壁をなめ尽くす。
 - fr: Rage du seigneur
+  en: Warlord's Rage
+  es: Rabia del señor
+  de: Zorn des Kriegsherrn
+  ja: 王の憤怒
 - fr: Ses blessures le rendent fou.
+  en: His wounds drive him mad.
+  es: Sus heridas lo vuelven loco.
+  de: Seine Wunden machen ihn rasend.
+  ja: 傷が彼を狂わせる。
 - fr: Le Champion de l'épreuve
+  en: The Champion of the Trial
+  es: El Campeón de la prueba
+  de: Der Champion der Prüfung
+  ja: 試練の王者
 - fr: "Un guerrier masqué, en armure d'argent sans blason. Personne ne connaît son visage : il est l'épreuve du rang S depuis cent ans."
+  en: "A masked warrior in silver armour without a crest. Nobody knows their face: they have been the rank S trial for a hundred years."
+  es: "Un guerrero enmascarado, con armadura de plata sin blasón. Nadie conoce su rostro: es la prueba del rango S desde hace cien años."
+  de: "Ein maskierter Krieger in silberner Rüstung ohne Wappen. Niemand kennt sein Gesicht: Seit hundert Jahren ist er die Prüfung für Rang S."
+  ja: 紋章のない銀の鎧をまとう仮面の戦士。素顔は誰も知らない。百年前からSランクの試練そのものだ。
 - fr: Lame d'argent
+  en: Silver Blade
+  es: Hoja de plata
+  de: Silberklinge
+  ja: 銀の刃
 - fr: frappe {cible} d'une lame d'argent
+  en: strikes {cible} with a silver blade
+  es: golpea a {cible} con una hoja de plata
+  de: trifft {cible} mit einer silbernen Klinge
+  ja: 銀の刃で{cible}を打つ
 - fr: Feinte
+  en: Feint
+  es: Finta
+  de: Finte
+  ja: 牽制
 - fr: trompe {cible} d'une feinte parfaite
+  en: fools {cible} with a perfect feint
+  es: engaña a {cible} con una finta perfecta
+  de: täuscht {cible} mit einer perfekten Finte
+  ja: 完璧なフェイントで{cible}を欺く
 - fr: Mille lames
+  en: Thousand Blades
+  es: Mil hojas
+  de: Tausend Klingen
+  ja: 千の刃
 - fr: Une pluie de coups, si rapides qu'on ne les voit pas.
+  en: A rain of blows so fast they cannot be seen.
+  es: Una lluvia de golpes tan rápidos que no se ven.
+  de: Ein Hagel von Hieben, so schnell, dass man sie nicht sieht.
+  ja: 目に見えないほど速い、雨のような連撃。
 - fr: Garde parfaite
+  en: Perfect Guard
+  es: Guardia perfecta
+  de: Perfekte Deckung
+  ja: 完璧な構え
 - fr: Il ne laisse plus aucune ouverture.
+  en: No opening is left.
+  es: Ya no deja ninguna abertura.
+  de: Keine Lücke bleibt offen.
+  ja: もう一切の隙を見せない。
 - fr: Aldric, le Prince Noir
+  en: Aldric, the Black Prince
+  es: Aldric, el Príncipe Negro
+  de: Aldric, der Schwarze Prinz
+  ja: 黒の王子アルドリック
 - fr: Le frère de Séraphine, disparu en 1009. Armure noire, cape bleue en lambeaux, et des yeux où brûle une lueur violette.
+  en: Séraphine's brother, missing since 1009. Black armour, a tattered blue cape, and eyes burning with a violet glow.
+  es: El hermano de Serafina, desaparecido en 1009. Armadura negra, capa azul hecha jirones y unos ojos donde arde un resplandor violeta.
+  de: Séraphines Bruder, seit 1009 verschollen. Schwarze Rüstung, zerfetzter blauer Umhang und Augen, in denen ein violetter Schein brennt.
+  ja: 1009年に消えたセラフィーヌの兄。黒い鎧、ぼろぼろの青いケープ、紫の光が燃える瞳。
 - fr: Épée royale corrompue
+  en: Corrupted Royal Sword
+  es: Espada real corrupta
+  de: Verderbtes Königsschwert
+  ja: 穢れた王家の剣
 - fr: frappe {cible} de l'épée des princes d'Aubeclaire
+  en: strikes {cible} with the sword of the princes of Aubeclaire
+  es: golpea a {cible} con la espada de los príncipes de Aubeclaire
+  de: schlägt {cible} mit dem Schwert der Prinzen von Aubeclaire
+  ja: オーブクレールの王子の剣で{cible}を打つ
 - fr: Revers de cape
+  en: Cape Flick
+  es: Revés de capa
+  de: Umhangschlag
+  ja: ケープ払い
 - fr: aveugle {cible} d'un revers de cape
+  en: blinds {cible} with a flick of his cape
+  es: ciega a {cible} de un revés de capa
+  de: blendet {cible} mit einem Schlag seines Umhangs
+  ja: ケープを翻して{cible}の目をくらませる
 - fr: Serment brisé
+  en: Broken Oath
+  es: Juramento roto
+  de: Gebrochener Eid
+  ja: 破られた誓い
 - fr: Il crie un serment de chevalier, à l'envers. L'ombre répond.
+  en: He shouts a knight's oath, backwards. The shadow answers.
+  es: Grita un juramento de caballero, al revés. La sombra responde.
+  de: Er ruft einen Rittereid, rückwärts. Der Schatten antwortet.
+  ja: 騎士の誓いを逆さに叫ぶ。影が応える。
 - fr: Ombre protectrice
+  en: Protective Shadow
+  es: Sombra protectora
+  de: Schützender Schatten
+  ja: 守りの影
 - fr: L'ombre se referme sur ses blessures.
+  en: The shadow closes over his wounds.
+  es: La sombra se cierra sobre sus heridas.
+  de: Der Schatten schließt sich über seinen Wunden.
+  ja: 影が傷口を覆う。
 - fr: Le Gardien de la Brèche
+  en: The Guardian of the Breach
+  es: El Guardián de la Brecha
+  de: Der Wächter der Bresche
+  ja: 破口の守護者
 - fr: Un colosse d'obsidienne enchaîné à la porte des Terres Cendrées. Il garde le passage depuis la première Déchirure.
+  en: An obsidian colossus chained to the gate of the Ashlands. It has guarded the passage since the first Rending.
+  es: Un coloso de obsidiana encadenado a la puerta de las Tierras Cenicientas. Guarda el paso desde el primer Desgarro.
+  de: Ein Obsidiankoloss, an das Tor der Aschelande gekettet. Er bewacht den Durchgang seit dem ersten Riss.
+  ja: 灰の大地の門に鎖でつながれた黒曜石の巨像。最初の裂け目から道を守り続けている。
 - fr: Chaîne d'obsidienne
+  en: Obsidian Chain
+  es: Cadena de obsidiana
+  de: Obsidiankette
+  ja: 黒曜石の鎖
 - fr: fouette {cible} de ses chaînes
+  en: whips {cible} with its chains
+  es: azota a {cible} con sus cadenas
+  de: peitscht {cible} mit seinen Ketten
+  ja: 鎖で{cible}を打つ
 - fr: Poing de lave
+  en: Lava Fist
+  es: Puño de lava
+  de: Lavafaust
+  ja: 溶岩の拳
 - fr: écrase {cible} d'un poing de lave
+  en: crushes {cible} with a fist of lava
+  es: aplasta a {cible} con un puño de lava
+  de: zerschmettert {cible} mit einer Lavafaust
+  ja: 溶岩の拳で{cible}を押しつぶす
 - fr: Tremblement des Cendres
+  en: Ashquake
+  es: Temblor de las Cenizas
+  de: Beben der Asche
+  ja: 灰の大地震
 - fr: "Le sol se fend : de la lave jaillit sous le groupe."
+  en: "The ground splits: lava gushes out beneath the group."
+  es: "El suelo se abre: brota lava bajo el grupo."
+  de: "Der Boden reißt auf: Lava schießt unter der Gruppe hervor."
+  ja: 大地が裂け、全員の足元から溶岩が噴き出す。
 - fr: Nuée de diablotins
+  en: Swarm of Imps
+  es: Nube de diablillos
+  de: Schwarm von Teufelchen
+  ja: 小悪魔の群れ
 - fr: Les gelées cendrées
+  en: The Ash Jellies
+  es: Las gelatinas cenicientas
+  de: Die Aschenglibber
+  ja: 灰のゼリーの群れ
 - fr: Les chiens des enfers
+  en: The Hellhounds
+  es: Los perros infernales
+  de: Die Höllenhunde
+  ja: 地獄の猟犬の群れ
 - fr: Une patrouille de la Légion
+  en: A Legion Patrol
+  es: Una patrulla de la Legión
+  de: Eine Patrouille der Legion
+  ja: 軍団の巡回隊
 - fr: Le capitaine de la Légion
+  en: The Legion Captain
+  es: El capitán de la Legión
+  de: Der Hauptmann der Legion
+  ja: 軍団の隊長との対決
 - fr: Le colosse de siège
+  en: The Siege Colossus
+  es: El coloso de asedio
+  de: Der Belagerungskoloss
+  ja: 攻城巨兵との対決
 - fr: L'épreuve du rang S
+  en: The Rank S Trial
+  es: La prueba de rango S
+  de: Die Prüfung für Rang S
+  ja: Sランクの試験
 - fr: La contre-offensive
+  en: The Counter-offensive
+  es: La contraofensiva
+  de: Die Gegenoffensive
+  ja: 反攻

@@ -1,53 +1,257 @@
 # Textes de content/contrats/chapitre-2.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Nid de scorpions près des puits
+  en: Scorpion Nest near the Wells
+  es: Nido de escorpiones cerca de los pozos
+  de: Skorpionnest bei den Brunnen
+  ja: 井戸のそばのサソリの巣
 - fr: Des scorpions des sables ont fait leur nid sous un puits de caravane.
+  en: Sand scorpions have made their nest beneath a caravan well.
+  es: Unos escorpiones de las arenas han anidado bajo un pozo de caravanas.
+  de: Sandskorpione haben sich unter einem Karawanenbrunnen eingenistet.
+  ja: 砂サソリが隊商の井戸の下に巣を作った。
 - fr: Aller aux puits du sud.
+  en: Go to the southern wells.
+  es: Ir a los pozos del sur.
+  de: Zu den südlichen Brunnen gehen.
+  ja: 南の井戸へ行く。
 - fr: Une odeur âcre monte d'un puits. Des carcasses de rats, vidées de l'intérieur.
+  en: An acrid smell rises from a well. Rat carcasses, emptied from the inside.
+  es: Un olor acre sube de un pozo. Cadáveres de ratas, vaciados por dentro.
+  de: Ein beißender Geruch steigt aus einem Brunnen. Rattenkadaver, von innen ausgehöhlt.
+  ja: 井戸から刺すような臭いが立ちのぼる。中身を抜かれたネズミの死骸。
 - fr: Descendre voir
+  en: Climb down and look
+  es: Bajar a ver
+  de: Hinabsteigen und nachsehen
+  ja: 下りて確かめる
 - fr: Détruire le nid de scorpions.
+  en: Destroy the scorpion nest.
+  es: Destruir el nido de escorpiones.
+  de: Das Skorpionnest zerstören.
+  ja: サソリの巣を破壊する。
 - fr: Au fond, des dizaines de petits dards s'agitent. Et deux gros scorpions se dressent.
+  en: At the bottom, dozens of tiny stingers stir. And two big scorpions rear up.
+  es: En el fondo se agitan decenas de pequeños aguijones. Y dos grandes escorpiones se yerguen.
+  de: Unten wimmeln Dutzende kleiner Stacheln. Und zwei große Skorpione richten sich auf.
+  ja: 底で何十もの小さな毒針がうごめく。そして大きなサソリが二匹、身をもたげた。
 - fr: Revenir au Comptoir de la Guilde.
+  en: Return to the Guild Office.
+  es: Volver a la Oficina del Gremio.
+  de: Zum Gildenkontor zurückkehren.
+  ja: ギルド支部に戻る。
 - fr: Ibrek coche une case dans son registre. « Les caravanes vous remercient. »
+  en: Ibrek ticks a box in his register. “The caravans thank you.”
+  es: Ibrek marca una casilla en su registro. «Las caravanas te dan las gracias».
+  de: Ibrek hakt ein Kästchen in seinem Register ab. „Die Karawanen danken dir.“
+  ja: イブレクが帳簿に印をつける。「隊商一同、感謝しています」
 - fr: Toucher la récompense
+  en: Collect the reward
+  es: Cobrar la recompensa
+  de: Belohnung abholen
+  ja: 報酬を受け取る
 - fr: Escorte vers l'oasis perdue
+  en: Escort to the Lost Oasis
+  es: Escolta al oasis perdido
+  de: Geleit zur verlorenen Oase
+  ja: 失われたオアシスへの護衛
 - fr: Un géographe vulpin veut cartographier l'oasis perdue. Il a besoin de bras… et d'épées.
+  en: A Vulpin geographer wants to map the Lost Oasis. He needs strong arms… and swords.
+  es: Un geógrafo vulpin quiere cartografiar el oasis perdido. Necesita brazos… y espadas.
+  de: Ein Vulpin-Geograf will die verlorene Oase kartieren. Er braucht starke Arme … und Schwerter.
+  ja: ヴュルパンの地理学者が失われたオアシスの地図を作りたがっている。必要なのは人手……そして剣。
 - fr: Retrouver le géographe à la Porte des Caravanes.
+  en: Meet the geographer at the Caravan Gate.
+  es: Reunirse con el geógrafo en la Puerta de las Caravanas.
+  de: Den Geografen am Karawanentor treffen.
+  ja: 隊商の門で地理学者と落ち合う。
 - fr: Le géographe a des instruments partout et aucune gourde. « L'eau ? J'avais oublié l'eau. »
+  en: The geographer has instruments everywhere and not a single waterskin. “Water? I forgot about water.”
+  es: El geógrafo lleva instrumentos por todas partes y ninguna cantimplora. «¿El agua? Me había olvidado del agua».
+  de: Der Geograf hat überall Instrumente und keine einzige Feldflasche. „Wasser? Das Wasser hatte ich vergessen.“
+  ja: 地理学者は計器だらけで、水筒はひとつもない。「水？水のことを忘れていました」
 - fr: Lui acheter de l'eau.
+  en: Buy him some water.
+  es: Comprarle agua.
+  de: Ihm Wasser kaufen.
+  ja: 水を買ってやる。
 - fr: Il vous remercie trois fois et vous promet un pourboire.
+  en: He thanks you three times and promises you a tip.
+  es: Te da las gracias tres veces y te promete una propina.
+  de: Er dankt dir dreimal und verspricht dir ein Trinkgeld.
+  ja: 彼は三度も礼を言い、心付けを約束する。
 - fr: Partager la vôtre.
+  en: Share yours.
+  es: Compartir la tuya.
+  de: Deins mit ihm teilen.
+  ja: 自分の水を分ける。
 - fr: Vous serez à court plus vite, mais il vous regarde comme un héros.
+  en: You will run out sooner, but he looks at you as if you were a hero.
+  es: Te quedarás sin agua antes, pero te mira como a un héroe.
+  de: Dir geht es schneller aus, aber er sieht dich an wie einen Helden.
+  ja: 水は早くなくなるが、彼はまるで英雄を見るような目で見てくる。
 - fr: Escorter le géographe jusqu'à l'oasis perdue.
+  en: Escort the geographer to the Lost Oasis.
+  es: Escoltar al geógrafo hasta el oasis perdido.
+  de: Den Geografen zur verlorenen Oase geleiten.
+  ja: 地理学者を失われたオアシスまで護衛する。
 - fr: À mi-chemin, des chacals vous encerclent, attirés par l'odeur des provisions.
+  en: Halfway there, jackals surround you, drawn by the smell of the provisions.
+  es: A mitad de camino, unos chacales te rodean, atraídos por el olor de las provisiones.
+  de: Auf halbem Weg umzingeln dich Schakale, angelockt vom Geruch der Vorräte.
+  ja: 道半ば、食料の匂いに誘われたジャッカルに取り囲まれる。
 - fr: Le géographe a sa carte. Ibrek a son rapport. Et vous, votre paie.
+  en: The geographer has his map. Ibrek has his report. And you have your pay.
+  es: El geógrafo tiene su mapa. Ibrek tiene su informe. Y tú, tu paga.
+  de: Der Geograf hat seine Karte. Ibrek hat seinen Bericht. Und du hast deinen Lohn.
+  ja: 地理学者は地図を、イブレクは報告書を、そしてあなたは報酬を手に入れた。
 - fr: Pillards sur la route du nord
+  en: Raiders on the Northern Road
+  es: Saqueadores en la ruta del norte
+  de: Plünderer auf der Nordstraße
+  ja: 北の道の略奪者
 - fr: Une bande de pillards rançonne les caravanes qui montent vers Aubeclaire.
+  en: A band of raiders is extorting the caravans heading up to Aubeclaire.
+  es: Una banda de saqueadores extorsiona a las caravanas que suben hacia Aubeclaire.
+  de: Eine Plündererbande erpresst die Karawanen, die nach Aubeclaire hinaufziehen.
+  ja: オーブクレールへ上る隊商から、略奪者の一団が金を巻き上げている。
 - fr: Patrouiller sur la Route des Caravanes.
+  en: Patrol the Caravan Road.
+  es: Patrullar por la Ruta de las Caravanas.
+  de: Auf der Karawanenstraße patrouillieren.
+  ja: 隊商の道を見回る。
 - fr: Des traces de sabots, une roue brisée, un ballot d'étoffes abandonné. Ils ne sont pas loin.
+  en: Hoofprints, a broken wheel, an abandoned bale of cloth. They are not far.
+  es: Huellas de cascos, una rueda rota, un fardo de telas abandonado. No están lejos.
+  de: Hufspuren, ein zerbrochenes Rad, ein zurückgelassener Stoffballen. Sie sind nicht weit.
+  ja: ひづめの跡、壊れた車輪、置き去りの布の包み。奴らは近い。
 - fr: Tendre un piège avec le ballot comme appât.
+  en: Set a trap with the bale as bait.
+  es: Tender una trampa con el fardo como cebo.
+  de: Eine Falle stellen, mit dem Ballen als Köder.
+  ja: 布の包みを餌に罠を張る。
 - fr: Les pillards mordent à l'hameçon au crépuscule.
+  en: The raiders take the bait at dusk.
+  es: Los saqueadores muerden el anzuelo al anochecer.
+  de: In der Dämmerung beißen die Plünderer an.
+  ja: 夕暮れ、略奪者が餌に食いつく。
 - fr: Suivre les traces de sabots.
+  en: Follow the hoofprints.
+  es: Seguir las huellas de cascos.
+  de: Den Hufspuren folgen.
+  ja: ひづめの跡を追う。
 - fr: Les traces mènent à un vallon où fume un feu de camp.
+  en: The tracks lead to a small valley where a campfire is smoking.
+  es: Las huellas llevan a una vaguada donde humea una hoguera.
+  de: Die Spuren führen in eine Senke, in der ein Lagerfeuer raucht.
+  ja: 跡をたどると、焚き火の煙が上がる谷間に出た。
 - fr: Mettre les pillards hors d'état de nuire.
+  en: Put the raiders out of action.
+  es: Dejar fuera de combate a los saqueadores.
+  de: Die Plünderer außer Gefecht setzen.
+  ja: 略奪者を無力化する。
 - fr: Les cimeterres sortent des fourreaux.
+  en: Scimitars slide out of their sheaths.
+  es: Las cimitarras salen de sus vainas.
+  de: Krummsäbel fahren aus den Scheiden.
+  ja: シミターが次々と鞘から抜かれる。
 - fr: Ibrek compte les chèches turquoise que vous posez sur le comptoir. « La route est libre. »
+  en: Ibrek counts the turquoise headscarves you lay on the counter. “The road is clear.”
+  es: Ibrek cuenta los turbantes turquesa que dejas en el mostrador. «La ruta está libre».
+  de: Ibrek zählt die türkisen Kopftücher, die du auf den Tresen legst. „Die Straße ist frei.“
+  ja: カウンターに置かれた青緑の頭布をイブレクが数える。「道は安全になりました」
 - fr: Les momies du sud
+  en: The Mummies of the South
+  es: Las momias del sur
+  de: Die Mumien des Südens
+  ja: 南のミイラ
 - fr: Des momies de sel ont été vues hors des Ruines. Une caravane a fui en abandonnant sa cargaison.
+  en: Salt mummies have been seen outside the Ruins. A caravan fled, abandoning its cargo.
+  es: Se han visto momias de sal fuera de las Ruinas. Una caravana huyó abandonando su cargamento.
+  de: Salzmumien wurden außerhalb der Ruinen gesichtet. Eine Karawane floh und ließ ihre Fracht zurück.
+  ja: 塩のミイラが遺跡の外で目撃された。ある隊商は積荷を捨てて逃げた。
 - fr: Retrouver la cargaison abandonnée.
+  en: Find the abandoned cargo.
+  es: Encontrar el cargamento abandonado.
+  de: Die zurückgelassene Fracht finden.
+  ja: 捨てられた積荷を見つける。
 - fr: Des caisses éventrées dans le sable. Des empreintes de pieds bandés partent vers le sud.
+  en: Smashed crates in the sand. Prints of bandaged feet lead off to the south.
+  es: Cajas reventadas en la arena. Huellas de pies vendados van hacia el sur.
+  de: Aufgebrochene Kisten im Sand. Abdrücke bandagierter Füße führen nach Süden.
+  ja: 砂の上に壊れた木箱。包帯を巻いた足跡が南へ続いている。
 - fr: Suivre les empreintes
+  en: Follow the footprints
+  es: Seguir las huellas
+  de: Den Spuren folgen
+  ja: 足跡を追う
 - fr: Renvoyer les momies au repos.
+  en: Put the mummies back to rest.
+  es: Devolver las momias a su descanso.
+  de: Die Mumien wieder zur Ruhe betten.
+  ja: ミイラを再び眠りにつかせる。
 - fr: Au creux d'une dune, deux momies montent la garde autour de la cargaison, comme si elle leur appartenait.
+  en: In the hollow of a dune, two mummies stand guard over the cargo, as if it belonged to them.
+  es: En el hueco de una duna, dos momias montan guardia en torno al cargamento, como si les perteneciera.
+  de: In einer Dünenmulde bewachen zwei Mumien die Fracht, als gehöre sie ihnen.
+  ja: 砂丘のくぼみで、二体のミイラが自分のもののように積荷を守っている。
 - fr: La cargaison est rendue. Ibrek frissonne. « Des momies hors des Ruines… Ce n'est pas normal. »
+  en: The cargo is returned. Ibrek shivers. “Mummies outside the Ruins… That is not normal.”
+  es: El cargamento ha sido devuelto. Ibrek se estremece. «Momias fuera de las Ruinas… Eso no es normal».
+  de: Die Fracht ist zurück. Ibrek schaudert. „Mumien außerhalb der Ruinen … Das ist nicht normal.“
+  ja: 積荷は戻った。イブレクが身震いする。「遺跡の外にミイラ……普通ではありません」
 - fr: Le convoi de cristaux
+  en: The Crystal Convoy
+  es: El convoy de cristales
+  de: Der Kristallkonvoi
+  ja: 結晶の輸送隊
 - fr: Escorter un convoi de cristaux d'éther vers le nord. Bien payé. Peut-être trop bien.
+  en: Escort a convoy of ether crystals to the north. Well paid. Perhaps too well.
+  es: Escoltar un convoy de cristales de éter hacia el norte. Bien pagado. Quizá demasiado bien.
+  de: Einen Konvoi mit Ätherkristallen nach Norden geleiten. Gut bezahlt. Vielleicht zu gut.
+  ja: エーテルの結晶の輸送隊を北へ護衛する。報酬はいい。よすぎるかもしれない。
 - fr: Prendre le convoi aux mines d'éther.
+  en: Pick up the convoy at the ether mines.
+  es: Recoger el convoy en las minas de éter.
+  de: Den Konvoi an den Ätherminen übernehmen.
+  ja: エーテル鉱山で輸送隊と合流する。
 - fr: Les caisses sont marquées d'une rune violette. Le chef de convoi refuse de dire où elles vont.
+  en: The crates are marked with a violet rune. The convoy leader refuses to say where they are going.
+  es: Las cajas están marcadas con una runa violeta. El jefe del convoy se niega a decir adónde van.
+  de: Die Kisten tragen eine violette Rune. Der Konvoiführer weigert sich zu sagen, wohin sie gehen.
+  ja: 木箱には紫のルーン。隊長は行き先を言おうとしない。
 - fr: Ouvrir une caisse en douce.
+  en: Secretly open a crate.
+  es: Abrir una caja a escondidas.
+  de: Heimlich eine Kiste öffnen.
+  ja: こっそり箱を開ける。
 - fr: Des cristaux, emballés dans de la cendre. De la cendre noire, comme à Lysmont, la Nuit des Lanternes.
+  en: Crystals, packed in ash. Black ash, just like in Lysmont on the Night of Lanterns.
+  es: Cristales, embalados en ceniza. Ceniza negra, como en Lysmont, la Noche de las Linternas.
+  de: Kristalle, in Asche verpackt. Schwarze Asche, wie in Lysmont in der Nacht der Laternen.
+  ja: 灰に包まれた結晶。灯籠の夜のリスモンと同じ、黒い灰だ。
 - fr: Faire le travail sans poser de questions.
+  en: Do the job without asking questions.
+  es: Hacer el trabajo sin hacer preguntas.
+  de: Die Arbeit machen, ohne Fragen zu stellen.
+  ja: 何も聞かずに仕事をする。
 - fr: Le chef de convoi hoche la tête, satisfait. Trop satisfait.
+  en: The convoy leader nods, satisfied. Too satisfied.
+  es: El jefe del convoy asiente, satisfecho. Demasiado satisfecho.
+  de: Der Konvoiführer nickt zufrieden. Zu zufrieden.
+  ja: 隊長は満足げにうなずく。満足しすぎている。
 - fr: Escorter le convoi vers le nord.
+  en: Escort the convoy north.
+  es: Escoltar el convoy hacia el norte.
+  de: Den Konvoi nach Norden geleiten.
+  ja: 輸送隊を北へ護衛する。
 - fr: "À la frontière, les « acheteurs » attendent : des mercenaires de la Concorde, et un mage aux mains violettes. Ils ne veulent pas de témoins."
+  en: "At the border, the “buyers” are waiting: mercenaries of the Concord, and a mage with violet hands. They don't want any witnesses."
+  es: "En la frontera esperan los «compradores»: mercenarios de la Concordia y un mago de manos violetas. No quieren testigos."
+  de: "An der Grenze warten die „Käufer“: Söldner der Konkordia und ein Magier mit violetten Händen. Sie wollen keine Zeugen."
+  ja: 国境で「買い手」が待っていた。協和会の傭兵と、紫の手をした魔術師。目撃者を残す気はないらしい。
 - fr: Ibrek écoute votre récit, pâle. « Je vais écrire à Dame Rowena. Ce soir. »
+  en: Ibrek listens to your account, pale. “I am going to write to Lady Rowena. Tonight.”
+  es: Ibrek escucha tu relato, pálido. «Voy a escribir a Dama Rowena. Esta noche».
+  de: Ibrek hört sich deinen Bericht an, blass. „Ich werde Dame Rowena schreiben. Noch heute Abend.“
+  ja: イブレクは青ざめて話を聞く。「ロウェナ夫人に手紙を書きます。今夜のうちに」

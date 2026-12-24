@@ -1,88 +1,432 @@
 # Textes de content/ennemis/chapitre-6.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Garde d'obsidienne
+  en: Obsidian Guard
+  es: Guardia de obsidiana
+  de: Obsidianwache
+  ja: 黒曜石の番兵
 - fr: Un soldat d'élite de la Citadelle, armure noire polie comme un miroir, hallebarde de verre volcanique.
+  en: An elite soldier of the Citadel, in black armour polished like a mirror, with a halberd of volcanic glass.
+  es: Un soldado de élite de la Ciudadela, armadura negra pulida como un espejo, alabarda de vidrio volcánico.
+  de: Ein Elitesoldat der Zitadelle in spiegelblank polierter schwarzer Rüstung mit einer Hellebarde aus Vulkanglas.
+  ja: 城塞の精鋭兵。鏡のように磨かれた黒い鎧に、火山ガラスの矛槍。
 - fr: Hallebarde de verre
+  en: Glass Halberd
+  es: Alabarda de vidrio
+  de: Glashellebarde
+  ja: ガラスの矛槍
 - fr: fauche {cible} d'une hallebarde d'obsidienne
+  en: sweeps {cible} with an obsidian halberd
+  es: siega a {cible} con una alabarda de obsidiana
+  de: mäht {cible} mit einer Obsidianhellebarde nieder
+  ja: 黒曜石の矛槍で{cible}を薙ぐ
 - fr: Coup de bouclier
+  en: Shield Bash
+  es: Golpe de escudo
+  de: Schildstoß
+  ja: 盾打ち
 - fr: repousse {cible} d'un coup de bouclier
+  en: pushes {cible} back with a shield bash
+  es: hace retroceder a {cible} de un golpe de escudo
+  de: stößt {cible} mit dem Schild zurück
+  ja: 盾の一撃で{cible}を押し返す
 - fr: Ombre du Voile
+  en: Veil Shade
+  es: Sombra del Velo
+  de: Schatten des Schleiers
+  ja: ヴェールの影
 - fr: Une silhouette violette, sans visage, échappée d'une déchirure. Elle chuchote dans une langue que personne ne parle.
+  en: A violet, faceless silhouette that escaped from a tear. It whispers in a language nobody speaks.
+  es: Una silueta violeta, sin rostro, escapada de un desgarro. Susurra en una lengua que nadie habla.
+  de: Eine violette, gesichtslose Gestalt, einem Riss entkommen. Sie flüstert in einer Sprache, die niemand spricht.
+  ja: 裂け目から抜け出した、顔のない紫の人影。誰も知らない言葉でささやく。
 - fr: Murmure
+  en: Murmur
+  es: Murmullo
+  de: Gemurmel
+  ja: ささやき
 - fr: chuchote à l'oreille de {cible}
+  en: whispers in {cible}'s ear
+  es: susurra al oído de {cible}
+  de: flüstert {cible} ins Ohr
+  ja: "{cible}の耳元でささやく"
 - fr: Éclat du Voile
+  en: Veil Shard
+  es: Fragmento del Velo
+  de: Splitter des Schleiers
+  ja: ヴェールの破片
 - fr: lance un éclat violet sur {cible}
+  en: throws a violet shard at {cible}
+  es: arroja un fragmento violeta a {cible}
+  de: wirft einen violetten Splitter auf {cible}
+  ja: "{cible}に紫の欠片を投げつける"
 - fr: Petite déchirure
+  en: Little Tear
+  es: Pequeño desgarro
+  de: Kleiner Riss
+  ja: 小さな裂け目
 - fr: Elle ouvre une fente dans l'air, qui aspire les forces.
+  en: It opens a slit in the air that drains strength.
+  es: Abre una grieta en el aire que absorbe las fuerzas.
+  de: Sie öffnet einen Spalt in der Luft, der die Kräfte aussaugt.
+  ja: 空に隙間を開き、力を吸い取る。
 - fr: Dragon de cendre
+  en: Ash Dragon
+  es: Dragón de ceniza
+  de: Aschendrache
+  ja: 灰の竜
 - fr: Un dragon mort il y a des siècles, relevé par les Cendres. Ses ailes sont trouées, son souffle est gris.
+  en: A dragon that died centuries ago, raised by the Ashes. Its wings are full of holes, its breath is grey.
+  es: Un dragón muerto hace siglos, levantado por las Cenizas. Sus alas están agujereadas, su aliento es gris.
+  de: Ein vor Jahrhunderten gestorbener Drache, von der Asche wiedererweckt. Seine Flügel sind löchrig, sein Atem ist grau.
+  ja: 何百年も前に死に、灰によって蘇った竜。翼は穴だらけ、息は灰色。
 - fr: Griffes grises
+  en: Grey Claws
+  es: Garras grises
+  de: Graue Krallen
+  ja: 灰色の爪
 - fr: lacère {cible} de ses griffes
+  en: slashes {cible} with its claws
+  es: lacera a {cible} con sus garras
+  de: zerfetzt {cible} mit seinen Krallen
+  ja: 爪で{cible}を引き裂く
 - fr: Morsure de cendre
+  en: Ash Bite
+  es: Mordisco de ceniza
+  de: Aschenbiss
+  ja: 灰の牙
 - fr: mord {cible}
+  en: bites {cible}
+  es: muerde a {cible}
+  de: beißt {cible}
+  ja: "{cible}に噛みつく"
 - fr: Souffle gris
+  en: Grey Breath
+  es: Aliento gris
+  de: Grauer Atem
+  ja: 灰色の息
 - fr: Un souffle de cendre froide sur tout le groupe.
+  en: A breath of cold ash over the whole group.
+  es: Un aliento de ceniza fría sobre todo el grupo.
+  de: Ein Hauch kalter Asche über der ganzen Gruppe.
+  ja: 冷たい灰の息が全員を襲う。
 - fr: Liche cendrée
+  en: Ashen Lich
+  es: Liche ceniciento
+  de: Aschenlich
+  ja: 灰のリッチ
 - fr: Un ancien prêtre de l'Ordre, venu chercher Orvan il y a des siècles, et qui n'est jamais reparti. Il soigne les démons qu'il haïssait.
+  en: A former priest of the Order who came looking for Orvan centuries ago and never left. He heals the demons he used to hate.
+  es: Un antiguo sacerdote de la Orden, que vino en busca de Orvan hace siglos y nunca se marchó. Cura a los demonios que odiaba.
+  de: Ein ehemaliger Priester des Ordens, der vor Jahrhunderten kam, um Orvan zu suchen, und nie wieder ging. Er heilt die Dämonen, die er hasste.
+  ja: 何百年も前にオルヴァンを探しに来て、帰らなかった教団の司祭。かつて憎んだ魔族を癒している。
 - fr: Trait de cendre
+  en: Ash Bolt
+  es: Rayo de ceniza
+  de: Aschenblitz
+  ja: 灰の矢
 - fr: lance un trait de cendre sur {cible}
+  en: casts a bolt of ash at {cible}
+  es: lanza un rayo de ceniza a {cible}
+  de: schleudert einen Aschenblitz auf {cible}
+  ja: "{cible}に灰の矢を放つ"
 - fr: Prière inversée
+  en: Inverted Prayer
+  es: Plegaria invertida
+  de: Umgekehrtes Gebet
+  ja: 逆さの祈り
 - fr: maudit {cible} d'une prière à l'envers
+  en: curses {cible} with a backwards prayer
+  es: maldice a {cible} con una plegaria al revés
+  de: verflucht {cible} mit einem rückwärts gesprochenen Gebet
+  ja: 逆さに唱えた祈りで{cible}を呪う
 - fr: Requiem
+  en: Requiem
+  es: Réquiem
+  de: Requiem
+  ja: レクイエム
 - fr: Un chant qui recoud les chairs mortes.
+  en: A chant that sews dead flesh back together.
+  es: Un canto que recose la carne muerta.
+  de: Ein Gesang, der totes Fleisch wieder zusammennäht.
+  ja: 死んだ肉を縫い合わせる歌。
 - fr: Chevalier cendré
+  en: Ashen Knight
+  es: Caballero ceniciento
+  de: Aschenritter
+  ja: 灰の騎士
 - fr: Un chevalier de la garde personnelle du Souverain, en armure noire aux runes violettes. Il ne parle jamais.
+  en: A knight of the Sovereign's personal guard, in black armour with violet runes. He never speaks.
+  es: Un caballero de la guardia personal del Soberano, con armadura negra de runas violetas. No habla nunca.
+  de: Ein Ritter der Leibgarde des Herrschers in schwarzer Rüstung mit violetten Runen. Er spricht nie.
+  ja: 紫のルーンの黒い鎧をまとう、君主の近衛騎士。決して口をきかない。
 - fr: Lame runique
+  en: Runeblade
+  es: Hoja rúnica
+  de: Runenklinge
+  ja: ルーンブレイド
 - fr: frappe {cible} d'une lame aux runes violettes
+  en: strikes {cible} with a violet-runed blade
+  es: golpea a {cible} con una hoja de runas violetas
+  de: trifft {cible} mit einer Klinge voller violetter Runen
+  ja: 紫のルーンの刃で{cible}を打つ
 - fr: Charge
+  en: Charge
+  es: Carga
+  de: Sturmangriff
+  ja: 突進
 - fr: renverse {cible}
+  en: knocks {cible} over
+  es: derriba a {cible}
+  de: wirft {cible} um
+  ja: "{cible}を突き倒す"
 - fr: Serment noir
+  en: Black Oath
+  es: Juramento negro
+  de: Schwarzer Eid
+  ja: 黒の誓い
 - fr: "Il plante son épée au sol : l'ombre protège ses alliés."
+  en: "He plants his sword in the ground: the shadow protects his allies."
+  es: "Clava su espada en el suelo: la sombra protege a sus aliados."
+  de: "Er stößt sein Schwert in den Boden: Der Schatten schützt seine Verbündeten."
+  ja: 剣を地に突き立て、影で味方を守る。
 - fr: Golem d'obsidienne
+  en: Obsidian Golem
+  es: Gólem de obsidiana
+  de: Obsidiangolem
+  ja: 黒曜石のゴーレム
 - fr: Un golem noir veiné de lave, gardien de la Citadelle. Chaque pas fait trembler le sol.
+  en: A black golem veined with lava, guardian of the Citadel. Every step makes the ground shake.
+  es: Un gólem negro veteado de lava, guardián de la Ciudadela. Cada paso hace temblar el suelo.
+  de: Ein schwarzer, von Lava durchzogener Golem, Wächter der Zitadelle. Jeder Schritt lässt den Boden beben.
+  ja: 溶岩の筋が走る黒いゴーレム、城塞の番人。一歩ごとに大地が揺れる。
 - fr: Poing d'obsidienne
+  en: Obsidian Fist
+  es: Puño de obsidiana
+  de: Obsidianfaust
+  ja: 黒曜石の拳
 - fr: écrase {cible} d'un poing noir
+  en: crushes {cible} with a black fist
+  es: aplasta a {cible} con un puño negro
+  de: zerschmettert {cible} mit einer schwarzen Faust
+  ja: 黒い拳で{cible}を押しつぶす
 - fr: Éclats de verre
+  en: Glass Shards
+  es: Esquirlas de vidrio
+  de: Glassplitter
+  ja: ガラスの破片
 - fr: projette des éclats tranchants sur {cible}
+  en: hurls sharp shards at {cible}
+  es: lanza esquirlas afiladas a {cible}
+  de: schleudert scharfe Splitter auf {cible}
+  ja: "{cible}に鋭い破片を飛ばす"
 - fr: Le Geôlier
+  en: The Jailer
+  es: El Carcelero
+  de: Der Kerkermeister
+  ja: 牢番
 - fr: Un colosse d'obsidienne qui porte à la ceinture les clés de toutes les cellules de la Citadelle. Ses chaînes traînent par terre en chantant.
+  en: An obsidian colossus that carries the keys to every cell in the Citadel on its belt. Its chains sing as they drag along the ground.
+  es: Un coloso de obsidiana que lleva al cinto las llaves de todas las celdas de la Ciudadela. Sus cadenas se arrastran por el suelo cantando.
+  de: Ein Obsidiankoloss, der die Schlüssel aller Zellen der Zitadelle am Gürtel trägt. Seine Ketten schleifen singend über den Boden.
+  ja: 城塞の全牢獄の鍵を腰に下げた黒曜石の巨像。引きずる鎖が歌うように鳴る。
 - fr: Chaîne
+  en: Chain
+  es: Cadena
+  de: Kette
+  ja: 鎖
 - fr: fouette {cible} d'une chaîne d'obsidienne
+  en: whips {cible} with an obsidian chain
+  es: azota a {cible} con una cadena de obsidiana
+  de: peitscht {cible} mit einer Obsidiankette
+  ja: 黒曜石の鎖で{cible}を打つ
 - fr: Poing
+  en: Fist
+  es: Puño
+  de: Faust
+  ja: 拳
 - fr: écrase {cible}
+  en: crushes {cible}
+  es: aplasta a {cible}
+  de: zerschmettert {cible}
+  ja: "{cible}を押しつぶす"
 - fr: Enchaînement
+  en: Chaining
+  es: Encadenamiento
+  de: Verkettung
+  ja: 束縛
 - fr: Ses chaînes s'enroulent autour d'un héros.
+  en: Its chains coil around a hero.
+  es: Sus cadenas se enroscan en torno a un héroe.
+  de: Seine Ketten schlingen sich um einen Helden.
+  ja: 鎖が英雄のひとりに巻きつく。
 - fr: Orvan, Souverain des Cendres
+  en: Orvan, Ash Sovereign
+  es: Orvan, Soberano de las Cenizas
+  de: Orvan, Aschenherrscher
+  ja: 灰の君主オルヴァン
 - fr: Un homme grand, en armure d'obsidienne, couronne de flammes noires. Ses yeux sont ceux d'un homme très fatigué. Il était le premier Appelé.
+  en: A tall man in obsidian armour, with a crown of black flames. His eyes are those of a very tired man. He was the First Summoned.
+  es: Un hombre alto, con armadura de obsidiana y corona de llamas negras. Sus ojos son los de un hombre muy cansado. Era el Primer Llamado.
+  de: Ein großer Mann in Obsidianrüstung, mit einer Krone aus schwarzen Flammen. Seine Augen sind die eines sehr müden Mannes. Er war der Erste Gerufene.
+  ja: 黒曜石の鎧に黒い炎の冠の、背の高い男。その目はひどく疲れている。彼こそ最初の召喚者だった。
 - fr: Épée du premier Appel
+  en: Sword of the First Calling
+  es: Espada de la primera Llamada
+  de: Schwert des ersten Rufs
+  ja: 最初の召喚の剣
 - fr: frappe {cible} d'une épée qui vient d'un autre monde
+  en: strikes {cible} with a sword from another world
+  es: golpea a {cible} con una espada venida de otro mundo
+  de: trifft {cible} mit einem Schwert aus einer anderen Welt
+  ja: 異世界から来た剣で{cible}を打つ
 - fr: Geste royal
+  en: Royal Gesture
+  es: Gesto real
+  de: Königliche Geste
+  ja: 王の仕草
 - fr: renverse {cible} d'un simple geste
+  en: knocks {cible} over with a mere gesture
+  es: derriba a {cible} con un simple gesto
+  de: wirft {cible} mit einer bloßen Geste um
+  ja: ただの仕草ひとつで{cible}を倒す
 - fr: Couronne de flammes
+  en: Crown of Flames
+  es: Corona de llamas
+  de: Flammenkrone
+  ja: 炎の冠
 - fr: "La couronne s'embrase : des flammes noires tombent sur le groupe."
+  en: "The crown blazes up: black flames rain down on the group."
+  es: "La corona se inflama: caen llamas negras sobre el grupo."
+  de: "Die Krone lodert auf: Schwarze Flammen fallen auf die Gruppe."
+  ja: 冠が燃え上がり、黒い炎が全員に降りそそぐ。
 - fr: Orvan déchaîné
+  en: Orvan Unleashed
+  es: Orvan desatado
+  de: Entfesselter Orvan
+  ja: 解き放たれしオルヴァン
 - fr: Le Souverain a jeté sa couronne. Il se bat comme un homme qui a tout perdu il y a six cents ans, et qui n'a plus rien à perdre.
+  en: The Sovereign has cast off his crown. He fights like a man who lost everything six hundred years ago and has nothing left to lose.
+  es: El Soberano ha arrojado su corona. Lucha como un hombre que lo perdió todo hace seiscientos años y ya no tiene nada que perder.
+  de: Der Herrscher hat seine Krone abgeworfen. Er kämpft wie ein Mann, der vor sechshundert Jahren alles verloren hat und nichts mehr zu verlieren hat.
+  ja: 君主は冠を投げ捨てた。六百年前にすべてを失い、もう失うものなどない男の戦いだ。
 - fr: Fureur
+  en: Fury
+  es: Furor
+  de: Furor
+  ja: 憤激
 - fr: frappe {cible} de toutes ses forces
+  en: strikes {cible} with all his strength
+  es: golpea a {cible} con todas sus fuerzas
+  de: schlägt {cible} mit aller Kraft
+  ja: 渾身の力で{cible}を打つ
 - fr: Cri du premier Appelé
+  en: Cry of the First Summoned
+  es: Grito del Primer Llamado
+  de: Schrei des Ersten Gerufenen
+  ja: 最初の召喚者の叫び
 - fr: hurle sur {cible} un nom que personne ne connaît
+  en: screams at {cible} a name that nobody knows
+  es: grita a {cible} un nombre que nadie conoce
+  de: schreit {cible} einen Namen entgegen, den niemand kennt
+  ja: 誰も知らない名を{cible}に向かって叫ぶ
 - fr: Six cents ans de colère
+  en: Six Hundred Years of Wrath
+  es: Seiscientos años de cólera
+  de: Sechshundert Jahre Zorn
+  ja: 六百年の怒り
 - fr: Une série de coups, de plus en plus forts.
+  en: A series of blows, harder and harder.
+  es: Una serie de golpes, cada vez más fuertes.
+  de: Eine Reihe von Hieben, immer härter.
+  ja: 次第に重くなる連撃。
 - fr: Rage ancienne
+  en: Ancient Rage
+  es: Rabia antigua
+  de: Uralte Wut
+  ja: 古き憤怒
 - fr: Sa colère le rend plus fort.
+  en: His anger makes him stronger.
+  es: Su cólera lo hace más fuerte.
+  de: Sein Zorn macht ihn stärker.
+  ja: 怒りが彼を強くする。
 - fr: Orvan, cœur du Voile
+  en: Orvan, Heart of the Veil
+  es: Orvan, corazón del Velo
+  de: Orvan, Herz des Schleiers
+  ja: ヴェールの心臓オルヴァン
 - fr: Orvan a plongé dans la déchirure, sous la Citadelle. Il est devenu une silhouette de lumière violette, reliée au Voile par mille fils. S'il tombe, le Voile tombe avec lui… ou se recoud.
+  en: Orvan has plunged into the tear beneath the Citadel. He has become a silhouette of violet light, bound to the Veil by a thousand threads. If he falls, the Veil falls with him… or mends.
+  es: Orvan se ha hundido en el desgarro, bajo la Ciudadela. Se ha convertido en una silueta de luz violeta, unida al Velo por mil hilos. Si él cae, el Velo cae con él… o se recose.
+  de: Orvan ist in den Riss unter der Zitadelle eingetaucht. Er ist zu einer Gestalt aus violettem Licht geworden, durch tausend Fäden mit dem Schleier verbunden. Fällt er, fällt der Schleier mit ihm … oder fügt sich wieder zusammen.
+  ja: オルヴァンは城塞の下の裂け目に身を投じ、千の糸でヴェールとつながる紫の光の影となった。彼が倒れれば、ヴェールも共に落ちる……あるいは、縫い合わされる。
 - fr: Fil du Voile
+  en: Thread of the Veil
+  es: Hilo del Velo
+  de: Faden des Schleiers
+  ja: ヴェールの糸
 - fr: transperce {cible} d'un fil de lumière
+  en: pierces {cible} with a thread of light
+  es: atraviesa a {cible} con un hilo de luz
+  de: durchbohrt {cible} mit einem Lichtfaden
+  ja: 光の糸で{cible}を貫く
 - fr: Souvenir
+  en: Memory
+  es: Recuerdo
+  de: Erinnerung
+  ja: 記憶
 - fr: montre à {cible} un souvenir de son monde d'origine
+  en: shows {cible} a memory of their home world
+  es: muestra a {cible} un recuerdo de su mundo de origen
+  de: zeigt {cible} eine Erinnerung an die Heimatwelt
+  ja: "{cible}に故郷の世界の記憶を見せる"
 - fr: Tempête du Voile
+  en: Storm of the Veil
+  es: Tormenta del Velo
+  de: Sturm des Schleiers
+  ja: ヴェールの嵐
 - fr: Le Voile se déchire autour du groupe.
+  en: The Veil tears apart around the group.
+  es: El Velo se desgarra en torno al grupo.
+  de: Der Schleier zerreißt rings um die Gruppe.
+  ja: 周囲のヴェールが引き裂かれる。
 - fr: Mille fils
+  en: A Thousand Threads
+  es: Mil hilos
+  de: Tausend Fäden
+  ja: 千の糸
 - fr: Les fils du Voile recousent ses blessures.
+  en: The threads of the Veil sew up his wounds.
+  es: Los hilos del Velo recosen sus heridas.
+  de: Die Fäden des Schleiers nähen seine Wunden zu.
+  ja: ヴェールの糸が傷を縫い合わせる。
 - fr: Les gardes d'obsidienne
+  en: The Obsidian Guards
+  es: Los guardias de obsidiana
+  de: Die Obsidianwachen
+  ja: 黒曜石の番兵隊
 - fr: Les ombres du Voile
+  en: The Shades of the Veil
+  es: Las sombras del Velo
+  de: Die Schatten des Schleiers
+  ja: ヴェールの影の群れ
 - fr: Le dragon de cendre
+  en: The Ash Dragon
+  es: El dragón de ceniza
+  de: Der Aschendrache
+  ja: 灰の竜との対決
 - fr: Les chevaliers du Souverain
+  en: The Sovereign's Knights
+  es: Los caballeros del Soberano
+  de: Die Ritter des Herrschers
+  ja: 君主の騎士たち
 - fr: Le golem d'obsidienne
+  en: The Obsidian Golem
+  es: El gólem de obsidiana
+  de: Der Obsidiangolem
+  ja: 黒曜石のゴーレムとの対決
 - fr: Les prêtres oubliés
+  en: The Forgotten Priests
+  es: Los sacerdotes olvidados
+  de: Die vergessenen Priester
+  ja: 忘れられた司祭たち

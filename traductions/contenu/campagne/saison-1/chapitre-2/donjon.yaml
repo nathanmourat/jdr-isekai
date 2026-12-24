@@ -1,6 +1,10 @@
 # Textes de content/campagne/saison-1/chapitre-2/donjon.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Ruines de Sel
+  en: Salt Ruins
+  es: Ruinas de Sal
+  de: Salzruinen
+  ja: 塩の遺跡
 - fr: "Le vent hurle au-dessus de vous. Ici, tout est blanc : les murs, le sol, les ossements. Du sel, partout."
 - fr: Des silhouettes bandées de blanc se détachent des murs. Leurs yeux s'allument, turquoise.
 - fr: Le sol de sel s'effondre sous vos pieds !

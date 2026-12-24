@@ -1,129 +1,637 @@
 # Textes de content/ennemis/chapitre-2.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chacal des dunes
+  en: Dune Jackal
+  es: Chacal de las dunas
+  de: Dünenschakal
+  ja: 砂丘のジャッカル
 - fr: Chacal fauve aux grandes oreilles, chasse en meute.
+  en: A tawny jackal with big ears that hunts in packs.
+  es: Chacal leonado de grandes orejas que caza en manada.
+  de: Fahlgelber Schakal mit großen Ohren, jagt im Rudel.
+  ja: 大きな耳の黄褐色のジャッカル。群れで狩りをする。
 - fr: Morsure
+  en: Bite
+  es: Mordisco
+  de: Biss
+  ja: 噛みつき
 - fr: mord {cible} au mollet
+  en: bites {cible} on the calf
+  es: muerde a {cible} en la pantorrilla
+  de: beißt {cible} in die Wade
+  ja: "{cible}のふくらはぎに噛みつく"
 - fr: Assaut de meute
+  en: Pack Assault
+  es: Asalto de la manada
+  de: Rudelangriff
+  ja: 群れの襲撃
 - fr: bondit sur {cible} en jappant
+  en: leaps at {cible}, yelping
+  es: salta sobre {cible} entre gañidos
+  de: springt kläffend auf {cible}
+  ja: 鳴き声を上げて{cible}に飛びかかる
 - fr: Hurlement de meute
+  en: Howl of the Horde
+  es: Aullido de jauría
+  de: Heulen der Meute
+  ja: 群れの咆哮
 - fr: Toute la meute frappe plus fort.
+  en: The whole pack hits harder.
+  es: Toda la manada golpea más fuerte.
+  de: Das ganze Rudel schlägt härter zu.
+  ja: 群れ全体の攻撃が強くなる。
 - fr: Scorpion des sables
+  en: Sand Scorpion
+  es: Escorpión de las arenas
+  de: Sandskorpion
+  ja: 砂サソリ
 - fr: Scorpion ocre de la taille d'un chien, dard noir.
+  en: An ochre scorpion the size of a dog, with a black stinger.
+  es: Escorpión ocre del tamaño de un perro, con aguijón negro.
+  de: Ockerfarbener Skorpion, so groß wie ein Hund, mit schwarzem Stachel.
+  ja: 犬ほどもある黄土色のサソリ。毒針は黒い。
 - fr: Coup de dard
+  en: Sting
+  es: Aguijonazo
+  de: Stachelstich
+  ja: 毒針
 - fr: plante son dard dans {cible}
+  en: drives its stinger into {cible}
+  es: clava su aguijón en {cible}
+  de: stößt seinen Stachel in {cible}
+  ja: "{cible}に毒針を突き立てる"
 - fr: Pinces
+  en: Pincers
+  es: Pinzas
+  de: Scheren
+  ja: はさみ
 - fr: serre {cible} dans ses pinces
+  en: crushes {cible} in its pincers
+  es: aprieta a {cible} entre sus pinzas
+  de: quetscht {cible} in seinen Scheren
+  ja: はさみで{cible}を締めつける
 - fr: Venin de scorpion
+  en: Scorpion Venom
+  es: Veneno de escorpión
+  de: Skorpiongift
+  ja: サソリの毒
 - fr: Un venin brûlant.
+  en: A burning venom.
+  es: Un veneno ardiente.
+  de: Ein brennendes Gift.
+  ja: 焼けるような毒。
 - fr: Pillard du désert
+  en: Desert Raider
+  es: Saqueador del desierto
+  de: Wüstenplünderer
+  ja: 砂漠の略奪者
 - fr: Pillard au chèche turquoise, cimeterre à la main.
+  en: A raider in a turquoise headscarf, scimitar in hand.
+  es: Saqueador de turbante turquesa, cimitarra en mano.
+  de: Plünderer mit türkisem Kopftuch, den Krummsäbel in der Hand.
+  ja: 青緑の頭布を巻き、シミターを手にした略奪者。
 - fr: Coup de cimeterre
+  en: Scimitar Slash
+  es: Golpe de cimitarra
+  de: Säbelhieb
+  ja: シミター斬り
 - fr: taillade {cible} de son cimeterre
+  en: slashes {cible} with his scimitar
+  es: da un tajo a {cible} con su cimitarra
+  de: schlitzt {cible} mit seinem Krummsäbel auf
+  ja: シミターで{cible}を斬りつける
 - fr: Sable aux yeux
+  en: Sand in the Eyes
+  es: Arena en los ojos
+  de: Sand in die Augen
+  ja: 目つぶしの砂
 - fr: jette du sable au visage de {cible}
+  en: throws sand in {cible}'s face
+  es: echa arena a la cara de {cible}
+  de: wirft {cible} Sand ins Gesicht
+  ja: "{cible}の顔に砂を投げつける"
 - fr: Charge du pillard
+  en: Raider's Charge
+  es: Carga del saqueador
+  de: Sturm des Plünderers
+  ja: 略奪者の突撃
 - fr: Une charge au cimeterre.
+  en: A scimitar charge.
+  es: Una carga con la cimitarra.
+  de: Ein Sturmangriff mit dem Krummsäbel.
+  ja: シミターを構えた突撃。
 - fr: Archer pillard
+  en: Raider Archer
+  es: Arquero saqueador
+  de: Plünderer-Bogenschütze
+  ja: 略奪者の弓兵
 - fr: Archer du désert, perché sur les rochers.
+  en: A desert archer perched on the rocks.
+  es: Arquero del desierto, encaramado en las rocas.
+  de: Bogenschütze der Wüste, hoch auf den Felsen.
+  ja: 岩の上に陣取る砂漠の弓兵。
 - fr: Flèche
+  en: Arrow
+  es: Flecha
+  de: Pfeil
+  ja: 矢
 - fr: décoche une flèche sur {cible}
+  en: looses an arrow at {cible}
+  es: dispara una flecha a {cible}
+  de: schießt einen Pfeil auf {cible}
+  ja: "{cible}に矢を放つ"
 - fr: Tir rapide
+  en: Quick Shot
+  es: Disparo rápido
+  de: Schnellschuss
+  ja: 速射
 - fr: tire deux fois vers {cible}
+  en: shoots twice at {cible}
+  es: dispara dos veces a {cible}
+  de: schießt zweimal auf {cible}
+  ja: "{cible}に二度射かける"
 - fr: Lame de Sable
+  en: Sand Blade
+  es: Hoja de Arena
+  de: Sandklinge
+  ja: 砂の刃
 - fr: "Assassin de la Main de Sable : voile noir, deux poignards courbes."
+  en: "An assassin of the Sand Hand: black veil, two curved daggers."
+  es: "Asesino de la Mano de Arena: velo negro, dos puñales curvos."
+  de: "Assassine der Sandhand: schwarzer Schleier, zwei Krummdolche."
+  ja: 砂の手の暗殺者。黒いヴェールに、二本の曲がった短剣。
 - fr: Poignard courbe
+  en: Curved Dagger
+  es: Puñal curvo
+  de: Krummdolch
+  ja: 曲がった短剣
 - fr: glisse un poignard sous la garde de {cible}
+  en: slips a dagger under {cible}'s guard
+  es: desliza un puñal bajo la guardia de {cible}
+  de: stößt einen Dolch unter die Deckung von {cible}
+  ja: "{cible}の守りの下に短剣を滑り込ませる"
 - fr: Lame empoisonnée
+  en: Poisoned Blade
+  es: Hoja envenenada
+  de: Vergiftete Klinge
+  ja: 毒刃
 - fr: entaille {cible} d'une lame luisante
+  en: cuts {cible} with a glistening blade
+  es: hiere a {cible} con una hoja reluciente
+  de: schneidet {cible} mit einer glänzenden Klinge
+  ja: ぬらりと光る刃で{cible}を切る
 - fr: Disparition
+  en: Vanish
+  es: Desaparición
+  de: Verschwinden
+  ja: 雲隠れ
 - fr: Se fond dans l'ombre.
+  en: Melts into the shadows.
+  es: Se funde en la sombra.
+  de: Verschmilzt mit dem Schatten.
+  ja: 影に溶け込む。
 - fr: Frappe dans le dos
+  en: Backstab
+  es: Golpe por la espalda
+  de: Hinterhältiger Stoß
+  ja: 背後からの一撃
 - fr: Un coup vicieux, souvent critique.
+  en: A vicious strike, often critical.
+  es: Un golpe vil, a menudo crítico.
+  de: Ein heimtückischer Stoß, oft kritisch.
+  ja: 卑劣な一撃。クリティカルになりやすい。
 - fr: Kezir, Main de Sable
+  en: Kezir, Sand Hand
+  es: Kezir, Mano de Arena
+  de: Kezir, Sandhand
+  ja: 砂の手ケジル
 - fr: Le maître des assassins de Qarzim. Il ne combat jamais à la loyale, et s'enfuit quand il perd.
+  en: The master of Qarzim's assassins. He never fights fair, and flees when he is losing.
+  es: El maestro de los asesinos de Qarzim. Nunca pelea limpio, y huye cuando pierde.
+  de: Der Meister der Assassinen von Qarzim. Er kämpft nie fair und flieht, wenn er verliert.
+  ja: カルジムの暗殺者の頭領。決して正々堂々とは戦わず、負けそうになると逃げる。
 - fr: Danse des poignards
+  en: Dance of Daggers
+  es: Danza de los puñales
+  de: Tanz der Dolche
+  ja: 短剣の舞
 - fr: tourne autour de {cible} en frappant
+  en: circles {cible}, striking
+  es: gira en torno a {cible} mientras golpea
+  de: umkreist {cible} und sticht zu
+  ja: "{cible}の周りを回りながら斬りつける"
 - fr: Lame de sable
+  en: Blade of Sand
+  es: Filo de arena
+  de: Klinge aus Sand
+  ja: 砂まといの刃
 - fr: frappe {cible} d'une lame chargée de sable
+  en: strikes {cible} with a sand-laden blade
+  es: golpea a {cible} con una hoja cargada de arena
+  de: trifft {cible} mit einer sandgeladenen Klinge
+  ja: 砂をまとった刃で{cible}を打つ
 - fr: Nuage de sable
+  en: Sand Cloud
+  es: Nube de arena
+  de: Sandwolke
+  ja: 砂煙
 - fr: Aveugle tout le groupe.
+  en: Blinds the whole group.
+  es: Ciega a todo el grupo.
+  de: Blendet die ganze Gruppe.
+  ja: 全員の目をくらませる。
 - fr: Coup du scorpion
+  en: Scorpion Strike
+  es: Golpe del escorpión
+  de: Skorpionhieb
+  ja: サソリの一撃
 - fr: Deux poignards enduits de venin.
+  en: Two daggers coated in venom.
+  es: Dos puñales untados de veneno.
+  de: Zwei mit Gift bestrichene Dolche.
+  ja: 毒を塗った二本の短剣。
 - fr: Mercenaire de la Concorde
+  en: Mercenary of the Concord
+  es: Mercenario de la Concordia
+  de: Söldner der Konkordia
+  ja: 協和会の傭兵
 - fr: "Soldat payé par les marchands : cuirasse dorée, lance et bouclier rond."
+  en: "A soldier paid by the merchants: golden breastplate, spear and round shield."
+  es: "Soldado pagado por los mercaderes: coraza dorada, lanza y escudo redondo."
+  de: "Von den Händlern bezahlter Soldat: goldener Brustpanzer, Speer und Rundschild."
+  ja: 商人に雇われた兵士。金の胸甲に槍と丸盾。
 - fr: Coup de lance
+  en: Spear Thrust
+  es: Lanzada
+  de: Speerstoß
+  ja: 槍の突き
 - fr: embroche presque {cible}
+  en: almost skewers {cible}
+  es: casi ensarta a {cible}
+  de: spießt {cible} beinahe auf
+  ja: "{cible}を串刺しにしかける"
 - fr: Coup de bouclier
+  en: Shield Bash
+  es: Golpe de escudo
+  de: Schildstoß
+  ja: 盾打ち
 - fr: repousse {cible} avec son bouclier
+  en: pushes {cible} back with his shield
+  es: hace retroceder a {cible} con su escudo
+  de: drängt {cible} mit seinem Schild zurück
+  ja: 盾で{cible}を押し返す
 - fr: Mur de boucliers
+  en: Shield Wall
+  es: Muro de escudos
+  de: Schildwall
+  ja: 盾の壁
 - fr: Les mercenaires serrent les rangs.
+  en: The mercenaries close ranks.
+  es: Los mercenarios cierran filas.
+  de: Die Söldner schließen die Reihen.
+  ja: 傭兵たちが隊列を固める。
 - fr: Mage de cristal
+  en: Crystal Mage
+  es: Mago de cristal
+  de: Kristallmagier
+  ja: 結晶の魔術師
 - fr: "Mage de la Concorde : il puise dans un cristal d'éther pour lancer ses sorts."
+  en: A mage of the Concord who draws on an ether crystal to cast his spells.
+  es: "Mago de la Concordia: extrae poder de un cristal de éter para lanzar sus hechizos."
+  de: "Magier der Konkordia: Er schöpft aus einem Ätherkristall, um seine Zauber zu wirken."
+  ja: 協和会の魔術師。エーテルの結晶から力を引き出して呪文を唱える。
 - fr: Éclat d'éther
+  en: Ether Shard
+  es: Fragmento de éter
+  de: Äthersplitter
+  ja: エーテルの破片
 - fr: projette un éclat violet sur {cible}
+  en: hurls a violet shard at {cible}
+  es: lanza un fragmento violeta a {cible}
+  de: schleudert einen violetten Splitter auf {cible}
+  ja: "{cible}に紫の破片を飛ばす"
 - fr: Rayon de cristal
+  en: Crystal Ray
+  es: Rayo de cristal
+  de: Kristallstrahl
+  ja: 結晶の光線
 - fr: frappe {cible} d'un rayon de lumière
+  en: strikes {cible} with a ray of light
+  es: golpea a {cible} con un rayo de luz
+  de: trifft {cible} mit einem Lichtstrahl
+  ja: 光線で{cible}を撃つ
 - fr: Surcharge d'éther
+  en: Ether Overload
+  es: Sobrecarga de éter
+  de: Ätherüberladung
+  ja: エーテル過充填
 - fr: Le cristal explose de lumière sur tout le groupe.
+  en: The crystal bursts with light over the whole group.
+  es: El cristal estalla en luz sobre todo el grupo.
+  de: Der Kristall explodiert in Licht über der ganzen Gruppe.
+  ja: 結晶が光を放って弾け、全員を襲う。
 - fr: Guerrier lunecroc
+  en: Mooncrest Warrior
+  es: Guerrero Colmillo de Luna
+  de: Mondzahn-Krieger
+  ja: ルヌクロの戦士
 - fr: "Guerrier ourvalis de la tribu Lunecroc : peintures de guerre, griffes de fer."
+  en: "An Ourvalis warrior of the Mooncrest tribe: war paint, iron claws."
+  es: "Guerrero ourvalis de la tribu Colmillo de Luna: pinturas de guerra, garras de hierro."
+  de: "Ourvalis-Krieger vom Stamm der Mondzahns: Kriegsbemalung, Eisenkrallen."
+  ja: ルヌクロ族のウルヴァリスの戦士。戦化粧に鉄の爪。
 - fr: Griffes de fer
+  en: Iron Claws
+  es: Garras de hierro
+  de: Eisenkrallen
+  ja: 鉄の爪
 - fr: lacère {cible} de ses griffes de fer
+  en: slashes {cible} with his iron claws
+  es: lacera a {cible} con sus garras de hierro
+  de: zerfetzt {cible} mit seinen Eisenkrallen
+  ja: 鉄の爪で{cible}を引き裂く
 - fr: Bond
+  en: Leap
+  es: Salto
+  de: Sprung
+  ja: 跳びかかり
 - fr: bondit sur {cible}
+  en: leaps at {cible}
+  es: salta sobre {cible}
+  de: springt {cible} an
+  ja: "{cible}に飛びかかる"
 - fr: Momie de sel
+  en: Salt Mummy
+  es: Momia de sal
+  de: Salzmumie
+  ja: 塩のミイラ
 - fr: Momie couverte de bandelettes durcies par le sel, yeux turquoise.
+  en: A mummy wrapped in salt-hardened bandages, with turquoise eyes.
+  es: Momia cubierta de vendas endurecidas por la sal, de ojos turquesa.
+  de: Mumie in salzverkrusteten Bandagen mit türkisen Augen.
+  ja: 塩で固まった包帯に覆われたミイラ。瞳は青緑。
 - fr: Poing de sel
+  en: Salt Fist
+  es: Puño de sal
+  de: Salzfaust
+  ja: 塩の拳
 - fr: abat un poing durci de sel sur {cible}
+  en: brings a salt-hardened fist down on {cible}
+  es: descarga un puño endurecido de sal sobre {cible}
+  de: lässt eine salzharte Faust auf {cible} niedersausen
+  ja: 塩で固まった拳を{cible}に振り下ろす
 - fr: Étreinte
+  en: Embrace
+  es: Abrazo
+  de: Umklammerung
+  ja: 抱擁
 - fr: agrippe {cible} de ses bras décharnés
+  en: grabs {cible} with its withered arms
+  es: agarra a {cible} con sus brazos descarnados
+  de: packt {cible} mit seinen dürren Armen
+  ja: 痩せこけた腕で{cible}をつかむ
 - fr: Malédiction de sel
+  en: Salt Curse
+  es: Maldición de sal
+  de: Salzfluch
+  ja: 塩の呪い
 - fr: Le sel ronge la peau et dessèche.
+  en: Salt eats at the skin and dries it out.
+  es: La sal corroe la piel y la reseca.
+  de: Das Salz zerfrisst die Haut und trocknet sie aus.
+  ja: 塩が肌を蝕み、干からびさせる。
 - fr: Grande Mère des chacals
+  en: Great Mother of the Jackals
+  es: Gran Madre de los chacales
+  de: Große Mutter der Schakale
+  ja: ジャッカルの大母
 - fr: "La matriarche du canyon : énorme, pelage presque blanc, cicatrices partout."
+  en: "The matriarch of the canyon: huge, with an almost white coat and scars everywhere."
+  es: "La matriarca del cañón: enorme, pelaje casi blanco, cicatrices por todas partes."
+  de: "Die Matriarchin der Schlucht: riesig, fast weißes Fell, überall Narben."
+  ja: 峡谷の女族長。巨体にほとんど白い毛並み、全身傷だらけ。
 - fr: Crocs de la matriarche
+  en: Fangs of the Matriarch
+  es: Colmillos de la matriarca
+  de: Fänge der Matriarchin
+  ja: 女族長の牙
 - fr: referme ses mâchoires sur {cible}
+  en: snaps her jaws shut on {cible}
+  es: cierra las fauces sobre {cible}
+  de: schlägt die Kiefer um {cible} zusammen
+  ja: "{cible}に喰らいつく"
 - fr: Charge
+  en: Charge
+  es: Carga
+  de: Sturmangriff
+  ja: 突進
 - fr: renverse {cible} d'un coup d'épaule
+  en: knocks {cible} over with a shoulder barge
+  es: derriba a {cible} de un empujón con el hombro
+  de: rammt {cible} mit der Schulter um
+  ja: 体当たりで{cible}を突き倒す
 - fr: Appel de la meute
+  en: Call of the Pack
+  es: Llamada de la manada
+  de: Ruf des Rudels
+  ja: 群れの呼び声
 - fr: Toute la meute s'enrage.
+  en: The whole pack flies into a rage.
+  es: Toda la manada se enfurece.
+  de: Das ganze Rudel gerät in Raserei.
+  ja: 群れ全体が怒り狂う。
 - fr: Le Roi de Sel
+  en: The Salt King
+  es: El Rey de Sal
+  de: Der Salzkönig
+  ja: 塩の王
 - fr: Un ancien roi du désert, couronné d'un cristal d'éther fendu. Il garde les Ruines depuis mille ans.
+  en: An ancient desert king, crowned with a cracked ether crystal. He has guarded the Ruins for a thousand years.
+  es: Un antiguo rey del desierto, coronado con un cristal de éter agrietado. Guarda las Ruinas desde hace mil años.
+  de: Ein alter Wüstenkönig, gekrönt mit einem gesprungenen Ätherkristall. Seit tausend Jahren bewacht er die Ruinen.
+  ja: ひび割れたエーテルの結晶を冠とする、いにしえの砂漠の王。千年も遺跡を守っている。
 - fr: Sceptre de sel
+  en: Salt Sceptre
+  es: Cetro de sal
+  de: Salzzepter
+  ja: 塩の笏
 - fr: abat son sceptre sur {cible}
+  en: brings his sceptre down on {cible}
+  es: descarga su cetro sobre {cible}
+  de: lässt sein Zepter auf {cible} niedersausen
+  ja: "{cible}に笏を振り下ろす"
 - fr: Regard d'éther
+  en: Ether Gaze
+  es: Mirada de éter
+  de: Ätherblick
+  ja: エーテルの眼差し
 - fr: fixe {cible} de ses yeux d'éther
+  en: fixes {cible} with his ether eyes
+  es: clava en {cible} sus ojos de éter
+  de: starrt {cible} mit seinen Ätheraugen an
+  ja: エーテルの瞳で{cible}を見据える
 - fr: Tempête de sel
+  en: Salt Storm
+  es: Tormenta de sal
+  de: Salzsturm
+  ja: 塩の嵐
 - fr: Une tempête de sel cristallin sur tout le groupe.
+  en: A storm of crystalline salt over the whole group.
+  es: Una tormenta de sal cristalina sobre todo el grupo.
+  de: Ein Sturm aus kristallinem Salz über der ganzen Gruppe.
+  ja: 結晶した塩の嵐が全員を襲う。
 - fr: Éveil des gardes
+  en: Awakening of the Guards
+  es: Despertar de los guardias
+  de: Erwachen der Wachen
+  ja: 番兵の目覚め
 - fr: Le Roi se régénère grâce au cristal de sa couronne.
+  en: The King regenerates through the crystal in his crown.
+  es: El Rey se regenera gracias al cristal de su corona.
+  de: Der König regeneriert sich durch den Kristall seiner Krone.
+  ja: 王冠の結晶の力で王が再生する。
 - fr: Capitaine Orlen Vask
+  en: Captain Orlen Vask
+  es: Capitán Orlen Vask
+  de: Hauptmann Orlen Vask
+  ja: オルレン・ヴァスク隊長
 - fr: Le chef des mercenaires de la Concorde. Cuirasse dorée, ordres secs, aucun scrupule.
+  en: The leader of the Concord's mercenaries. Golden breastplate, curt orders, no scruples.
+  es: El jefe de los mercenarios de la Concordia. Coraza dorada, órdenes secas, ningún escrúpulo.
+  de: Der Anführer der Söldner der Konkordia. Goldener Brustpanzer, knappe Befehle, keinerlei Skrupel.
+  ja: 協和会の傭兵の長。金の胸甲、短い命令、良心のかけらもない。
 - fr: Fendoir doré
+  en: Golden Cleaver
+  es: Hendedora dorada
+  de: Goldener Spalter
+  ja: 金の大鉈
 - fr: abat son fendoir sur {cible}
+  en: brings his cleaver down on {cible}
+  es: descarga su hendedora sobre {cible}
+  de: lässt seinen Spalter auf {cible} niedersausen
+  ja: "{cible}に大鉈を振り下ろす"
 - fr: Ordre de tir
+  en: Order to Fire
+  es: Orden de disparo
+  de: Schießbefehl
+  ja: 射撃命令
 - fr: désigne {cible} à ses archers
+  en: points {cible} out to his archers
+  es: señala a {cible} a sus arqueros
+  de: zeigt seinen Schützen {cible}
+  ja: 弓兵に{cible}を指し示す
 - fr: Coup de commandement
+  en: Commanding Blow
+  es: Golpe de mando
+  de: Befehlsgewalt
+  ja: 指揮の一喝
 - fr: Ses hommes frappent plus fort.
+  en: His men hit harder.
+  es: Sus hombres golpean más fuerte.
+  de: Seine Männer schlagen härter zu.
+  ja: 部下の攻撃が強くなる。
 - fr: Tavek Lunecroc
+  en: Tavek Mooncrest
+  es: Tavek Colmillo de Luna
+  de: Tavek Mondzahn
+  ja: タヴェク・ルヌクロ
 - fr: Le cousin de Kaya, chef de guerre de la révolte. Rapide, furieux, désespéré.
+  en: Kaya's cousin, war chief of the revolt. Fast, furious, desperate.
+  es: El primo de Kaya, jefe de guerra de la revuelta. Rápido, furioso, desesperado.
+  de: Kayas Cousin, Kriegshäuptling des Aufstands. Schnell, wütend, verzweifelt.
+  ja: カヤのいとこで、反乱の戦士長。素早く、怒りに燃え、追い詰められている。
 - fr: Griffes du chef
+  en: Chief's Claws
+  es: Garras del jefe
+  de: Krallen des Häuptlings
+  ja: 戦士長の爪
 - fr: lacère {cible} des deux mains
+  en: slashes {cible} with both hands
+  es: lacera a {cible} con ambas manos
+  de: zerfetzt {cible} mit beiden Händen
+  ja: 両手の爪で{cible}を引き裂く
 - fr: Hurlement
+  en: Howl
+  es: Aullido
+  de: Geheul
+  ja: 咆哮
 - fr: pousse un hurlement qui glace {cible}
+  en: lets out a howl that chills {cible}
+  es: lanza un aullido que hiela a {cible}
+  de: stößt ein Geheul aus, das {cible} erstarren lässt
+  ja: "{cible}を凍りつかせる咆哮を上げる"
 - fr: Furie lunecroc
+  en: Mooncrest Fury
+  es: Furia Colmillo de Luna
+  de: Mondzahn-Furor
+  ja: ルヌクロの猛り
 - fr: Trois coups de griffes enragés.
+  en: Three frenzied claw strikes.
+  es: Tres zarpazos enfurecidos.
+  de: Drei rasende Krallenhiebe.
+  ja: 怒りに任せた三連の爪。
 - fr: Embuscade sur la route des caravanes
+  en: Ambush on the Caravan Road
+  es: Emboscada en la ruta de las caravanas
+  de: Hinterhalt auf der Karawanenstraße
+  ja: 隊商の道の待ち伏せ
 - fr: Meute de chacals
+  en: Jackal Pack
+  es: Manada de chacales
+  de: Schakalrudel
+  ja: ジャッカルの群れ
 - fr: La Grande Mère des chacals
+  en: The Great Mother of the Jackals
+  es: La Gran Madre de los chacales
+  de: Die Große Mutter der Schakale
+  ja: ジャッカルの大母との対決
 - fr: Nid de scorpions
+  en: Scorpion Nest
+  es: Nido de escorpiones
+  de: Skorpionnest
+  ja: サソリの巣
 - fr: Le camp des pillards
+  en: The Raiders' Camp
+  es: El campamento de los saqueadores
+  de: Das Lager der Plünderer
+  ja: 略奪者の野営地
 - fr: Les assassins du banquet
+  en: The Banquet Assassins
+  es: Los asesinos del banquete
+  de: Die Assassinen des Banketts
+  ja: 宴の暗殺者
 - fr: Kezir, sur les toits
+  en: Kezir, on the Rooftops
+  es: Kezir, en los tejados
+  de: Kezir, auf den Dächern
+  ja: 屋上のケジル
 - fr: Les gardes des mines
+  en: The Mine Guards
+  es: Los guardias de las minas
+  de: Die Wachen der Minen
+  ja: 鉱山の番兵
 - fr: Gardiens des Ruines
+  en: Guardians of the Ruins
+  es: Guardianes de las Ruinas
+  de: Wächter der Ruinen
+  ja: 遺跡の守護者
 - fr: Scorpions des Ruines
+  en: Scorpions of the Ruins
+  es: Escorpiones de las Ruinas
+  de: Skorpione der Ruinen
+  ja: 遺跡のサソリ
 - fr: Les mercenaires de Vask
+  en: Vask's Mercenaries
+  es: Los mercenarios de Vask
+  de: Vasks Söldner
+  ja: ヴァスクの傭兵
 - fr: Tavek et ses guerriers
+  en: Tavek and His Warriors
+  es: Tavek y sus guerreros
+  de: Tavek und seine Krieger
+  ja: タヴェクと戦士たち
 - fr: La caravane fantôme
+  en: The Ghost Caravan
+  es: La caravana fantasma
+  de: Die Geisterkarawane
+  ja: 幽霊隊商

@@ -1,43 +1,207 @@
 # Textes de content/contrats/chapitre-4.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Nuée sur le Col des Vents
+  en: Swarm over the Pass of Winds
+  es: Nube sobre el Paso de los Vientos
+  de: Schwarm über dem Pass der Winde
+  ja: 風の峠の群れ
 - fr: Des chauves-souris de lave attaquent les caravanes de minerai qui passent le Col des Vents.
+  en: Lava bats are attacking the ore caravans crossing the Pass of Winds.
+  es: Unos murciélagos de lava atacan las caravanas de mineral que cruzan el Paso de los Vientos.
+  de: Lavafledermäuse greifen die Erzkarawanen an, die den Pass der Winde überqueren.
+  ja: 風の峠を越える鉱石の隊商を溶岩コウモリが襲っている。
 - fr: Monter au Col des Vents.
+  en: Climb to the Pass of Winds.
+  es: Subir al Paso de los Vientos.
+  de: Zum Pass der Winde hinaufsteigen.
+  ja: 風の峠へ登る。
 - fr: Le vent hurle entre les pics. Des chariots renversés, du minerai répandu dans la neige, et des traces de brûlure sur les bâches.
+  en: The wind howls between the peaks. Overturned carts, ore spilled in the snow, and scorch marks on the tarpaulins.
+  es: El viento aúlla entre los picos. Carros volcados, mineral esparcido por la nieve y marcas de quemaduras en las lonas.
+  de: Der Wind heult zwischen den Gipfeln. Umgestürzte Wagen, verstreutes Erz im Schnee und Brandspuren auf den Planen.
+  ja: 峰の間で風が吠える。横倒しの荷車、雪に散らばる鉱石、幌には焼け焦げ。
 - fr: Attendre la nuit
+  en: Wait for nightfall
+  es: Esperar la noche
+  de: Auf die Nacht warten
+  ja: 夜を待つ
 - fr: Chasser la nuée.
+  en: Drive off the swarm.
+  es: Ahuyentar la nube.
+  de: Den Schwarm vertreiben.
+  ja: 群れを追い払う。
 - fr: La nuit tombe. Des points rouges s'allument dans le ciel, comme des braises qui volent. Puis ils plongent.
+  en: Night falls. Red dots light up in the sky, like flying embers. Then they dive.
+  es: Cae la noche. Unos puntos rojos se encienden en el cielo, como brasas que vuelan. Luego se lanzan en picado.
+  de: Die Nacht bricht herein. Rote Punkte leuchten am Himmel auf wie fliegende Glut. Dann stürzen sie herab.
+  ja: 夜が来る。空に赤い点が灯る。舞い飛ぶ熾火のように。そして急降下してきた。
 - fr: Revenir au comptoir d'Ardenclume.
+  en: Return to the Ardenclume office.
+  es: Volver a la oficina de Ardenclume.
+  de: Zum Kontor von Ardenclume zurückkehren.
+  ja: アルダンクリュームの支部に戻る。
 - fr: Hjalmi tamponne le contrat d'un coup sec. « Les caravanes repasseront demain. Bon travail. Ne crachez pas par terre en sortant. »
+  en: Hjalmi stamps the contract with a sharp thud. “The caravans will be back tomorrow. Good work. No spitting on the floor on your way out.”
+  es: Hjalmi sella el contrato de un golpe seco. «Las caravanas volverán a pasar mañana. Buen trabajo. No escupas en el suelo al salir».
+  de: Hjalmi stempelt den Auftrag mit einem trockenen Schlag. „Morgen fahren die Karawanen wieder. Gute Arbeit. Spuck beim Hinausgehen nicht auf den Boden.“
+  ja: ヒャルミが契約書に判を叩きつける。「隊商は明日からまた通る。いい仕事だ。帰りに床へ唾を吐くなよ」
 - fr: Toucher la récompense
+  en: Collect the reward
+  es: Cobrar la recompensa
+  de: Belohnung abholen
+  ja: 報酬を受け取る
 - fr: Kobolds à la source chaude
+  en: Kobolds at the Hot Spring
+  es: Kobolds en la fuente termal
+  de: Kobolde an der heißen Quelle
+  ja: 温泉のコボルド
 - fr: Une bande de kobolds a pris possession de la source chaude où les vieux nains soignent leurs rhumatismes. Les vieux nains sont furieux.
+  en: A band of kobolds has taken over the hot spring where the old dwarves treat their rheumatism. The old dwarves are furious.
+  es: Una banda de kobolds se ha adueñado de la fuente termal donde los viejos enanos se curan el reuma. Los viejos enanos están furiosos.
+  de: Eine Koboldbande hat die heiße Quelle besetzt, in der die alten Zwerge ihr Rheuma pflegen. Die alten Zwerge sind wütend.
+  ja: 年寄りドワーフがリウマチを癒す温泉を、コボルドの一団が占領した。年寄りたちはかんかんだ。
 - fr: Aller à la source chaude.
+  en: Go to the hot spring.
+  es: Ir a la fuente termal.
+  de: Zur heißen Quelle gehen.
+  ja: 温泉へ行く。
 - fr: Des kobolds barbotent dans l'eau fumante, l'air ravi. Sur la rive, des pioches, des seaux, et un panneau en kobold que personne ne sait lire.
+  en: "Kobolds are splashing about in the steaming water, delighted. On the bank: pickaxes, buckets, and a sign in Kobold that nobody can read."
+  es: Unos kobolds chapotean en el agua humeante, encantados. En la orilla, picos, cubos y un cartel en kobold que nadie sabe leer.
+  de: Kobolde planschen selig im dampfenden Wasser. Am Ufer Spitzhacken, Eimer und ein Schild auf Koboldisch, das niemand lesen kann.
+  ja: 湯けむりの中でコボルドたちがうっとり水遊びをしている。岸にはつるはし、桶、そして誰にも読めないコボルド語の看板。
 - fr: Leur parler d'abord, avec des gestes.
+  en: Talk to them first, with gestures.
+  es: Hablarles primero, con gestos.
+  de: Zuerst mit ihnen reden, mit Gesten.
+  ja: まずは身ぶりで話してみる。
 - fr: Les kobolds vous écoutent poliment, puis vous jettent de l'eau chaude au visage.
+  en: The kobolds listen politely, then throw hot water in your face.
+  es: Los kobolds te escuchan con educación y luego te echan agua caliente a la cara.
+  de: Die Kobolde hören dir höflich zu und spritzen dir dann heißes Wasser ins Gesicht.
+  ja: コボルドたちは礼儀正しく聞いてから、熱い湯を顔にかけてきた。
 - fr: Leur faire peur en criant très fort.
+  en: Scare them by shouting very loudly.
+  es: Asustarlos gritando muy fuerte.
+  de: Sie mit lautem Geschrei erschrecken.
+  ja: 大声で叫んで脅かす。
 - fr: Les kobolds sortent de l'eau, très vexés, et prennent leurs pioches.
+  en: The kobolds climb out of the water, deeply offended, and pick up their pickaxes.
+  es: Los kobolds salen del agua, muy ofendidos, y cogen sus picos.
+  de: Die Kobolde steigen tief beleidigt aus dem Wasser und greifen zu ihren Spitzhacken.
+  ja: コボルドたちはたいそう気を悪くして湯から上がり、つるはしを手に取った。
 - fr: Déloger les kobolds.
+  en: Evict the kobolds.
+  es: Desalojar a los kobolds.
+  de: Die Kobolde vertreiben.
+  ja: コボルドを立ち退かせる。
 - fr: Les kobolds se mettent en rang, pioches levées.
+  en: The kobolds line up, pickaxes raised.
+  es: Los kobolds forman fila, picos en alto.
+  de: Die Kobolde stellen sich in Reih und Glied auf, die Spitzhacken erhoben.
+  ja: コボルドたちがつるはしを掲げて整列する。
 - fr: Hjalmi grogne. « Les vieux vous envoient une tonne de remerciements. Moi, je vous envoie la prime. C'est plus utile. »
+  en: Hjalmi grunts. “The old folks send you a ton of thanks. I send you the bounty. It's more useful.”
+  es: Hjalmi gruñe. «Los viejos te mandan una tonelada de agradecimientos. Yo te mando la recompensa. Es más útil».
+  de: Hjalmi brummt. „Die Alten schicken dir eine Tonne Dankesworte. Ich schicke dir die Prämie. Das ist nützlicher.“
+  ja: ヒャルミがうなる。「年寄り連中から山ほどの礼だ。私からは報奨金。こっちのほうが役に立つ」
 - fr: Les pilleurs de l'Île aux épaves
+  en: The Looters of the Isle of Wrecks
+  es: Los saqueadores de la Isla de los pecios
+  de: Die Plünderer der Insel der Wracks
+  ja: 難破船の島の荒らし屋
 - fr: Une bande de pirates sans pavillon pille les navires échoués sur l'Île aux épaves. Même Corsa la Rouge veut les voir partir.
+  en: A band of pirates without a flag is looting the ships stranded on the Isle of Wrecks. Even Corsa the Red wants them gone.
+  es: Una banda de piratas sin bandera saquea los barcos varados en la Isla de los pecios. Hasta Corsa la Roja quiere verlos marcharse.
+  de: Eine Piratenbande ohne Flagge plündert die gestrandeten Schiffe auf der Insel der Wracks. Sogar Corsa die Rote will sie loswerden.
+  ja: 旗を持たない海賊の一団が、難破船の島の船を荒らしている。赤のコルサさえ追い出したがっている。
 - fr: Aborder l'Île aux épaves.
+  en: Land on the Isle of Wrecks.
+  es: Desembarcar en la Isla de los pecios.
+  de: Auf der Insel der Wracks an Land gehen.
+  ja: 難破船の島に上陸する。
 - fr: Des navires couchés les uns sur les autres, des mâts comme des forêts mortes. Un feu brûle dans la cale d'un galion.
+  en: Ships lying on top of one another, masts like dead forests. A fire burns in the hold of a galleon.
+  es: Barcos tumbados unos sobre otros, mástiles como bosques muertos. Un fuego arde en la bodega de un galeón.
+  de: Schiffe, übereinandergestürzt, Masten wie tote Wälder. Im Laderaum einer Galeone brennt ein Feuer.
+  ja: 折り重なる船、枯れ森のような帆柱。ガレオン船の船倉で火が燃えている。
 - fr: Approcher par la plage, à découvert.
+  en: Approach along the beach, in the open.
+  es: Acercarse por la playa, al descubierto.
+  de: Sich offen über den Strand nähern.
+  ja: 浜から堂々と近づく。
 - fr: Une vigie vous voit et sonne la cloche. Ils vous attendent.
+  en: A lookout sees you and rings the bell. They are waiting for you.
+  es: Un vigía te ve y toca la campana. Te están esperando.
+  de: Ein Ausguck sieht dich und läutet die Glocke. Sie erwarten dich.
+  ja: 見張りに見つかり、鐘が鳴る。向こうは待ち構えている。
 - fr: Grimper par les mâts couchés.
+  en: Climb along the fallen masts.
+  es: Trepar por los mástiles caídos.
+  de: Über die umgestürzten Masten klettern.
+  ja: 倒れた帆柱を伝って登る。
 - fr: Vous tombez du ciel au milieu de leur campement. Effet garanti.
+  en: You drop from the sky into the middle of their camp. Guaranteed effect.
+  es: Caes del cielo en medio de su campamento. Efecto garantizado.
+  de: Du fällst vom Himmel mitten in ihr Lager. Wirkung garantiert.
+  ja: 空から野営地のど真ん中に飛び降りる。効果は抜群だ。
 - fr: Chasser les pilleurs.
+  en: Drive out the looters.
+  es: Expulsar a los saqueadores.
+  de: Die Plünderer vertreiben.
+  ja: 荒らし屋を追い出す。
 - fr: « Des héros ! » crie le chef des pilleurs. « Enfin quelqu'un de riche ! »
+  en: “Heroes!” shouts the looters' chief. “Finally, somebody rich!”
+  es: «¡Héroes!», grita el jefe de los saqueadores. «¡Por fin alguien rico!».
+  de: „Helden!“, ruft der Anführer der Plünderer. „Endlich jemand mit Geld!“
+  ja: 「英雄様だ！」と荒らし屋の頭が叫ぶ。「やっと金持ちが来やがった！」
 - fr: Revenir au comptoir de Port-Vérane.
+  en: Return to the Port-Vérane office.
+  es: Volver a la oficina de Port-Vérane.
+  de: Zum Kontor von Port-Vérane zurückkehren.
+  ja: ポール＝ヴェラーヌの支部に戻る。
 - fr: Marée est vert, comme d'habitude. « Bravo. Euh. Excusez-moi. » Il se penche par-dessus le bastingage. Puis il vous paie.
+  en: Marée is green, as usual. “Well done. Er. Excuse me.” He leans over the railing. Then he pays you.
+  es: Marée está verde, como de costumbre. «Bravo. Eh. Disculpa». Se inclina por la borda. Luego te paga.
+  de: Marée ist grün, wie immer. „Bravo. Äh. Entschuldige mich.“ Er beugt sich über die Reling. Dann bezahlt er dich.
+  ja: マレはいつものように青い顔だ。「お見事。ええと。ちょっと失礼」と手すりから身を乗り出し、それから報酬を払ってくれた。
 - fr: Les pontes de la Plage noire
+  en: The Nests of Black Beach
+  es: Los nidos de la Playa negra
+  de: Die Gelege am Schwarzen Strand
+  ja: 黒い浜の産卵地
 - fr: Les crabes des récifs dévorent les œufs des tortues de feu sur la Plage noire. Sans tortues, plus de lampes à huile à Port-Vérane.
+  en: Reef crabs are devouring the eggs of the fire turtles on Black Beach. Without turtles, no more oil lamps in Port-Vérane.
+  es: Los cangrejos de los arrecifes devoran los huevos de las tortugas de fuego en la Playa negra. Sin tortugas, adiós a las lámparas de aceite en Port-Vérane.
+  de: Riffkrabben fressen die Eier der Feuerschildkröten am Schwarzen Strand. Ohne Schildkröten gibt es in Port-Vérane keine Öllampen mehr.
+  ja: 岩礁ガニが黒い浜で炎ガメの卵を食い荒らしている。カメがいなければ、ポール＝ヴェラーヌの油ランプも消える。
 - fr: Aller à la Plage noire.
+  en: Go to Black Beach.
+  es: Ir a la Playa negra.
+  de: Zum Schwarzen Strand gehen.
+  ja: 黒い浜へ行く。
 - fr: Le sable volcanique est chaud sous les pieds. Des nids de tortues, éventrés. Des pinces énormes qui dépassent du sable.
+  en: The volcanic sand is warm underfoot. Turtle nests, torn open. Enormous pincers sticking out of the sand.
+  es: La arena volcánica está caliente bajo los pies. Nidos de tortuga destrozados. Unas pinzas enormes que asoman de la arena.
+  de: Der Vulkansand ist warm unter den Füßen. Aufgerissene Schildkrötennester. Riesige Scheren, die aus dem Sand ragen.
+  ja: 足の下の火山砂が温かい。荒らされたカメの巣。砂から突き出た巨大なはさみ。
 - fr: Creuser près des nids
+  en: Dig near the nests
+  es: Cavar cerca de los nidos
+  de: Bei den Nestern graben
+  ja: 巣のそばを掘る
 - fr: Chasser les crabes.
+  en: Drive off the crabs.
+  es: Ahuyentar a los cangrejos.
+  de: Die Krabben vertreiben.
+  ja: カニを追い払う。
 - fr: Le sable se soulève. Les crabes des récifs sortent, pinces grandes ouvertes.
+  en: The sand heaves. The reef crabs emerge, pincers wide open.
+  es: La arena se levanta. Salen los cangrejos de los arrecifes, con las pinzas bien abiertas.
+  de: Der Sand hebt sich. Die Riffkrabben kommen hervor, die Scheren weit geöffnet.
+  ja: 砂が盛り上がり、岩礁ガニがはさみを大きく開いて現れる。
 - fr: « Les tortues vous remercient, dit Marée. Enfin, elles ne disent rien. Ce sont des tortues. Mais l'intention y est. »
+  en: “The turtles thank you,” says Marée. “Well, they don't say anything. They're turtles. But it's the thought that counts.”
+  es: «Las tortugas te dan las gracias, dice Marée. Bueno, no dicen nada. Son tortugas. Pero la intención es lo que cuenta».
+  de: „Die Schildkröten danken dir“, sagt Marée. „Na ja, sie sagen nichts. Es sind Schildkröten. Aber der Gedanke zählt.“
+  ja: 「カメたちも感謝していますよ」とマレ。「まあ、何も言いませんけど。カメですから。でも気持ちは伝わります」

@@ -1,39 +1,187 @@
 # Textes de content/contrats/chapitre-5.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Diablotins sur le chemin de ronde
+  en: Imps on the Wall Walk
+  es: Diablillos en el camino de ronda
+  de: Teufelchen auf dem Wehrgang
+  ja: 城壁の歩廊の小悪魔
 - fr: Chaque nuit, des nuées de diablotins harcèlent les sentinelles du chemin de ronde. Il faut leur faire passer l'envie.
+  en: Every night, swarms of imps harass the sentries on the wall walk. They need to be put off the idea.
+  es: Cada noche, nubes de diablillos acosan a los centinelas del camino de ronda. Hay que quitarles las ganas.
+  de: Jede Nacht plagen Schwärme von Teufelchen die Wachen auf dem Wehrgang. Man muss ihnen die Lust daran nehmen.
+  ja: 毎晩、小悪魔の群れが歩廊の見張りを悩ませている。二度と来る気が起きないようにしなければ。
 - fr: Monter la garde sur le chemin de ronde.
+  en: Stand guard on the wall walk.
+  es: Montar guardia en el camino de ronda.
+  de: Auf dem Wehrgang Wache halten.
+  ja: 城壁の歩廊で見張りに立つ。
 - fr: La nuit tombe. Les sentinelles allument les braseros, une par une. Au nord, des points rouges dansent dans le noir.
+  en: Night falls. The sentries light the braziers, one by one. To the north, red dots dance in the dark.
+  es: Cae la noche. Los centinelas encienden los braseros, uno a uno. Al norte, unos puntos rojos bailan en la oscuridad.
+  de: Die Nacht bricht herein. Die Wachen entzünden die Feuerschalen, eine nach der anderen. Im Norden tanzen rote Punkte in der Dunkelheit.
+  ja: 夜が来る。見張りが火鉢をひとつずつ灯していく。北の闇で赤い点が踊る。
 - fr: Attendre la nuée
+  en: Wait for the swarm
+  es: Esperar la nube
+  de: Auf den Schwarm warten
+  ja: 群れを待つ
 - fr: Repousser les diablotins.
+  en: Drive off the imps.
+  es: Repeler a los diablillos.
+  de: Die Teufelchen zurückschlagen.
+  ja: 小悪魔を追い払う。
 - fr: La nuée arrive en ricanant, des fourches plein les mains.
+  en: The swarm arrives snickering, pitchforks in every hand.
+  es: La nube llega entre risitas, con las manos llenas de horcas.
+  de: Der Schwarm kommt kichernd an, die Hände voller Forken.
+  ja: 小悪魔たちが三叉を手に、せせら笑いながらやって来る。
 - fr: Revenir au comptoir de Fort-Aube.
+  en: Return to the Fort-Aube office.
+  es: Volver a la oficina de Fort-Aube.
+  de: Zum Kontor von Fort-Aube zurückkehren.
+  ja: フォール＝オーブの支部に戻る。
 - fr: Valka hoche la tête. « Les sentinelles ont dormi deux heures cette nuit. Un luxe. Merci. »
+  en: Valka nods. “The sentries slept two hours last night. A luxury. Thank you.”
+  es: Valka asiente. «Los centinelas han dormido dos horas esta noche. Un lujo. Gracias».
+  de: Valka nickt. „Die Wachen haben heute Nacht zwei Stunden geschlafen. Ein Luxus. Danke.“
+  ja: ヴァルカがうなずく。「昨夜、見張りは二時間眠れた。贅沢なことだ。感謝する」
 - fr: Toucher la récompense
+  en: Collect the reward
+  es: Cobrar la recompensa
+  de: Belohnung abholen
+  ja: 報酬を受け取る
 - fr: La patrouille de la tour de l'est
+  en: The Patrol at the East Tower
+  es: La patrulla de la torre del este
+  de: Die Patrouille am Ostturm
+  ja: 東の塔の巡回隊
 - fr: Une patrouille de la Légion utilise une vieille tour du Mur comme abri. Il faut la déloger avant qu'elle ne s'y installe.
+  en: A Legion patrol is using an old tower of the Wall as a shelter. It must be flushed out before it settles in.
+  es: Una patrulla de la Legión usa una vieja torre del Muro como refugio. Hay que desalojarla antes de que se instale.
+  de: Eine Patrouille der Legion nutzt einen alten Turm des Walls als Unterschlupf. Sie muss vertrieben werden, bevor sie sich dort festsetzt.
+  ja: 軍団の巡回隊が壁の古い塔を隠れ家にしている。居着かれる前に追い出さなければならない。
 - fr: Approcher de la tour de guet.
+  en: Approach the watchtower.
+  es: Acercarse a la torre de vigilancia.
+  de: Sich dem Wachturm nähern.
+  ja: 見張り塔に近づく。
 - fr: De la fumée sort des meurtrières. Quelqu'un fait cuire quelque chose qui sent le soufre.
+  en: Smoke comes out of the arrow slits. Someone is cooking something that smells of sulphur.
+  es: Sale humo de las troneras. Alguien está cocinando algo que huele a azufre.
+  de: Aus den Schießscharten steigt Rauch. Jemand kocht etwas, das nach Schwefel riecht.
+  ja: 狭間から煙が出ている。誰かが硫黄臭い何かを煮ている。
 - fr: Enfumer la tour par le bas.
+  en: Smoke the tower out from below.
+  es: Ahumar la torre desde abajo.
+  de: Den Turm von unten ausräuchern.
+  ja: 下から塔をいぶす。
 - fr: Les légionnaires sortent en toussant, furieux.
+  en: The legionaries come out coughing, furious.
+  es: Los legionarios salen tosiendo, furiosos.
+  de: Die Legionäre kommen hustend und wütend heraus.
+  ja: 軍団兵たちが咳き込みながら、怒って飛び出してくる。
 - fr: Monter par l'extérieur, de pierre en pierre.
+  en: Climb the outside, stone by stone.
+  es: Subir por fuera, piedra a piedra.
+  de: Außen hochklettern, Stein für Stein.
+  ja: 外壁を石伝いによじ登る。
 - fr: Vous tombez sur eux par le toit. Effet de surprise garanti.
+  en: You drop on them through the roof. Surprise guaranteed.
+  es: Caes sobre ellos por el tejado. Sorpresa garantizada.
+  de: Du kommst durchs Dach über sie. Überraschung garantiert.
+  ja: 屋根から飛び降りる。奇襲は大成功だ。
 - fr: Chasser la patrouille.
+  en: Drive out the patrol.
+  es: Expulsar a la patrulla.
+  de: Die Patrouille vertreiben.
+  ja: 巡回隊を追い出す。
 - fr: Les légionnaires forment un mur de boucliers.
+  en: The legionaries form a shield wall.
+  es: Los legionarios forman un muro de escudos.
+  de: Die Legionäre bilden einen Schildwall.
+  ja: 軍団兵が盾の壁を組む。
 - fr: « Une tour de moins pour eux, dit Valka. Il en reste quarante-sept. Revenez demain. »
+  en: “One tower fewer for them,” says Valka. “Forty-seven to go. Come back tomorrow.”
+  es: «Una torre menos para ellos, dice Valka. Quedan cuarenta y siete. Vuelve mañana».
+  de: „Ein Turm weniger für sie“, sagt Valka. „Bleiben noch siebenundvierzig. Komm morgen wieder.“
+  ja: 「奴らの塔がひとつ減った」とヴァルカ。「残り四十七だ。明日も来い」
 - fr: Tête de la Légion
+  en: Head of the Legion
+  es: Cabeza de la Legión
+  de: Haupt der Legion
+  ja: 軍団の頭
 - fr: Un capitaine de la Légion a installé un camp avancé dans la plaine cendrée. Sans lui, ses troupes reculeront.
+  en: A Legion captain has set up a forward camp on the ashen plain. Without him, his troops will fall back.
+  es: Un capitán de la Legión ha instalado un campamento avanzado en la llanura cenicienta. Sin él, sus tropas retrocederán.
+  de: Ein Hauptmann der Legion hat in der Aschenebene ein vorgeschobenes Lager errichtet. Ohne ihn werden seine Truppen zurückweichen.
+  ja: 軍団の隊長が灰の平原に前哨陣地を築いた。隊長さえいなければ、兵は退く。
 - fr: Trouver le camp avancé.
+  en: Find the forward camp.
+  es: Encontrar el campamento avanzado.
+  de: Das vorgeschobene Lager finden.
+  ja: 前哨陣地を見つける。
 - fr: Des tentes noires, des étendards en os, et une grande tente au centre, gardée.
+  en: Black tents, banners of bone, and a large guarded tent in the centre.
+  es: Tiendas negras, estandartes de hueso y una gran tienda en el centro, vigilada.
+  de: Schwarze Zelte, Banner aus Knochen und in der Mitte ein großes, bewachtes Zelt.
+  ja: 黒い天幕、骨の軍旗、そして中央に見張り付きの大きな天幕。
 - fr: S'infiltrer
+  en: Sneak in
+  es: Infiltrarse
+  de: Sich einschleichen
+  ja: 忍び込む
 - fr: Vaincre le capitaine.
+  en: Defeat the captain.
+  es: Vencer al capitán.
+  de: Den Hauptmann besiegen.
+  ja: 隊長を倒す。
 - fr: Le capitaine sort de sa tente, son épée à deux mains sur l'épaule. « Enfin, de la distraction. »
+  en: The captain steps out of his tent, his two-handed sword on his shoulder. “Finally, some entertainment.”
+  es: El capitán sale de su tienda, con la espada a dos manos al hombro. «Por fin, algo de distracción».
+  de: Der Hauptmann tritt aus seinem Zelt, den Zweihänder auf der Schulter. „Endlich etwas Abwechslung.“
+  ja: 両手剣を肩にかついだ隊長が天幕から出てくる。「ようやく退屈しのぎが来たか」
 - fr: Valka plante une épingle sur la carte, là où était le camp. « Ils ont reculé de deux lieues. Excellent. »
+  en: Valka sticks a pin in the map where the camp used to be. “They've fallen back two leagues. Excellent.”
+  es: Valka clava un alfiler en el mapa, donde estaba el campamento. «Han retrocedido dos leguas. Excelente».
+  de: Valka steckt eine Nadel in die Karte, wo das Lager war. „Sie sind zwei Meilen zurückgewichen. Ausgezeichnet.“
+  ja: ヴァルカが陣地のあった場所に針を刺す。「奴らは二里退いた。上出来だ」
 - fr: Le colosse égaré
+  en: The Stray Colossus
+  es: El coloso extraviado
+  de: Der verirrte Koloss
+  ja: はぐれ巨兵
 - fr: Un colosse de siège s'est remis en marche tout seul, près de la Brèche. Personne ne le pousse, mais il avance quand même.
+  en: A siege colossus has started walking again on its own, near the Breach. Nobody is driving it, but it keeps advancing.
+  es: Un coloso de asedio se ha puesto en marcha solo, cerca de la Brecha. Nadie lo empuja, pero avanza igual.
+  de: Ein Belagerungskoloss hat sich nahe der Bresche von selbst wieder in Bewegung gesetzt. Niemand treibt ihn an, aber er marschiert trotzdem.
+  ja: 破口の近くで、攻城巨兵がひとりでに動き出した。誰も押していないのに、前へ進み続けている。
 - fr: Aller à la Brèche.
+  en: Go to the Breach.
+  es: Ir a la Brecha.
+  de: Zur Bresche gehen.
+  ja: 破口へ行く。
 - fr: Le sol tremble à intervalles réguliers. Un pas. Un autre. Le colosse avance vers le Mur, très lentement, les yeux éteints.
+  en: The ground shakes at regular intervals. One step. Another. The colossus advances towards the Wall, very slowly, its eyes dark.
+  es: El suelo tiembla a intervalos regulares. Un paso. Otro. El coloso avanza hacia el Muro, muy despacio, con los ojos apagados.
+  de: Der Boden bebt in gleichmäßigen Abständen. Ein Schritt. Noch einer. Der Koloss schreitet sehr langsam auf den Wall zu, die Augen erloschen.
+  ja: 一定の間をおいて大地が揺れる。一歩。また一歩。巨兵は目の光を失ったまま、ゆっくりと壁へ向かっている。
 - fr: Lui barrer la route
+  en: Block its path
+  es: Cortarle el paso
+  de: Ihm den Weg versperren
+  ja: 行く手をふさぐ
 - fr: Arrêter le colosse.
+  en: Stop the colossus.
+  es: Detener al coloso.
+  de: Den Koloss aufhalten.
+  ja: 巨兵を止める。
 - fr: Ses yeux s'allument quand vous approchez.
+  en: Its eyes light up as you approach.
+  es: Sus ojos se encienden cuando te acercas.
+  de: Seine Augen leuchten auf, als du näher kommst.
+  ja: 近づくと、その目に光が灯る。
 - fr: « Les nains veulent les morceaux, dit Valka. Pour faire des enclumes. » Elle sourit. « Vous voyez ? Rien ne se perd. »
+  en: “The dwarves want the pieces,” says Valka. “To make anvils.” She smiles. “You see? Nothing is wasted.”
+  es: «Los enanos quieren los trozos, dice Valka. Para hacer yunques». Sonríe. «¿Ves? No se desperdicia nada».
+  de: „Die Zwerge wollen die Stücke“, sagt Valka. „Für Ambosse.“ Sie lächelt. „Siehst du? Nichts geht verloren.“
+  ja: 「ドワーフが破片を欲しがっている」とヴァルカ。「金床にするそうだ」彼女は笑う。「な？無駄になるものは何もない」

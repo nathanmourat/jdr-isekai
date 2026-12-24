@@ -1,31 +1,147 @@
 # Textes de content/contrats/chapitre-6.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Les ombres de la Forêt pétrifiée
+  en: The Shades of the Petrified Forest
+  es: Las sombras del Bosque petrificado
+  de: Die Schatten des Versteinerten Waldes
+  ja: 石化した森の影
 - fr: Des ombres du Voile sortent de la Forêt pétrifiée la nuit et rôdent autour du camp. Il faut les renvoyer d'où elles viennent.
+  en: Shades of the Veil come out of the Petrified Forest at night and prowl around the camp. They must be sent back where they came from.
+  es: Unas sombras del Velo salen de noche del Bosque petrificado y merodean en torno al campamento. Hay que devolverlas a donde vinieron.
+  de: Nachts kommen Schatten des Schleiers aus dem Versteinerten Wald und schleichen ums Lager. Man muss sie dorthin zurückschicken, woher sie kamen.
+  ja: 夜ごと石化した森からヴェールの影が現れ、陣営の周りをうろつく。元いた場所へ送り返さなければならない。
 - fr: Entrer dans la Forêt pétrifiée.
+  en: Enter the Petrified Forest.
+  es: Entrar en el Bosque petrificado.
+  de: Den Versteinerten Wald betreten.
+  ja: 石化した森に入る。
 - fr: Des arbres de pierre, figés au milieu d'un vent qui n'existe plus. Entre les troncs, des chuchotements.
+  en: Trees of stone, frozen in the middle of a wind that no longer exists. Between the trunks, whispers.
+  es: Árboles de piedra, congelados en medio de un viento que ya no existe. Entre los troncos, susurros.
+  de: Bäume aus Stein, erstarrt in einem Wind, den es nicht mehr gibt. Zwischen den Stämmen Geflüster.
+  ja: もう存在しない風の中で固まった石の木々。幹の間から、ささやき声。
 - fr: Suivre les chuchotements
+  en: Follow the whispers
+  es: Seguir los susurros
+  de: Dem Geflüster folgen
+  ja: ささやきを追う
 - fr: Renvoyer les ombres.
+  en: Send the shades back.
+  es: Devolver las sombras.
+  de: Die Schatten zurückschicken.
+  ja: 影を送り返す。
 - fr: Les silhouettes violettes se tournent vers vous, toutes ensemble.
+  en: The violet silhouettes turn towards you, all together.
+  es: Las siluetas violetas se vuelven hacia ti, todas a la vez.
+  de: Die violetten Gestalten wenden sich dir zu, alle zugleich.
+  ja: 紫の人影がいっせいにこちらを向く。
 - fr: Revenir au comptoir du Camp de l'Aube.
+  en: Return to the Camp of Dawn office.
+  es: Volver a la oficina del Campamento del Alba.
+  de: Zum Kontor im Lager der Morgenröte zurückkehren.
+  ja: 暁の陣営の支部に戻る。
 - fr: Valka coche une ligne de plus sur sa liste. « Les sentinelles dormiront mieux. Moi aussi. »
+  en: Valka ticks one more line off her list. “The sentries will sleep better. So will I.”
+  es: Valka marca una línea más en su lista. «Los centinelas dormirán mejor. Yo también».
+  de: Valka hakt eine weitere Zeile auf ihrer Liste ab. „Die Wachen werden besser schlafen. Ich auch.“
+  ja: ヴァルカが一覧にまたひとつ印をつける。「見張りもよく眠れるだろう。私もだ」
 - fr: Toucher la récompense
+  en: Collect the reward
+  es: Cobrar la recompensa
+  de: Belohnung abholen
+  ja: 報酬を受け取る
 - fr: Le poste du Col des Soupirs
+  en: The Outpost at the Pass of Sighs
+  es: El puesto del Paso de los Suspiros
+  de: Der Posten am Pass der Seufzer
+  ja: ため息の峠の砦
 - fr: Des gardes d'obsidienne tiennent le Col des Soupirs et coupent la route des convois. Il faut rouvrir le passage.
+  en: Obsidian guards hold the Pass of Sighs and cut off the convoy route. The way must be reopened.
+  es: Unos guardias de obsidiana ocupan el Paso de los Suspiros y cortan la ruta de los convoyes. Hay que reabrir el paso.
+  de: Obsidianwachen halten den Pass der Seufzer und schneiden die Route der Konvois ab. Der Weg muss wieder frei werden.
+  ja: 黒曜石の番兵がため息の峠を押さえ、輸送路を断っている。道を開かなければならない。
 - fr: Approcher du Col des Soupirs.
+  en: Approach the Pass of Sighs.
+  es: Acercarse al Paso de los Suspiros.
+  de: Sich dem Pass der Seufzer nähern.
+  ja: ため息の峠に近づく。
 - fr: Une barricade d'obsidienne en travers du passage. Derrière, des gardes et un prêtre mort qui chante.
+  en: An obsidian barricade across the pass. Behind it, guards and a dead priest, singing.
+  es: Una barricada de obsidiana cruza el paso. Detrás, unos guardias y un sacerdote muerto que canta.
+  de: Eine Obsidianbarrikade quer über dem Durchgang. Dahinter Wachen und ein toter Priester, der singt.
+  ja: 道をふさぐ黒曜石の防塞。その奥に番兵と、歌う死んだ司祭。
 - fr: Attaquer de front.
+  en: Attack head-on.
+  es: Atacar de frente.
+  de: Frontal angreifen.
+  ja: 正面から攻める。
 - fr: Les gardes lèvent leurs hallebardes. Ils vous attendaient.
+  en: The guards raise their halberds. They were expecting you.
+  es: Los guardias alzan sus alabardas. Te esperaban.
+  de: Die Wachen heben ihre Hellebarden. Sie haben dich erwartet.
+  ja: 番兵たちが矛槍を掲げる。待ち構えていたのだ。
 - fr: Escalader la falaise pour les prendre à revers.
+  en: Climb the cliff to take them from behind.
+  es: Escalar el acantilado para sorprenderlos por detrás.
+  de: Die Klippe erklimmen und ihnen in den Rücken fallen.
+  ja: 崖を登って背後を突く。
 - fr: Vous tombez derrière la barricade. Le prêtre arrête de chanter.
+  en: You land behind the barricade. The priest stops singing.
+  es: Caes detrás de la barricada. El sacerdote deja de cantar.
+  de: Du landest hinter der Barrikade. Der Priester hört auf zu singen.
+  ja: 防塞の裏に飛び降りる。司祭が歌うのをやめた。
 - fr: Rouvrir le passage.
+  en: Reopen the pass.
+  es: Reabrir el paso.
+  de: Den Durchgang wieder öffnen.
+  ja: 峠の道を開く。
 - fr: Les gardes d'obsidienne forment les rangs.
+  en: The obsidian guards close ranks.
+  es: Los guardias de obsidiana cierran filas.
+  de: Die Obsidianwachen schließen die Reihen.
+  ja: 黒曜石の番兵が隊列を組む。
 - fr: "« Les convois repassent. Mère Brisac vous remercie : ses oignons arrivent enfin. »"
+  en: "“The convoys are getting through again. Mother Brisac thanks you: her onions are finally arriving.”"
+  es: "«Los convoyes vuelven a pasar. Madre Brisac te da las gracias: por fin llegan sus cebollas»."
+  de: "„Die Konvois kommen wieder durch. Mutter Brisac dankt dir: Endlich treffen ihre Zwiebeln ein.“"
+  ja: 「輸送隊がまた通れるようになった。ブリザック母さんが感謝している。やっと玉ねぎが届くそうだ」
 - fr: Le golem du Lac de lave
+  en: The Golem of the Lake of Lava
+  es: El gólem del Lago de lava
+  de: Der Golem vom Lavasee
+  ja: 溶岩の湖のゴーレム
 - fr: Un golem d'obsidienne s'est échappé de la Citadelle et monte la garde au bord du Lac de lave, sur la route des éclaireurs.
+  en: An obsidian golem has escaped from the Citadel and stands guard on the shore of the Lake of Lava, on the scouts' route.
+  es: Un gólem de obsidiana ha escapado de la Ciudadela y monta guardia a orillas del Lago de lava, en la ruta de los exploradores.
+  de: Ein Obsidiangolem ist aus der Zitadelle entkommen und steht am Ufer des Lavasees Wache, genau auf der Route der Späher.
+  ja: 黒曜石のゴーレムが城塞から逃げ出し、斥候の通り道である溶岩の湖のほとりに立ちはだかっている。
 - fr: Aller au Lac de lave.
+  en: Go to the Lake of Lava.
+  es: Ir al Lago de lava.
+  de: Zum Lavasee gehen.
+  ja: 溶岩の湖へ行く。
 - fr: Au bord du lac, un golem noir, immobile. Les éclaireurs n'osent pas passer.
+  en: On the lakeshore, a black golem, motionless. The scouts dare not pass.
+  es: A orillas del lago, un gólem negro, inmóvil. Los exploradores no se atreven a pasar.
+  de: Am Seeufer ein schwarzer Golem, reglos. Die Späher wagen sich nicht vorbei.
+  ja: 湖のほとりに、動かない黒いゴーレム。斥候たちは通る勇気がない。
 - fr: S'approcher
+  en: Move closer
+  es: Acercarse
+  de: Näher herangehen
+  ja: 近づく
 - fr: Abattre le golem.
+  en: Bring down the golem.
+  es: Abatir al gólem.
+  de: Den Golem niederstrecken.
+  ja: ゴーレムを倒す。
 - fr: La lave se rallume dans ses veines.
+  en: The lava lights up again in its veins.
+  es: La lava vuelve a encenderse en sus venas.
+  de: Die Lava glüht in seinen Adern wieder auf.
+  ja: その筋に再び溶岩が灯る。
 - fr: Valka hoche la tête. « Rang S, travail de rang S. Durna veut les morceaux. Évidemment. »
+  en: Valka nods. “Rank S, rank S work. Durna wants the pieces. Obviously.”
+  es: Valka asiente. «Rango S, trabajo de rango S. Durna quiere los trozos. Evidentemente».
+  de: Valka nickt. „Rang S, Arbeit von Rang S. Durna will die Stücke. Natürlich.“
+  ja: ヴァルカがうなずく。「Sランクは仕事もSランクだな。ドゥルナが破片を欲しがっている。当然だが」

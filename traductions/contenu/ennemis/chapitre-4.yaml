@@ -1,111 +1,547 @@
 # Textes de content/ennemis/chapitre-4.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chauve-souris de lave
+  en: Lava Bat
+  es: Murciélago de lava
+  de: Lavafledermaus
+  ja: 溶岩コウモリ
 - fr: Une chauve-souris noire aux ailes rougeoyantes, qui niche dans les cheminées volcaniques.
+  en: A black bat with glowing red wings that nests in volcanic vents.
+  es: Un murciélago negro de alas al rojo vivo que anida en las chimeneas volcánicas.
+  de: Eine schwarze Fledermaus mit rot glühenden Flügeln, die in Vulkanschloten nistet.
+  ja: 赤く光る翼の黒いコウモリ。火山の噴気孔に巣を作る。
 - fr: Morsure brûlante
+  en: Burning Bite
+  es: Mordisco ardiente
+  de: Brennender Biss
+  ja: 灼熱の牙
 - fr: mord {cible} d'une gueule fumante
+  en: bites {cible} with smoking jaws
+  es: muerde a {cible} con unas fauces humeantes
+  de: beißt {cible} mit rauchendem Maul
+  ja: 煙を吐く口で{cible}に噛みつく
 - fr: Battement de feu
+  en: Fire Flutter
+  es: Aleteo de fuego
+  de: Feuerflattern
+  ja: 炎の羽ばたき
 - fr: souffle des étincelles sur {cible}
+  en: blows sparks at {cible}
+  es: sopla chispas sobre {cible}
+  de: bläst Funken auf {cible}
+  ja: "{cible}に火の粉を吹きつける"
 - fr: Kobold mineur
+  en: Kobold Miner
+  es: Kobold minero
+  de: Kobold-Bergmann
+  ja: コボルド鉱夫
 - fr: Un petit kobold écailleux, casque de mineur et pioche. Il défend « sa » galerie.
+  en: A small scaly kobold with a miner's helmet and a pickaxe. He is defending “his” tunnel.
+  es: Un pequeño kobold escamoso, con casco de minero y pico. Defiende «su» galería.
+  de: Ein kleiner schuppiger Kobold mit Grubenhelm und Spitzhacke. Er verteidigt „seinen“ Stollen.
+  ja: 鉱夫の兜とつるはしの、鱗のある小さなコボルド。「自分の」坑道を守っている。
 - fr: Coup de pioche
+  en: Pickaxe Strike
+  es: Golpe de pico
+  de: Hackenschlag
+  ja: つるはし
 - fr: plante sa pioche dans {cible}
+  en: drives his pickaxe into {cible}
+  es: clava su pico en {cible}
+  de: schlägt seine Spitzhacke in {cible}
+  ja: "{cible}につるはしを打ち込む"
 - fr: Lancer de caillou
+  en: Pebble Throw
+  es: Lanzamiento de piedra
+  de: Steinwurf
+  ja: 石投げ
 - fr: jette un caillou sur {cible}
+  en: throws a pebble at {cible}
+  es: lanza una piedra a {cible}
+  de: wirft einen Stein auf {cible}
+  ja: "{cible}に石を投げる"
 - fr: Éboulement
+  en: Cave-in
+  es: Derrumbe
+  de: Einsturz
+  ja: 落盤
 - fr: Il fait tomber le plafond sur le groupe.
+  en: He brings the ceiling down on the group.
+  es: Hace caer el techo sobre el grupo.
+  de: Er lässt die Decke auf die Gruppe stürzen.
+  ja: 天井を全員の上に崩す。
 - fr: Gelée de magma
+  en: Magma Jelly
+  es: Gelatina de magma
+  de: Magmaglibber
+  ja: マグマゼリー
 - fr: Une gelée de roche fondue, brûlante, qui laisse des traces noires derrière elle.
+  en: A burning jelly of molten rock that leaves black trails behind it.
+  es: Una gelatina de roca fundida, ardiente, que deja huellas negras a su paso.
+  de: Ein brennender Glibber aus geschmolzenem Gestein, der schwarze Spuren hinterlässt.
+  ja: 溶けた岩でできた灼熱のゼリー。通った跡が黒く焦げる。
 - fr: Éclaboussure de magma
+  en: Magma Splash
+  es: Salpicadura de magma
+  de: Magmaspritzer
+  ja: マグマの飛沫
 - fr: éclabousse {cible} de roche fondue
+  en: splashes {cible} with molten rock
+  es: salpica a {cible} con roca fundida
+  de: bespritzt {cible} mit geschmolzenem Gestein
+  ja: 溶けた岩を{cible}に浴びせる
 - fr: Engloutissement
+  en: Engulf
+  es: Engullimiento
+  de: Umschließen
+  ja: まとわりつき
 - fr: s'étale sur les pieds de {cible}
+  en: spreads over {cible}'s feet
+  es: se extiende sobre los pies de {cible}
+  de: breitet sich über die Füße von {cible} aus
+  ja: "{cible}の足元に広がる"
 - fr: Coulée
+  en: Lava Gush
+  es: Colada
+  de: Erguss
+  ja: 奔流
 - fr: Une coulée brûlante.
+  en: A burning flow.
+  es: Una colada ardiente.
+  de: Ein glühender Strom.
+  ja: 灼熱の流れ。
 - fr: Salamandre de forge
+  en: Forge Salamander
+  es: Salamandra de forja
+  de: Schmiedesalamander
+  ja: 鍛冶場のサラマンダー
 - fr: Un lézard des forges, queue enflammée, qui crache du feu quand on l'énerve. Il est toujours énervé.
+  en: A forge lizard with a flaming tail that spits fire when annoyed. It is always annoyed.
+  es: Un lagarto de las forjas, de cola en llamas, que escupe fuego cuando lo enfadan. Siempre está enfadado.
+  de: Eine Schmiedeechse mit brennendem Schwanz, die Feuer spuckt, wenn man sie reizt. Sie ist immer gereizt.
+  ja: 尾が燃える鍛冶場のトカゲ。怒ると火を吐く。いつも怒っている。
 - fr: Crocs de braise
+  en: Ember Fangs
+  es: Colmillos de brasa
+  de: Glutfänge
+  ja: 熾火の牙
 - fr: mord {cible}
+  en: bites {cible}
+  es: muerde a {cible}
+  de: beißt {cible}
+  ja: "{cible}に噛みつく"
 - fr: Coup de queue enflammée
+  en: Flaming Tail Swipe
+  es: Coletazo en llamas
+  de: Flammender Schwanzhieb
+  ja: 炎の尾
 - fr: fouette {cible} de sa queue en feu
+  en: whips {cible} with its burning tail
+  es: azota a {cible} con su cola en llamas
+  de: peitscht {cible} mit seinem brennenden Schwanz
+  ja: 燃える尾で{cible}を打つ
 - fr: Crachat de feu
+  en: Fire Spit
+  es: Escupitajo de fuego
+  de: Feuerspucken
+  ja: 火吐き
 - fr: Un jet de flammes sur tout le groupe.
+  en: A jet of flames over the whole group.
+  es: Un chorro de llamas sobre todo el grupo.
+  de: Ein Flammenstrahl über der ganzen Gruppe.
+  ja: 炎の噴射が全員を襲う。
 - fr: Golem de granite
+  en: Granite Golem
+  es: Gólem de granito
+  de: Granitgolem
+  ja: 花崗岩のゴーレム
 - fr: Un golem nain de granite, une rune bleue sur le torse. Il garde les Mille Marches depuis des siècles.
+  en: A dwarven granite golem with a blue rune on its chest. It has guarded the Thousand Steps for centuries.
+  es: Un gólem enano de granito, con una runa azul en el torso. Guarda los Mil Escalones desde hace siglos.
+  de: Ein zwergischer Granitgolem mit einer blauen Rune auf der Brust. Seit Jahrhunderten bewacht er die Tausend Stufen.
+  ja: 胸に青いルーンを持つドワーフの花崗岩のゴーレム。何百年も千の階を守っている。
 - fr: Poing de granite
+  en: Granite Fist
+  es: Puño de granito
+  de: Granitfaust
+  ja: 花崗岩の拳
 - fr: abat un poing de pierre sur {cible}
+  en: brings a stone fist down on {cible}
+  es: descarga un puño de piedra sobre {cible}
+  de: lässt eine Steinfaust auf {cible} niedersausen
+  ja: "{cible}に石の拳を振り下ろす"
 - fr: Balayage
+  en: Sweep
+  es: Barrido
+  de: Rundumschlag
+  ja: なぎ払い
 - fr: balaie {cible} d'un revers
+  en: sweeps {cible} with a backhand
+  es: barre a {cible} de un revés
+  de: fegt {cible} mit dem Handrücken weg
+  ja: 腕の一振りで{cible}をなぎ払う
 - fr: Le Gardien des Mille Marches
+  en: The Guardian of the Thousand Steps
+  es: El Guardián de los Mil Escalones
+  de: Der Wächter der Tausend Stufen
+  ja: 千の階の守護者
 - fr: Un colosse de bronze et de runes, assis au sommet de la millième marche. Il pose une question à chaque visiteur. Il n'aime pas les réponses.
+  en: A colossus of bronze and runes, seated at the top of the thousandth step. It asks every visitor a question. It does not like the answers.
+  es: Un coloso de bronce y runas, sentado en lo alto del milésimo escalón. Hace una pregunta a cada visitante. No le gustan las respuestas.
+  de: Ein Koloss aus Bronze und Runen, der oben auf der tausendsten Stufe sitzt. Er stellt jedem Besucher eine Frage. Die Antworten gefallen ihm nicht.
+  ja: 千段目の頂に座る、青銅とルーンの巨像。訪れる者に必ずひとつ問いかける。答えは気に入らない。
 - fr: Marteau de bronze
+  en: Bronze Hammer
+  es: Martillo de bronce
+  de: Bronzehammer
+  ja: 青銅の槌
 - fr: abat un marteau runique sur {cible}
+  en: brings a runic hammer down on {cible}
+  es: descarga un martillo rúnico sobre {cible}
+  de: lässt einen Runenhammer auf {cible} niedersausen
+  ja: "{cible}にルーンの槌を振り下ろす"
 - fr: Rune de foudre
+  en: Lightning Rune
+  es: Runa de rayo
+  de: Blitzrune
+  ja: 雷のルーン
 - fr: frappe {cible} d'une rune crépitante
+  en: strikes {cible} with a crackling rune
+  es: golpea a {cible} con una runa crepitante
+  de: trifft {cible} mit einer knisternden Rune
+  ja: はぜるルーンで{cible}を打つ
 - fr: Onde runique
+  en: Runic Wave
+  es: Onda rúnica
+  de: Runenwelle
+  ja: ルーンの波動
 - fr: "Toutes les runes s'allument : la foudre frappe le groupe."
+  en: "All the runes light up: lightning strikes the group."
+  es: "Todas las runas se encienden: el rayo golpea al grupo."
+  de: "Alle Runen leuchten auf: Der Blitz trifft die Gruppe."
+  ja: すべてのルーンが輝き、雷が全員を打つ。
 - fr: Réparation runique
+  en: Runic Repair
+  es: Reparación rúnica
+  de: Runenreparatur
+  ja: ルーンの修復
 - fr: Les runes recousent le bronze.
+  en: The runes knit the bronze back together.
+  es: Las runas recosen el bronce.
+  de: Die Runen fügen die Bronze wieder zusammen.
+  ja: ルーンが青銅を縫い合わせる。
 - fr: Crabe des récifs
+  en: Reef Crab
+  es: Cangrejo de los arrecifes
+  de: Riffkrabbe
+  ja: 岩礁ガニ
 - fr: Un gros crabe rouge couvert de coquillages, aux pinces capables de briser une ancre.
+  en: A big red crab covered in shells, with pincers that can snap an anchor.
+  es: Un gran cangrejo rojo cubierto de conchas, con pinzas capaces de partir un ancla.
+  de: Eine große rote, mit Muscheln bedeckte Krabbe, deren Scheren einen Anker zerbrechen können.
+  ja: 貝殻だらけの大きな赤いカニ。はさみは錨さえ砕く。
 - fr: Pince
+  en: Pincer
+  es: Pinza
+  de: Schere
+  ja: はさみ
 - fr: serre {cible} dans sa pince
+  en: crushes {cible} in its pincer
+  es: aprieta a {cible} con su pinza
+  de: quetscht {cible} in seiner Schere
+  ja: 大きなはさみで{cible}を締めつける
 - fr: Carapace
+  en: Shell
+  es: Caparazón
+  de: Panzer
+  ja: 甲羅
 - fr: charge {cible} carapace en avant
+  en: charges {cible} shell first
+  es: embiste a {cible} con el caparazón por delante
+  de: rammt {cible} mit dem Panzer voran
+  ja: 甲羅を前に{cible}へ突進する
 - fr: Pirate de Port-Vérane
+  en: Pirate of Port-Vérane
+  es: Pirata de Port-Vérane
+  de: Pirat aus Port-Vérane
+  ja: ポール＝ヴェラーヌの海賊
 - fr: Un pirate en chemise rayée, sabre d'abordage et sourire édenté.
+  en: A pirate in a striped shirt, with a cutlass and a toothless grin.
+  es: Un pirata de camisa a rayas, sable de abordaje y sonrisa desdentada.
+  de: Ein Pirat im Streifenhemd mit Entermesser und zahnlosem Grinsen.
+  ja: 縞のシャツに舶刀、歯の抜けた笑顔の海賊。
 - fr: Sabre d'abordage
+  en: Cutlass
+  es: Sable de abordaje
+  de: Entermesser
+  ja: 舶刀
 - fr: taillade {cible} de son sabre
+  en: slashes {cible} with his cutlass
+  es: da un tajo a {cible} con su sable
+  de: schlitzt {cible} mit seinem Säbel auf
+  ja: 刀で{cible}を斬りつける
 - fr: Coup de crosse
+  en: Butt Strike
+  es: Culatazo
+  de: Kolbenhieb
+  ja: 銃床打ち
 - fr: assomme presque {cible} d'un coup de crosse
+  en: almost knocks {cible} out with a butt strike
+  es: casi deja sin sentido a {cible} de un culatazo
+  de: schlägt {cible} mit dem Kolben fast bewusstlos
+  ja: 台尻で{cible}を気絶させかける
 - fr: Pirate noyé
+  en: Drowned Pirate
+  es: Pirata ahogado
+  de: Ertrunkener Pirat
+  ja: 溺れた海賊
 - fr: Un squelette de pirate couvert de coquillages, bandeau rouge et sabre rouillé. Il ne sait pas qu'il est mort.
+  en: A pirate skeleton covered in shells, with a red headband and a rusty cutlass. He does not know he is dead.
+  es: Un esqueleto de pirata cubierto de conchas, con pañuelo rojo y sable oxidado. No sabe que está muerto.
+  de: Ein Piratenskelett voller Muscheln, mit rotem Stirnband und rostigem Säbel. Er weiß nicht, dass er tot ist.
+  ja: 貝殻に覆われた海賊の骸骨。赤い鉢巻きに錆びた刀。自分が死んだことを知らない。
 - fr: Sabre rouillé
+  en: Rusty Cutlass
+  es: Sable oxidado
+  de: Rostiger Säbel
+  ja: 錆びた刀
 - fr: taillade {cible} d'un sabre rongé de sel
+  en: slashes {cible} with a salt-eaten cutlass
+  es: da un tajo a {cible} con un sable roído por la sal
+  de: schlitzt {cible} mit einem salzzerfressenen Säbel auf
+  ja: 塩に蝕まれた刀で{cible}を斬りつける
 - fr: Étreinte des noyés
+  en: Embrace of the Drowned
+  es: Abrazo de los ahogados
+  de: Umarmung der Ertrunkenen
+  ja: 溺死者の抱擁
 - fr: agrippe {cible} de ses doigts d'os
+  en: grabs {cible} with bony fingers
+  es: agarra a {cible} con sus dedos de hueso
+  de: packt {cible} mit knöchernen Fingern
+  ja: 骨の指で{cible}をつかむ
 - fr: Chant des noyés
+  en: Song of the Drowned
+  es: Canto de los ahogados
+  de: Gesang der Ertrunkenen
+  ja: 溺死者の歌
 - fr: Un chant qui glace le sang.
+  en: A song that chills the blood.
+  es: Un canto que hiela la sangre.
+  de: Ein Gesang, der das Blut gefrieren lässt.
+  ja: 血も凍る歌。
 - fr: Jeune wyrm
+  en: Young Wyrm
+  es: Wyrm joven
+  de: Junger Wyrm
+  ja: 若いワーム
 - fr: Un jeune dragon des brumes, ailes membraneuses, souffle de feu. Rendu fou par la disparition de son œuf.
+  en: A young mist dragon with membranous wings and fiery breath. Driven mad by the loss of its egg.
+  es: Un joven dragón de las brumas, alas membranosas, aliento de fuego. Enloquecido por la desaparición de su huevo.
+  de: Ein junger Nebeldrache mit Hautflügeln und Feueratem. Wahnsinnig geworden, weil sein Ei verschwunden ist.
+  ja: 膜の翼と炎の息を持つ霧の若竜。卵を失い、正気をなくしている。
 - fr: Griffes
+  en: Claws
+  es: Garras
+  de: Krallen
+  ja: 爪
 - fr: lacère {cible} de ses griffes
+  en: slashes {cible} with its claws
+  es: lacera a {cible} con sus garras
+  de: zerfetzt {cible} mit seinen Krallen
+  ja: 爪で{cible}を引き裂く
 - fr: Morsure de braise
+  en: Ember Bite
+  es: Mordisco de brasa
+  de: Glutbiss
+  ja: 熾火の噛みつき
 - fr: mord {cible} d'une gueule ardente
+  en: bites {cible} with blazing jaws
+  es: muerde a {cible} con unas fauces ardientes
+  de: beißt {cible} mit glühendem Maul
+  ja: 燃える口で{cible}に噛みつく
 - fr: Souffle du wyrm
+  en: Wyrm's Breath
+  es: Aliento del wyrm
+  de: Wyrmatem
+  ja: ワームの息吹
 - fr: Un souffle de flammes sur tout le groupe.
+  en: A breath of flames over the whole group.
+  es: Un aliento de llamas sobre todo el grupo.
+  de: Ein Flammenatem über der ganzen Gruppe.
+  ja: 炎の息が全員を襲う。
 - fr: Chasseur de dragons
+  en: Dragon Hunter
+  es: Cazador de dragones
+  de: Drachenjäger
+  ja: 竜狩り
 - fr: "Mercenaire de la Concorde équipé pour chasser les dragons : filet lesté, harpon, armure ignifugée."
+  en: "A mercenary of the Concord equipped for hunting dragons: weighted net, harpoon, fireproof armour."
+  es: "Mercenario de la Concordia equipado para cazar dragones: red lastrada, arpón, armadura ignífuga."
+  de: "Söldner der Konkordia, ausgerüstet für die Drachenjagd: beschwertes Netz, Harpune, feuerfeste Rüstung."
+  ja: 竜狩りの装備をした協和会の傭兵。重り付きの網、銛、耐火の鎧。
 - fr: Harpon
+  en: Harpoon
+  es: Arpón
+  de: Harpune
+  ja: 銛
 - fr: lance un harpon sur {cible}
+  en: throws a harpoon at {cible}
+  es: lanza un arpón a {cible}
+  de: wirft eine Harpune auf {cible}
+  ja: "{cible}に銛を投げる"
 - fr: Filet lesté
+  en: Weighted Net
+  es: Red lastrada
+  de: Beschwertes Netz
+  ja: 重り付きの網
 - fr: jette un filet sur {cible}
+  en: throws a net over {cible}
+  es: lanza una red sobre {cible}
+  de: wirft ein Netz über {cible}
+  ja: "{cible}に網を投げる"
 - fr: Immobilise la cible.
+  en: Immobilises the target.
+  es: Inmoviliza al objetivo.
+  de: Hält das Ziel fest.
+  ja: 対象の動きを封じる。
 - fr: Orlen Vask, chasseur de dragons
+  en: Orlen Vask, Dragon Hunter
+  es: Orlen Vask, cazador de dragones
+  de: Orlen Vask, Drachenjäger
+  ja: 竜狩りオルレン・ヴァスク
 - fr: Le capitaine des mercenaires de la Concorde est revenu. Il vend maintenant des œufs de dragon au plus offrant.
+  en: The captain of the Concord's mercenaries is back. He now sells dragon eggs to the highest bidder.
+  es: El capitán de los mercenarios de la Concordia ha vuelto. Ahora vende huevos de dragón al mejor postor.
+  de: Der Hauptmann der Söldner der Konkordia ist zurück. Jetzt verkauft er Dracheneier an den Meistbietenden.
+  ja: 協和会の傭兵隊長が帰ってきた。今は竜の卵を最高値をつけた者に売っている。
 - fr: Lance-harpon
+  en: Harpoon Launcher
+  es: Lanzaarpones
+  de: Harpunenwerfer
+  ja: 銛撃ち機
 - fr: tire un harpon sur {cible}
+  en: fires a harpoon at {cible}
+  es: dispara un arpón a {cible}
+  de: schießt eine Harpune auf {cible}
+  ja: "{cible}に銛を撃ち込む"
 - fr: Fendoir doré
+  en: Golden Cleaver
+  es: Hendedora dorada
+  de: Goldener Spalter
+  ja: 金の大鉈
 - fr: abat son fendoir sur {cible}
+  en: brings his cleaver down on {cible}
+  es: descarga su hendedora sobre {cible}
+  de: lässt seinen Spalter auf {cible} niedersausen
+  ja: "{cible}に大鉈を振り下ろす"
 - fr: Ordre de chasse
+  en: Order to Hunt
+  es: Orden de caza
+  de: Jagdbefehl
+  ja: 狩りの命令
 - fr: Ses chasseurs frappent plus fort.
+  en: His hunters hit harder.
+  es: Sus cazadores golpean más fuerte.
+  de: Seine Jäger schlagen härter zu.
+  ja: 配下の狩人の攻撃が強くなる。
 - fr: Harpon empoisonné
+  en: Poisoned Harpoon
+  es: Arpón envenenado
+  de: Vergiftete Harpune
+  ja: 毒の銛
 - fr: Un harpon trempé dans du venin de scorpion.
+  en: A harpoon dipped in scorpion venom.
+  es: Un arpón mojado en veneno de escorpión.
+  de: Eine in Skorpiongift getauchte Harpune.
+  ja: サソリの毒に浸した銛。
 - fr: Soldat de la Légion
+  en: Legion Soldier
+  es: Soldado de la Legión
+  de: Soldat der Legion
+  ja: 軍団の兵士
 - fr: Un soldat de la Légion Cendrée en armure noire, envoyé pour ramener une déserteuse.
+  en: A soldier of the Ashen Legion in black armour, sent to bring back a deserter.
+  es: Un soldado de la Legión Cenicienta con armadura negra, enviado para traer de vuelta a una desertora.
+  de: Ein Soldat der Aschenlegion in schwarzer Rüstung, ausgesandt, um eine Deserteurin zurückzuholen.
+  ja: 黒い鎧をまとった灰の軍団の兵士。脱走兵の女を連れ戻すために送られた。
 - fr: Lame noire
+  en: Black Blade
+  es: Hoja negra
+  de: Schwarze Klinge
+  ja: 黒い刃
 - fr: taille {cible} d'une lame noire
+  en: slashes {cible} with a black blade
+  es: corta a {cible} con una hoja negra
+  de: schlitzt {cible} mit einer schwarzen Klinge auf
+  ja: 黒い刃で{cible}を斬る
 - fr: Coup de bouclier
+  en: Shield Bash
+  es: Golpe de escudo
+  de: Schildstoß
+  ja: 盾打ち
 - fr: frappe {cible} de son bouclier
+  en: strikes {cible} with his shield
+  es: golpea a {cible} con su escudo
+  de: schlägt {cible} mit seinem Schild
+  ja: 盾で{cible}を打つ
 - fr: Nuée de chauves-souris de lave
+  en: Swarm of Lava Bats
+  es: Nube de murciélagos de lava
+  de: Schwarm von Lavafledermäusen
+  ja: 溶岩コウモリの群れ
 - fr: Les kobolds de la galerie
+  en: The Kobolds of the Tunnel
+  es: Los kobolds de la galería
+  de: Die Kobolde des Stollens
+  ja: 坑道のコボルド
 - fr: Gelées de magma
+  en: Magma Jellies
+  es: Gelatinas de magma
+  de: Magmaglibber
+  ja: マグマゼリーの群れ
 - fr: Salamandres de forge
+  en: Forge Salamanders
+  es: Salamandras de forja
+  de: Schmiedesalamander
+  ja: 鍛冶場のサラマンダーの群れ
 - fr: Les gardiens de granite
+  en: The Granite Guardians
+  es: Los guardianes de granito
+  de: Die Granitwächter
+  ja: 花崗岩の守護者
 - fr: Les salamandres des Marches
+  en: The Salamanders of the Steps
+  es: Las salamandras de los Escalones
+  de: Die Salamander der Stufen
+  ja: 千の階のサラマンダー
 - fr: Les crabes du récif
+  en: The Crabs of the Reef
+  es: Los cangrejos del arrecife
+  de: Die Krabben des Riffs
+  ja: 岩礁のカニたち
 - fr: Abordage !
+  en: Boarding!
+  es: ¡Al abordaje!
+  de: Entern!
+  ja: 斬り込みだ！
 - fr: L'équipage noyé
+  en: The Drowned Crew
+  es: La tripulación ahogada
+  de: Die ertrunkene Mannschaft
+  ja: 溺れた船乗りたち
 - fr: Les jeunes wyrms
+  en: The Young Wyrms
+  es: Los wyrms jóvenes
+  de: Die jungen Wyrms
+  ja: 若いワームたち
 - fr: Les chasseurs de dragons
+  en: The Dragon Hunters
+  es: Los cazadores de dragones
+  de: Die Drachenjäger
+  ja: 竜狩りの一団
 - fr: Les chasseurs de la Légion
+  en: The Legion's Hunters
+  es: Los cazadores de la Legión
+  de: Die Jäger der Legion
+  ja: 軍団の追っ手

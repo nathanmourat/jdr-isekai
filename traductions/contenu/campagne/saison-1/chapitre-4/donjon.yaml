@@ -1,6 +1,10 @@
 # Textes de content/campagne/saison-1/chapitre-4/donjon.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Les Mille Marches
+  en: The Thousand Steps
+  es: Los Mil Escalones
+  de: Die Tausend Stufen
+  ja: 千の階
 - fr: Des marches taillées dans le granite, usées au centre par des milliers de pas. Sur chaque palier, une statue de roi nain vous regarde descendre.
 - fr: "Deux statues descendent de leur socle. Leurs yeux s'allument : des runes rouges, qui ne reconnaissent pas votre visage."
 - fr: Le coffre d'un éclaireur nain, mort ici il y a longtemps. Sa lanterne brûle encore.

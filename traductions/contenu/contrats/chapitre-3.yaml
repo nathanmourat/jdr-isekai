@@ -1,42 +1,202 @@
 # Textes de content/contrats/chapitre-3.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Loups de brume à la lisière
+  en: Mist Wolves at the Edge
+  es: Lobos de bruma en la linde
+  de: Nebelwölfe am Waldrand
+  ja: 森の端の霧の狼
 - fr: Des loups de brume attaquent les bûcherons qui travaillent à la lisière.
+  en: Mist wolves are attacking the woodcutters working at the forest's edge.
+  es: Unos lobos de bruma atacan a los leñadores que trabajan en la linde.
+  de: Nebelwölfe greifen die Holzfäller an, die am Waldrand arbeiten.
+  ja: 森の端で働く木こりを霧の狼が襲っている。
 - fr: Aller à la lisière de Sylvenoire.
+  en: Go to the edge of Sylvenoire.
+  es: Ir a la linde de Sylvenoire.
+  de: Zum Waldrand von Sylvenoire gehen.
+  ja: シルヴェノワールの森の端へ行く。
 - fr: Des haches abandonnées, des arbres à moitié coupés. Les bûcherons ont fui en laissant tout.
+  en: Abandoned axes, half-cut trees. The woodcutters fled and left everything behind.
+  es: Hachas abandonadas, árboles a medio cortar. Los leñadores huyeron dejándolo todo.
+  de: Zurückgelassene Äxte, halb gefällte Bäume. Die Holzfäller sind geflohen und haben alles stehen lassen.
+  ja: 捨てられた斧、切りかけの木。木こりたちはすべてを置いて逃げた。
 - fr: Attendre la brume
+  en: Wait for the mist
+  es: Esperar la bruma
+  de: Auf den Nebel warten
+  ja: 霧を待つ
 - fr: Repousser les loups de brume.
+  en: Drive off the mist wolves.
+  es: Repeler a los lobos de bruma.
+  de: Die Nebelwölfe zurückschlagen.
+  ja: 霧の狼を追い払う。
 - fr: La brume monte. Des yeux blancs s'allument.
+  en: The mist rises. White eyes light up.
+  es: Sube la bruma. Se encienden unos ojos blancos.
+  de: Der Nebel steigt. Weiße Augen leuchten auf.
+  ja: 霧が立ちこめる。白い目がいくつも灯る。
 - fr: Revenir au Relais de la Guilde.
+  en: Return to the Guild Relay.
+  es: Volver al Puesto del Gremio.
+  de: Zum Gildenposten zurückkehren.
+  ja: ギルド連絡所に戻る。
 - fr: Orsa note la prime dans son registre. « Les elfes diront que c'est la faute des bûcherons. Ils auront à moitié raison. »
+  en: Orsa notes the bounty in her register. “The elves will say it's the woodcutters' fault. They'll be half right.”
+  es: Orsa anota la recompensa en su registro. «Los elfos dirán que es culpa de los leñadores. Tendrán la mitad de razón».
+  de: Orsa trägt die Prämie in ihr Register ein. „Die Elfen werden sagen, die Holzfäller seien schuld. Sie werden zur Hälfte recht haben.“
+  ja: オルサが帳簿に報奨金を書き込む。「エルフは木こりのせいだと言うだろうね。半分は当たりさ」
 - fr: Toucher la récompense
+  en: Collect the reward
+  es: Cobrar la recompensa
+  de: Belohnung abholen
+  ja: 報酬を受け取る
 - fr: Spores dans le marais
+  en: Spores in the Marsh
+  es: Esporas en la marisma
+  de: Sporen im Sumpf
+  ja: 沼の胞子
 - fr: Un cercle de champignons vénéneux s'étend dans le Marais de brume. Il faut le détruire avant les pluies.
+  en: A circle of poisonous mushrooms is spreading in the Misty Marsh. It must be destroyed before the rains.
+  es: Un círculo de setas venenosas se extiende por la Marisma de bruma. Hay que destruirlo antes de las lluvias.
+  de: Ein Kreis von Giftpilzen breitet sich im Nebelsumpf aus. Er muss vor den Regenfällen zerstört werden.
+  ja: 霧の沼に毒キノコの輪が広がっている。雨の前に壊さなければならない。
 - fr: Traverser le Marais de brume.
+  en: Cross the Misty Marsh.
+  es: Cruzar la Marisma de bruma.
+  de: Den Nebelsumpf durchqueren.
+  ja: 霧の沼を渡る。
 - fr: L'eau noire arrive aux genoux. Des chapeaux violets dépassent de la brume.
+  en: The black water comes up to your knees. Violet caps poke out of the mist.
+  es: El agua negra llega a las rodillas. Unos sombreros violetas asoman entre la bruma.
+  de: Das schwarze Wasser reicht bis zu den Knien. Violette Hüte ragen aus dem Nebel.
+  ja: 黒い水は膝まで届く。霧の中から紫の傘がのぞいている。
 - fr: Avancer avec un linge humide sur le visage.
+  en: Advance with a damp cloth over your face.
+  es: Avanzar con un paño húmedo en la cara.
+  de: Mit einem feuchten Tuch vor dem Gesicht vorangehen.
+  ja: 湿った布を顔に当てて進む。
 - fr: Les spores vous piquent les yeux, mais pas les poumons.
+  en: The spores sting your eyes, but not your lungs.
+  es: Las esporas te pican en los ojos, pero no en los pulmones.
+  de: Die Sporen brennen in den Augen, aber nicht in der Lunge.
+  ja: 胞子は目にしみるが、肺には入らない。
 - fr: Allumer des torches pour éloigner les spores.
+  en: Light torches to keep the spores away.
+  es: Encender antorchas para alejar las esporas.
+  de: Fackeln anzünden, um die Sporen fernzuhalten.
+  ja: たいまつを灯して胞子を遠ざける。
 - fr: Les champignons reculent devant le feu. Pour l'instant.
+  en: The mushrooms shrink from the fire. For now.
+  es: Las setas retroceden ante el fuego. Por ahora.
+  de: Die Pilze weichen vor dem Feuer zurück. Vorerst.
+  ja: キノコが火を避けて退く。今のところは。
 - fr: Détruire le cercle de champignons.
+  en: Destroy the mushroom circle.
+  es: Destruir el círculo de setas.
+  de: Den Pilzkreis zerstören.
+  ja: キノコの輪を破壊する。
 - fr: Au centre du cercle, les plus gros champignons se lèvent sur des pattes de racines.
+  en: At the centre of the circle, the biggest mushrooms rise on legs made of roots.
+  es: En el centro del círculo, las setas más grandes se levantan sobre patas de raíces.
+  de: In der Mitte des Kreises erheben sich die größten Pilze auf Wurzelbeinen.
+  ja: 輪の中心で、いちばん大きなキノコが根の足で立ち上がる。
 - fr: Orsa vous tend une serviette. « Vous sentez le marais. Payés quand même. »
+  en: Orsa hands you a towel. “You smell of marsh. You still get paid.”
+  es: Orsa te tiende una toalla. «Hueles a pantano. Se te paga igual».
+  de: Orsa reicht dir ein Handtuch. „Du riechst nach Sumpf. Bezahlt wirst du trotzdem.“
+  ja: オルサがタオルを差し出す。「沼の臭いがするよ。それでも金は払うけどね」
 - fr: Éclaireurs de la Légion
+  en: Legion Scouts
+  es: Exploradores de la Legión
+  de: Späher der Legion
+  ja: 軍団の斥候隊
 - fr: Des éclaireurs de la Légion Cendrée ont été vus près du Bois des Feux follets. La Reine paie pour leurs têtes… enfin, pour leur départ.
+  en: Scouts of the Ashen Legion have been seen near the Will-o'-the-Wisp Wood. The Queen is paying for their heads… well, for their departure.
+  es: Se han visto exploradores de la Legión Cenicienta cerca del Bosque de los Fuegos fatuos. La Reina paga por sus cabezas… bueno, por su marcha.
+  de: Späher der Aschenlegion wurden beim Irrlichterwald gesehen. Die Königin zahlt für ihre Köpfe … nun ja, für ihren Abzug.
+  ja: 鬼火の森の近くで灰の軍団の斥候が目撃された。女王は彼らの首に……いや、退去に報酬を出すという。
 - fr: Trouver les traces des éclaireurs.
+  en: Find the scouts' tracks.
+  es: Encontrar el rastro de los exploradores.
+  de: Die Spuren der Späher finden.
+  ja: 斥候の痕跡を見つける。
 - fr: Des brindilles cassées, des traces de bottes ferrées, une odeur de cendre.
+  en: Broken twigs, hobnailed boot prints, a smell of ash.
+  es: Ramitas rotas, huellas de botas claveteadas, olor a ceniza.
+  de: Zerbrochene Zweige, Abdrücke genagelter Stiefel, Aschengeruch.
+  ja: 折れた小枝、鋲を打った靴の跡、灰の匂い。
 - fr: Les suivre à la trace.
+  en: Track them.
+  es: Seguirles el rastro.
+  de: Ihrer Fährte folgen.
+  ja: 足跡を追跡する。
 - fr: Les traces mènent à un camp caché sous les fougères.
+  en: The tracks lead to a camp hidden beneath the ferns.
+  es: Las huellas llevan a un campamento oculto bajo los helechos.
+  de: Die Spuren führen zu einem unter Farnen versteckten Lager.
+  ja: 跡をたどると、シダの下に隠された陣地に着く。
 - fr: Demander aux feux follets.
+  en: Ask the will-o'-the-wisps.
+  es: Preguntar a los fuegos fatuos.
+  de: Die Irrlichter fragen.
+  ja: 鬼火に尋ねる。
 - fr: Une lumière bleue vous conduit, en dansant, droit vers le camp.
+  en: A blue light leads you, dancing, straight to the camp.
+  es: Una luz azul te guía, bailando, derecho al campamento.
+  de: Ein blaues Licht führt dich tanzend geradewegs zum Lager.
+  ja: 青い光が踊りながら、まっすぐ陣地へ導いてくれる。
 - fr: Chasser les éclaireurs.
+  en: Drive out the scouts.
+  es: Expulsar a los exploradores.
+  de: Die Späher vertreiben.
+  ja: 斥候を追い出す。
 - fr: Les éclaireurs se lèvent d'un bond autour du feu.
+  en: The scouts leap up around the fire.
+  es: Los exploradores se levantan de un salto en torno al fuego.
+  de: Die Späher springen rund ums Feuer auf.
+  ja: 焚き火を囲んでいた斥候たちが飛び起きる。
 - fr: Orsa siffle. « Rang C, et déjà des démons. Rowena va être jalouse. »
+  en: Orsa whistles. “Rank C, and demons already. Rowena is going to be jealous.”
+  es: Orsa silba. «Rango C, y ya demonios. Rowena se va a poner celosa».
+  de: Orsa pfeift. „Rang C und schon Dämonen. Rowena wird neidisch sein.“
+  ja: オルサが口笛を吹く。「Cランクでもう魔族とはね。ロウェナが妬くよ」
 - fr: Les sylvains fous
+  en: The Mad Treants
+  es: Los silvanos locos
+  de: Die wahnsinnigen Baumgeister
+  ja: 狂った樹人
 - fr: Deux sylvains corrompus barrent la route des caravanes d'Ithrael.
+  en: Two corrupted treants are blocking the caravan road to Ithrael.
+  es: Dos silvanos corruptos cortan la ruta de las caravanas de Ithrael.
+  de: Zwei verderbte Baumgeister versperren die Karawanenstraße nach Ithrael.
+  ja: 堕ちた樹人が二体、イスレールの隊商路をふさいでいる。
 - fr: Aller sur la route des caravanes, près du Vieux-Chêne.
+  en: Go to the caravan road, near the Old Oak.
+  es: Ir a la ruta de las caravanas, cerca del Viejo Roble.
+  de: Zur Karawanenstraße bei der Alten Eiche gehen.
+  ja: 老いた樫の近くの隊商路へ行く。
 - fr: Des chariots renversés, des racines partout. Les arbres bougent quand on ne les regarde pas.
+  en: Overturned carts, roots everywhere. The trees move when nobody is looking.
+  es: Carros volcados, raíces por todas partes. Los árboles se mueven cuando nadie los mira.
+  de: Umgestürzte Wagen, überall Wurzeln. Die Bäume bewegen sich, wenn man nicht hinsieht.
+  ja: 横倒しの荷車、いたるところに根。木々は目を離すと動く。
 - fr: Avancer
+  en: Advance
+  es: Avanzar
+  de: Vorrücken
+  ja: 進む
 - fr: Arrêter les sylvains corrompus.
+  en: Stop the corrupted treants.
+  es: Detener a los silvanos corruptos.
+  de: Die verderbten Baumgeister aufhalten.
+  ja: 堕ちた樹人を止める。
 - fr: Deux sylvains aux feuilles violettes se tournent vers vous en grinçant.
+  en: Two treants with violet leaves turn towards you, creaking.
+  es: Dos silvanos de hojas violetas se vuelven hacia ti, crujiendo.
+  de: Zwei Baumgeister mit violetten Blättern wenden sich dir knarrend zu.
+  ja: 紫の葉の樹人が二体、きしみながらこちらを向く。
 - fr: Orsa compte les échardes dans vos manches. « La route est libre. Les elfes vont dire merci. Avec un an de retard. »
+  en: Orsa counts the splinters in your sleeves. “The road is clear. The elves will say thank you. A year late.”
+  es: Orsa cuenta las astillas de tus mangas. «La ruta está libre. Los elfos darán las gracias. Con un año de retraso».
+  de: Orsa zählt die Splitter in deinen Ärmeln. „Die Straße ist frei. Die Elfen werden sich bedanken. Mit einem Jahr Verspätung.“
+  ja: オルサが袖の木くずを数える。「道は通れるようになった。エルフは礼を言うよ。一年遅れでね」

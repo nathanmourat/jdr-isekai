@@ -1,83 +1,407 @@
 # Textes de content/ennemis/chapitre-3.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Feu follet
+  en: Will-o'-the-Wisp
+  es: Fuego fatuo
+  de: Irrlicht
+  ja: 鬼火
 - fr: Un esprit de lumière bleue, sans corps. Il attire les voyageurs loin des sentiers.
+  en: A spirit of blue light, without a body. It lures travellers away from the paths.
+  es: Un espíritu de luz azul, sin cuerpo. Atrae a los viajeros lejos de los senderos.
+  de: Ein Geist aus blauem Licht, ohne Körper. Er lockt Reisende von den Pfaden weg.
+  ja: 体を持たない青い光の精。旅人を道の外へ誘う。
 - fr: Lueur brûlante
+  en: Searing Glow
+  es: Resplandor abrasador
+  de: Brennender Schein
+  ja: 焼ける光
 - fr: frôle {cible} d'une lueur glacée
+  en: brushes {cible} with an icy glow
+  es: roza a {cible} con un resplandor helado
+  de: streift {cible} mit einem eisigen Schein
+  ja: 凍える光で{cible}をかすめる
 - fr: Éclat
+  en: Flash
+  es: Destello
+  de: Aufblitzen
+  ja: 閃光
 - fr: éclate au visage de {cible}
+  en: bursts in {cible}'s face
+  es: estalla en la cara de {cible}
+  de: zerplatzt vor dem Gesicht von {cible}
+  ja: "{cible}の目の前で弾ける"
 - fr: Lueur trompeuse
+  en: Deceptive Light
+  es: Luz engañosa
+  de: Trügerischer Schein
+  ja: 惑わしの光
 - fr: Une lumière qui égare.
+  en: A light that leads astray.
+  es: Una luz que extravía.
+  de: Ein Licht, das in die Irre führt.
+  ja: 道を誤らせる光。
 - fr: Champignon vénéneux
+  en: Poisonous Mushroom
+  es: Seta venenosa
+  de: Giftpilz
+  ja: 毒キノコ
 - fr: Un myconide au chapeau violet, qui crache des spores.
+  en: A myconid with a violet cap that spits spores.
+  es: Un micónido de sombrero violeta que escupe esporas.
+  de: Ein Myzelwesen mit violettem Hut, das Sporen spuckt.
+  ja: 紫の傘を持ち、胞子を吐くキノコの化け物。
 - fr: Coup de chapeau
+  en: Cap Slam
+  es: Golpe de sombrero
+  de: Hutstoß
+  ja: 傘の頭突き
 - fr: assène un coup de chapeau à {cible}
+  en: slams its cap into {cible}
+  es: asesta un golpe de sombrero a {cible}
+  de: rammt {cible} seinen Hut entgegen
+  ja: 傘で{cible}に頭突きする
 - fr: Spores
+  en: Spores
+  es: Esporas
+  de: Sporen
+  ja: 胞子
 - fr: crache des spores sur {cible}
+  en: spits spores at {cible}
+  es: escupe esporas sobre {cible}
+  de: spuckt Sporen auf {cible}
+  ja: "{cible}に胞子を吐きかける"
 - fr: Nuage de spores
+  en: Spore Cloud
+  es: Nube de esporas
+  de: Sporenwolke
+  ja: 胞子の雲
 - fr: Des spores sur tout le groupe.
+  en: Spores over the whole group.
+  es: Esporas sobre todo el grupo.
+  de: Sporen über der ganzen Gruppe.
+  ja: 全員に胞子をまき散らす。
 - fr: Loup de brume
+  en: Mist Wolf
+  es: Lobo de bruma
+  de: Nebelwolf
+  ja: 霧の狼
 - fr: Un loup translucide, bleu brume, aux yeux blancs. Les elfes disent que ce sont des chiens de garde de la forêt.
+  en: A translucent wolf, mist-blue, with white eyes. The elves say they are the guard dogs of the forest.
+  es: Un lobo translúcido, azul bruma, de ojos blancos. Los elfos dicen que son los perros guardianes del bosque.
+  de: Ein durchscheinender, nebelblauer Wolf mit weißen Augen. Die Elfen sagen, sie seien die Wachhunde des Waldes.
+  ja: 白い目をした、霧の青に透ける狼。エルフは森の番犬だと言う。
 - fr: Morsure de brume
+  en: Mist Bite
+  es: Mordisco de bruma
+  de: Nebelbiss
+  ja: 霧の牙
 - fr: traverse {cible} d'une morsure glacée
+  en: pierces {cible} with an icy bite
+  es: atraviesa a {cible} con un mordisco helado
+  de: durchdringt {cible} mit einem eisigen Biss
+  ja: 凍てつく牙で{cible}を貫く
 - fr: Hurlement
+  en: Howl
+  es: Aullido
+  de: Geheul
+  ja: 咆哮
 - fr: hurle à la face de {cible}
+  en: howls in {cible}'s face
+  es: aúlla en la cara de {cible}
+  de: heult {cible} ins Gesicht
+  ja: "{cible}の目の前で吠える"
 - fr: Chasse fantôme
+  en: Phantom Hunt
+  es: Caza fantasma
+  de: Geisterjagd
+  ja: 幻の狩り
 - fr: Deux morsures rapides.
+  en: Two quick bites.
+  es: Dos mordiscos rápidos.
+  de: Zwei schnelle Bisse.
+  ja: 素早い二連の噛みつき。
 - fr: Sylvain corrompu
+  en: Corrupted Treant
+  es: Silvano corrupto
+  de: Verderbter Baumgeist
+  ja: 堕ちた樹人
 - fr: Un arbre vivant aux feuilles tachées de violet. La corruption des cristaux l'a rendu fou.
+  en: A living tree with violet-stained leaves. The corruption of the crystals has driven it mad.
+  es: Un árbol vivo de hojas manchadas de violeta. La corrupción de los cristales lo ha vuelto loco.
+  de: Ein lebender Baum mit violett gefleckten Blättern. Die Verderbnis der Kristalle hat ihn wahnsinnig gemacht.
+  ja: 葉に紫の染みがある生きた木。結晶の穢れで正気を失っている。
 - fr: Branche-fouet
+  en: Whip Branch
+  es: Rama-látigo
+  de: Peitschenast
+  ja: 鞭の枝
 - fr: fouette {cible} d'une branche noueuse
+  en: whips {cible} with a gnarled branch
+  es: azota a {cible} con una rama nudosa
+  de: peitscht {cible} mit einem knorrigen Ast
+  ja: 節くれだった枝で{cible}を打つ
 - fr: Racines
+  en: Roots
+  es: Raíces
+  de: Wurzeln
+  ja: 根
 - fr: fait jaillir des racines sous {cible}
+  en: makes roots burst out beneath {cible}
+  es: hace brotar raíces bajo {cible}
+  de: lässt Wurzeln unter {cible} hervorbrechen
+  ja: "{cible}の足元から根を突き出す"
 - fr: Étreinte des racines
+  en: Grip of the Roots
+  es: Abrazo de las raíces
+  de: Umklammerung der Wurzeln
+  ja: 根の抱擁
 - fr: Des racines immobilisent la cible.
+  en: Roots immobilise the target.
+  es: Unas raíces inmovilizan al objetivo.
+  de: Wurzeln halten das Ziel fest.
+  ja: 根が対象の動きを封じる。
 - fr: Garde sylvain
+  en: Sylvan Guard
+  es: Guardia silvano
+  de: Waldwächter
+  ja: 森の衛士
 - fr: Archer elfe de la garde d'Ithrael, cape vert sombre, arc long.
+  en: An elven archer of the guard of Ithrael, with a dark green cape and a longbow.
+  es: Arquero elfo de la guardia de Ithrael, capa verde oscuro, arco largo.
+  de: Elfischer Bogenschütze der Garde von Ithrael, dunkelgrüner Umhang, Langbogen.
+  ja: 深緑のケープに長弓、イスレール衛兵隊のエルフの弓兵。
 - fr: Flèche elfique
+  en: Elven Arrow
+  es: Flecha élfica
+  de: Elfenpfeil
+  ja: エルフの矢
 - fr: décoche une flèche silencieuse sur {cible}
+  en: looses a silent arrow at {cible}
+  es: dispara una flecha silenciosa a {cible}
+  de: schießt einen lautlosen Pfeil auf {cible}
+  ja: "{cible}に音もなく矢を放つ"
 - fr: Tir double
+  en: Double Shot
+  es: Disparo doble
+  de: Doppelschuss
+  ja: 二本射ち
 - fr: tire deux flèches vers {cible}
+  en: shoots two arrows at {cible}
+  es: dispara dos flechas a {cible}
+  de: schießt zwei Pfeile auf {cible}
+  ja: "{cible}に二本の矢を射る"
 - fr: Éclaireur de la Légion
+  en: Legion Scout
+  es: Explorador de la Legión
+  de: Späher der Legion
+  ja: 軍団の斥候
 - fr: "Un soldat de la Légion Cendrée : armure noire, cape en lambeaux, épée qui fume."
+  en: "A soldier of the Ashen Legion: black armour, tattered cape, smoking sword."
+  es: "Un soldado de la Legión Cenicienta: armadura negra, capa hecha jirones, espada humeante."
+  de: "Ein Soldat der Aschenlegion: schwarze Rüstung, zerfetzter Umhang, rauchendes Schwert."
+  ja: 灰の軍団の兵士。黒い鎧、ぼろぼろのケープ、煙を上げる剣。
 - fr: Lame fumante
+  en: Smoking Blade
+  es: Hoja humeante
+  de: Rauchende Klinge
+  ja: 煙る刃
 - fr: taille {cible} d'une lame qui fume
+  en: slashes {cible} with a smoking blade
+  es: corta a {cible} con una hoja humeante
+  de: schlitzt {cible} mit einer rauchenden Klinge auf
+  ja: 煙を上げる刃で{cible}を斬る
 - fr: Coup de garde
+  en: Pommel Strike
+  es: Golpe de pomo
+  de: Knaufschlag
+  ja: 柄打ち
 - fr: frappe {cible} du pommeau
+  en: strikes {cible} with the pommel
+  es: golpea a {cible} con el pomo
+  de: schlägt {cible} mit dem Knauf
+  ja: 柄頭で{cible}を打つ
 - fr: Diablotin
+  en: Imp
+  es: Diablillo
+  de: Teufelchen
+  ja: 小悪魔
 - fr: Un petit démon rouge aux ailes de chauve-souris, une fourche à la main. Il rit tout le temps.
+  en: A little red demon with bat wings, a pitchfork in hand. It never stops laughing.
+  es: Un pequeño demonio rojo con alas de murciélago y una horca en la mano. Se ríe todo el tiempo.
+  de: Ein kleiner roter Dämon mit Fledermausflügeln und Forke in der Hand. Er lacht ununterbrochen.
+  ja: コウモリの羽と三叉を持つ小さな赤い悪魔。ずっと笑っている。
 - fr: Fourche
+  en: Pitchfork
+  es: Horca
+  de: Forke
+  ja: 三叉
 - fr: pique {cible} de sa fourche
+  en: jabs {cible} with its pitchfork
+  es: pincha a {cible} con su horca
+  de: piekst {cible} mit seiner Forke
+  ja: 三叉で{cible}をつつく
 - fr: Boule de feu
+  en: Fireball
+  es: Bola de fuego
+  de: Feuerball
+  ja: 火の玉
 - fr: lance une petite boule de feu sur {cible}
+  en: throws a small fireball at {cible}
+  es: lanza una pequeña bola de fuego a {cible}
+  de: wirft einen kleinen Feuerball auf {cible}
+  ja: "{cible}に小さな火の玉を投げる"
 - fr: Le Gardien des Racines
+  en: The Guardian of Roots
+  es: El Guardián de las Raíces
+  de: Der Wächter der Wurzeln
+  ja: 根の守護者
 - fr: Un sylvain immense, plus vieux que le royaume. Il garde la Bibliothèque, et il ne sait plus pourquoi.
+  en: An immense treant, older than the kingdom. It guards the Library, and no longer knows why.
+  es: Un silvano inmenso, más viejo que el reino. Guarda la Biblioteca, y ya no sabe por qué.
+  de: Ein gewaltiger Baumgeist, älter als das Königreich. Er bewacht die Bibliothek und weiß nicht mehr, warum.
+  ja: 王国より古い巨大な樹人。図書館を守っているが、もうその理由を覚えていない。
 - fr: Tronc
+  en: Trunk
+  es: Tronco
+  de: Stamm
+  ja: 幹
 - fr: écrase {cible} sous un bras de bois
+  en: crushes {cible} beneath a wooden arm
+  es: aplasta a {cible} bajo un brazo de madera
+  de: zerquetscht {cible} unter einem hölzernen Arm
+  ja: 木の腕で{cible}を押しつぶす
 - fr: Tempête de feuilles
+  en: Leaf Storm
+  es: Tormenta de hojas
+  de: Blättersturm
+  ja: 木の葉の嵐
 - fr: fouette {cible} d'une tempête de feuilles
+  en: lashes {cible} with a storm of leaves
+  es: azota a {cible} con una tormenta de hojas
+  de: peitscht {cible} mit einem Blättersturm
+  ja: 木の葉の嵐で{cible}を打つ
 - fr: Sève ancienne
+  en: Ancient Sap
+  es: Savia antigua
+  de: Uralter Saft
+  ja: 古き樹液
 - fr: Il se régénère par ses racines.
+  en: It regenerates through its roots.
+  es: Se regenera por sus raíces.
+  de: Er regeneriert sich durch seine Wurzeln.
+  ja: 根から力を吸い上げて再生する。
 - fr: Forêt vivante
+  en: Living Forest
+  es: Bosque vivo
+  de: Lebender Wald
+  ja: 生きた森
 - fr: Des racines frappent tout le groupe.
+  en: Roots strike the whole group.
+  es: Unas raíces golpean a todo el grupo.
+  de: Wurzeln treffen die ganze Gruppe.
+  ja: 根が全員を打つ。
 - fr: Morwenna « Morra »
+  en: Morwenna “Morra”
+  es: Morwenna «Morra»
+  de: Morwenna „Morra“
+  ja: モルウェンナ「モッラ」
 - fr: "Commandante de la Légion Cendrée : cornes noires, cheveux couleur de braise, épée-faux. Elle se bat comme si elle n'avait plus rien à perdre."
+  en: "Commander of the Ashen Legion: black horns, ember-coloured hair, a scythe-sword. She fights as if she had nothing left to lose."
+  es: "Comandante de la Legión Cenicienta: cuernos negros, cabello color de brasa, espada-guadaña. Lucha como si ya no tuviera nada que perder."
+  de: "Kommandantin der Aschenlegion: schwarze Hörner, glutrotes Haar, Sensenschwert. Sie kämpft, als hätte sie nichts mehr zu verlieren."
+  ja: 灰の軍団の司令官。黒い角、熾火色の髪、鎌剣。失うものなど何もないかのように戦う。
 - fr: Faux de cendre
+  en: Ash Scythe
+  es: Guadaña de ceniza
+  de: Aschensense
+  ja: 灰の鎌
 - fr: fauche {cible} d'un large arc noir
+  en: reaps {cible} with a wide black arc
+  es: siega a {cible} con un amplio arco negro
+  de: mäht {cible} mit einem weiten schwarzen Bogen nieder
+  ja: 大きな黒い弧で{cible}を薙ぐ
 - fr: Ricanement
+  en: Sneer
+  es: Risa burlona
+  de: Höhnisches Lachen
+  ja: 嘲笑
 - fr: frappe {cible} du plat de la lame en riant
+  en: strikes {cible} with the flat of her blade, laughing
+  es: golpea a {cible} con el plano de la hoja, riendo
+  de: schlägt {cible} lachend mit der flachen Klinge
+  ja: 笑いながら刃の腹で{cible}を打つ
 - fr: Moisson noire
+  en: Black Harvest
+  es: Cosecha negra
+  de: Schwarze Ernte
+  ja: 黒の収穫
 - fr: Un coup de faux sur tout le groupe.
+  en: A scythe sweep across the whole group.
+  es: Un golpe de guadaña sobre todo el grupo.
+  de: Ein Sensenhieb gegen die ganze Gruppe.
+  ja: 鎌の一振りが全員を襲う。
 - fr: Pacte de sang
+  en: Blood Pact
+  es: Pacto de sangre
+  de: Blutpakt
+  ja: 血の契約
 - fr: Elle se soigne en frappant.
+  en: She heals herself by striking.
+  es: Se cura al golpear.
+  de: Sie heilt sich, indem sie zuschlägt.
+  ja: 攻撃しながら自分を癒す。
 - fr: Les loups de brume
+  en: The Mist Wolves
+  es: Los lobos de bruma
+  de: Die Nebelwölfe
+  ja: 霧の狼の群れ
 - fr: Les feux follets
+  en: The Will-o'-the-Wisps
+  es: Los fuegos fatuos
+  de: Die Irrlichter
+  ja: 鬼火の群れ
 - fr: Le cercle de champignons
+  en: The Mushroom Circle
+  es: El círculo de setas
+  de: Der Pilzkreis
+  ja: キノコの輪
 - fr: Les sylvains corrompus
+  en: The Corrupted Treants
+  es: Los silvanos corruptos
+  de: Die verderbten Baumgeister
+  ja: 堕ちた樹人たち
 - fr: La garde d'Ithrael
+  en: The Guard of Ithrael
+  es: La guardia de Ithrael
+  de: Die Garde von Ithrael
+  ja: イスレールの衛兵隊
 - fr: Éclaireurs de la Légion
+  en: Legion Scouts
+  es: Exploradores de la Legión
+  de: Späher der Legion
+  ja: 軍団の斥候隊
 - fr: Les gardiens de bois
+  en: The Wooden Guardians
+  es: Los guardianes de madera
+  de: Die hölzernen Wächter
+  ja: 木の守護者
 - fr: Les lumières de la Bibliothèque
+  en: The Lights of the Library
+  es: Las luces de la Biblioteca
+  de: Die Lichter der Bibliothek
+  ja: 図書館の光
 - fr: La Légion dans la forêt
+  en: The Legion in the Forest
+  es: La Legión en el bosque
+  de: Die Legion im Wald
+  ja: 森の中の軍団
 - fr: Morra, commandante des Cendres
+  en: Morra, Commander of the Ashes
+  es: Morra, comandante de las Cenizas
+  de: Morra, Kommandantin der Asche
+  ja: 灰の司令官モッラ
 - fr: Les brigands du domaine
+  en: The Brigands of the Domain
+  es: Los bandidos del dominio
+  de: Die Räuber der Ländereien
+  ja: 領地の盗賊

@@ -1,6 +1,10 @@
 # Textes de content/campagne/saison-1/chapitre-3/donjon.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Bibliothèque des Racines
+  en: Library of Roots
+  es: Biblioteca de las Raíces
+  de: Bibliothek der Wurzeln
+  ja: 根の図書館
 - fr: Des étagères taillées dans les racines, à perte de vue. Des millions de livres. Et une odeur de terre, de cire et de très vieux papier.
 - fr: Des lumières bleues dansent entre les rayonnages… et se tournent vers vous.
 - fr: Un lutrin renversé cache une boîte de bois.
