@@ -1,22 +1,102 @@
 # Textes de content/compagnons/nadja.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Nadja Kesh
+  en: Nadja Kesh
+  es: Nadja Kesh
+  de: Nadja Kesh
+  ja: ナジャ・ケシュ
 - fr: Courtière de caravanes
+  en: Caravan broker
+  es: Corredora de caravanas
+  de: Karawanenmaklerin
+  ja: 隊商の仲買人
 - fr: Cupide en apparence, sarcastique, négociatrice redoutable. Loyale envers qui l'a méritée, et elle tient ses comptes à la pièce près.
+  en: Greedy on the surface, sarcastic, a formidable negotiator. Loyal to those who have earned it, and she keeps her accounts to the last coin.
+  es: Codiciosa en apariencia, sarcástica, negociadora temible. Leal con quien se lo ha ganado, y lleva sus cuentas hasta la última moneda.
+  de: Scheinbar habgierig, sarkastisch, eine furchterregende Verhandlerin. Loyal zu denen, die es verdient haben, und ihre Bücher stimmen auf die Münze genau.
+  ja: 一見がめつい皮肉屋で、手ごわい交渉人。認めた相手には忠実で、帳簿は銅貨一枚まで正確。
 - fr: La maison Kesh a fait faillite quand Nadja avait seize ans. Sa dette appartient à la Concorde, qui l'emploie comme intermédiaire, « à contrecœur ».
+  en: The house of Kesh went bankrupt when Nadja was sixteen. Her debt belongs to the Concord, which employs her as a go-between, “reluctantly”.
+  es: La casa Kesh quebró cuando Nadja tenía dieciséis años. Su deuda pertenece a la Concordia, que la emplea como intermediaria, «a regañadientes».
+  de: Das Haus Kesh ging bankrott, als Nadja sechzehn war. Ihre Schulden gehören der Konkordia, die sie „widerwillig“ als Vermittlerin beschäftigt.
+  ja: ナジャが十六歳のとき、ケシュ家は破産した。その借金を握る協和会に、仲介人として「いやいや」雇われている。
 - fr: Racheter sa liberté… et, un jour, faire tomber la Concorde.
+  en: Buy back her freedom… and, one day, bring down the Concord.
+  es: Recomprar su libertad… y, algún día, hacer caer la Concordia.
+  de: Sich ihre Freiheit zurückkaufen … und eines Tages die Konkordia zu Fall bringen.
+  ja: 自由を買い戻す……そしていつか、協和会を倒す。
 - fr: « Je ne suis pas un étal du Bazar. Ne me parle pas comme à un comptoir. »
+  en: “I'm not a stall at the Bazaar. Don't talk to me like I'm a shop counter.”
+  es: «No soy un puesto del Bazar. No me hables como a un mostrador.»
+  de: „Ich bin kein Stand im Basar. Rede nicht mit mir wie mit einer Ladentheke.“
+  ja: 「私はバザールの屋台じゃないの。売り場に話しかけるみたいな口はやめて」
 - fr: « Tu m'as volé un client. Dans le désert, ça se paie. »
+  en: “You stole a client from me. In the desert, you pay for that.”
+  es: «Me has robado un cliente. En el desierto, eso se paga.»
+  de: „Du hast mir einen Kunden gestohlen. In der Wüste bezahlt man dafür.“
+  ja: 「私の客を盗ったわね。砂漠では、それは高くつくのよ」
 - fr: « Tu as rendu le Grand Livre à la Concorde. Tu m'as revendue avec. »
+  en: “You gave the Great Ledger back to the Concord. You sold me along with it.”
+  es: «Le has devuelto el Gran Libro a la Concordia. Me has vendido con él.»
+  de: „Du hast der Konkordia das Große Buch zurückgegeben. Und mich gleich mitverkauft.“
+  ja: 「大帳簿を協和会に返したのね。私ごと売ったってわけ」
 - fr: Fumigène de contrebande
+  en: Contraband Smoke Bomb
+  es: Bomba de humo de contrabando
+  de: Geschmuggelte Rauchbombe
+  ja: 密輸の煙玉
 - fr: Un nuage de fumée qui protège tout le groupe.
+  en: A cloud of smoke that protects the whole group.
+  es: Una nube de humo que protege a todo el grupo.
+  de: Eine Rauchwolke, die die ganze Gruppe schützt.
+  ja: パーティー全員を守る煙幕。
 - fr: Lame de poche
+  en: Pocket Blade
+  es: Hoja de bolsillo
+  de: Taschenklinge
+  ja: 懐の刃
 - fr: Un couteau de lancer enduit d'un poison du Bazar.
+  en: A throwing knife coated in poison from the Bazaar.
+  es: Un cuchillo arrojadizo untado con un veneno del Bazar.
+  de: Ein Wurfmesser, bestrichen mit Gift aus dem Basar.
+  ja: バザールの毒を塗った投げナイフ。
 - fr: Œil du marchand
+  en: Merchant's Eye
+  es: Ojo de mercader
+  de: Händlerblick
+  ja: 商人の目
 - fr: "Elle repère les failles : +5 % de précision pour le groupe."
+  en: "She spots weaknesses: +5% accuracy for the group."
+  es: "Detecta los puntos débiles: +5 % de precisión para el grupo."
+  de: "Sie erkennt Schwachstellen: +5 % Präzision für die Gruppe."
+  ja: 隙を見抜く。パーティーの命中＋5％。
 - fr: Coups fourrés
+  en: Dirty Tricks
+  es: Golpes sucios
+  de: Schmutzige Tricks
+  ja: 汚い手
 - fr: +8 % de défense pour tout le groupe.
+  en: +8% defence for the whole group.
+  es: +8 % de defensa para todo el grupo.
+  de: +8 % Verteidigung für die ganze Gruppe.
+  ja: パーティー全員の防御＋8％。
 - fr: Bon placement
+  en: Sound Investment
+  es: Buena inversión
+  de: Gute Anlage
+  ja: 賢い投資
 - fr: +8 % de dégâts pour tout le groupe.
+  en: +8% damage for the whole group.
+  es: +8 % de daño para todo el grupo.
+  de: +8 % Schaden für die ganze Gruppe.
+  ja: パーティー全員のダメージ＋8％。
 - fr: Affaire conclue
+  en: Done Deal
+  es: Trato hecho
+  de: Abgemacht
+  ja: 商談成立
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

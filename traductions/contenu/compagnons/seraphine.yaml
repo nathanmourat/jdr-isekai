@@ -1,21 +1,97 @@
 # Textes de content/compagnons/seraphine.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Séraphine d'Aubeclaire
+  en: Séraphine of Aubeclaire
+  es: Serafina de Aubeclaire
+  de: Séraphine von Aubeclaire
+  ja: セラフィーヌ・ド・オーブクレール
 - fr: Princesse, envoyée de la Couronne
+  en: Princess, envoy of the Crown
+  es: Princesa, enviada de la Corona
+  de: Prinzessin, Gesandte der Krone
+  ja: 王女、王家の使節
 - fr: Vive, curieuse, rebelle sous l'étiquette. Elle adore les histoires « de l'autre monde » et déteste qu'on la ménage.
+  en: Lively, curious, a rebel beneath the etiquette. She loves stories “from the other world” and hates being handled with care.
+  es: Viva, curiosa, rebelde bajo la etiqueta. Adora las historias «del otro mundo» y odia que la traten con miramientos.
+  de: Lebhaft, neugierig, rebellisch hinter der Etikette. Sie liebt Geschichten „aus der anderen Welt“ und hasst es, geschont zu werden.
+  ja: 快活で好奇心旺盛、作法の下は反骨心のかたまり。「別の世界」の話が大好きで、特別扱いは大嫌い。
 - fr: Seconde de la lignée d'Aubeclaire, elle porte le deuil de son frère Aldric, disparu en 1009 lors d'une patrouille sur le Mur d'Aube.
+  en: Second in the line of Aubeclaire, she mourns her brother Aldric, who vanished in 1009 on patrol along the Dawnwall.
+  es: Segunda en la línea de Aubeclaire, lleva luto por su hermano Aldric, desaparecido en 1009 durante una patrulla en el Muro del Alba.
+  de: Als Zweite in der Linie von Aubeclaire trauert sie um ihren Bruder Aldric, der 1009 bei einer Patrouille am Morgenwall verschwand.
+  ja: オーブクレール王家の第二位。1009年、暁の壁の巡回中に行方不明となった兄アルドリックを悼んでいる。
 - fr: Retrouver Aldric, et réformer une Couronne qui traite les Appelés comme des armes.
+  en: Find Aldric, and reform a Crown that treats the Summoned as weapons.
+  es: Encontrar a Aldric y reformar una Corona que trata a los Llamados como armas.
+  de: Aldric finden und eine Krone reformieren, die die Gerufenen wie Waffen behandelt.
+  ja: アルドリックを見つけ、召喚者を武器扱いする王家を変える。
 - fr: « Vous avez obéi au roi contre son propre peuple. Je croyais que vous valiez mieux. »
+  en: “You obeyed the king against his own people. I thought you were better than that.”
+  es: «Obedeciste al rey contra su propio pueblo. Creía que valías más que eso.»
+  de: „Du hast dem König gegen sein eigenes Volk gehorcht. Ich hatte mehr von dir erwartet.“
+  ja: 「あなたは王に従い、その民に刃を向けた。もっと立派な人だと思っていました」
 - fr: « Je ne suis pas un trophée, ni une alliance à signer. »
+  en: “I am not a trophy, nor an alliance to be signed.”
+  es: «No soy un trofeo, ni una alianza que firmar.»
+  de: „Ich bin keine Trophäe und kein Bündnis, das man unterschreibt.“
+  ja: 「わたくしは戦利品でも、署名を待つ同盟でもありません」
 - fr: Ordre de bataille
+  en: Battle Order
+  es: Orden de batalla
+  de: Schlachtbefehl
+  ja: 戦闘号令
 - fr: "Un ordre clair, une voix qui porte : le groupe frappe plus fort."
+  en: "A clear order, a voice that carries: the group strikes harder."
+  es: "Una orden clara, una voz que llega lejos: el grupo golpea más fuerte."
+  de: "Ein klarer Befehl, eine tragende Stimme: Die Gruppe schlägt härter zu."
+  ja: 明快な号令とよく通る声で、パーティーの攻撃が強くなる。
 - fr: Estoc royal
+  en: Royal Thrust
+  es: Estocada real
+  de: Königlicher Stich
+  ja: 王家の突き
 - fr: Une botte d'escrime enseignée par les maîtres d'armes du château.
+  en: A fencing move taught by the castle's masters-at-arms.
+  es: Una estocada enseñada por los maestros de armas del castillo.
+  de: Ein Fechtstoß, gelehrt von den Waffenmeistern des Schlosses.
+  ja: 城の武術師範に習った剣技。
 - fr: Commandement
+  en: Command
+  es: Mando
+  de: Befehlsgewalt
+  ja: 指揮
 - fr: +5 % de précision pour le groupe.
+  en: +5% accuracy for the group.
+  es: +5 % de precisión para el grupo.
+  de: +5 % Präzision für die Gruppe.
+  ja: パーティーの命中＋5％。
 - fr: Étendard royal
+  en: Royal Banner
+  es: Estandarte real
+  de: Königliches Banner
+  ja: 王家の旗
 - fr: +8 % de dégâts pour tout le groupe.
+  en: +8% damage for the whole group.
+  es: +8 % de daño para todo el grupo.
+  de: +8 % Schaden für die ganze Gruppe.
+  ja: パーティー全員のダメージ＋8％。
 - fr: Garde de la princesse
+  en: The Princess's Guard
+  es: Guardia de la princesa
+  de: Garde der Prinzessin
+  ja: 王女の守り
 - fr: +10 % de défense pour tout le groupe.
+  en: +10% defence for the whole group.
+  es: +10 % de defensa para todo el grupo.
+  de: +10 % Verteidigung für die ganze Gruppe.
+  ja: パーティー全員の防御＋10％。
 - fr: Valse des lames
+  en: Waltz of Blades
+  es: Vals de las hojas
+  de: Walzer der Klingen
+  ja: 刃のワルツ
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

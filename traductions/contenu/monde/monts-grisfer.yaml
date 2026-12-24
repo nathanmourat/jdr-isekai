@@ -1,26 +1,122 @@
 # Textes de content/monde/monts-grisfer.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Monts Grisfer
+  en: Greyiron Mountains
+  es: Montes Grisfer
+  de: Grauerz-Berge
+  ja: グリフェル山脈
 - fr: Montagnes, mines et forges volcaniques. Les nains d'Ardenclume y gardent leurs secrets… et leurs registres.
+  en: Mountains, mines and volcanic forges. The dwarves of Ardenclume keep their secrets there… and their registers.
+  es: Montañas, minas y forjas volcánicas. Los enanos de Ardenclume guardan allí sus secretos… y sus registros.
+  de: Berge, Minen und Vulkanschmieden. Die Zwerge von Ardenclume hüten dort ihre Geheimnisse … und ihre Register.
+  ja: 山と鉱山と火山の鍛冶場。アルダンクリュームのドワーフが秘密と……記録を守っている。
 - fr: Ardenclume
+  en: Ardenclume
+  es: Ardenclume
+  de: Ardenclume
+  ja: アルダンクリューム
 - fr: La cité-forge des nains, creusée dans la montagne. On y entend battre les marteaux jour et nuit.
+  en: The forge city of the dwarves, carved into the mountain. Hammers ring there day and night.
+  es: La ciudad-forja de los enanos, excavada en la montaña. Los martillos resuenan día y noche.
+  de: Die Schmiedestadt der Zwerge, in den Berg gehauen. Tag und Nacht hört man die Hämmer schlagen.
+  ja: 山をくり抜いたドワーフの鍛冶都市。昼も夜も槌の音が響く。
 - fr: Porte d'Ardenclume
+  en: Gate of Ardenclume
+  es: Puerta de Ardenclume
+  de: Tor von Ardenclume
+  ja: アルダンクリュームの門
 - fr: Une porte de bronze haute comme dix hommes, gravée de runes et de visages de rois.
+  en: A bronze gate as tall as ten men, engraved with runes and the faces of kings.
+  es: Una puerta de bronce alta como diez hombres, grabada con runas y rostros de reyes.
+  de: Ein Bronzetor, so hoch wie zehn Männer, mit Runen und Königsgesichtern verziert.
+  ja: ルーンと王たちの顔が刻まれた、人の背丈の十倍もある青銅の門。
 - fr: Salle du Haut-Forgeron
+  en: Hall of the High Smith
+  es: Sala del Alto Herrero
+  de: Halle des Hohen Schmieds
+  ja: 大鍛冶王の間
 - fr: Une salle immense taillée dans la roche, éclairée par des rivières de lave domptées.
+  en: A vast hall cut into the rock, lit by tamed rivers of lava.
+  es: Una sala inmensa tallada en la roca, iluminada por ríos de lava domados.
+  de: Eine riesige, in den Fels gehauene Halle, erleuchtet von gezähmten Lavaflüssen.
+  ja: 岩をくり抜いた広大な間。飼い慣らされた溶岩の川が照らしている。
 - fr: La Grande Forge
+  en: The Great Forge
+  es: La Gran Forja
+  de: Die Große Schmiede
+  ja: 大鍛冶場
 - fr: La forge la plus chaude du monde. Les armes qui en sortent ne rouillent jamais.
+  en: The hottest forge in the world. The weapons made here never rust.
+  es: La forja más caliente del mundo. Las armas que salen de ella no se oxidan nunca.
+  de: Die heißeste Schmiede der Welt. Die Waffen von hier rosten nie.
+  ja: 世界で最も熱い鍛冶場。ここで生まれた武器は決して錆びない。
 - fr: La Chope Ardente
+  en: The Blazing Tankard
+  es: La Jarra Ardiente
+  de: Der Glühende Humpen
+  ja: 燃えるジョッキ亭
 - fr: "Une taverne naine : tables de pierre, chopes de bronze, et des chansons qui durent toute la nuit."
+  en: "A dwarven tavern: stone tables, bronze tankards, and songs that last all night."
+  es: "Una taberna enana: mesas de piedra, jarras de bronce y canciones que duran toda la noche."
+  de: "Eine Zwergentaverne: Steintische, Bronzehumpen und Lieder, die die ganze Nacht dauern."
+  ja: ドワーフの酒場。石の卓に青銅のジョッキ、夜通し続く歌。
 - fr: Comptoir de la Guilde (Ardenclume)
+  en: Guild Office (Ardenclume)
+  es: Oficina del Gremio (Ardenclume)
+  de: Gildenkontor (Ardenclume)
+  ja: ギルド支部（アルダンクリューム）
 - fr: Un comptoir de pierre où une naine borgne tient les contrats d'une main de fer.
+  en: A stone counter where a one-eyed dwarf rules the contracts with an iron hand.
+  es: Un mostrador de piedra donde una enana tuerta lleva los contratos con mano de hierro.
+  de: Ein steinerner Tresen, an dem eine einäugige Zwergin die Aufträge mit eiserner Hand führt.
+  ja: 隻眼のドワーフの女性が、石のカウンターで依頼を厳しく取り仕切っている。
 - fr: Les Mille Marches
+  en: The Thousand Steps
+  es: Los Mil Escalones
+  de: Die Tausend Stufen
+  ja: 千の階
 - fr: "Un escalier qui s'enfonce dans la montagne : une marche par étage, mille étages. Personne n'est jamais arrivé en bas… sauf les rois."
+  en: "A staircase descending into the mountain: one step per floor, a thousand floors. Nobody has ever reached the bottom… except the kings."
+  es: "Una escalera que se hunde en la montaña: un escalón por piso, mil pisos. Nadie ha llegado nunca abajo… salvo los reyes."
+  de: "Eine Treppe, die in den Berg hinabführt: eine Stufe pro Stockwerk, tausend Stockwerke. Niemand kam je unten an … außer den Königen."
+  ja: 山の奥へ沈む階段。ひとつの階に一段、全部で千階。底にたどり着いた者はいない……王たちを除いて。
 - fr: Mines profondes
+  en: Deep Mines
+  es: Minas profundas
+  de: Tiefe Minen
+  ja: 深き鉱山
 - fr: Les galeries abandonnées des anciens nains, où les kobolds ont fait leur nid.
+  en: The abandoned tunnels of the ancient dwarves, where the kobolds have made their nest.
+  es: Las galerías abandonadas de los antiguos enanos, donde han anidado los kobolds.
+  de: Die verlassenen Stollen der alten Zwerge, in denen sich die Kobolde eingenistet haben.
+  ja: 古のドワーフが捨てた坑道。今はコボルドの巣になっている。
 - fr: Coulée de lave
+  en: Lava Flow
+  es: Colada de lava
+  de: Lavastrom
+  ja: 溶岩流
 - fr: Une rivière de feu qui descend lentement de la montagne. Les salamandres y prennent leur bain.
+  en: A river of fire that creeps down the mountain. The salamanders bathe in it.
+  es: Un río de fuego que baja despacio de la montaña. Las salamandras se bañan en él.
+  de: Ein Feuerfluss, der langsam den Berg hinabfließt. Die Salamander nehmen darin ihr Bad.
+  ja: 山をゆっくり流れ下る炎の川。サラマンダーが湯浴みをする。
 - fr: Col des Vents
+  en: Pass of Winds
+  es: Paso de los Vientos
+  de: Pass der Winde
+  ja: 風の峠
 - fr: Un passage étroit entre deux pics, où le vent hurle comme une bête.
+  en: A narrow passage between two peaks, where the wind howls like a beast.
+  es: Un paso estrecho entre dos picos, donde el viento aúlla como una bestia.
+  de: Ein schmaler Durchgang zwischen zwei Gipfeln, wo der Wind heult wie ein Tier.
+  ja: 二つの峰に挟まれた狭い道。風が獣のように吠える。
 - fr: Source chaude
+  en: Hot Spring
+  es: Fuente termal
+  de: Heiße Quelle
+  ja: 温泉
 - fr: Une source fumante au creux de la roche, où les nains viennent soigner leurs vieux os.
+  en: A steaming spring in a hollow of the rock, where dwarves come to soothe their old bones.
+  es: Una fuente humeante en el hueco de la roca, donde los enanos vienen a cuidar sus viejos huesos.
+  de: Eine dampfende Quelle in einer Felsmulde, wo die Zwerge ihre alten Knochen pflegen.
+  ja: 岩のくぼみに湧く湯けむりの泉。ドワーフが老骨を癒しに来る。

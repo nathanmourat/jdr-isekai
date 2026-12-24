@@ -1,77 +1,377 @@
 # Textes de content/objets/objets-saison1.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Grande potion de soin
+  en: Large Healing Potion
+  es: Gran poción de curación
+  de: Großer Heiltrank
+  ja: 大きな回復ポーション
 - fr: "Une fiole épaisse, rouge sombre : elle referme les plaies en un instant."
+  en: "A thick, dark red vial: it closes wounds in an instant."
+  es: "Un frasco grueso, rojo oscuro: cierra las heridas en un instante."
+  de: "Ein dickes, dunkelrotes Fläschchen: Es schließt Wunden im Nu."
+  ja: 厚みのある暗赤色の小瓶。傷を一瞬でふさぐ。
 - fr: À boire en combat (bouton du sac). Pour les héros aguerris.
+  en: Drink in combat (bag button). For seasoned heroes.
+  es: Se bebe en combate (botón de la bolsa). Para héroes curtidos.
+  de: Im Kampf trinken (Taschenschaltfläche). Für erfahrene Helden.
+  ja: 戦闘中に飲む（袋ボタン）。熟練のヒーロー向け。
 - fr: Grande potion de mana
+  en: Large Mana Potion
+  es: Gran poción de maná
+  de: Großer Manatrank
+  ja: 大きなマナポーション
 - fr: Un liquide bleu qui pétille sur la langue.
+  en: A blue liquid that fizzes on the tongue.
+  es: Un líquido azul que burbujea en la lengua.
+  de: Eine blaue Flüssigkeit, die auf der Zunge prickelt.
+  ja: 舌の上ではじける青い液体。
 - fr: "À boire en combat : rend 45 points de mana."
+  en: "Drink in combat: restores 45 mana."
+  es: "Se bebe en combate: devuelve 45 puntos de maná."
+  de: "Im Kampf trinken: stellt 45 Mana wieder her."
+  ja: 戦闘中に飲む：マナを45回復。
 - fr: Gourde d'eau d'oasis
+  en: Flask of Oasis Water
+  es: Cantimplora de agua de oasis
+  de: Flasche mit Oasenwasser
+  ja: オアシスの水筒
 - fr: Une eau fraîche tirée du puits de l'Oasis Bleue.
+  en: Cool water drawn from the well of the Blue Oasis.
+  es: Agua fresca sacada del pozo del Oasis Azul.
+  de: Kühles Wasser aus dem Brunnen der Blauen Oase.
+  ja: 青のオアシスの井戸から汲んだ冷たい水。
 - fr: "À boire en combat : soigne un peu et retire les effets négatifs."
+  en: "Drink in combat: heals a little and removes negative effects."
+  es: "Se bebe en combate: cura un poco y elimina los efectos negativos."
+  de: "Im Kampf trinken: heilt etwas und entfernt negative Effekte."
+  ja: 戦闘中に飲む：少し回復し、悪い効果を取り除く。
 - fr: Brochettes d'agneau grillé
+  en: Grilled Lamb Skewers
+  es: Brochetas de cordero a la brasa
+  de: Gegrillte Lammspieße
+  ja: 羊の串焼き
 - fr: Épicées, juteuses, encore fumantes.
+  en: Spicy, juicy, still steaming.
+  es: Especiadas, jugosas, aún humeantes.
+  de: Würzig, saftig, noch dampfend.
+  ja: スパイスが効いてジューシー。まだ湯気が立っている。
 - fr: Boîte de thé à la menthe
+  en: Box of Mint Tea
+  es: Caja de té a la menta
+  de: Dose Minztee
+  ja: ミントティーの箱
 - fr: Un thé fin du Grand Bazar, dans une boîte en cuivre ciselé.
+  en: A fine tea from the Grand Bazaar, in a chased copper box.
+  es: Un té fino del Gran Bazar, en una caja de cobre cincelado.
+  de: Ein feiner Tee aus dem Großen Basar, in einer ziselierten Kupferdose.
+  ja: 大バザールの上質な茶。彫金の銅の箱入り。
 - fr: Sachet d'épices de Qarzim
+  en: Pouch of Qarzim Spices
+  es: Saquito de especias de Qarzim
+  de: Beutel mit Gewürzen aus Qarzim
+  ja: カルジムの香辛料袋
 - fr: Safran, cumin et poivre des dunes. Cela vaut presque son poids en or.
+  en: Saffron, cumin and dune pepper. Worth almost its weight in gold.
+  es: Azafrán, comino y pimienta de las dunas. Vale casi su peso en oro.
+  de: Safran, Kreuzkümmel und Dünenpfeffer. Fast sein Gewicht in Gold wert.
+  ja: サフランにクミン、砂丘の胡椒。同じ重さの金ほどの値打ちがある。
 - fr: Carnet de contes
+  en: Notebook of Tales
+  es: Cuaderno de cuentos
+  de: Märchenbüchlein
+  ja: 物語の手帳
 - fr: Des contes de toutes les régions, recopiés à la main par un conteur du Bazar.
+  en: Tales from every region, copied by hand by a storyteller of the Bazaar.
+  es: Cuentos de todas las regiones, copiados a mano por un narrador del Bazar.
+  de: Geschichten aus allen Regionen, von einem Erzähler des Basars von Hand abgeschrieben.
+  ja: 各地の物語を、バザールの語り部が手で書き写したもの。
 - fr: Perle du désert
+  en: Desert Pearl
+  es: Perla del desierto
+  de: Wüstenperle
+  ja: 砂漠の真珠
 - fr: Une perle de verre de sable, chaude au toucher, qui change de couleur au soleil.
+  en: A pearl of sand glass, warm to the touch, that changes colour in the sun.
+  es: Una perla de vidrio de arena, cálida al tacto, que cambia de color al sol.
+  de: Eine Perle aus Sandglas, warm in der Hand, die in der Sonne die Farbe wechselt.
+  ja: 触ると温かい砂ガラスの珠。日の光で色が変わる。
 - fr: Cristal d'éther
+  en: Ether Crystal
+  es: Cristal de éter
+  de: Ätherkristall
+  ja: エーテルの結晶
 - fr: Un cristal violet qui bourdonne doucement, comme s'il respirait.
+  en: A violet crystal that hums softly, as if it were breathing.
+  es: Un cristal violeta que zumba suavemente, como si respirara.
+  de: Ein violetter Kristall, der leise summt, als würde er atmen.
+  ja: 呼吸するように静かにうなる紫の結晶。
 - fr: "Matériau : se revend très cher… mais à qui profite ce commerce ?"
+  en: "Material: sells for a high price… but who profits from this trade?"
+  es: "Material: se vende muy caro… pero ¿a quién beneficia este comercio?"
+  de: "Material: bringt viel Gold … aber wer profitiert von diesem Handel?"
+  ja: 素材：高く売れる……だが、この商売で得をするのは誰？
 - fr: Tablette de la Déchirure
+  en: Tablet of the Rending
+  es: Tablilla del Desgarro
+  de: Tafel des Risses
+  ja: 裂け目の石板
 - fr: Une tablette d'argile couverte d'écriture elfique très ancienne. On y parle d'un rituel, d'un Voile, et d'une faute.
+  en: A clay tablet covered in very ancient elven script. It speaks of a ritual, a Veil, and a wrongdoing.
+  es: Una tablilla de arcilla cubierta de escritura élfica muy antigua. Habla de un ritual, de un Velo y de una culpa.
+  de: Eine Tontafel mit uralter Elfenschrift. Sie erzählt von einem Ritual, einem Schleier und einer Schuld.
+  ja: 太古のエルフ文字に覆われた粘土板。儀式と、ヴェールと、ある過ちについて記されている。
 - fr: Lettre scellée de Valgrane
+  en: Sealed Letter from Valgrane
+  es: Carta sellada de Valgrane
+  de: Versiegelter Brief aus Valgrane
+  ja: ヴァルグランの封書
 - fr: Un ordre de repli daté de 1003, signé du commandant de Valgrane… et contresigné d'un sceau de l'Ordre.
+  en: An order to withdraw dated 1003, signed by the commander of Valgrane… and countersigned with a seal of the Order.
+  es: Una orden de repliegue fechada en 1003, firmada por el comandante de Valgrane… y refrendada con un sello de la Orden.
+  de: Ein Rückzugsbefehl von 1003, unterzeichnet vom Kommandanten von Valgrane … und gegengezeichnet mit einem Siegel des Ordens.
+  ja: 1003年付の撤退命令。ヴァルグラン司令官の署名と……教団の印が添えられている。
 - fr: Copie du Grand Livre rouge
+  en: Copy of the Red Great Ledger
+  es: Copia del Gran Libro rojo
+  de: Abschrift des roten Großen Buches
+  ja: 赤い大帳簿の写し
 - fr: "Les comptes secrets de la Concorde : qui achète les cristaux, qui doit de l'argent à qui."
+  en: "The Concord's secret accounts: who buys the crystals, who owes money to whom."
+  es: "Las cuentas secretas de la Concordia: quién compra los cristales, quién debe dinero a quién."
+  de: "Die geheimen Konten der Konkordia: wer die Kristalle kauft, wer wem Geld schuldet."
+  ja: 協和会の裏帳簿。誰が結晶を買い、誰が誰に借りがあるのか。
 - fr: Insigne de la Main de Sable
+  en: Badge of the Sand Hand
+  es: Insignia de la Mano de Arena
+  de: Abzeichen der Sandhand
+  ja: 砂の手の記章
 - fr: "Une main de bronze tenant un grain de sable : la marque des assassins de Qarzim."
+  en: "A bronze hand holding a grain of sand: the mark of the assassins of Qarzim."
+  es: "Una mano de bronce que sostiene un grano de arena: la marca de los asesinos de Qarzim."
+  de: "Eine Bronzehand, die ein Sandkorn hält: das Zeichen der Assassinen von Qarzim."
+  ja: 砂粒をつまむ青銅の手。カルジムの暗殺者の印。
 - fr: Thé de sylve
+  en: Sylvan Tea
+  es: Té silvano
+  de: Waldtee
+  ja: 森の茶
 - fr: Des feuilles d'argent qui sentent la pluie.
+  en: Silver leaves that smell of rain.
+  es: Hojas de plata que huelen a lluvia.
+  de: Silberblätter, die nach Regen duften.
+  ja: 雨の匂いがする銀の葉。
 - fr: Miel des fleurs d'argent
+  en: Silverflower Honey
+  es: Miel de flores de plata
+  de: Silberblütenhonig
+  ja: 銀の花の蜂蜜
 - fr: Un miel presque blanc, qui brille dans le noir.
+  en: An almost white honey that glows in the dark.
+  es: Una miel casi blanca, que brilla en la oscuridad.
+  de: Ein fast weißer Honig, der im Dunkeln leuchtet.
+  ja: 暗闇で光る、ほとんど白い蜂蜜。
 - fr: Plume de chouette blanche
+  en: White Owl Feather
+  es: Pluma de búho blanco
+  de: Weiße Eulenfeder
+  ja: 白フクロウの羽根
 - fr: Les elfes l'offrent à ceux dont ils respectent la sagesse.
+  en: The elves give it to those whose wisdom they respect.
+  es: Los elfos la regalan a aquellos cuya sabiduría respetan.
+  de: Die Elfen schenken sie denen, deren Weisheit sie achten.
+  ja: エルフが、その知恵を敬う相手に贈る。
 - fr: Contes sylvains
+  en: Sylvan Tales
+  es: Cuentos silvanos
+  de: Waldmärchen
+  ja: 森の物語
 - fr: Des histoires elfiques sur les étoiles, les arbres et les dragons d'avant.
+  en: Elven stories about the stars, the trees and the dragons of old.
+  es: Historias élficas sobre las estrellas, los árboles y los dragones de antaño.
+  de: Elfengeschichten über die Sterne, die Bäume und die Drachen von einst.
+  ja: 星と木々、いにしえの竜を語るエルフの物語。
 - fr: Codex de la Déchirure
+  en: Codex of the Rending
+  es: Códice del Desgarro
+  de: Kodex des Risses
+  ja: 裂け目の写本
 - fr: Le grand livre des elfes qui ont tenté de recoudre le Voile. Les dernières pages sont arrachées.
+  en: The great book of the elves who tried to sew the Veil back together. The last pages have been torn out.
+  es: El gran libro de los elfos que intentaron volver a coser el Velo. Las últimas páginas están arrancadas.
+  de: Das große Buch der Elfen, die den Schleier wieder zusammennähen wollten. Die letzten Seiten sind herausgerissen.
+  ja: ヴェールを縫い直そうとしたエルフたちの大著。最後の数頁は破り取られている。
 - fr: Corne brisée
+  en: Broken Horn
+  es: Cuerno roto
+  de: Zerbrochenes Horn
+  ja: 折れた角
 - fr: Une corne noire, brisée pendant le combat de la Nuitlongue. Elle est encore tiède.
+  en: A black horn, broken during the Longnight battle. It is still warm.
+  es: Un cuerno negro, roto durante el combate de la Nochelarga. Aún está tibio.
+  de: Ein schwarzes Horn, im Kampf der Langnacht zerbrochen. Es ist noch lauwarm.
+  ja: 長夜月の戦いで折れた黒い角。まだ温かい。
 - fr: Sceau du domaine
+  en: Seal of the Domain
+  es: Sello del dominio
+  de: Siegel der Ländereien
+  ja: 領地の印章
 - fr: "Le sceau de cire de vos terres : il vous fait seigneur ou dame, pour le meilleur et pour les impôts."
+  en: "The wax seal of your lands: it makes you a lord or lady, for better or for taxes."
+  es: "El sello de cera de tus tierras: te hace señor o señora, para lo bueno y para los impuestos."
+  de: "Das Wachssiegel deiner Ländereien: Es macht dich zum Herrn oder zur Dame, in guten wie in Steuerzeiten."
+  ja: 領地の封蝋印。よい時も納税の時も、これで立派な領主だ。
 - fr: Potion de soin suprême
+  en: Supreme Healing Potion
+  es: Poción de curación suprema
+  de: Höchster Heiltrank
+  ja: 至高の回復ポーション
 - fr: Une fiole dorée qui brille comme un soleil miniature.
+  en: A golden vial that shines like a miniature sun.
+  es: Un frasco dorado que brilla como un sol en miniatura.
+  de: Ein goldenes Fläschchen, das wie eine winzige Sonne strahlt.
+  ja: 小さな太陽のように輝く金の小瓶。
 - fr: À boire en combat (bouton du sac). Pour les héros les plus aguerris.
+  en: Drink in combat (bag button). For the most seasoned heroes.
+  es: Se bebe en combate (botón de la bolsa). Para los héroes más curtidos.
+  de: Im Kampf trinken (Taschenschaltfläche). Für die erfahrensten Helden.
+  ja: 戦闘中に飲む（袋ボタン）。最も熟練したヒーロー向け。
 - fr: Tonnelet de bière d'Ardenclume
+  en: Keg of Ardenclume Beer
+  es: Barrilito de cerveza de Ardenclume
+  de: Fässchen Bier aus Ardenclume
+  ja: アルダンクリュームのビール樽
 - fr: Une bière brune et amère, brassée sous la montagne depuis mille ans.
+  en: A dark, bitter beer, brewed beneath the mountain for a thousand years.
+  es: Una cerveza negra y amarga, elaborada bajo la montaña desde hace mil años.
+  de: Ein dunkles, bitteres Bier, seit tausend Jahren unter dem Berg gebraut.
+  ja: 千年の昔から山の下で醸されてきた、黒く苦いビール。
 - fr: Pierre de feu
+  en: Firestone
+  es: Piedra de fuego
+  de: Feuerstein
+  ja: 火の石
 - fr: Une pierre volcanique qui reste tiède toute la nuit. Les nains en offrent aux amis.
+  en: A volcanic stone that stays warm all night. Dwarves give them to friends.
+  es: Una piedra volcánica que se mantiene tibia toda la noche. Los enanos las regalan a los amigos.
+  de: Ein Vulkanstein, der die ganze Nacht warm bleibt. Zwerge schenken ihn Freunden.
+  ja: 一晩中温かい火山の石。ドワーフは友人に贈る。
 - fr: Rhum des Brumes
+  en: Mist Rum
+  es: Ron de las Brumas
+  de: Nebelrum
+  ja: 霧のラム
 - fr: Un rhum noir qui sent la fumée et la vanille. Les pirates jurent qu'il guérit tout.
+  en: A black rum that smells of smoke and vanilla. Pirates swear it cures everything.
+  es: Un ron negro que huele a humo y a vainilla. Los piratas juran que lo cura todo.
+  de: Ein schwarzer Rum, der nach Rauch und Vanille duftet. Piraten schwören, er heile alles.
+  ja: 煙とバニラの香りがする黒いラム。海賊は何でも治ると言い張る。
 - fr: Coquillage chantant
+  en: Singing Shell
+  es: Caracola cantarina
+  de: Singende Muschel
+  ja: 歌う貝殻
 - fr: Quand on l'approche de l'oreille, on entend une sirène chanter.
+  en: Hold it to your ear and you hear a siren singing.
+  es: Si te la acercas a la oreja, oyes cantar a una sirena.
+  de: Hält man sie ans Ohr, hört man eine Sirene singen.
+  ja: 耳に当てると、人魚の歌声が聞こえる。
 - fr: Écaille de dragon polie
+  en: Polished Dragon Scale
+  es: Escama de dragón pulida
+  de: Polierte Drachenschuppe
+  ja: 磨かれた竜の鱗
 - fr: Une écaille dorée, polie comme un miroir. Elle brille de mille feux.
+  en: A golden scale, polished like a mirror. It sparkles brilliantly.
+  es: Una escama dorada, pulida como un espejo. Brilla con mil destellos.
+  de: Eine goldene Schuppe, poliert wie ein Spiegel. Sie funkelt in tausend Lichtern.
+  ja: 鏡のように磨かれた金の鱗。まばゆくきらめく。
 - fr: Estampage du Registre des Appels
+  en: Rubbing of the Register of Callings
+  es: Calco del Registro de las Llamadas
+  de: Abrieb des Registers der Rufe
+  ja: 召喚記録の拓本
 - fr: Une copie, frottée au charbon, des tables de pierre où les nains ont noté chaque Appel depuis l'an 430… et ce qu'il a coûté.
+  en: A charcoal rubbing of the stone tables where the dwarves have recorded every Calling since the year 430… and what it cost.
+  es: Una copia, frotada al carbón, de las tablas de piedra donde los enanos anotaron cada Llamada desde el año 430… y lo que costó.
+  de: Ein Kohleabrieb der Steintafeln, auf denen die Zwerge seit dem Jahr 430 jeden Ruf vermerkt haben … und was er gekostet hat.
+  ja: 430年以来のすべての召喚と……その代償をドワーフが刻んだ石板を、木炭で写し取ったもの。
 - fr: Œuf de braise
+  en: Ember Egg
+  es: Huevo de brasa
+  de: Glutei
+  ja: 熾火の卵
 - fr: Un œuf de dragon, gros comme une tête, brûlant comme une forge. Il bat doucement.
+  en: A dragon egg, big as a head, burning hot as a forge. It beats softly.
+  es: Un huevo de dragón, grande como una cabeza, ardiente como una fragua. Late suavemente.
+  de: Ein Drachenei, groß wie ein Kopf, heiß wie eine Esse. Es pocht leise.
+  ja: 人の頭ほどもある竜の卵。炉のように熱く、静かに脈打っている。
 - fr: Carte marine de Corsa
+  en: Corsa's Sea Chart
+  es: Carta marina de Corsa
+  de: Corsas Seekarte
+  ja: コルサの海図
 - fr: La seule carte qui montre le chemin du Nid des Wyrms entre les récifs.
+  en: The only chart that shows the way through the reefs to the Wyrms' Nest.
+  es: La única carta que muestra el camino al Nido de los Wyrms entre los arrecifes.
+  de: Die einzige Karte, die den Weg durch die Riffe zum Nest der Wyrms zeigt.
+  ja: 暗礁を抜けてワームの巣へ至る道を示す、ただひとつの海図。
 - fr: Broche du rang S
+  en: Rank S Brooch
+  es: Broche de rango S
+  de: Brosche des Rangs S
+  ja: Sランクのブローチ
 - fr: Une broche d'or noir en forme d'étoile à sept branches. Il n'en existe que douze au monde.
+  en: A black gold brooch shaped like a seven-pointed star. Only twelve exist in the world.
+  es: Un broche de oro negro en forma de estrella de siete puntas. Solo existen doce en el mundo.
+  de: Eine Brosche aus schwarzem Gold in Form eines siebenzackigen Sterns. Es gibt nur zwölf auf der Welt.
+  ja: 七芒星をかたどった黒金のブローチ。世界に十二個しかない。
 - fr: Clé de braise
+  en: Ember Key
+  es: Llave de brasa
+  de: Glutschlüssel
+  ja: 熾火の鍵
 - fr: Une clé forgée par Durna Martelfeu dans le souffle d'Ysoria. Elle est toujours chaude. Elle ouvre les chaînes d'obsidienne.
+  en: A key forged by Durna Hammerfire in Ysoria's breath. It is always hot. It opens obsidian chains.
+  es: Una llave forjada por Durna Martillofuego en el aliento de Ysoria. Siempre está caliente. Abre las cadenas de obsidiana.
+  de: Ein Schlüssel, von Durna Feuerhammer in Ysorias Odem geschmiedet. Er ist immer heiß. Er öffnet Ketten aus Obsidian.
+  ja: イゾリアの息吹の中でドゥルナ・マルトフーが鍛えた鍵。いつも熱く、黒曜石の鎖を開ける。
 - fr: Armure du premier maréchal
+  en: Armour of the First Marshal
+  es: Armadura del primer mariscal
+  de: Rüstung des ersten Marschalls
+  ja: 初代元帥の鎧
 - fr: Une armure bosselée aux armes du premier maréchal du Mur. Tolvan dit qu'elle porte chance.
+  en: A dented suit of armour bearing the arms of the Wall's first marshal. Tolvan says it brings luck.
+  es: Una armadura abollada con las armas del primer mariscal del Muro. Tolvan dice que da suerte.
+  de: Eine verbeulte Rüstung mit dem Wappen des ersten Marschalls des Walls. Tolvan sagt, sie bringe Glück.
+  ja: 壁の初代元帥の紋章が入った、へこんだ鎧。縁起がいいとトルヴァンは言う。
 - fr: Lettre chiffrée
+  en: Coded Letter
+  es: Carta cifrada
+  de: Verschlüsselter Brief
+  ja: 暗号の手紙
 - fr: Une lettre codée trouvée sur l'espion de la tour de guet. Les chiffres ressemblent à ceux de la Concorde.
+  en: A coded letter found on the spy from the watchtower. The figures look like the Concord's.
+  es: Una carta en clave encontrada al espía de la torre de vigilancia. Las cifras se parecen a las de la Concordia.
+  de: Ein verschlüsselter Brief, gefunden beim Spion vom Wachturm. Die Zeichen ähneln denen der Konkordia.
+  ja: 見張り塔の間者が持っていた暗号の手紙。協和会の暗号に似ている。
 - fr: Trousseau du Geôlier
+  en: The Jailer's Keyring
+  es: Manojo de llaves del Carcelero
+  de: Schlüsselbund des Kerkermeisters
+  ja: 看守の鍵束
 - fr: Cent clés d'obsidienne, une par cellule de la Citadelle. Elles chantent quand on les secoue.
+  en: A hundred obsidian keys, one for each cell of the Citadel. They sing when shaken.
+  es: Cien llaves de obsidiana, una por cada celda de la Ciudadela. Cantan al sacudirlas.
+  de: Hundert Obsidianschlüssel, einer für jede Zelle der Zitadelle. Sie singen, wenn man sie schüttelt.
+  ja: 城塞の独房の数だけ、百本の黒曜石の鍵。振ると歌うように鳴る。
 - fr: Fleur de cendre
+  en: Ash Flower
+  es: Flor de ceniza
+  de: Aschenblume
+  ja: 灰の花
 - fr: Une petite fleur grise, la seule qui pousse dans les Terres Cendrées. Elle ne fane jamais.
+  en: A little grey flower, the only one that grows in the Ashlands. It never wilts.
+  es: Una florecilla gris, la única que crece en las Tierras Cenicientas. Nunca se marchita.
+  de: Eine kleine graue Blume, die einzige, die in den Aschelanden wächst. Sie verwelkt nie.
+  ja: 灰の大地に咲くただひとつの、小さな灰色の花。決して枯れない。

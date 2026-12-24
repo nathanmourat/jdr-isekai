@@ -1,21 +1,97 @@
 # Textes de content/compagnons/elianne.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Sœur Elianne
+  en: Sister Elianne
+  es: Sor Elianne
+  de: Schwester Elianne
+  ja: シスター・エリアンヌ
 - fr: Prêtresse de l'Ordre
+  en: Priestess of the Order
+  es: Sacerdotisa de la Orden
+  de: Priesterin des Ordens
+  ja: 教団の司祭
 - fr: Douce, patiente, mais têtue comme une mule quand il s'agit de justice. Elle rit rarement, et toujours au mauvais moment.
+  en: Gentle, patient, but stubborn as a mule where justice is concerned. She rarely laughs, and always at the wrong moment.
+  es: Dulce, paciente, pero terca como una mula cuando se trata de justicia. Se ríe poco, y siempre en mal momento.
+  de: Sanft, geduldig, aber stur wie ein Esel, wenn es um Gerechtigkeit geht. Sie lacht selten und immer im falschen Moment.
+  ja: 優しく忍耐強いが、正義のこととなると驚くほど頑固。めったに笑わず、笑うときは決まって間が悪い。
 - fr: Orpheline élevée par l'Ordre de la Lumière Sereine. Elle a assisté à l'Appel des héros, et ne s'en est jamais tout à fait remise.
+  en: An orphan raised by the Order of the Serene Light. She witnessed the Calling of the heroes, and has never quite recovered from it.
+  es: Huérfana criada por la Orden de la Luz Serena. Asistió a la Llamada de los héroes, y nunca se ha recuperado del todo.
+  de: Eine Waise, vom Orden des Heiteren Lichts aufgezogen. Sie hat den Ruf der Helden miterlebt und sich nie ganz davon erholt.
+  ja: 静謐なる光の教団に育てられた孤児。ヒーローたちの召喚に立ち会い、今も心の整理がつかずにいる。
 - fr: Découvrir la vérité sur les invocations… et choisir entre sa foi et la vérité.
+  en: Discover the truth about the summonings… and choose between her faith and the truth.
+  es: Descubrir la verdad sobre las invocaciones… y elegir entre su fe y la verdad.
+  de: Die Wahrheit über die Beschwörungen herausfinden … und sich zwischen Glauben und Wahrheit entscheiden.
+  ja: 召喚の真実を知る……そして、信仰と真実のどちらかを選ぶ。
 - fr: « Vous l'avez fait souffrir pour rien. Je ne peux pas pardonner ça. »
+  en: “You made him suffer for nothing. I cannot forgive that.”
+  es: «Le hiciste sufrir por nada. No puedo perdonar eso.»
+  de: „Du hast jemanden grundlos leiden lassen. Das kann ich nicht verzeihen.“
+  ja: 「意味もなく苦しめましたね。それは許せません」
 - fr: « Vous avez profané les morts. Ils ne vous avaient rien fait. »
+  en: “You desecrated the dead. They had done nothing to you.”
+  es: «Has profanado a los muertos. No te habían hecho nada.»
+  de: „Du hast die Toten geschändet. Sie hatten dir nichts getan.“
+  ja: 「死者を冒涜しましたね。あなたに何もしていないのに」
 - fr: Prière de la Sœur
+  en: The Sister's Prayer
+  es: Plegaria de la Hermana
+  de: Gebet der Schwester
+  ja: シスターの祈り
 - fr: Une prière qui soigne tout le groupe.
+  en: A prayer that heals the whole group.
+  es: Una plegaria que cura a todo el grupo.
+  de: Ein Gebet, das die ganze Gruppe heilt.
+  ja: パーティー全員を癒す祈り。
 - fr: Lumière qui brûle
+  en: Burning Light
+  es: Luz que quema
+  de: Brennendes Licht
+  ja: 灼く光
 - fr: La lumière sacrée frappe un ennemi ; les démons la craignent.
+  en: Sacred light strikes an enemy; demons fear it.
+  es: La luz sagrada golpea a un enemigo; los demonios la temen.
+  de: Heiliges Licht trifft einen Feind; Dämonen fürchten es.
+  ja: 聖なる光が敵を撃つ。魔族はこれを恐れる。
 - fr: Prière du soir
+  en: Evening Prayer
+  es: Plegaria de la noche
+  de: Abendgebet
+  ja: 夕べの祈り
 - fr: Le groupe récupère 3 % de ses PV à chaque tour.
+  en: The group recovers 3% of its HP every turn.
+  es: El grupo recupera el 3 % de sus PV cada turno.
+  de: Die Gruppe erhält jede Runde 3 % ihrer LP zurück.
+  ja: パーティーは毎ターンHPの3％を回復する。
 - fr: Bénédiction
+  en: Blessing
+  es: Bendición
+  de: Segen
+  ja: 祝福
 - fr: +8 % de défense pour tout le groupe.
+  en: +8% defence for the whole group.
+  es: +8 % de defensa para todo el grupo.
+  de: +8 % Verteidigung für die ganze Gruppe.
+  ja: パーティー全員の防御＋8％。
 - fr: Regard clair
+  en: Clear Gaze
+  es: Mirada clara
+  de: Klarer Blick
+  ja: 澄んだまなざし
 - fr: +5 % de précision pour le groupe.
+  en: +5% accuracy for the group.
+  es: +5 % de precisión para el grupo.
+  de: +5 % Präzision für die Gruppe.
+  ja: パーティーの命中＋5％。
 - fr: Lumière partagée
+  en: Shared Light
+  es: Luz compartida
+  de: Geteiltes Licht
+  ja: 分かち合う光
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

@@ -1,38 +1,182 @@
 # Textes de content/monde/marche-des-sables.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Marche des Sables
+  en: Sand Marches
+  es: Marca de las Arenas
+  de: Sandmark
+  ja: 砂の辺境
 - fr: Désert, cités-oasis et canyons rouges. La Concorde de Qarzim y règne par l'or ; les Ourvalis et les Vulpins y vivent depuis toujours.
+  en: Desert, oasis cities and red canyons. The Concord of Qarzim rules here through gold; the Ourvalis and the Vulpins have always lived here.
+  es: Desierto, ciudades-oasis y cañones rojos. La Concordia de Qarzim reina aquí con el oro; los Ourvalis y los Vulpins viven aquí desde siempre.
+  de: Wüste, Oasenstädte und rote Schluchten. Die Konkordia von Qarzim herrscht hier durch Gold; Ourvalis und Vulpins leben hier seit jeher.
+  ja: 砂漠とオアシス都市、赤い峡谷。カルジムの協和会が金で支配し、ウルヴァリスとヴュルパンが古くから暮らす地。
 - fr: Qarzim
+  en: Qarzim
+  es: Qarzim
+  de: Qarzim
+  ja: カルジム
 - fr: "La cité marchande de la Concorde : coupoles bleues, Grand Bazar, et des cristaux violets à tous les étals."
+  en: "The merchant city of the Concord: blue domes, the Grand Bazaar, and violet crystals on every stall."
+  es: "La ciudad mercante de la Concordia: cúpulas azules, Gran Bazar y cristales violetas en todos los puestos."
+  de: "Die Handelsstadt der Konkordia: blaue Kuppeln, der Große Basar und violette Kristalle an jedem Stand."
+  ja: 協和会の商都。青い丸屋根に大バザール、どの屋台にも紫の結晶。
 - fr: Porte des Caravanes
+  en: Caravan Gate
+  es: Puerta de las Caravanas
+  de: Karawanentor
+  ja: 隊商の門
 - fr: La grande porte ocre de Qarzim, où s'arrêtent les caravanes et leurs chameaux.
+  en: The great ochre gate of Qarzim, where caravans and their camels halt.
+  es: La gran puerta ocre de Qarzim, donde se detienen las caravanas y sus camellos.
+  de: Das große ockerfarbene Tor von Qarzim, an dem die Karawanen mit ihren Kamelen haltmachen.
+  ja: 隊商とラクダが足を止める、カルジムの黄土色の大門。
 - fr: Grand Bazar
+  en: Grand Bazaar
+  es: Gran Bazar
+  de: Großer Basar
+  ja: 大バザール
 - fr: "Des milliers d'étals sous des toiles colorées. On y vend tout : épices, armes… et cristaux d'éther."
+  en: "Thousands of stalls beneath coloured awnings. Everything is sold here: spices, weapons… and ether crystals."
+  es: "Miles de puestos bajo toldos de colores. Se vende de todo: especias, armas… y cristales de éter."
+  de: "Tausende Stände unter bunten Tüchern. Hier wird alles verkauft: Gewürze, Waffen … und Ätherkristalle."
+  ja: 色鮮やかな布の下に何千もの屋台。香辛料に武器……エーテルの結晶まで、何でも売っている。
 - fr: Auberge de l'Oasis Bleue
+  en: Blue Oasis Inn
+  es: Posada del Oasis Azul
+  de: Gasthaus zur Blauen Oase
+  ja: 青のオアシス亭
 - fr: Une auberge fraîche autour d'un bassin d'eau claire. On y dort sous des voiles qui ondulent.
+  en: A cool inn around a pool of clear water. Guests sleep beneath rippling veils.
+  es: Una posada fresca en torno a un estanque de agua clara. Se duerme bajo velos ondulantes.
+  de: Ein kühles Gasthaus um ein Becken mit klarem Wasser. Man schläft unter wehenden Schleiern.
+  ja: 澄んだ水場を囲む涼しい宿。揺れる薄布の下で眠る。
 - fr: Comptoir de la Guilde (Qarzim)
+  en: Guild Office (Qarzim)
+  es: Oficina del Gremio (Qarzim)
+  de: Gildenkontor (Qarzim)
+  ja: ギルド支部（カルジム）
 - fr: "Le bureau de la Guilde de la Rose des Vents à Qarzim : un tableau de contrats et un intendant qui ne dort jamais."
+  en: "The Qarzim office of the Guild of the Compass Rose: a contract board and a steward who never sleeps."
+  es: "La oficina del Gremio de la Rosa de los Vientos en Qarzim: un tablón de contratos y un intendente que nunca duerme."
+  de: "Das Büro der Gilde der Windrose in Qarzim: ein Auftragsbrett und ein Verwalter, der nie schläft."
+  ja: 風の薔薇ギルドのカルジム支部。依頼の掲示板と、決して眠らない管理人。
 - fr: Palais de la Concorde
+  en: Palace of the Concord
+  es: Palacio de la Concordia
+  de: Palast der Konkordia
+  ja: 協和会の宮殿
 - fr: Un palais de marbre blanc et de cristal, où les marchands les plus riches du désert décident de tout.
+  en: A palace of white marble and crystal, where the desert's richest merchants decide everything.
+  es: Un palacio de mármol blanco y cristal, donde los mercaderes más ricos del desierto lo deciden todo.
+  de: Ein Palast aus weißem Marmor und Kristall, in dem die reichsten Händler der Wüste alles entscheiden.
+  ja: 白い大理石と水晶の宮殿。砂漠一の富豪たちがすべてを決める。
 - fr: Résidence d'Aubeclaire
+  en: Aubeclaire Residence
+  es: Residencia de Aubeclaire
+  de: Residenz von Aubeclaire
+  ja: オーブクレール公館
 - fr: "La maison des ambassadeurs d'Aubeclaire : jardin à l'ombre des palmiers, drapeaux bleus et blancs."
+  en: "The house of Aubeclaire's ambassadors: a garden shaded by palm trees, blue and white flags."
+  es: "La casa de los embajadores de Aubeclaire: jardín a la sombra de las palmeras, banderas azules y blancas."
+  de: "Das Haus der Botschafter von Aubeclaire: ein Garten im Palmenschatten, blau-weiße Fahnen."
+  ja: オーブクレールの大使の館。椰子の木陰の庭と、青と白の旗。
 - fr: Route des Caravanes
+  en: Caravan Road
+  es: Ruta de las Caravanas
+  de: Karawanenstraße
+  ja: 隊商の道
 - fr: La piste qui relie Aubeclaire à Qarzim, entre les dunes et les rochers.
+  en: The track linking Aubeclaire to Qarzim, between dunes and rocks.
+  es: La pista que une Aubeclaire con Qarzim, entre las dunas y las rocas.
+  de: Die Piste zwischen Aubeclaire und Qarzim, durch Dünen und Felsen.
+  ja: オーブクレールとカルジムを結ぶ、砂丘と岩の間の道。
 - fr: Campement Lunecroc
+  en: Mooncrest Camp
+  es: Campamento Colmillo de Luna
+  de: Lager der Mondzahns
+  ja: ルヌクロの野営地
 - fr: Les tentes de la tribu de Kaya, au pied d'une falaise rouge. Les feux y brûlent toute la nuit.
+  en: The tents of Kaya's tribe, at the foot of a red cliff. The fires burn there all night.
+  es: Las tiendas de la tribu de Kaya, al pie de un acantilado rojo. Los fuegos arden toda la noche.
+  de: Die Zelte von Kayas Stamm am Fuß einer roten Klippe. Die Feuer brennen dort die ganze Nacht.
+  ja: 赤い崖のふもとに並ぶカヤの部族の天幕。火は一晩中燃えている。
 - fr: Mines d'éther
+  en: Ether Mines
+  es: Minas de éter
+  de: Ätherminen
+  ja: エーテル鉱山
 - fr: Des puits creusés dans la roche violette, gardés par les mercenaires de la Concorde.
+  en: Shafts dug into violet rock, guarded by the Concord's mercenaries.
+  es: Pozos excavados en la roca violeta, vigilados por los mercenarios de la Concordia.
+  de: Schächte im violetten Fels, bewacht von den Söldnern der Konkordia.
+  ja: 紫の岩に掘られた縦坑。協和会の傭兵が見張っている。
 - fr: Canyon des Chacals
+  en: Jackal Canyon
+  es: Cañón de los Chacales
+  de: Schakalschlucht
+  ja: ジャッカル峡谷
 - fr: Un canyon étroit aux parois rouges, où résonnent les jappements.
+  en: A narrow canyon with red walls, echoing with yelps.
+  es: Un cañón estrecho de paredes rojas, donde resuenan los gañidos.
+  de: Eine enge Schlucht mit roten Wänden, in der Gekläff widerhallt.
+  ja: 鳴き声がこだまする、赤い岩壁の狭い峡谷。
 - fr: Ruines de Sel
+  en: Salt Ruins
+  es: Ruinas de Sal
+  de: Salzruinen
+  ja: 塩の遺跡
 - fr: "Une cité engloutie par le sel : des colonnes blanches qui sortent des dunes comme des os."
+  en: "A city swallowed by salt: white columns rising from the dunes like bones."
+  es: "Una ciudad engullida por la sal: columnas blancas que salen de las dunas como huesos."
+  de: "Eine vom Salz verschlungene Stadt: weiße Säulen, die wie Knochen aus den Dünen ragen."
+  ja: 塩に呑まれた都。白い柱が骨のように砂丘から突き出ている。
 - fr: Oasis perdue
+  en: Lost Oasis
+  es: Oasis perdido
+  de: Verlorene Oase
+  ja: 失われたオアシス
 - fr: Trois palmiers morts et un bassin vide, au milieu de nulle part.
+  en: Three dead palm trees and an empty pool, in the middle of nowhere.
+  es: Tres palmeras muertas y un estanque vacío, en medio de la nada.
+  de: Drei tote Palmen und ein leeres Becken, mitten im Nirgendwo.
+  ja: どことも知れぬ場所に、枯れた椰子が三本と空の水場。
 - fr: Dunes chantantes
+  en: Singing Dunes
+  es: Dunas cantarinas
+  de: Singende Dünen
+  ja: 歌う砂丘
 - fr: Des dunes qui chantent quand le vent souffle, comme un chœur lointain.
+  en: Dunes that sing when the wind blows, like a distant choir.
+  es: Dunas que cantan cuando sopla el viento, como un coro lejano.
+  de: Dünen, die singen, wenn der Wind weht, wie ein ferner Chor.
+  ja: 風が吹くと、遠い合唱のように歌う砂丘。
 - fr: Puits asséchés
+  en: Dry Wells
+  es: Pozos secos
+  de: Versiegte Brunnen
+  ja: 涸れ井戸
 - fr: Une ligne de puits à sec, le long d'un ancien canal.
+  en: A line of dry wells along an ancient canal.
+  es: Una línea de pozos secos, a lo largo de un antiguo canal.
+  de: Eine Reihe versiegter Brunnen entlang eines alten Kanals.
+  ja: 古い水路に沿って並ぶ、水の涸れた井戸。
 - fr: Repaire des pillards
+  en: Raiders' Den
+  es: Guarida de los saqueadores
+  de: Unterschlupf der Plünderer
+  ja: 略奪者の隠れ家
 - fr: Des tentes rapiécées cachées entre deux rochers en forme de crocs.
+  en: Patched tents hidden between two fang-shaped rocks.
+  es: Tiendas remendadas ocultas entre dos rocas en forma de colmillo.
+  de: Geflickte Zelte, versteckt zwischen zwei fangzahnförmigen Felsen.
+  ja: 牙の形をした二つの岩の間に隠れた、つぎはぎの天幕。
 - fr: Toits de Qarzim
+  en: Rooftops of Qarzim
+  es: Tejados de Qarzim
+  de: Dächer von Qarzim
+  ja: カルジムの屋上
 - fr: Un dédale de terrasses, de cordes à linge et de coupoles.
+  en: A maze of terraces, washing lines and domes.
+  es: Un laberinto de terrazas, cuerdas de tender y cúpulas.
+  de: Ein Labyrinth aus Terrassen, Wäscheleinen und Kuppeln.
+  ja: 屋上と物干し綱と丸屋根の迷路。

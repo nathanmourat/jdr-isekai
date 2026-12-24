@@ -1,26 +1,122 @@
 # Textes de content/monde/terres-cendrees.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Terres Cendrées
+  en: Ashlands
+  es: Tierras Cenicientas
+  de: Aschelande
+  ja: 灰の大地
 - fr: "Au-delà du Mur : des plaines de cendre, des forêts de pierre, des lacs de lave, et au centre, la Citadelle d'Obsidienne."
+  en: "Beyond the Wall: plains of ash, forests of stone, lakes of lava, and at the centre, the Obsidian Citadel."
+  es: "Más allá del Muro: llanuras de ceniza, bosques de piedra, lagos de lava y, en el centro, la Ciudadela de Obsidiana."
+  de: "Jenseits des Walls: Ebenen aus Asche, Wälder aus Stein, Seen aus Lava und in der Mitte die Obsidianzitadelle."
+  ja: 壁の向こう。灰の平原、石の森、溶岩の湖、そして中心に黒曜石の城塞。
 - fr: Camp de l'Aube
+  en: Camp of Dawn
+  es: Campamento del Alba
+  de: Lager der Morgenröte
+  ja: 暁の陣営
 - fr: "Le camp de l'alliance, planté au milieu des Cendres : tentes elfes, forges naines, et un dragon qui monte la garde."
+  en: "The alliance's camp, pitched in the middle of the Ashes: elven tents, dwarven forges, and a dragon standing guard."
+  es: "El campamento de la alianza, plantado en medio de las Cenizas: tiendas élficas, forjas enanas y un dragón que monta guardia."
+  de: "Das Lager der Allianz, mitten in der Asche: Elfenzelte, Zwergenschmieden und ein Drache, der Wache hält."
+  ja: 灰のただ中に張られた同盟の陣営。エルフの天幕、ドワーフの鍛冶場、見張りに立つ一頭の竜。
 - fr: La Tente des Braves
+  en: The Tent of the Brave
+  es: La Tienda de los Valientes
+  de: Das Zelt der Tapferen
+  ja: 勇者たちの天幕
 - fr: Une grande tente de toile, des lits de camp, et la soupe de Mère Brisac, qui a suivi l'armée « parce que sinon, qui vous nourrirait ? ».
+  en: A big canvas tent, camp beds, and the soup of Mother Brisac, who followed the army “because otherwise, who would feed you?”.
+  es: Una gran tienda de lona, catres y la sopa de Madre Brisac, que ha seguido al ejército «porque, si no, ¿quién os daría de comer?».
+  de: Ein großes Leinenzelt, Feldbetten und die Suppe von Mutter Brisac, die dem Heer gefolgt ist, „denn wer würde euch sonst füttern?“.
+  ja: 大きな布の天幕に簡易寝台、そして「私がいなきゃ誰があんたたちに食べさせるんだい？」と軍についてきたブリザック母さんのスープ。
 - fr: La Forge de campagne
+  en: The Field Forge
+  es: La Forja de campaña
+  de: Die Feldschmiede
+  ja: 野戦鍛冶場
 - fr: Maîtresse Durna a suivi les nains jusqu'ici. Son enclume est posée sur un rocher d'obsidienne. « Le meilleur métal du monde, et il est gratuit ! »
+  en: Mistress Durna followed the dwarves here. Her anvil sits on an obsidian boulder. “The best metal in the world, and it's free!”
+  es: La maestra Durna ha seguido a los enanos hasta aquí. Su yunque está sobre una roca de obsidiana. «¡El mejor metal del mundo, y es gratis!»
+  de: Meisterin Durna ist den Zwergen bis hierher gefolgt. Ihr Amboss steht auf einem Obsidianfelsen. „Das beste Metall der Welt, und es kostet nichts!“
+  ja: ドゥルナ親方もドワーフたちについてきた。金床は黒曜石の岩の上。「世界一の素材が、ただで手に入る！」
 - fr: Comptoir de la Guilde (Camp de l'Aube)
+  en: Guild Office (Camp of Dawn)
+  es: Oficina del Gremio (Campamento del Alba)
+  de: Gildenkontor (Lager der Morgenröte)
+  ja: ギルド支部（暁の陣営）
 - fr: La tente de commandement de la Guilde. Sur le tableau, les dernières missions de la guerre.
+  en: The Guild's command tent. On the board, the last missions of the war.
+  es: La tienda de mando del Gremio. En el tablón, las últimas misiones de la guerra.
+  de: Das Kommandozelt der Gilde. Am Brett die letzten Missionen des Krieges.
+  ja: ギルドの指揮天幕。掲示板には、この戦の最後の任務。
 - fr: Cendrebourg
+  en: Cendrebourg
+  es: Cendrebourg
+  de: Cendrebourg
+  ja: サンドルブール
 - fr: "Un village de démons. Pas de soldats : des fermiers, des forgerons, des enfants aux petites cornes. Ils vous regardent arriver avec terreur."
+  en: "A demon village. No soldiers: farmers, smiths, children with little horns. They watch you arrive in terror."
+  es: "Un pueblo de demonios. Nada de soldados: granjeros, herreros, niños de cuernecitos. Os ven llegar con terror."
+  de: "Ein Dämonendorf. Keine Soldaten: Bauern, Schmiede, Kinder mit kleinen Hörnern. Sie sehen euch voller Angst kommen."
+  ja: 魔族の村。兵士はいない。農夫に鍛冶屋、小さな角の子どもたち。怯えた目でこちらを見ている。
 - fr: La Forêt pétrifiée
+  en: The Petrified Forest
+  es: El Bosque petrificado
+  de: Der Versteinerte Wald
+  ja: 石化した森
 - fr: Des arbres de pierre noire, figés au moment de la première Déchirure. On y entend parfois des voix du passé.
+  en: Trees of black stone, frozen at the moment of the first Rending. Voices from the past can sometimes be heard.
+  es: Árboles de piedra negra, congelados en el momento del primer Desgarro. A veces se oyen voces del pasado.
+  de: Bäume aus schwarzem Stein, erstarrt im Augenblick des ersten Risses. Manchmal hört man dort Stimmen der Vergangenheit.
+  ja: 最初の裂け目の瞬間に固まった、黒い石の木々。ときおり過去の声が聞こえる。
 - fr: Le Lac de lave
+  en: The Lake of Lava
+  es: El Lago de lava
+  de: Der Lavasee
+  ja: 溶岩の湖
 - fr: Un lac de feu, immense, d'où émergent des os de dragons. Les plus anciens sont morts avant la naissance du royaume.
+  en: A vast lake of fire from which dragon bones rise. The oldest died before the kingdom was born.
+  es: Un lago de fuego, inmenso, del que emergen huesos de dragón. Los más antiguos murieron antes de que naciera el reino.
+  de: Ein riesiger Feuersee, aus dem Drachenknochen ragen. Die ältesten starben, bevor das Königreich entstand.
+  ja: 竜の骨が突き出す広大な炎の湖。最も古いものは、王国が生まれる前に死んだ。
 - fr: Porte de la Citadelle d'Obsidienne
+  en: Gate of the Obsidian Citadel
+  es: Puerta de la Ciudadela de Obsidiana
+  de: Tor der Obsidianzitadelle
+  ja: 黒曜石の城塞の門
 - fr: Une tour noire plus haute que les montagnes, sans fenêtres. Sa porte est ouverte. Elle l'a toujours été.
+  en: A black tower taller than the mountains, without windows. Its gate is open. It always has been.
+  es: Una torre negra más alta que las montañas, sin ventanas. Su puerta está abierta. Siempre lo ha estado.
+  de: Ein schwarzer Turm, höher als die Berge, ohne Fenster. Sein Tor steht offen. Das tat es schon immer.
+  ja: 山々より高い、窓のない黒い塔。門は開いている。昔からずっと。
 - fr: Sommet de la Citadelle
+  en: Summit of the Citadel
+  es: Cima de la Ciudadela
+  de: Spitze der Zitadelle
+  ja: 城塞の頂
 - fr: Une salle ronde, ouverte sur le ciel couleur de braise. Au centre, un trône. Sous le trône, la première déchirure du Voile.
+  en: A round hall, open to an ember-coloured sky. In the centre, a throne. Beneath the throne, the first tear in the Veil.
+  es: Una sala redonda, abierta al cielo color de brasa. En el centro, un trono. Bajo el trono, el primer desgarro del Velo.
+  de: Ein runder Saal, offen zum glutroten Himmel. In der Mitte ein Thron. Unter dem Thron der erste Riss im Schleier.
+  ja: 熾火色の空に開かれた円い広間。中央に玉座。その下に、ヴェールの最初の裂け目。
 - fr: Col des Soupirs
+  en: Pass of Sighs
+  es: Paso de los Suspiros
+  de: Pass der Seufzer
+  ja: ため息の峠
 - fr: Un passage entre deux falaises de basalte, où le vent souffle comme quelqu'un qui pleure.
+  en: A passage between two basalt cliffs, where the wind sounds like someone weeping.
+  es: Un paso entre dos acantilados de basalto, donde el viento sopla como alguien que llora.
+  de: Ein Durchgang zwischen zwei Basaltklippen, wo der Wind klingt, als würde jemand weinen.
+  ja: 玄武岩の崖に挟まれた道。風がすすり泣くように吹く。
 - fr: Le Puits de cendre
+  en: The Ash Well
+  es: El Pozo de ceniza
+  de: Der Aschenschacht
+  ja: 灰の縦穴
 - fr: Un gouffre au fond duquel brille une lumière violette. Les gardes d'obsidienne y descendent des prisonniers.
+  en: A chasm at the bottom of which shines a violet light. The obsidian guards take prisoners down there.
+  es: Una sima en cuyo fondo brilla una luz violeta. Los guardias de obsidiana bajan allí a los prisioneros.
+  de: Ein Abgrund, auf dessen Grund ein violettes Licht glüht. Die Obsidianwachen bringen Gefangene hinunter.
+  ja: 底で紫の光が輝く深い穴。黒曜石の番兵が囚人を連れて下りていく。

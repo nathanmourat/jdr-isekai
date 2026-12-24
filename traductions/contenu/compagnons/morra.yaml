@@ -1,21 +1,97 @@
 # Textes de content/compagnons/morra.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Morwenna « Morra »
+  en: Morwenna “Morra”
+  es: Morwenna «Morra»
+  de: Morwenna „Morra“
+  ja: モルウェンナ「モッラ」
 - fr: Ancienne commandante de la Légion Cendrée
+  en: Former commander of the Ashen Legion
+  es: Antigua comandante de la Legión Cenicienta
+  de: Ehemalige Kommandantin der Aschenlegion
+  ja: 灰の軍団の元司令官
 - fr: Humour noir, fierté, tendresse cachée sous trois couches de sarcasme. Découvre le monde des vivants avec méfiance… et une gourmandise surprenante pour le pain chaud.
+  en: Dark humour, pride, tenderness hidden beneath three layers of sarcasm. Discovers the world of the living with suspicion… and a surprising fondness for warm bread.
+  es: Humor negro, orgullo, ternura oculta bajo tres capas de sarcasmo. Descubre el mundo de los vivos con desconfianza… y una sorprendente debilidad por el pan caliente.
+  de: Schwarzer Humor, Stolz, Zärtlichkeit unter drei Schichten Sarkasmus. Entdeckt die Welt der Lebenden mit Misstrauen … und einer erstaunlichen Schwäche für warmes Brot.
+  ja: 黒い冗談と誇り、三重の皮肉の下に隠した優しさ。生者の世界を警戒しながら……焼きたてのパンには意外なほど弱い。
 - fr: Commandante de la Première Légion pendant deux siècles. Le Souverain garde sa petite sœur Lyss enchaînée dans la Citadelle d'Obsidienne pour s'assurer de son obéissance.
+  en: Commander of the First Legion for two centuries. The Sovereign keeps her little sister Lyss in chains in the Obsidian Citadel to ensure her obedience.
+  es: Comandante de la Primera Legión durante dos siglos. El Soberano mantiene encadenada a su hermana pequeña Lyss en la Ciudadela de Obsidiana para asegurarse su obediencia.
+  de: Zwei Jahrhunderte lang Kommandantin der Ersten Legion. Der Herrscher hält ihre kleine Schwester Lyss in der Obsidianzitadelle in Ketten, um sich ihren Gehorsam zu sichern.
+  ja: 二百年にわたり第一軍団を率いた司令官。服従の証として、妹のリスが黒曜石の城塞に君主の手で鎖につながれている。
 - fr: Libérer sa sœur Lyss.
+  en: Free her sister Lyss.
+  es: Liberar a su hermana Lyss.
+  de: Ihre Schwester Lyss befreien.
+  ja: 妹のリスを解放する。
 - fr: « Tous les démons, sans distinction ? Les enfants aussi ? » Elle recule. « Je me suis trompée sur toi. »
+  en: “All demons, without distinction? The children too?” She steps back. “I was wrong about you.”
+  es: «¿Todos los demonios, sin distinción? ¿Los niños también?» Retrocede. «Me equivoqué contigo.»
+  de: „Alle Dämonen, ohne Unterschied? Auch die Kinder?“ Sie weicht zurück. „Ich habe mich in dir getäuscht.“
+  ja: 「魔族なら誰でも？子どもも？」彼女は後ずさる。「あなたを見誤ったわ」
 - fr: « Tu m'as vendue à l'Ordre. » Elle ne crie pas. C'est pire.
+  en: “You sold me to the Order.” She does not shout. That is worse.
+  es: «Me has vendido a la Orden.» No grita. Es peor.
+  de: „Du hast mich an den Orden verkauft.“ Sie schreit nicht. Das ist schlimmer.
+  ja: 「私を教団に売ったのね」彼女は叫ばない。そのほうが恐ろしい。
 - fr: Fauche cendrée
+  en: Ashen Reap
+  es: Siega cenicienta
+  de: Aschensense
+  ja: 灰の大鎌
 - fr: Un grand cercle de sa faux, qui laisse une traînée d'ombre.
+  en: A wide circle of her scythe, leaving a trail of shadow.
+  es: Un gran círculo de su guadaña, que deja una estela de sombra.
+  de: Ein weiter Kreis ihrer Sense, der eine Schattenspur hinterlässt.
+  ja: 大鎌が大きな円を描き、影の尾を残す。
 - fr: Marque de la Légion
+  en: Mark of the Legion
+  es: Marca de la Legión
+  de: Mal der Legion
+  ja: 軍団の刻印
 - fr: Elle connaît les points faibles des soldats cendrés. Et des autres.
+  en: She knows the weak points of ashen soldiers. And everyone else's.
+  es: Conoce los puntos débiles de los soldados cenicientos. Y de los demás.
+  de: Sie kennt die Schwachstellen der Aschensoldaten. Und die aller anderen.
+  ja: 灰の兵士の弱点を知っている。それ以外の者の弱点も。
 - fr: Discipline de la Légion
+  en: Discipline of the Legion
+  es: Disciplina de la Legión
+  de: Disziplin der Legion
+  ja: 軍団の規律
 - fr: +6 % de dégâts pour tout le groupe.
+  en: +6% damage for the whole group.
+  es: +6 % de daño para todo el grupo.
+  de: +6 % Schaden für die ganze Gruppe.
+  ja: パーティー全員のダメージ＋6％。
 - fr: Connaissance des Cendres
+  en: Knowledge of the Ashes
+  es: Conocimiento de las Cenizas
+  de: Wissen um die Asche
+  ja: 灰の知識
 - fr: +6 % de précision pour le groupe.
+  en: +6% accuracy for the group.
+  es: +6 % de precisión para el grupo.
+  de: +6 % Präzision für die Gruppe.
+  ja: パーティーの命中＋6％。
 - fr: Riposte d'ombre
+  en: Shadow Riposte
+  es: Réplica de sombra
+  de: Schattenriposte
+  ja: 影の反撃
 - fr: 25 % de chances de contre-attaquer quand elle est frappée.
+  en: 25% chance to counterattack when she is hit.
+  es: 25 % de probabilidad de contraatacar cuando la golpean.
+  de: 25 % Chance auf einen Gegenangriff, wenn sie getroffen wird.
+  ja: 攻撃を受けたとき、25％の確率で反撃する。
 - fr: Deux ombres, une lame
+  en: Two Shadows, One Blade
+  es: Dos sombras, una hoja
+  de: Zwei Schatten, eine Klinge
+  ja: 二つの影、ひとつの刃
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

@@ -1,22 +1,102 @@
 # Textes de content/compagnons/kaya.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Kaya Lunecroc
+  en: Kaya Mooncrest
+  es: Kaya Colmillo de Luna
+  de: Kaya Mondzahn
+  ja: カヤ・ルヌクロ
 - fr: Aventurière ourvalis
+  en: Ourvalis adventurer
+  es: Aventurera ourvalis
+  de: Ourvalis-Abenteurerin
+  ja: ウルヴァリスの冒険者
 - fr: Énergique, compétitive, franche jusqu'à la gaffe. Gourmande de viande grillée, mauvaise perdante, loyale à la vie à la mort.
+  en: Energetic, competitive, blunt to a fault. Loves grilled meat, hates losing, loyal to the death.
+  es: Enérgica, competitiva, franca hasta meter la pata. Loca por la carne a la brasa, mala perdedora, leal hasta la muerte.
+  de: Energiegeladen, ehrgeizig, ehrlich bis zur Peinlichkeit. Liebt gegrilltes Fleisch, kann nicht verlieren, treu bis in den Tod.
+  ja: 元気いっぱいの負けず嫌いで、失言するほど正直。焼いた肉が大好物で、命をかけて仲間を守る。
 - fr: Sa tribu, les Lunecroc, a été chassée de ses terres par la Concorde de Qarzim, qui y a ouvert des mines d'éther. Elle est partie à Lysmont pour devenir quelqu'un.
+  en: Her tribe, the Mooncrests, was driven off its lands by the Concord of Qarzim, which opened ether mines there. She left for Lysmont to become somebody.
+  es: Su tribu, los Colmillo de Luna, fue expulsada de sus tierras por la Concordia de Qarzim, que abrió allí minas de éter. Se marchó a Lysmont para llegar a ser alguien.
+  de: Ihr Stamm, die Mondzahns, wurde von der Konkordia von Qarzim aus seinem Land vertrieben, die dort Ätherminen eröffnete. Sie ging nach Lysmont, um jemand zu werden.
+  ja: 彼女の部族ルヌクロは、エーテル鉱山を開いたカルジムの協和会に土地を追われた。何者かになるため、彼女はリスモンへ旅立った。
 - fr: Devenir rang S à la Guilde, pour rendre sa fierté à sa tribu.
+  en: Reach rank S at the Guild, to give her tribe back its pride.
+  es: Llegar al rango S en el Gremio, para devolverle el orgullo a su tribu.
+  de: In der Gilde Rang S erreichen, um ihrem Stamm den Stolz zurückzugeben.
+  ja: ギルドのSランクになり、部族の誇りを取り戻す。
 - fr: « Des bêtes, hein ? C'est comme ça que tu nous vois ? »
+  en: “Beasts, huh? Is that how you see us?”
+  es: «Bestias, ¿eh? ¿Así es como nos ves?»
+  de: „Tiere, ja? So siehst du uns also?“
+  ja: 「けだもの、ね。あたしたちのこと、そんなふうに見てたんだ？」
 - fr: « Tricher à la Guilde. Tu sais combien de temps j'ai sué pour mon rang ? »
+  en: “Cheating at the Guild. Do you know how long I sweated for my rank?”
+  es: «Hacer trampas en el Gremio. ¿Sabes cuánto he sudado yo por mi rango?»
+  de: „In der Gilde betrügen. Weißt du, wie lange ich für meinen Rang geschwitzt habe?“
+  ja: 「ギルドでいかさま。あたしがこのランクのために、どれだけ汗をかいたか分かってる？」
 - fr: « Tu as vendu ma tribu à la Concorde. Ne me parle plus. »
+  en: “You sold my tribe to the Concord. Don't ever speak to me again.”
+  es: «Has vendido mi tribu a la Concordia. No vuelvas a hablarme.»
+  de: „Du hast meinen Stamm an die Konkordia verkauft. Sprich mich nie wieder an.“
+  ja: 「あたしの部族を協和会に売ったんだね。もう話しかけないで」
 - fr: Croc lunaire
+  en: Lunar Fang
+  es: Colmillo lunar
+  de: Mondfang
+  ja: 月の牙
 - fr: Une double entaille de son épée, rapide comme un loup.
+  en: A double slash of her sword, swift as a wolf.
+  es: Un doble tajo de su espada, rápido como un lobo.
+  de: Ein doppelter Schwerthieb, schnell wie ein Wolf.
+  ja: 狼のように素早い、剣の二連斬り。
 - fr: Hurlement de la meute
+  en: Howl of the Pack
+  es: Aullido de la manada
+  de: Heulen des Rudels
+  ja: 群れの遠吠え
 - fr: Un hurlement qui galvanise le groupe.
+  en: A howl that fires up the group.
+  es: Un aullido que enardece al grupo.
+  de: Ein Heulen, das die Gruppe anfeuert.
+  ja: パーティーを奮い立たせる遠吠え。
 - fr: Flair
+  en: Keen Nose
+  es: Olfato
+  de: Feine Nase
+  ja: 鋭い嗅覚
 - fr: "Elle sent les pièges et les feintes : +5 % de précision pour le groupe."
+  en: "She smells traps and feints: +5% accuracy for the group."
+  es: "Huele las trampas y las fintas: +5 % de precisión para el grupo."
+  de: "Sie wittert Fallen und Finten: +5 % Präzision für die Gruppe."
+  ja: 罠も牽制も嗅ぎ分ける。パーティーの命中＋5％。
 - fr: Instinct de meute
+  en: Pack Instinct
+  es: Instinto de manada
+  de: Rudelinstinkt
+  ja: 群れの本能
 - fr: +8 % de dégâts pour tout le groupe.
+  en: +8% damage for the whole group.
+  es: +8 % de daño para todo el grupo.
+  de: +8 % Schaden für die ganze Gruppe.
+  ja: パーティー全員のダメージ＋8％。
 - fr: Riposte du loup
+  en: Wolf's Riposte
+  es: Réplica del lobo
+  de: Riposte des Wolfs
+  ja: 狼の反撃
 - fr: 25 % de chances de contre-attaquer quand elle est frappée.
+  en: 25% chance to counterattack when she is hit.
+  es: 25 % de probabilidad de contraatacar cuando la golpean.
+  de: 25 % Chance auf einen Gegenangriff, wenn sie getroffen wird.
+  ja: 攻撃を受けたとき、25％の確率で反撃する。
 - fr: Chasse à deux
+  en: Hunt for Two
+  es: Caza a dos
+  de: Jagd zu zweit
+  ja: 二人の狩り
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

@@ -1,30 +1,142 @@
 # Textes de content/monde/mur-d-aube.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Mur d'Aube
+  en: Dawnwall
+  es: Muro del Alba
+  de: Morgenwall
+  ja: 暁の壁
 - fr: La grande muraille du nord, qui sépare le royaume des Terres Cendrées depuis six siècles. La guerre y commence.
+  en: The great northern rampart that has separated the kingdom from the Ashlands for six centuries. The war begins here.
+  es: La gran muralla del norte, que separa el reino de las Tierras Cenicientas desde hace seis siglos. Aquí empieza la guerra.
+  de: Die große Mauer des Nordens, die das Königreich seit sechs Jahrhunderten von den Aschelanden trennt. Hier beginnt der Krieg.
+  ja: 六百年にわたり王国と灰の大地を隔ててきた北の大城壁。戦はここから始まる。
 - fr: Fort-Aube
+  en: Fort-Aube
+  es: Fort-Aube
+  de: Fort-Aube
+  ja: フォール＝オーブ
 - fr: "La forteresse au cœur du Mur : casernes, forges, hôpital, et dix mille soldats qui attendent."
+  en: "The fortress at the heart of the Wall: barracks, forges, a hospital, and ten thousand soldiers waiting."
+  es: "La fortaleza en el corazón del Muro: cuarteles, forjas, hospital y diez mil soldados que esperan."
+  de: "Die Festung im Herzen des Walls: Kasernen, Schmieden, ein Lazarett und zehntausend wartende Soldaten."
+  ja: 壁の中心の要塞。兵舎、鍛冶場、病院、そして待ち続ける一万の兵士。
 - fr: Porte de Fort-Aube
+  en: Gate of Fort-Aube
+  es: Puerta de Fort-Aube
+  de: Tor von Fort-Aube
+  ja: フォール＝オーブの門
 - fr: Une porte fortifiée sous une herse de fer. Des chariots de vivres font la queue, jour et nuit.
+  en: A fortified gate beneath an iron portcullis. Supply wagons queue up day and night.
+  es: Una puerta fortificada bajo un rastrillo de hierro. Los carros de víveres hacen cola día y noche.
+  de: Ein befestigtes Tor unter einem eisernen Fallgitter. Tag und Nacht stehen die Vorratswagen Schlange.
+  ja: 鉄の落とし格子の下の堅固な門。昼も夜も食料の荷車が列を作る。
 - fr: L'État-major
+  en: Headquarters
+  es: El Estado Mayor
+  de: Das Hauptquartier
+  ja: 司令部
 - fr: Une grande salle de pierre, une table couverte de cartes et de figurines. On y décide qui vivra.
+  en: A great stone hall, a table covered in maps and figurines. Here they decide who will live.
+  es: Una gran sala de piedra, una mesa cubierta de mapas y figuritas. Aquí se decide quién vivirá.
+  de: Ein großer Steinsaal, ein Tisch voller Karten und Figuren. Hier wird entschieden, wer leben wird.
+  ja: 石造りの大広間と、地図と駒で埋まった卓。誰が生き残るかがここで決まる。
 - fr: La Gamelle
+  en: The Mess Tin
+  es: La Escudilla
+  de: Der Blechnapf
+  ja: 飯ごう亭
 - fr: La cantine des soldats, devenue auberge. Soupe chaude, pain dur, lits de camp et chansons de marche.
+  en: The soldiers' canteen turned inn. Hot soup, hard bread, camp beds and marching songs.
+  es: La cantina de los soldados, convertida en posada. Sopa caliente, pan duro, catres y canciones de marcha.
+  de: Die Soldatenkantine, heute ein Gasthaus. Heiße Suppe, hartes Brot, Feldbetten und Marschlieder.
+  ja: 兵士の食堂がそのまま宿になった。熱いスープに硬いパン、簡易寝台と行進歌。
 - fr: L'Armurerie du Mur
+  en: The Wall Armoury
+  es: La Armería del Muro
+  de: Die Waffenkammer des Walls
+  ja: 壁の武具庫
 - fr: Des râteliers à perte de vue, des armures alignées comme des soldats. Tolvan connaît chaque pièce par son nom.
+  en: Racks as far as the eye can see, suits of armour lined up like soldiers. Tolvan knows every piece by name.
+  es: Armeros hasta donde alcanza la vista, armaduras alineadas como soldados. Tolvan conoce cada pieza por su nombre.
+  de: Waffenständer, so weit das Auge reicht, Rüstungen aufgereiht wie Soldaten. Tolvan kennt jedes Stück beim Namen.
+  ja: 見渡す限りの武器架、兵士のように並ぶ鎧。トルヴァンは一つひとつの名を知っている。
 - fr: Comptoir de la Guilde (Fort-Aube)
+  en: Guild Office (Fort-Aube)
+  es: Oficina del Gremio (Fort-Aube)
+  de: Gildenkontor (Fort-Aube)
+  ja: ギルド支部（フォール＝オーブ）
 - fr: Une tente de commandement aux couleurs de la Guilde, plantée contre le rempart. Les contrats sont des missions de guerre.
+  en: A command tent in the Guild's colours, pitched against the rampart. The contracts are war missions.
+  es: Una tienda de mando con los colores del Gremio, plantada contra la muralla. Los contratos son misiones de guerra.
+  de: Ein Kommandozelt in den Farben der Gilde, an der Mauer aufgeschlagen. Die Aufträge sind Kriegsmissionen.
+  ja: 城壁のそばに張られた、ギルドの色の指揮天幕。依頼は戦の任務だ。
 - fr: Le chemin de ronde
+  en: The Wall Walk
+  es: El camino de ronda
+  de: Der Wehrgang
+  ja: 城壁の歩廊
 - fr: "Le sommet du Mur : un chemin de pierre large comme une route, des créneaux, et au nord, à perte de vue, les Terres Cendrées."
+  en: "The top of the Wall: a stone path as wide as a road, battlements, and to the north, as far as the eye can see, the Ashlands."
+  es: "Lo alto del Muro: un camino de piedra ancho como una calzada, almenas y, al norte, hasta donde alcanza la vista, las Tierras Cenicientas."
+  de: "Die Krone des Walls: ein Steinweg, breit wie eine Straße, Zinnen und im Norden, so weit das Auge reicht, die Aschelande."
+  ja: 壁の頂上。街道ほど広い石の道と胸壁、北には見渡す限りの灰の大地。
 - fr: Le camp des alliés
+  en: The Allied Camp
+  es: El campamento de los aliados
+  de: Das Lager der Verbündeten
+  ja: 同盟軍の陣営
 - fr: Des tentes elfes, des forges naines, des feux de camp ourvalis, et des dragons qui dorment sur les collines.
+  en: Elven tents, dwarven forges, Ourvalis campfires, and dragons sleeping on the hills.
+  es: Tiendas élficas, forjas enanas, hogueras ourvalis y dragones que duermen en las colinas.
+  de: Elfenzelte, Zwergenschmieden, Lagerfeuer der Ourvalis und Drachen, die auf den Hügeln schlafen.
+  ja: エルフの天幕、ドワーフの鍛冶場、ウルヴァリスの焚き火、丘で眠る竜たち。
 - fr: La Brèche
+  en: The Breach
+  es: La Brecha
+  de: Die Bresche
+  ja: 破口
 - fr: "Là où le Mur s'est effondré : un trou large de cent pas, des pierres noircies, et le vent des Cendres qui s'y engouffre."
+  en: "Where the Wall collapsed: a gap a hundred paces wide, blackened stones, and the wind of the Ashes rushing through."
+  es: "Donde se derrumbó el Muro: un hueco de cien pasos de ancho, piedras ennegrecidas y el viento de las Cenizas que se cuela por él."
+  de: "Wo der Wall einstürzte: ein hundert Schritt breites Loch, geschwärzte Steine und der Wind der Asche, der hindurchfegt."
+  ja: 壁が崩れた場所。幅百歩の穴と黒く焦げた石、吹き込む灰の風。
 - fr: La plaine cendrée
+  en: The Ashen Plain
+  es: La llanura cenicienta
+  de: Die Aschenebene
+  ja: 灰の平原
 - fr: De l'autre côté du Mur, une plaine grise où rien ne pousse. Le ciel y est toujours couleur de braise.
+  en: On the other side of the Wall, a grey plain where nothing grows. The sky is always the colour of embers.
+  es: Al otro lado del Muro, una llanura gris donde no crece nada. El cielo siempre tiene color de brasa.
+  de: Auf der anderen Seite des Walls eine graue Ebene, auf der nichts wächst. Der Himmel ist immer glutrot.
+  ja: 壁の向こう、何も育たない灰色の平原。空はいつも熾火の色だ。
 - fr: Ruines de Valgrane
+  en: Ruins of Valgrane
+  es: Ruinas de Valgrane
+  de: Ruinen von Valgrane
+  ja: ヴァルグランの廃墟
 - fr: La ville tombée en 1003. Des maisons vides, des cendres jusqu'aux chevilles, et une porte nord qui tient encore debout.
+  en: The town that fell in 1003. Empty houses, ashes up to the ankles, and a north gate still standing.
+  es: La ciudad caída en 1003. Casas vacías, cenizas hasta los tobillos y una puerta norte que aún sigue en pie.
+  de: Die 1003 gefallene Stadt. Leere Häuser, knöcheltiefe Asche und ein Nordtor, das noch immer steht.
+  ja: 1003年に落ちた町。空っぽの家々、くるぶしまでの灰、いまだ立ち続ける北門。
 - fr: Tour de guet abandonnée
+  en: Abandoned Watchtower
+  es: Torre de vigilancia abandonada
+  de: Verlassener Wachturm
+  ja: 打ち捨てられた見張り塔
 - fr: Une tour du Mur, vide depuis des années. Quelqu'un y a allumé un feu récemment.
+  en: A tower of the Wall, empty for years. Someone has lit a fire there recently.
+  es: Una torre del Muro, vacía desde hace años. Alguien ha encendido fuego en ella hace poco.
+  de: Ein Turm des Walls, seit Jahren leer. Jemand hat dort vor Kurzem Feuer gemacht.
+  ja: 何年も無人の塔。最近、誰かが火を焚いた跡がある。
 - fr: Village évacué
+  en: Evacuated Village
+  es: Pueblo evacuado
+  de: Evakuiertes Dorf
+  ja: 避難した村
 - fr: Un village au pied du Mur, vidé en une nuit. Les soupes refroidissent encore sur les tables.
+  en: A village at the foot of the Wall, emptied in a single night. The soup is still cooling on the tables.
+  es: Un pueblo al pie del Muro, vaciado en una noche. Las sopas aún se enfrían en las mesas.
+  de: Ein Dorf am Fuß des Walls, in einer Nacht geräumt. Auf den Tischen kühlt noch die Suppe ab.
+  ja: 一夜で無人になった、壁のふもとの村。食卓のスープはまだ冷めきっていない。

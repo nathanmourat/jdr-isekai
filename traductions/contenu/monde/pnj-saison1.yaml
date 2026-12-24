@@ -1,128 +1,632 @@
 # Textes de content/monde/pnj-saison1.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Maître Ouzram Telli
+  en: Master Ouzram Telli
+  es: Maestro Ouzram Telli
+  de: Meister Ouzram Telli
+  ja: ウズラム・テリ親方
 - fr: Armurier du Grand Bazar
+  en: Armourer of the Grand Bazaar
+  es: Armero del Gran Bazar
+  de: Waffenschmied des Großen Basars
+  ja: 大バザールの武具師
 - fr: Vieil homme sec au turban safran, lunettes d'or, mains couvertes de petites brûlures de forge.
+  en: A wiry old man in a saffron turban and gold spectacles, hands covered in small forge burns.
+  es: Anciano enjuto con turbante azafrán, gafas de oro y manos llenas de pequeñas quemaduras de forja.
+  de: Hagerer alter Mann mit safrangelbem Turban und Goldbrille, die Hände voller kleiner Brandnarben.
+  ja: サフラン色のターバンに金縁眼鏡の、痩せた老人。手は小さな火傷だらけ。
 - fr: Entrez, entrez ! Une lame de Qarzim ne rouille jamais, et mes prix ne mentent qu'à moitié.
+  en: Come in, come in! A Qarzim blade never rusts, and my prices only half lie.
+  es: ¡Pasad, pasad! Una hoja de Qarzim no se oxida nunca, y mis precios solo mienten a medias.
+  de: Herein, herein! Eine Klinge aus Qarzim rostet nie, und meine Preise lügen nur zur Hälfte.
+  ja: さあさあ、お入り！カルジムの刃は決して錆びず、わしの値段は半分しか嘘をつかん。
 - fr: Mère Ziyane
+  en: Mother Ziyane
+  es: Madre Ziyane
+  de: Mutter Ziyane
+  ja: ジヤーヌ母さん
 - fr: Aubergiste de l'Oasis Bleue
+  en: Innkeeper of the Blue Oasis
+  es: Posadera del Oasis Azul
+  de: Wirtin der Blauen Oase
+  ja: 青のオアシス亭の女将
 - fr: Femme ronde au rire sonore, foulard indigo, bracelets qui tintent à chaque geste.
+  en: A round woman with a ringing laugh, an indigo scarf, and bracelets that jingle with every gesture.
+  es: Mujer redonda de risa sonora, pañuelo índigo y brazaletes que tintinean a cada gesto.
+  de: Rundliche Frau mit schallendem Lachen, indigoblauem Tuch und Armreifen, die bei jeder Bewegung klingeln.
+  ja: よく響く笑い声の、ふくよかな女性。藍のスカーフをまとい、動くたびに腕輪が鳴る。
 - fr: De l'eau fraîche, un lit sous les voiles, et pas de questions. Bienvenue à l'Oasis Bleue.
+  en: Cool water, a bed beneath the veils, and no questions. Welcome to the Blue Oasis.
+  es: Agua fresca, una cama bajo los velos y nada de preguntas. Bienvenidos al Oasis Azul.
+  de: Kühles Wasser, ein Bett unter Schleiern und keine Fragen. Willkommen in der Blauen Oase.
+  ja: 冷たい水と、薄布の下の寝床。余計なことは聞かないよ。青のオアシスへようこそ。
 - fr: Ibrek Sall
+  en: Ibrek Sall
+  es: Ibrek Sall
+  de: Ibrek Sall
+  ja: イブレク・サル
 - fr: Intendant de la Guilde à Qarzim
+  en: Guild steward in Qarzim
+  es: Intendente del Gremio en Qarzim
+  de: Verwalter der Gilde in Qarzim
+  ja: カルジムのギルド管理人
 - fr: Jeune vulpin aux oreilles rousses, lunettes rondes, registre toujours ouvert. Il connaît les tarifs de tous les contrats par cœur.
+  en: A young Vulpin with russet ears and round spectacles, his register always open. He knows every contract rate by heart.
+  es: Joven vulpin de orejas rojizas, gafas redondas y registro siempre abierto. Se sabe de memoria las tarifas de todos los contratos.
+  de: Junger Vulpin mit rotbraunen Ohren und runder Brille, das Register stets offen. Er kennt die Sätze aller Aufträge auswendig.
+  ja: 赤茶の耳に丸眼鏡、いつも帳簿を開いている若いヴュルパン。すべての依頼の相場を暗記している。
 - fr: Comptoir de la Rose des Vents ! Les contrats sont au tableau ; le matériel, c'est ici.
+  en: The Compass Rose office! Contracts are on the board; equipment is right here.
+  es: ¡Oficina de la Rosa de los Vientos! Los contratos están en el tablón; el material, aquí.
+  de: Kontor der Windrose! Die Aufträge hängen am Brett, Ausrüstung gibt es hier.
+  ja: 風の薔薇の支部です！依頼は掲示板、装備はこちらで。
 - fr: Prévôt Hassad Meriyem
+  en: Provost Hassad Meriyem
+  es: Preboste Hassad Meriyem
+  de: Vogt Hassad Meriyem
+  ja: ハサド・メリイェム長官
 - fr: Prévôt de la Concorde
+  en: Provost of the Concord
+  es: Preboste de la Concordia
+  de: Vogt der Konkordia
+  ja: 協和会の長官
 - fr: Homme mince en soie blanche, barbe taillée au cordeau, une bague-cristal violette à chaque main. Courtois, glacial.
+  en: A slender man in white silk, his beard trimmed with a ruler, a violet crystal ring on each hand. Courteous, icy.
+  es: Hombre delgado vestido de seda blanca, barba recortada con regla y un anillo de cristal violeta en cada mano. Cortés, glacial.
+  de: Schlanker Mann in weißer Seide, der Bart wie mit dem Lineal gestutzt, an jeder Hand ein violetter Kristallring. Höflich, eiskalt.
+  ja: 白い絹をまとう細身の男。定規で整えたような髭、両手に紫の結晶の指輪。慇懃で、氷のように冷たい。
 - fr: Conseillère Vashti Orren
+  en: Councillor Vashti Orren
+  es: Consejera Vashti Orren
+  de: Rätin Vashti Orren
+  ja: ヴァシュティ・オレン評議員
 - fr: Conseillère de la Concorde
+  en: Councillor of the Concord
+  es: Consejera de la Concordia
+  de: Rätin der Konkordia
+  ja: 協和会の評議員
 - fr: Femme élégante aux yeux maquillés de khôl, toujours un éventail à la main. Elle sourit trop.
+  en: An elegant woman with kohl-lined eyes, a fan always in hand. She smiles too much.
+  es: Mujer elegante de ojos pintados con kohl, siempre con un abanico en la mano. Sonríe demasiado.
+  de: Elegante Frau mit kajalumrandeten Augen, stets einen Fächer in der Hand. Sie lächelt zu viel.
+  ja: コールで目を縁取り、いつも扇を手にした優雅な女性。笑みが多すぎる。
 - fr: L'Ancienne Sorha
+  en: Elder Sorha
+  es: La Anciana Sorha
+  de: Die Älteste Sorha
+  ja: 長老ソラ
 - fr: Doyenne de la tribu Lunecroc
+  en: Elder of the Mooncrest tribe
+  es: Decana de la tribu Colmillo de Luna
+  de: Älteste des Stammes der Mondzahns
+  ja: ルヌクロ族の長老
 - fr: Vieille ourvalis aux oreilles grises, aveugle d'un œil, appuyée sur un bâton gravé de loups. La grand-mère de Kaya.
+  en: An old Ourvalis with grey ears, blind in one eye, leaning on a staff carved with wolves. Kaya's grandmother.
+  es: Vieja ourvalis de orejas grises, ciega de un ojo, apoyada en un bastón tallado con lobos. La abuela de Kaya.
+  de: Alte Ourvalis mit grauen Ohren, auf einem Auge blind, auf einen Stab mit geschnitzten Wölfen gestützt. Kayas Großmutter.
+  ja: 灰色の耳の老いたウルヴァリス。片目は見えず、狼を彫った杖をつく。カヤの祖母。
 - fr: Tavek Lunecroc
+  en: Tavek Mooncrest
+  es: Tavek Colmillo de Luna
+  de: Tavek Mondzahn
+  ja: タヴェク・ルヌクロ
 - fr: Chef de guerre lunecroc
+  en: Mooncrest war chief
+  es: Jefe de guerra de los Colmillo de Luna
+  de: Kriegshäuptling der Mondzahns
+  ja: ルヌクロ族の戦士長
 - fr: Grand ourvalis aux oreilles noires, peintures de guerre rouges, griffes de fer aux poings. Le cousin de Kaya.
+  en: A tall Ourvalis with black ears, red war paint and iron claws on his fists. Kaya's cousin.
+  es: Gran ourvalis de orejas negras, pinturas de guerra rojas y garras de hierro en los puños. El primo de Kaya.
+  de: Großer Ourvalis mit schwarzen Ohren, roter Kriegsbemalung und Eisenkrallen an den Fäusten. Kayas Cousin.
+  ja: 黒い耳の大柄なウルヴァリス。赤い戦化粧に、拳には鉄の爪。カヤのいとこ。
 - fr: Kezir
+  en: Kezir
+  es: Kezir
+  de: Kezir
+  ja: ケジル
 - fr: Maître de la Main de Sable
+  en: Master of the Sand Hand
+  es: Maestro de la Mano de Arena
+  de: Meister der Sandhand
+  ja: 砂の手の頭領
 - fr: Silhouette voilée de noir, voix douce, yeux dorés. Personne n'a jamais vu son visage.
+  en: A figure veiled in black, with a soft voice and golden eyes. Nobody has ever seen his face.
+  es: Silueta velada de negro, voz suave, ojos dorados. Nadie ha visto nunca su rostro.
+  de: Schwarz verschleierte Gestalt, sanfte Stimme, goldene Augen. Niemand hat je sein Gesicht gesehen.
+  ja: 黒いヴェールの人影。柔らかな声に金の瞳。その顔を見た者はいない。
 - fr: Capitaine Orlen Vask
+  en: Captain Orlen Vask
+  es: Capitán Orlen Vask
+  de: Hauptmann Orlen Vask
+  ja: オルレン・ヴァスク隊長
 - fr: Mercenaire de la Concorde
+  en: Mercenary of the Concord
+  es: Mercenario de la Concordia
+  de: Söldner der Konkordia
+  ja: 協和会の傭兵
 - fr: Cuirasse dorée cabossée, crâne rasé, cicatrice du menton à l'oreille.
+  en: Dented golden breastplate, shaved head, a scar from chin to ear.
+  es: Coraza dorada abollada, cráneo rapado, cicatriz de la barbilla a la oreja.
+  de: Verbeulter goldener Brustpanzer, kahler Schädel, eine Narbe vom Kinn bis zum Ohr.
+  ja: へこんだ金の胸甲、剃り上げた頭、顎から耳までの傷。
 - fr: Faelis Brumevent
+  en: Faelis Brumevent
+  es: Faelis Brumevent
+  de: Faelis Brumevent
+  ja: ファエリス・ブリュムヴァン
 - fr: Marchande elfe
+  en: Elven merchant
+  es: Mercader elfa
+  de: Elfische Händlerin
+  ja: エルフの商人
 - fr: Elfe sylvaine aux cheveux d'argent tressés de feuilles, longue cape vert sombre. Elle vend des herbes, et des secrets.
+  en: A sylvan elf with silver hair braided with leaves and a long dark green cape. She sells herbs, and secrets.
+  es: Elfa silvana de cabello plateado trenzado con hojas y larga capa verde oscuro. Vende hierbas, y secretos.
+  de: Waldelfe mit silbernem, mit Blättern durchflochtenem Haar und langem dunkelgrünem Umhang. Sie verkauft Kräuter und Geheimnisse.
+  ja: 銀の髪に木の葉を編み込んだ森のエルフ。深緑の長いケープ。売り物は薬草と、秘密。
 - fr: Maître Corvin
+  en: Master Corvin
+  es: Maestro Corvin
+  de: Meister Corvin
+  ja: コルヴァン先生
 - fr: Archiviste royal
+  en: Royal archivist
+  es: Archivero real
+  de: Königlicher Archivar
+  ja: 王室の記録官
 - fr: Petit homme voûté aux doigts tachés d'encre, qui parle aux livres plus qu'aux gens.
+  en: A small stooped man with ink-stained fingers, who talks to books more than to people.
+  es: Hombrecillo encorvado de dedos manchados de tinta, que habla más con los libros que con la gente.
+  de: Kleiner gebeugter Mann mit tintenfleckigen Fingern, der mehr mit Büchern als mit Menschen spricht.
+  ja: 指先をインクで染めた、背の曲がった小柄な男。人より本に話しかける。
 - fr: La Reine-Sève
+  en: The Sap Queen
+  es: La Reina Savia
+  de: Die Saftkönigin
+  ja: 樹液の女王
 - fr: Reine des elfes de Sylvenoire
+  en: Queen of the elves of Sylvenoire
+  es: Reina de los elfos de Sylvenoire
+  de: Königin der Elfen von Sylvenoire
+  ja: シルヴェノワールのエルフの女王
 - fr: Grande, immobile, des cheveux comme des racines blanches et des yeux couleur de mousse. Elle a vu la Déchirure.
+  en: Tall, motionless, with hair like white roots and moss-coloured eyes. She saw the Rending.
+  es: Alta, inmóvil, con el cabello como raíces blancas y los ojos color de musgo. Ha visto el Desgarro.
+  de: Groß, reglos, mit Haaren wie weiße Wurzeln und moosfarbenen Augen. Sie hat den Riss gesehen.
+  ja: 背が高く、微動だにしない。白い根のような髪、苔色の瞳。裂け目をその目で見た。
 - fr: Thaliel
+  en: Thaliel
+  es: Thaliel
+  de: Thaliel
+  ja: タリエル
 - fr: Aubergiste de la Feuille d'Argent
+  en: Innkeeper of the Silver Leaf
+  es: Posadero de la Hoja de Plata
+  de: Wirt des Silberblatts
+  ja: 銀の葉亭の主人
 - fr: Jeune elfe souriant, tablier vert, qui monte et descend les échelles plus vite qu'un écureuil.
+  en: A smiling young elf in a green apron, who goes up and down ladders faster than a squirrel.
+  es: Joven elfo sonriente, con delantal verde, que sube y baja las escalas más rápido que una ardilla.
+  de: Lächelnder junger Elf mit grüner Schürze, der schneller Leitern hinauf- und hinabklettert als ein Eichhörnchen.
+  ja: 緑の前掛けの、笑顔の若いエルフ。リスより速く梯子を上り下りする。
 - fr: Bienvenue à la Feuille d'Argent ! Les hamacs sont doux, et la vue est gratuite.
+  en: Welcome to the Silver Leaf! The hammocks are soft, and the view is free.
+  es: ¡Bienvenidos a la Hoja de Plata! Las hamacas son suaves, y las vistas, gratis.
+  de: Willkommen im Silberblatt! Die Hängematten sind weich, und die Aussicht ist gratis.
+  ja: 銀の葉亭へようこそ！ハンモックはふかふか、眺めはただです。
 - fr: Mirwen
+  en: Mirwen
+  es: Mirwen
+  de: Mirwen
+  ja: ミルウェン
 - fr: Marchande du Marché des Graines
+  en: Merchant of the Seed Market
+  es: Mercader del Mercado de las Semillas
+  de: Händlerin des Samenmarkts
+  ja: 種の市場の商人
 - fr: Elfe âgée aux mains couvertes de terre, qui connaît le nom de chaque graine de la forêt.
+  en: An elderly elf with earth-covered hands who knows the name of every seed in the forest.
+  es: Elfa anciana de manos cubiertas de tierra, que conoce el nombre de cada semilla del bosque.
+  de: Betagte Elfe mit erdigen Händen, die den Namen jedes Samenkorns im Wald kennt.
+  ja: 手を土だらけにした年配のエルフ。森のすべての種の名を知っている。
 - fr: Une graine bien choisie vaut une épée. Regardez, mais ne marchez pas sur les pousses.
+  en: A well-chosen seed is worth a sword. Look around, but don't step on the sprouts.
+  es: Una semilla bien elegida vale tanto como una espada. Mirad, pero no piséis los brotes.
+  de: Ein gut gewähltes Samenkorn ist ein Schwert wert. Schaut euch um, aber tretet nicht auf die Sprösslinge.
+  ja: よく選んだ種は剣に勝る。見るのは自由だけど、芽を踏まないでね。
 - fr: Orsa Brindebois
+  en: Orsa Brindebois
+  es: Orsa Brindebois
+  de: Orsa Brindebois
+  ja: オルサ・ブランドボワ
 - fr: Intendante du Relais de la Guilde
+  en: Steward of the Guild Relay
+  es: Intendente del Puesto del Gremio
+  de: Verwalterin des Gildenpostens
+  ja: ギルド連絡所の管理人
 - fr: Naine trapue aux tresses rousses, hache à la ceinture, seule naine tolérée à Ithrael — et fière de l'être.
+  en: A stocky dwarf with red braids and an axe at her belt, the only dwarf tolerated in Ithrael — and proud of it.
+  es: Enana fornida de trenzas pelirrojas, hacha al cinto, la única enana tolerada en Ithrael, y orgullosa de serlo.
+  de: Stämmige Zwergin mit roten Zöpfen und Axt am Gürtel, die einzige in Ithrael geduldete Zwergin – und stolz darauf.
+  ja: 赤い三つ編みに腰の斧、がっしりしたドワーフの女性。イスレールで唯一許されたドワーフで、それが誇り。
 - fr: Des contrats, du matériel, et pas de feuilles dans mon registre. Qu'est-ce qu'il vous faut ?
+  en: Contracts, equipment, and no leaves in my register. What do you need?
+  es: Contratos, material, y nada de hojas en mi registro. ¿Qué necesitáis?
+  de: Aufträge, Ausrüstung und keine Blätter in meinem Register. Was braucht ihr?
+  ja: 依頼に装備、帳簿に葉っぱはお断り。さあ、何が要る？
 - fr: Vaelor
+  en: Vaelor
+  es: Vaelor
+  de: Vaelor
+  ja: ヴァエロル
 - fr: Capitaine de la garde d'Ithrael
+  en: Captain of the guard of Ithrael
+  es: Capitán de la guardia de Ithrael
+  de: Hauptmann der Garde von Ithrael
+  ja: イスレールの衛兵隊長
 - fr: Elfe au visage fermé, arc long dans le dos, qui n'a jamais souri à un humain.
+  en: A stern-faced elf, longbow on his back, who has never smiled at a human.
+  es: Elfo de rostro cerrado, arco largo a la espalda, que nunca ha sonreído a un humano.
+  de: Elf mit verschlossener Miene und Langbogen auf dem Rücken, der noch nie einen Menschen angelächelt hat.
+  ja: 長弓を背負った、険しい顔のエルフ。人間に笑いかけたことは一度もない。
 - fr: Maître Aubin
+  en: Master Aubin
+  es: Maestro Aubin
+  de: Meister Aubin
+  ja: オーバン先生
 - fr: Intendant de votre domaine
+  en: Steward of your domain
+  es: Intendente de vuestro dominio
+  de: Verwalter eurer Ländereien
+  ja: 領地の管理人
 - fr: Vieil homme aux mains de paysan et au regard d'ancien soldat, qui tient vos comptes mieux que vous.
+  en: An old man with a farmer's hands and an old soldier's eyes, who keeps your accounts better than you do.
+  es: Anciano con manos de campesino y mirada de viejo soldado, que lleva vuestras cuentas mejor que vosotros.
+  de: Alter Mann mit Bauernhänden und dem Blick eines alten Soldaten, der eure Bücher besser führt als ihr selbst.
+  ja: 農夫の手と古参兵のまなざしを持つ老人。領主本人より帳簿に詳しい。
 - fr: Morwenna « Morra »
+  en: Morwenna “Morra”
+  es: Morwenna «Morra»
+  de: Morwenna „Morra“
+  ja: モルウェンナ「モッラ」
 - fr: Commandante de la Légion Cendrée
+  en: Commander of the Ashen Legion
+  es: Comandante de la Legión Cenicienta
+  de: Kommandantin der Aschenlegion
+  ja: 灰の軍団の司令官
 - fr: Cornes noires, cheveux couleur de braise, épée-faux plus haute qu'elle. Humour noir, fierté, fatigue.
+  en: Black horns, ember-coloured hair, a scythe-sword taller than she is. Dark humour, pride, weariness.
+  es: Cuernos negros, cabello color de brasa, una espada-guadaña más alta que ella. Humor negro, orgullo, cansancio.
+  de: Schwarze Hörner, glutrotes Haar, ein Sensenschwert, größer als sie selbst. Schwarzer Humor, Stolz, Müdigkeit.
+  ja: 黒い角、熾火色の髪、背丈より長い鎌剣。黒い冗談と誇り、そして疲れ。
 - fr: Lirëa
+  en: Lirëa
+  es: Lirëa
+  de: Lirëa
+  ja: リレア
 - fr: Enfant d'Ithrael
+  en: Child of Ithrael
+  es: Niña de Ithrael
+  de: Kind aus Ithrael
+  ja: イスレールの子
 - fr: Une petite elfe de quarante ans (huit, pour un humain), qui suit tout ce qui brille.
+  en: A little elf of forty (eight, for a human), who follows anything that shines.
+  es: Una pequeña elfa de cuarenta años (ocho, para un humano), que sigue todo lo que brilla.
+  de: Eine kleine Elfe von vierzig Jahren (acht, für einen Menschen), die allem folgt, was glänzt.
+  ja: 四十歳（人間なら八歳）の小さなエルフ。光るものを見ると何でも追いかける。
 - fr: Bardrek
+  en: Bardrek
+  es: Bardrek
+  de: Bardrek
+  ja: バルドレク
 - fr: Haut-Forgeron
+  en: High Smith
+  es: Alto Herrero
+  de: Hoher Schmied
+  ja: 大鍛冶王
 - fr: Un nain immense (pour un nain), barbe tressée de fils d'or jusqu'aux genoux, couronne de fer noir. Il ne rit jamais avant le troisième tonneau.
+  en: A huge dwarf (for a dwarf), beard braided with gold thread down to his knees, a crown of black iron. He never laughs before the third barrel.
+  es: Un enano inmenso (para ser enano), barba trenzada con hilos de oro hasta las rodillas, corona de hierro negro. Nunca ríe antes del tercer barril.
+  de: Ein riesiger Zwerg (für einen Zwerg), der Bart mit Goldfäden bis zu den Knien geflochten, eine Krone aus schwarzem Eisen. Vor dem dritten Fass lacht er nie.
+  ja: （ドワーフにしては）巨大なドワーフ。金糸を編み込んだ髭は膝まで届き、黒鉄の冠を戴く。三樽目までは決して笑わない。
 - fr: Maîtresse Durna Martelfeu
+  en: Mistress Durna Hammerfire
+  es: Maestra Durna Martillofuego
+  de: Meisterin Durna Feuerhammer
+  ja: ドゥルナ・マルトフー親方
 - fr: Forgeronne de la Grande Forge
+  en: Smith of the Great Forge
+  es: Herrera de la Gran Forja
+  de: Schmiedin der Großen Schmiede
+  ja: 大鍛冶場の鍛冶師
 - fr: Naine aux bras couverts de cicatrices de brûlure, lunettes de forge sur le front, voix qui couvre les marteaux.
+  en: A dwarf with burn-scarred arms, forge goggles on her forehead, and a voice louder than the hammers.
+  es: Enana de brazos cubiertos de cicatrices de quemaduras, gafas de forja en la frente y una voz que tapa los martillos.
+  de: Zwergin mit Brandnarben an den Armen, Schmiedebrille auf der Stirn und einer Stimme, die die Hämmer übertönt.
+  ja: 火傷の跡だらけの腕、額には鍛冶用ゴーグル、槌の音にも負けない声のドワーフ。
 - fr: Une arme d'Ardenclume, c'est pour la vie. La vôtre, ou celle de votre ennemi.
+  en: A weapon from Ardenclume is for life. Yours, or your enemy's.
+  es: Un arma de Ardenclume es para toda la vida. La vuestra, o la de vuestro enemigo.
+  de: Eine Waffe aus Ardenclume hält ein Leben lang. Eures oder das eures Feindes.
+  ja: アルダンクリュームの武器は一生ものさ。あんたの一生か、敵の一生かは知らないがね。
 - fr: Grumli
+  en: Grumli
+  es: Grumli
+  de: Grumli
+  ja: グルムリ
 - fr: Tavernier de la Chope Ardente
+  en: Tavern keeper of the Blazing Tankard
+  es: Tabernero de la Jarra Ardiente
+  de: Wirt des Glühenden Humpens
+  ja: 燃えるジョッキ亭の主人
 - fr: Nain rond comme un tonneau, tablier taché de bière, qui chante faux et fort.
+  en: A dwarf as round as a barrel, beer-stained apron, who sings loud and off-key.
+  es: Enano redondo como un tonel, delantal manchado de cerveza, que canta mal y fuerte.
+  de: Zwerg, rund wie ein Fass, bierfleckige Schürze, der falsch und laut singt.
+  ja: 樽のように丸いドワーフ。ビールの染みた前掛けで、調子っぱずれに大声で歌う。
 - fr: Une chope ? Deux ? Un tonneau ? Ici, on ne compte qu'à partir de trois !
+  en: A tankard? Two? A barrel? Here, we only start counting at three!
+  es: ¿Una jarra? ¿Dos? ¿Un barril? ¡Aquí solo se cuenta a partir de tres!
+  de: Ein Humpen? Zwei? Ein Fass? Hier wird erst ab drei gezählt!
+  ja: 一杯？二杯？それとも樽ごと？ここじゃ三つ目からしか数えないぞ！
 - fr: Hjalmi l'Éborgnée
+  en: Hjalmi the One-Eyed
+  es: Hjalmi la Tuerta
+  de: Hjalmi die Einäugige
+  ja: 隻眼のヒャルミ
 - fr: Intendante de la Guilde à Ardenclume
+  en: Guild steward in Ardenclume
+  es: Intendente del Gremio en Ardenclume
+  de: Verwalterin der Gilde in Ardenclume
+  ja: アルダンクリュームのギルド管理人
 - fr: Naine borgne au bandeau de cuir, qui a été rang A avant de perdre son œil contre une salamandre.
+  en: A one-eyed dwarf with a leather patch, who was rank A before losing her eye to a salamander.
+  es: Enana tuerta con parche de cuero, que fue rango A antes de perder el ojo contra una salamandra.
+  de: Einäugige Zwergin mit Lederklappe, die Rang A war, bevor sie ihr Auge an einen Salamander verlor.
+  ja: 革の眼帯をした隻眼のドワーフの女性。サラマンダーに片目を奪われるまではAランクだった。
 - fr: Contrats au tableau. Matériel au comptoir. Et on ne crache pas par terre.
+  en: Contracts on the board. Equipment at the counter. And no spitting on the floor.
+  es: Contratos en el tablón. Material en el mostrador. Y no se escupe en el suelo.
+  de: Aufträge am Brett. Ausrüstung am Tresen. Und auf den Boden wird nicht gespuckt.
+  ja: 依頼は掲示板。装備はカウンター。床に唾を吐くな。
 - fr: Capitaine Corsa la Rouge
+  en: Captain Corsa the Red
+  es: Capitana Corsa la Roja
+  de: Kapitänin Corsa die Rote
+  ja: 赤のコルサ船長
 - fr: Capitaine pirate de Port-Vérane
+  en: Pirate captain of Port-Vérane
+  es: Capitana pirata de Port-Vérane
+  de: Piratenkapitänin von Port-Vérane
+  ja: ポール＝ヴェラーヌの海賊船長
 - fr: Grande femme aux cheveux rouges tressés de perles, sabre courbe, rire tonitruant. Elle a une jambe de bois et elle s'en vante.
+  en: A tall woman with red hair braided with beads, a curved sabre and a thunderous laugh. She has a wooden leg and boasts about it.
+  es: Mujer alta de pelo rojo trenzado con perlas, sable curvo y risa atronadora. Tiene una pata de palo y presume de ella.
+  de: Große Frau mit rotem, perlendurchflochtenem Haar, Krummsäbel und dröhnendem Lachen. Sie hat ein Holzbein und prahlt damit.
+  ja: 珠を編み込んだ赤い髪の長身の女性。曲刀と雷のような笑い声。木の義足が自慢の種。
 - fr: Vieux Brann
+  en: Old Brann
+  es: Viejo Brann
+  de: Der alte Brann
+  ja: ブラン爺さん
 - fr: Tavernier du Requin Ivre
+  en: Tavern keeper of the Drunken Shark
+  es: Tabernero del Tiburón Borracho
+  de: Wirt des Betrunkenen Hais
+  ja: 酔いどれ鮫亭の主人
 - fr: Un ancien pirate couvert de tatouages délavés, un perroquet empaillé sur l'épaule.
+  en: A former pirate covered in faded tattoos, a stuffed parrot on his shoulder.
+  es: Un antiguo pirata cubierto de tatuajes descoloridos, con un loro disecado en el hombro.
+  de: Ein ehemaliger Pirat voller verblasster Tätowierungen, einen ausgestopften Papagei auf der Schulter.
+  ja: 色あせた刺青だらけの元海賊。肩には剥製のオウム。
 - fr: Bienvenue au Requin ! Le rhum est fort, les hamacs tanguent, et les dettes se paient.
+  en: Welcome to the Shark! The rum is strong, the hammocks sway, and debts get paid.
+  es: ¡Bienvenidos al Tiburón! El ron es fuerte, las hamacas se mecen y las deudas se pagan.
+  de: Willkommen im Hai! Der Rum ist stark, die Hängematten schaukeln, und Schulden werden bezahlt.
+  ja: 鮫亭へようこそ！ラムは強いし、ハンモックは揺れるし、ツケはきっちり払ってもらう。
 - fr: Corail
+  en: Corail
+  es: Corail
+  de: Corail
+  ja: コライユ
 - fr: Marchande du Marché aux épaves
+  en: Merchant of the Wreck Market
+  es: Mercader del Mercado de los pecios
+  de: Händlerin des Wrackmarkts
+  ja: 難破船市場の商人
 - fr: Une jeune femme sang-dragon aux écailles nacrées, qui sait d'où vient chaque objet et ne le dit jamais.
+  en: A young dragonblood woman with pearly scales, who knows where every object comes from and never says.
+  es: Una joven sangre de dragón de escamas nacaradas, que sabe de dónde viene cada objeto y nunca lo dice.
+  de: Eine junge Drachenblütige mit Perlmuttschuppen, die weiß, woher jeder Gegenstand kommt, und es nie verrät.
+  ja: 真珠色の鱗を持つ、竜の血を引く若い女性。どの品の出どころも知っているが、決して口にしない。
 - fr: Tout ce que la mer rapporte, je le vends. Le reste, je le garde.
+  en: Everything the sea brings in, I sell. The rest, I keep.
+  es: Todo lo que trae el mar, lo vendo. El resto, me lo quedo.
+  de: Alles, was das Meer bringt, verkaufe ich. Den Rest behalte ich.
+  ja: 海が運んでくるものは何でも売るわ。それ以外は、私のもの。
 - fr: Marée
+  en: Marée
+  es: Marée
+  de: Marée
+  ja: マレ
 - fr: Intendant de la Guilde à Port-Vérane
+  en: Guild steward in Port-Vérane
+  es: Intendente del Gremio en Port-Vérane
+  de: Verwalter der Gilde in Port-Vérane
+  ja: ポール＝ヴェラーヌのギルド管理人
 - fr: Un vulpin roux en chemise de marin, qui a le mal de mer et tient pourtant un comptoir flottant.
+  en: A russet Vulpin in a sailor's shirt, who gets seasick and yet runs a floating office.
+  es: Un vulpin pelirrojo con camisa de marinero, que se marea y aun así lleva una oficina flotante.
+  de: Ein rothaariger Vulpin im Matrosenhemd, der seekrank wird und trotzdem ein schwimmendes Kontor führt.
+  ja: 水夫のシャツを着た赤毛のヴュルパン。船酔いするくせに、水上の支部を切り盛りしている。
 - fr: Contrats sur le mât ! Et si je deviens vert, ne vous inquiétez pas, c'est normal.
+  en: Contracts on the mast! And if I turn green, don't worry, that's normal.
+  es: ¡Contratos en el mástil! Y si me pongo verde, no os preocupéis, es normal.
+  de: "Aufträge am Mast! Und falls ich grün werde: keine Sorge, das ist normal."
+  ja: 依頼は帆柱に！顔が青くなっても、いつものことなのでお気になさらず。
 - fr: Néréa
+  en: Néréa
+  es: Néréa
+  de: Néréa
+  ja: ネレア
 - fr: Sirène du Récif
+  en: Siren of the Reef
+  es: Sirena del Arrecife
+  de: Sirene des Riffs
+  ja: 礁の人魚
 - fr: Une sirène aux cheveux couleur d'algue et à la voix qui donne envie de se jeter à l'eau.
+  en: A siren with seaweed-coloured hair and a voice that makes you want to jump into the water.
+  es: Una sirena de cabello color de alga y una voz que da ganas de tirarse al agua.
+  de: Eine Sirene mit algenfarbenem Haar und einer Stimme, bei der man ins Wasser springen möchte.
+  ja: 海藻色の髪の人魚。その声を聞くと、海に飛び込みたくなる。
 - fr: Maréchale Ilsabet Corvin
+  en: Marshal Ilsabet Corvin
+  es: Mariscala Ilsabet Corvin
+  de: Marschallin Ilsabet Corvin
+  ja: イルザベット・コルヴァン元帥
 - fr: Commandante du Mur d'Aube
+  en: Commander of the Dawnwall
+  es: Comandante del Muro del Alba
+  de: Kommandantin des Morgenwalls
+  ja: 暁の壁の司令官
 - fr: Une femme de soixante ans aux cheveux blancs coupés court, une cicatrice du front au menton. Elle n'a jamais perdu une bataille. Elle n'en a jamais gagné une facilement.
+  en: A woman of sixty with short white hair and a scar from forehead to chin. She has never lost a battle. She has never won one easily.
+  es: Una mujer de sesenta años de pelo blanco muy corto y una cicatriz de la frente a la barbilla. Nunca ha perdido una batalla. Tampoco ha ganado ninguna con facilidad.
+  de: Eine Frau von sechzig Jahren mit kurzem weißem Haar und einer Narbe von der Stirn bis zum Kinn. Sie hat nie eine Schlacht verloren. Und nie eine leicht gewonnen.
+  ja: 短い白髪に、額から顎まで傷の走る六十歳の女性。戦に負けたことは一度もない。楽に勝ったことも、一度もない。
 - fr: Mère Brisac
+  en: Mother Brisac
+  es: Madre Brisac
+  de: Mutter Brisac
+  ja: ブリザック母さん
 - fr: Cantinière de la Gamelle
+  en: Cook of the Mess Tin
+  es: Cantinera de la Escudilla
+  de: Kantinenwirtin des Blechnapfs
+  ja: 飯ごう亭の料理番
 - fr: Une grande femme aux bras de forgeron, louche à la main. Elle a nourri trois générations de soldats et en a enterré beaucoup.
+  en: A tall woman with a blacksmith's arms, ladle in hand. She has fed three generations of soldiers and buried many of them.
+  es: Una mujer alta con brazos de herrero, cucharón en mano. Ha dado de comer a tres generaciones de soldados y ha enterrado a muchos.
+  de: Eine große Frau mit den Armen eines Schmieds, die Kelle in der Hand. Sie hat drei Generationen von Soldaten ernährt und viele begraben.
+  ja: 鍛冶屋のような腕の大柄な女性。手にはお玉。三世代の兵士を食べさせ、その多くを葬ってきた。
 - fr: Asseyez-vous. Mangez. On ne se bat pas le ventre vide, chez moi.
+  en: Sit down. Eat. Nobody fights on an empty stomach in my house.
+  es: Sentaos. Comed. En mi casa no se pelea con el estómago vacío.
+  de: Setzt euch. Esst. Bei mir kämpft niemand mit leerem Magen.
+  ja: 座りな。食べな。うちじゃ、空きっ腹で戦わせやしないよ。
 - fr: Tolvan l'Armurier
+  en: Tolvan the Armourer
+  es: Tolvan el Armero
+  de: Tolvan der Rüstmeister
+  ja: 武具師トルヴァン
 - fr: Maître de l'Armurerie du Mur
+  en: Master of the Wall Armoury
+  es: Maestro de la Armería del Muro
+  de: Meister der Waffenkammer des Walls
+  ja: 壁の武具庫の主
 - fr: Un vieil homme voûté, une loupe vissée à l'œil, qui parle aux armures comme à des enfants.
+  en: A stooped old man, a magnifying glass screwed to his eye, who talks to suits of armour as if they were children.
+  es: Un anciano encorvado, con una lupa pegada al ojo, que habla a las armaduras como a niños.
+  de: Ein gebeugter alter Mann mit einer Lupe vor dem Auge, der mit Rüstungen spricht wie mit Kindern.
+  ja: 目に拡大鏡をはめた、背の曲がった老人。鎧に子どものように話しかける。
 - fr: "Chaque armure ici a un nom. Choisissez bien : elle va vous sauver la vie."
+  en: "Every suit of armour here has a name. Choose well: it is going to save your life."
+  es: "Aquí cada armadura tiene un nombre. Elegid bien: os va a salvar la vida."
+  de: "Jede Rüstung hier hat einen Namen. Wählt gut: Sie wird euch das Leben retten."
+  ja: ここの鎧にはみな名前がある。よく選びなさい。命を救ってくれるのだから。
 - fr: Sergente Valka
+  en: Sergeant Valka
+  es: Sargento Valka
+  de: Feldwebel Valka
+  ja: ヴァルカ軍曹
 - fr: Intendante de la Guilde au Mur
+  en: Guild steward at the Wall
+  es: Intendente del Gremio en el Muro
+  de: Verwalterin der Gilde am Wall
+  ja: 壁のギルド管理人
 - fr: Une Ourvalis aux oreilles déchirées, ancienne rang A, qui distribue les missions comme des ordres.
+  en: An Ourvalis with torn ears, formerly rank A, who hands out missions like orders.
+  es: Una ourvalis de orejas desgarradas, antigua rango A, que reparte las misiones como órdenes.
+  de: Eine Ourvalis mit zerrissenen Ohren, einst Rang A, die Missionen wie Befehle verteilt.
+  ja: 裂けた耳のウルヴァリス。元Aランクで、任務を命令のように割り振る。
 - fr: Missions au tableau. Pas de questions. Revenez vivants, c'est un ordre.
+  en: Missions on the board. No questions. Come back alive, that's an order.
+  es: Misiones en el tablón. Nada de preguntas. Volved vivos, es una orden.
+  de: Missionen am Brett. Keine Fragen. Kommt lebend zurück, das ist ein Befehl.
+  ja: 任務は掲示板だ。質問は受けん。生きて戻れ、これは命令だ。
 - fr: Prince Aldric
+  en: Prince Aldric
+  es: Príncipe Aldric
+  de: Prinz Aldric
+  ja: アルドリック王子
 - fr: Frère de Séraphine, disparu en 1009
+  en: Séraphine's brother, missing since 1009
+  es: Hermano de Serafina, desaparecido en 1009
+  de: Séraphines Bruder, seit 1009 verschollen
+  ja: セラフィーヌの兄。1009年に行方不明
 - fr: Armure noire, cape bleue des princes d'Aubeclaire en lambeaux, yeux où brûle une lueur violette.
+  en: Black armour, the blue cape of the princes of Aubeclaire in tatters, eyes burning with a violet glow.
+  es: Armadura negra, la capa azul de los príncipes de Aubeclaire hecha jirones, ojos donde arde un resplandor violeta.
+  de: Schwarze Rüstung, der blaue Umhang der Prinzen von Aubeclaire in Fetzen, Augen, in denen ein violetter Schein brennt.
+  ja: 黒い鎧、ぼろぼろになったオーブクレールの王子の青いケープ、紫の光が燃える瞳。
 - fr: Le Champion masqué
+  en: The Masked Champion
+  es: El Campeón enmascarado
+  de: Der Maskierte Champion
+  ja: 仮面の王者
 - fr: Épreuve du rang S
+  en: Rank S trial
+  es: Prueba de rango S
+  de: Bewährung für Rang S
+  ja: Sランクの試練
 - fr: Un guerrier en armure d'argent sans blason, masque lisse. Personne ne connaît son visage.
+  en: A warrior in silver armour without a crest, wearing a smooth mask. Nobody knows their face.
+  es: Un guerrero con armadura de plata sin blasón y máscara lisa. Nadie conoce su rostro.
+  de: Ein Krieger in silberner Rüstung ohne Wappen, mit glatter Maske. Niemand kennt sein Gesicht.
+  ja: 紋章のない銀の鎧、のっぺりとした仮面の戦士。その素顔は誰も知らない。
 - fr: Orvan
+  en: Orvan
+  es: Orvan
+  de: Orvan
+  ja: オルヴァン
 - fr: Souverain des Cendres, le Premier Appelé
+  en: Ash Sovereign, the First Summoned
+  es: Soberano de las Cenizas, el Primer Llamado
+  de: Aschenherrscher, der Erste Gerufene
+  ja: 灰の君主、最初の召喚者
 - fr: Un homme grand et maigre, en armure d'obsidienne, couronne de flammes noires. Six cents ans dans ses yeux. Il parle doucement, comme quelqu'un qui n'a parlé à personne depuis très longtemps.
+  en: A tall, thin man in obsidian armour, with a crown of black flames. Six hundred years in his eyes. He speaks softly, like someone who has not spoken to anyone for a very long time.
+  es: Un hombre alto y delgado, con armadura de obsidiana y corona de llamas negras. Seiscientos años en los ojos. Habla en voz baja, como alguien que no ha hablado con nadie desde hace mucho tiempo.
+  de: Ein großer, hagerer Mann in Obsidianrüstung, mit einer Krone aus schwarzen Flammen. Sechshundert Jahre in seinen Augen. Er spricht leise, wie jemand, der seit sehr langer Zeit mit niemandem gesprochen hat.
+  ja: 黒曜石の鎧に黒い炎の冠を戴く、背の高い痩せた男。その瞳に六百年の歳月。長いあいだ誰とも話さなかった人のように、静かに話す。
 - fr: Lyss
+  en: Lyss
+  es: Lyss
+  de: Lyss
+  ja: リス
 - fr: Sœur cadette de Morra
+  en: Morra's younger sister
+  es: Hermana menor de Morra
+  de: Morras jüngere Schwester
+  ja: モッラの妹
 - fr: Une jeune démone aux petites cornes et aux cheveux de braise, comme sa sœur. Elle a l'air d'avoir seize ans. Elle en a cent quatre-vingts.
+  en: A young demon with small horns and ember-coloured hair, like her sister. She looks sixteen. She is a hundred and eighty.
+  es: Una joven demonio de cuernos pequeños y cabello color de brasa, como su hermana. Parece tener dieciséis años. Tiene ciento ochenta.
+  de: Eine junge Dämonin mit kleinen Hörnern und glutrotem Haar wie ihre Schwester. Sie sieht aus wie sechzehn. Sie ist hundertachtzig.
+  ja: 姉と同じ熾火色の髪に、小さな角の若い魔族。見た目は十六歳、実際は百八十歳。
 - fr: Mère Ashka
+  en: Mother Ashka
+  es: Madre Ashka
+  de: Mutter Ashka
+  ja: アシュカ母さん
 - fr: Doyenne de Cendrebourg
+  en: Elder of Cendrebourg
+  es: Decana de Cendrebourg
+  de: Älteste von Cendrebourg
+  ja: サンドルブールの長老
 - fr: Une très vieille démone aux cornes usées, appuyée sur un bâton d'os. Elle a vu naître les Cendres et n'a jamais tenu une arme.
+  en: A very old demon with worn horns, leaning on a staff of bone. She saw the Ashes come into being and has never held a weapon.
+  es: Una demonio muy anciana de cuernos gastados, apoyada en un bastón de hueso. Vio nacer las Cenizas y nunca ha empuñado un arma.
+  de: Eine uralte Dämonin mit abgenutzten Hörnern, auf einen Knochenstab gestützt. Sie hat die Asche entstehen sehen und nie eine Waffe geführt.
+  ja: 角のすり減った、とても年老いた魔族。骨の杖をつく。灰の誕生を見届け、一度も武器を手にしたことがない。

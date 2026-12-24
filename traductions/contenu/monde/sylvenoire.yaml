@@ -1,34 +1,162 @@
 # Textes de content/monde/sylvenoire.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Sylvenoire
+  en: Sylvenoire
+  es: Sylvenoire
+  de: Sylvenoire
+  ja: シルヴェノワール
 - fr: "La forêt primaire des elfes : arbres géants, brume bleue, et une mémoire plus longue que celle des hommes."
+  en: "The primeval forest of the elves: giant trees, blue mist, and a memory longer than that of humans."
+  es: "El bosque primigenio de los elfos: árboles gigantes, bruma azul y una memoria más larga que la de los hombres."
+  de: "Der Urwald der Elfen: Riesenbäume, blauer Nebel und ein Gedächtnis, das länger währt als das der Menschen."
+  ja: エルフの原生林。巨木と青い霧、人より長い記憶を持つ森。
 - fr: Ithrael
+  en: Ithrael
+  es: Ithrael
+  de: Ithrael
+  ja: イスレール
 - fr: La cité des elfes, bâtie dans les branches d'un arbre plus haut qu'une montagne.
+  en: The city of the elves, built in the branches of a tree taller than a mountain.
+  es: La ciudad de los elfos, construida en las ramas de un árbol más alto que una montaña.
+  de: Die Stadt der Elfen, erbaut in den Ästen eines Baumes, der höher ist als ein Berg.
+  ja: 山より高い樹の枝に築かれたエルフの都。
 - fr: Porte des Racines
+  en: Gate of Roots
+  es: Puerta de las Raíces
+  de: Tor der Wurzeln
+  ja: 根の門
 - fr: "L'entrée d'Ithrael : un escalier taillé dans une racine, gardé par des archers silencieux."
+  en: "The entrance to Ithrael: a staircase carved into a root, guarded by silent archers."
+  es: "La entrada de Ithrael: una escalera tallada en una raíz, guardada por arqueros silenciosos."
+  de: "Der Eingang nach Ithrael: eine in eine Wurzel gehauene Treppe, bewacht von schweigenden Bogenschützen."
+  ja: イスレールの入り口。根に刻まれた階段を、無言の弓兵が守っている。
 - fr: Cour de la Reine-Sève
+  en: Court of the Sap Queen
+  es: Corte de la Reina Savia
+  de: Hof der Saftkönigin
+  ja: 樹液の女王の宮廷
 - fr: Une salle vivante, aux murs de branches tressées, où la Reine écoute plus qu'elle ne parle.
+  en: A living hall with walls of woven branches, where the Queen listens more than she speaks.
+  es: Una sala viva, con paredes de ramas trenzadas, donde la Reina escucha más de lo que habla.
+  de: Ein lebender Saal mit Wänden aus geflochtenen Zweigen, in dem die Königin mehr zuhört als spricht.
+  ja: 枝を編んだ壁の、生きている広間。女王は語るより多くを聴く。
 - fr: La Feuille d'Argent
+  en: The Silver Leaf
+  es: La Hoja de Plata
+  de: Das Silberblatt
+  ja: 銀の葉亭
 - fr: L'auberge des voyageurs, perchée dans les branches. Les lits sont des hamacs, et la vue est vertigineuse.
+  en: The travellers' inn, perched in the branches. The beds are hammocks, and the view is dizzying.
+  es: La posada de los viajeros, encaramada en las ramas. Las camas son hamacas, y la vista da vértigo.
+  de: Das Gasthaus der Reisenden, hoch in den Ästen. Die Betten sind Hängematten, die Aussicht ist schwindelerregend.
+  ja: 枝の上の旅人宿。寝台はハンモックで、眺めは目がくらむほど。
 - fr: Marché des Graines
+  en: Seed Market
+  es: Mercado de las Semillas
+  de: Samenmarkt
+  ja: 種の市場
 - fr: "Des étals dans les branches : graines, herbes, arcs de frêne et tissus de soie d'araignée."
+  en: "Stalls among the branches: seeds, herbs, ash bows and spider-silk cloth."
+  es: "Puestos entre las ramas: semillas, hierbas, arcos de fresno y telas de seda de araña."
+  de: "Stände in den Ästen: Samen, Kräuter, Eschenbögen und Stoffe aus Spinnenseide."
+  ja: 枝の間に並ぶ屋台。種、薬草、トネリコの弓、蜘蛛絹の布。
 - fr: Relais de la Guilde (Ithrael)
+  en: Guild Relay (Ithrael)
+  es: Puesto del Gremio (Ithrael)
+  de: Gildenposten (Ithrael)
+  ja: ギルド連絡所（イスレール）
 - fr: Une petite cabane au pied de l'arbre, où la Guilde a le droit — tout juste — d'afficher ses contrats.
+  en: A small cabin at the foot of the tree, where the Guild is — just barely — allowed to post its contracts.
+  es: Una pequeña cabaña al pie del árbol, donde el Gremio tiene derecho, por los pelos, a colgar sus contratos.
+  de: Eine kleine Hütte am Fuß des Baumes, wo die Gilde ihre Aufträge – gerade so – aushängen darf.
+  ja: 樹のふもとの小屋。ギルドが依頼を貼ることを、かろうじて許されている。
 - fr: Lisière de Sylvenoire
+  en: Edge of Sylvenoire
+  es: Linde de Sylvenoire
+  de: Waldrand von Sylvenoire
+  ja: シルヴェノワールの森の端
 - fr: Là où les champs d'Aubeclaire cèdent la place à des troncs larges comme des tours.
+  en: Where the fields of Aubeclaire give way to trunks as wide as towers.
+  es: Donde los campos de Aubeclaire dejan paso a troncos anchos como torres.
+  de: Wo die Felder von Aubeclaire Stämmen weichen, so breit wie Türme.
+  ja: オーブクレールの畑が終わり、塔のように太い幹が始まる場所。
 - fr: Votre domaine
+  en: Your Domain
+  es: Vuestro dominio
+  de: Eure Ländereien
+  ja: あなたの領地
 - fr: "Des terres données par la Couronne (ou par la Guilde), entre la forêt et les champs : un manoir à relever, des fermes, des gens."
+  en: "Lands granted by the Crown (or by the Guild), between the forest and the fields: a manor to restore, farms, people."
+  es: "Tierras concedidas por la Corona (o por el Gremio), entre el bosque y los campos: una casa solariega que levantar, granjas, gente."
+  de: "Land, verliehen von der Krone (oder der Gilde), zwischen Wald und Feldern: ein Herrenhaus zum Wiederaufbauen, Höfe, Menschen."
+  ja: 王家（またはギルド）から授かった、森と畑の間の土地。建て直す館、農場、そして人々。
 - fr: Bois des Feux follets
+  en: Will-o'-the-Wisp Wood
+  es: Bosque de los Fuegos fatuos
+  de: Irrlichterwald
+  ja: 鬼火の森
 - fr: Un bois où les lumières bleues dansent entre les troncs. On s'y perd facilement, même en plein jour.
+  en: A wood where blue lights dance between the trunks. It is easy to get lost, even in broad daylight.
+  es: Un bosque donde las luces azules bailan entre los troncos. Es fácil perderse, incluso a plena luz del día.
+  de: Ein Wald, in dem blaue Lichter zwischen den Stämmen tanzen. Man verirrt sich leicht, selbst am helllichten Tag.
+  ja: 幹の間で青い光が踊る森。真昼でもたやすく道に迷う。
 - fr: Bibliothèque des Racines
+  en: Library of Roots
+  es: Biblioteca de las Raíces
+  de: Bibliothek der Wurzeln
+  ja: 根の図書館
 - fr: Une bibliothèque creusée sous les racines du plus vieil arbre du monde. Interdite depuis mille ans.
+  en: A library dug beneath the roots of the oldest tree in the world. Forbidden for a thousand years.
+  es: Una biblioteca excavada bajo las raíces del árbol más viejo del mundo. Prohibida desde hace mil años.
+  de: Eine Bibliothek unter den Wurzeln des ältesten Baumes der Welt. Seit tausend Jahren verboten.
+  ja: 世界最古の樹の根の下に掘られた図書館。千年のあいだ禁じられている。
 - fr: Clairière de la Déchirure
+  en: Glade of the Rending
+  es: Claro del Desgarro
+  de: Lichtung des Risses
+  ja: 裂け目の広場
 - fr: Une clairière où rien ne pousse. Au centre, l'air tremble comme au-dessus d'un feu.
+  en: A glade where nothing grows. In the centre, the air shimmers as if above a fire.
+  es: Un claro donde no crece nada. En el centro, el aire tiembla como sobre un fuego.
+  de: Eine Lichtung, auf der nichts wächst. In der Mitte flimmert die Luft wie über einem Feuer.
+  ja: 何も育たない森の広場。中央の空気が、火の上のように揺らいでいる。
 - fr: Marais de brume
+  en: Misty Marsh
+  es: Marisma de bruma
+  de: Nebelsumpf
+  ja: 霧の沼
 - fr: Une eau noire sous une brume bleue, et des champignons partout.
+  en: Black water beneath a blue mist, and mushrooms everywhere.
+  es: Un agua negra bajo una bruma azul, y setas por todas partes.
+  de: Schwarzes Wasser unter blauem Nebel und überall Pilze.
+  ja: 青い霧の下の黒い水、いたるところにキノコ。
 - fr: Cercle des dryades
+  en: Circle of the Dryads
+  es: Círculo de las dríades
+  de: Kreis der Dryaden
+  ja: ドライアドの輪
 - fr: Sept arbres en cercle, qui murmurent quand on entre.
+  en: Seven trees in a circle that murmur when you enter.
+  es: Siete árboles en círculo, que murmuran cuando alguien entra.
+  de: Sieben Bäume im Kreis, die murmeln, wenn man eintritt.
+  ja: 輪になった七本の木。足を踏み入れるとささやき出す。
 - fr: Le Vieux-Chêne
+  en: The Old Oak
+  es: El Viejo Roble
+  de: Die Alte Eiche
+  ja: 老いた樫
 - fr: Un chêne immense, dont l'écorce suinte une sève violette.
+  en: An immense oak whose bark oozes violet sap.
+  es: Un roble inmenso, cuya corteza rezuma una savia violeta.
+  de: Eine gewaltige Eiche, aus deren Rinde violetter Saft quillt.
+  ja: 樹皮から紫の樹液がにじむ、巨大な樫の木。
 - fr: Camp avancé de la Légion
+  en: Forward Camp of the Legion
+  es: Campamento avanzado de la Legión
+  de: Vorgeschobenes Lager der Legion
+  ja: 軍団の前哨陣地
 - fr: Des tentes noires, cachées sous les fougères, à un jour de marche d'Ithrael.
+  en: Black tents hidden beneath the ferns, a day's march from Ithrael.
+  es: Tiendas negras, ocultas bajo los helechos, a un día de marcha de Ithrael.
+  de: Schwarze Zelte, unter Farnen verborgen, einen Tagesmarsch von Ithrael entfernt.
+  ja: イスレールから徒歩で一日、シダの下に隠された黒い天幕。

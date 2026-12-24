@@ -1,738 +1,3682 @@
 # Textes de content/objets/equipements.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Épée courte
+  en: Short Sword
+  es: Espada corta
+  de: Kurzschwert
+  ja: ショートソード
 - fr: +2 de puissance d'attaque.
+  en: +2 attack power.
+  es: +2 de potencia de ataque.
+  de: +2 Angriffskraft.
+  ja: 攻撃力+2。
 - fr: Épée courte de maître
+  en: Masterwork Short Sword
+  es: Espada corta (obra maestra)
+  de: Kurzschwert (Meisterarbeit)
+  ja: 匠のショートソード
 - fr: Version soignée par un maître artisan. +1 de puissance, +2 FOR.
+  en: Finished by a master craftsman. +1 power, +2 STR.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +2 FUE.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +2 STÄ.
+  ja: 名匠が仕上げた品。威力+1、筋力+2。
 - fr: Cimeterre des caravanes
+  en: Caravan Scimitar
+  es: Cimitarra de las caravanas
+  de: Krummsäbel der Karawanen
+  ja: 隊商のシミター
 - fr: Épée du palier II. +1 de puissance, +2 FOR, +1 VIT.
+  en: Sword, tier II. +1 power, +2 STR, +1 VIT.
+  es: Espada de nivel II. +1 de potencia, +2 FUE, +1 VIT.
+  de: Schwert, Stufe II. +1 Kraft, +2 STÄ, +1 VIT.
+  ja: 剣（ティアII）。威力+1、筋力+2、体力+1。
 - fr: Cimeterre des caravanes de maître
+  en: Masterwork Caravan Scimitar
+  es: Cimitarra de las caravanas (obra maestra)
+  de: Krummsäbel der Karawanen (Meisterarbeit)
+  ja: 匠の隊商のシミター
 - fr: Version soignée par un maître artisan. +2 de puissance, +2 FOR, +1 VIT.
+  en: Finished by a master craftsman. +2 power, +2 STR, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +2 FUE, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +2 STÄ, +1 VIT.
+  ja: 名匠が仕上げた品。威力+2、筋力+2、体力+1。
 - fr: Épée-feuille sylvaine
+  en: Sylvan Leafblade
+  es: Espada-hoja silvana
+  de: Blattschwert der Wälder
+  ja: 森の葉剣
 - fr: Épée du palier III. +2 de puissance, +4 FOR, +1 VIT.
+  en: Sword, tier III. +2 power, +4 STR, +1 VIT.
+  es: Espada de nivel III. +2 de potencia, +4 FUE, +1 VIT.
+  de: Schwert, Stufe III. +2 Kraft, +4 STÄ, +1 VIT.
+  ja: 剣（ティアIII）。威力+2、筋力+4、体力+1。
 - fr: Épée-feuille sylvaine de maître
+  en: Masterwork Sylvan Leafblade
+  es: Espada-hoja silvana (obra maestra)
+  de: Blattschwert der Wälder (Meisterarbeit)
+  ja: 匠の森の葉剣
 - fr: Version soignée par un maître artisan. +3 de puissance, +4 FOR, +1 VIT.
+  en: Finished by a master craftsman. +3 power, +4 STR, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +4 FUE, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +4 STÄ, +1 VIT.
+  ja: 名匠が仕上げた品。威力+3、筋力+4、体力+1。
 - fr: Épée de Grisfer
+  en: Greyiron Sword
+  es: Espada de Grisfer
+  de: Schwert aus Grauerz
+  ja: グリフェルの剣
 - fr: Épée du palier IV. +3 de puissance, +5 FOR, +1 VIT.
+  en: Sword, tier IV. +3 power, +5 STR, +1 VIT.
+  es: Espada de nivel IV. +3 de potencia, +5 FUE, +1 VIT.
+  de: Schwert, Stufe IV. +3 Kraft, +5 STÄ, +1 VIT.
+  ja: 剣（ティアIV）。威力+3、筋力+5、体力+1。
 - fr: Épée de Grisfer de maître
+  en: Masterwork Greyiron Sword
+  es: Espada de Grisfer (obra maestra)
+  de: Schwert aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルの剣
 - fr: Version soignée par un maître artisan. +3 de puissance, +6 FOR, +1 VIT.
+  en: Finished by a master craftsman. +3 power, +6 STR, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +6 FUE, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +6 STÄ, +1 VIT.
+  ja: 名匠が仕上げた品。威力+3、筋力+6、体力+1。
 - fr: Épée d'aube-acier
+  en: Dawnsteel Sword
+  es: Espada de acero del alba
+  de: Schwert aus Morgenstahl
+  ja: 暁鋼の剣
 - fr: Épée du palier V. +3 de puissance, +6 FOR, +1 VIT.
+  en: Sword, tier V. +3 power, +6 STR, +1 VIT.
+  es: Espada de nivel V. +3 de potencia, +6 FUE, +1 VIT.
+  de: Schwert, Stufe V. +3 Kraft, +6 STÄ, +1 VIT.
+  ja: 剣（ティアV）。威力+3、筋力+6、体力+1。
 - fr: Épée d'aube-acier de maître
+  en: Masterwork Dawnsteel Sword
+  es: Espada de acero del alba (obra maestra)
+  de: Schwert aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼の剣
 - fr: Version soignée par un maître artisan. +4 de puissance, +6 FOR, +2 VIT.
+  en: Finished by a master craftsman. +4 power, +6 STR, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +6 FUE, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +6 STÄ, +2 VIT.
+  ja: 名匠が仕上げた品。威力+4、筋力+6、体力+2。
 - fr: Épée de cendracier
+  en: Ashsteel Sword
+  es: Espada de acero ceniciento
+  de: Schwert aus Aschenstahl
+  ja: 灰鋼の剣
 - fr: Épée du palier VI. +4 de puissance, +6 FOR, +2 VIT.
+  en: Sword, tier VI. +4 power, +6 STR, +2 VIT.
+  es: Espada de nivel VI. +4 de potencia, +6 FUE, +2 VIT.
+  de: Schwert, Stufe VI. +4 Kraft, +6 STÄ, +2 VIT.
+  ja: 剣（ティアVI）。威力+4、筋力+6、体力+2。
 - fr: Épée de cendracier de maître
+  en: Masterwork Ashsteel Sword
+  es: Espada de acero ceniciento (obra maestra)
+  de: Schwert aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼の剣
 - fr: Version soignée par un maître artisan. +5 de puissance, +8 FOR, +2 VIT.
+  en: Finished by a master craftsman. +5 power, +8 STR, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +8 FUE, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +8 STÄ, +2 VIT.
+  ja: 名匠が仕上げた品。威力+5、筋力+8、体力+2。
 - fr: Hache de bûcheron
+  en: Woodcutter's Axe
+  es: Hacha de leñador
+  de: Holzfälleraxt
+  ja: 木こりの斧
 - fr: Arme à deux mains du palier I. +1 de puissance, +1 FOR.
+  en: Two-handed weapon, tier I. +1 power, +1 STR.
+  es: Arma a dos manos de nivel I. +1 de potencia, +1 FUE.
+  de: Zweihandwaffe, Stufe I. +1 Kraft, +1 STÄ.
+  ja: 両手武器（ティアI）。威力+1、筋力+1。
 - fr: Hache de bûcheron de maître
+  en: Masterwork Woodcutter's Axe
+  es: Hacha de leñador (obra maestra)
+  de: Holzfälleraxt (Meisterarbeit)
+  ja: 匠の木こりの斧
 - fr: Grande hache du désert
+  en: Desert Greataxe
+  es: Gran hacha del desierto
+  de: Große Wüstenaxt
+  ja: 砂漠の大斧
 - fr: Arme à deux mains du palier II. +1 de puissance, +3 FOR.
+  en: Two-handed weapon, tier II. +1 power, +3 STR.
+  es: Arma a dos manos de nivel II. +1 de potencia, +3 FUE.
+  de: Zweihandwaffe, Stufe II. +1 Kraft, +3 STÄ.
+  ja: 両手武器（ティアII）。威力+1、筋力+3。
 - fr: Grande hache du désert de maître
+  en: Masterwork Desert Greataxe
+  es: Gran hacha del desierto (obra maestra)
+  de: Große Wüstenaxt (Meisterarbeit)
+  ja: 匠の砂漠の大斧
 - fr: Version soignée par un maître artisan. +2 de puissance, +3 FOR.
+  en: Finished by a master craftsman. +2 power, +3 STR.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +3 FUE.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +3 STÄ.
+  ja: 名匠が仕上げた品。威力+2、筋力+3。
 - fr: Espadon sylvain
+  en: Sylvan Greatsword
+  es: Mandoble silvano
+  de: Zweihänder der Wälder
+  ja: 森の大剣
 - fr: Arme à deux mains du palier III. +2 de puissance, +5 FOR.
+  en: Two-handed weapon, tier III. +2 power, +5 STR.
+  es: Arma a dos manos de nivel III. +2 de potencia, +5 FUE.
+  de: Zweihandwaffe, Stufe III. +2 Kraft, +5 STÄ.
+  ja: 両手武器（ティアIII）。威力+2、筋力+5。
 - fr: Espadon sylvain de maître
+  en: Masterwork Sylvan Greatsword
+  es: Mandoble silvano (obra maestra)
+  de: Zweihänder der Wälder (Meisterarbeit)
+  ja: 匠の森の大剣
 - fr: Version soignée par un maître artisan. +3 de puissance, +5 FOR.
+  en: Finished by a master craftsman. +3 power, +5 STR.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +5 FUE.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +5 STÄ.
+  ja: 名匠が仕上げた品。威力+3、筋力+5。
 - fr: Espadon de forge-lave
+  en: Lavaforged Greatsword
+  es: Mandoble de forja de lava
+  de: Zweihänder der Lavaschmiede
+  ja: 溶岩鍛えの大剣
 - fr: Arme à deux mains du palier IV. +3 de puissance, +6 FOR.
+  en: Two-handed weapon, tier IV. +3 power, +6 STR.
+  es: Arma a dos manos de nivel IV. +3 de potencia, +6 FUE.
+  de: Zweihandwaffe, Stufe IV. +3 Kraft, +6 STÄ.
+  ja: 両手武器（ティアIV）。威力+3、筋力+6。
 - fr: Espadon de forge-lave de maître
+  en: Masterwork Lavaforged Greatsword
+  es: Mandoble de forja de lava (obra maestra)
+  de: Zweihänder der Lavaschmiede (Meisterarbeit)
+  ja: 匠の溶岩鍛えの大剣
 - fr: Version soignée par un maître artisan. +3 de puissance, +7 FOR.
+  en: Finished by a master craftsman. +3 power, +7 STR.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +7 FUE.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +7 STÄ.
+  ja: 名匠が仕上げた品。威力+3、筋力+7。
 - fr: Grande hache d'aube-acier
+  en: Dawnsteel Greataxe
+  es: Gran hacha de acero del alba
+  de: Große Axt aus Morgenstahl
+  ja: 暁鋼の大斧
 - fr: Arme à deux mains du palier V. +3 de puissance, +7 FOR.
+  en: Two-handed weapon, tier V. +3 power, +7 STR.
+  es: Arma a dos manos de nivel V. +3 de potencia, +7 FUE.
+  de: Zweihandwaffe, Stufe V. +3 Kraft, +7 STÄ.
+  ja: 両手武器（ティアV）。威力+3、筋力+7。
 - fr: Grande hache d'aube-acier de maître
+  en: Masterwork Dawnsteel Greataxe
+  es: Gran hacha de acero del alba (obra maestra)
+  de: Große Axt aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼の大斧
 - fr: Version soignée par un maître artisan. +4 de puissance, +8 FOR.
+  en: Finished by a master craftsman. +4 power, +8 STR.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +8 FUE.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +8 STÄ.
+  ja: 名匠が仕上げた品。威力+4、筋力+8。
 - fr: Espadon de cendracier
+  en: Ashsteel Greatsword
+  es: Mandoble de acero ceniciento
+  de: Zweihänder aus Aschenstahl
+  ja: 灰鋼の大剣
 - fr: Arme à deux mains du palier VI. +4 de puissance, +8 FOR.
+  en: Two-handed weapon, tier VI. +4 power, +8 STR.
+  es: Arma a dos manos de nivel VI. +4 de potencia, +8 FUE.
+  de: Zweihandwaffe, Stufe VI. +4 Kraft, +8 STÄ.
+  ja: 両手武器（ティアVI）。威力+4、筋力+8。
 - fr: Espadon de cendracier de maître
+  en: Masterwork Ashsteel Greatsword
+  es: Mandoble de acero ceniciento (obra maestra)
+  de: Zweihänder aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼の大剣
 - fr: Version soignée par un maître artisan. +5 de puissance, +10 FOR.
+  en: Finished by a master craftsman. +5 power, +10 STR.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +10 FUE.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +10 STÄ.
+  ja: 名匠が仕上げた品。威力+5、筋力+10。
 - fr: Masse de fer
+  en: Iron Mace
+  es: Maza de hierro
+  de: Eisenstreitkolben
+  ja: 鉄のメイス
 - fr: Masse / marteau du palier I. +1 de puissance, +1 FOR.
+  en: Mace / hammer, tier I. +1 power, +1 STR.
+  es: Maza / martillo de nivel I. +1 de potencia, +1 FUE.
+  de: Streitkolben / Hammer, Stufe I. +1 Kraft, +1 STÄ.
+  ja: メイス／ハンマー（ティアI）。威力+1、筋力+1。
 - fr: Masse de fer de maître
+  en: Masterwork Iron Mace
+  es: Maza de hierro (obra maestra)
+  de: Eisenstreitkolben (Meisterarbeit)
+  ja: 匠の鉄のメイス
 - fr: Version soignée par un maître artisan. +1 de puissance, +1 FOR, +1 VIT.
+  en: Finished by a master craftsman. +1 power, +1 STR, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +1 FUE, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +1 STÄ, +1 VIT.
+  ja: 名匠が仕上げた品。威力+1、筋力+1、体力+1。
 - fr: Marteau des caravaniers
+  en: Caravaners' Hammer
+  es: Martillo de los caravaneros
+  de: Hammer der Karawanenleute
+  ja: 隊商のハンマー
 - fr: Masse / marteau du palier II. +1 de puissance, +2 FOR, +1 VIT.
+  en: Mace / hammer, tier II. +1 power, +2 STR, +1 VIT.
+  es: Maza / martillo de nivel II. +1 de potencia, +2 FUE, +1 VIT.
+  de: Streitkolben / Hammer, Stufe II. +1 Kraft, +2 STÄ, +1 VIT.
+  ja: メイス／ハンマー（ティアII）。威力+1、筋力+2、体力+1。
 - fr: Marteau des caravaniers de maître
+  en: Masterwork Caravaners' Hammer
+  es: Martillo de los caravaneros (obra maestra)
+  de: Hammer der Karawanenleute (Meisterarbeit)
+  ja: 匠の隊商のハンマー
 - fr: Masse de cœur-de-chêne
+  en: Heartoak Mace
+  es: Maza de corazón de roble
+  de: Streitkolben aus Eichenherz
+  ja: 樫芯のメイス
 - fr: Masse / marteau du palier III. +2 de puissance, +4 FOR, +1 VIT.
+  en: Mace / hammer, tier III. +2 power, +4 STR, +1 VIT.
+  es: Maza / martillo de nivel III. +2 de potencia, +4 FUE, +1 VIT.
+  de: Streitkolben / Hammer, Stufe III. +2 Kraft, +4 STÄ, +1 VIT.
+  ja: メイス／ハンマー（ティアIII）。威力+2、筋力+4、体力+1。
 - fr: Masse de cœur-de-chêne de maître
+  en: Masterwork Heartoak Mace
+  es: Maza de corazón de roble (obra maestra)
+  de: Streitkolben aus Eichenherz (Meisterarbeit)
+  ja: 匠の樫芯のメイス
 - fr: Marteau de forge naine
+  en: Dwarven Forge Hammer
+  es: Martillo de forja enana
+  de: Zwergischer Schmiedehammer
+  ja: ドワーフの鍛冶槌
 - fr: Masse / marteau du palier IV. +3 de puissance, +4 FOR, +2 VIT.
+  en: Mace / hammer, tier IV. +3 power, +4 STR, +2 VIT.
+  es: Maza / martillo de nivel IV. +3 de potencia, +4 FUE, +2 VIT.
+  de: Streitkolben / Hammer, Stufe IV. +3 Kraft, +4 STÄ, +2 VIT.
+  ja: メイス／ハンマー（ティアIV）。威力+3、筋力+4、体力+2。
 - fr: Marteau de forge naine de maître
+  en: Masterwork Dwarven Forge Hammer
+  es: Martillo de forja enana (obra maestra)
+  de: Zwergischer Schmiedehammer (Meisterarbeit)
+  ja: 匠のドワーフの鍛冶槌
 - fr: Version soignée par un maître artisan. +3 de puissance, +5 FOR, +2 VIT.
+  en: Finished by a master craftsman. +3 power, +5 STR, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +5 FUE, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +5 STÄ, +2 VIT.
+  ja: 名匠が仕上げた品。威力+3、筋力+5、体力+2。
 - fr: Marteau d'aube-acier
+  en: Dawnsteel Hammer
+  es: Martillo de acero del alba
+  de: Hammer aus Morgenstahl
+  ja: 暁鋼のハンマー
 - fr: Masse / marteau du palier V. +3 de puissance, +5 FOR, +2 VIT.
+  en: Mace / hammer, tier V. +3 power, +5 STR, +2 VIT.
+  es: Maza / martillo de nivel V. +3 de potencia, +5 FUE, +2 VIT.
+  de: Streitkolben / Hammer, Stufe V. +3 Kraft, +5 STÄ, +2 VIT.
+  ja: メイス／ハンマー（ティアV）。威力+3、筋力+5、体力+2。
 - fr: Marteau d'aube-acier de maître
+  en: Masterwork Dawnsteel Hammer
+  es: Martillo de acero del alba (obra maestra)
+  de: Hammer aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼のハンマー
 - fr: Masse de cendracier
+  en: Ashsteel Mace
+  es: Maza de acero ceniciento
+  de: Streitkolben aus Aschenstahl
+  ja: 灰鋼のメイス
 - fr: Masse / marteau du palier VI. +4 de puissance, +6 FOR, +2 VIT.
+  en: Mace / hammer, tier VI. +4 power, +6 STR, +2 VIT.
+  es: Maza / martillo de nivel VI. +4 de potencia, +6 FUE, +2 VIT.
+  de: Streitkolben / Hammer, Stufe VI. +4 Kraft, +6 STÄ, +2 VIT.
+  ja: メイス／ハンマー（ティアVI）。威力+4、筋力+6、体力+2。
 - fr: Masse de cendracier de maître
+  en: Masterwork Ashsteel Mace
+  es: Maza de acero ceniciento (obra maestra)
+  de: Streitkolben aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼のメイス
 - fr: Version soignée par un maître artisan. +5 de puissance, +7 FOR, +3 VIT.
+  en: Finished by a master craftsman. +5 power, +7 STR, +3 VIT.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +7 FUE, +3 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +7 STÄ, +3 VIT.
+  ja: 名匠が仕上げた品。威力+5、筋力+7、体力+3。
 - fr: Dague fine
+  en: Fine Dagger
+  es: Daga fina
+  de: Feiner Dolch
+  ja: 細身のダガー
 - fr: +1 de puissance, +1 AGI.
+  en: +1 power, +1 AGI.
+  es: +1 de potencia, +1 AGI.
+  de: +1 Kraft, +1 GES.
+  ja: 威力+1、敏捷+1。
 - fr: Dague fine de maître
+  en: Masterwork Fine Dagger
+  es: Daga fina (obra maestra)
+  de: Feiner Dolch (Meisterarbeit)
+  ja: 匠の細身のダガー
 - fr: Version soignée par un maître artisan. +1 de puissance, +2 AGI.
+  en: Finished by a master craftsman. +1 power, +2 AGI.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +2 AGI.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +2 GES.
+  ja: 名匠が仕上げた品。威力+1、敏捷+2。
 - fr: Kriss du désert
+  en: Desert Kris
+  es: Kris del desierto
+  de: Wüstenkris
+  ja: 砂漠のクリス
 - fr: Dague / lame courte du palier II. +1 de puissance, +2 AGI, +1 CHA.
+  en: Dagger / short blade, tier II. +1 power, +2 AGI, +1 CHA.
+  es: Daga / hoja corta de nivel II. +1 de potencia, +2 AGI, +1 CAR.
+  de: Dolch / kurze Klinge, Stufe II. +1 Kraft, +2 GES, +1 CHA.
+  ja: ダガー／短剣（ティアII）。威力+1、敏捷+2、魅力+1。
 - fr: Kriss du désert de maître
+  en: Masterwork Desert Kris
+  es: Kris del desierto (obra maestra)
+  de: Wüstenkris (Meisterarbeit)
+  ja: 匠の砂漠のクリス
 - fr: Version soignée par un maître artisan. +2 de puissance, +2 AGI, +1 CHA.
+  en: Finished by a master craftsman. +2 power, +2 AGI, +1 CHA.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +2 AGI, +1 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +2 GES, +1 CHA.
+  ja: 名匠が仕上げた品。威力+2、敏捷+2、魅力+1。
 - fr: Dague-épine sylvaine
+  en: Sylvan Thorn Dagger
+  es: Daga-espina silvana
+  de: Dornendolch der Wälder
+  ja: 森の棘ダガー
 - fr: Dague / lame courte du palier III. +2 de puissance, +4 AGI, +1 CHA.
+  en: Dagger / short blade, tier III. +2 power, +4 AGI, +1 CHA.
+  es: Daga / hoja corta de nivel III. +2 de potencia, +4 AGI, +1 CAR.
+  de: Dolch / kurze Klinge, Stufe III. +2 Kraft, +4 GES, +1 CHA.
+  ja: ダガー／短剣（ティアIII）。威力+2、敏捷+4、魅力+1。
 - fr: Dague-épine sylvaine de maître
+  en: Masterwork Sylvan Thorn Dagger
+  es: Daga-espina silvana (obra maestra)
+  de: Dornendolch der Wälder (Meisterarbeit)
+  ja: 匠の森の棘ダガー
 - fr: Version soignée par un maître artisan. +3 de puissance, +4 AGI, +1 CHA.
+  en: Finished by a master craftsman. +3 power, +4 AGI, +1 CHA.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +4 AGI, +1 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +4 GES, +1 CHA.
+  ja: 名匠が仕上げた品。威力+3、敏捷+4、魅力+1。
 - fr: Stylet de Grisfer
+  en: Greyiron Stiletto
+  es: Estilete de Grisfer
+  de: Stilett aus Grauerz
+  ja: グリフェルのスティレット
 - fr: Dague / lame courte du palier IV. +3 de puissance, +5 AGI, +1 CHA.
+  en: Dagger / short blade, tier IV. +3 power, +5 AGI, +1 CHA.
+  es: Daga / hoja corta de nivel IV. +3 de potencia, +5 AGI, +1 CAR.
+  de: Dolch / kurze Klinge, Stufe IV. +3 Kraft, +5 GES, +1 CHA.
+  ja: ダガー／短剣（ティアIV）。威力+3、敏捷+5、魅力+1。
 - fr: Stylet de Grisfer de maître
+  en: Masterwork Greyiron Stiletto
+  es: Estilete de Grisfer (obra maestra)
+  de: Stilett aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルのスティレット
 - fr: Version soignée par un maître artisan. +3 de puissance, +6 AGI, +1 CHA.
+  en: Finished by a master craftsman. +3 power, +6 AGI, +1 CHA.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +6 AGI, +1 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +6 GES, +1 CHA.
+  ja: 名匠が仕上げた品。威力+3、敏捷+6、魅力+1。
 - fr: Dague d'aube-acier
+  en: Dawnsteel Dagger
+  es: Daga de acero del alba
+  de: Dolch aus Morgenstahl
+  ja: 暁鋼のダガー
 - fr: Dague / lame courte du palier V. +3 de puissance, +6 AGI, +1 CHA.
+  en: Dagger / short blade, tier V. +3 power, +6 AGI, +1 CHA.
+  es: Daga / hoja corta de nivel V. +3 de potencia, +6 AGI, +1 CAR.
+  de: Dolch / kurze Klinge, Stufe V. +3 Kraft, +6 GES, +1 CHA.
+  ja: ダガー／短剣（ティアV）。威力+3、敏捷+6、魅力+1。
 - fr: Dague d'aube-acier de maître
+  en: Masterwork Dawnsteel Dagger
+  es: Daga de acero del alba (obra maestra)
+  de: Dolch aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼のダガー
 - fr: Version soignée par un maître artisan. +4 de puissance, +6 AGI, +2 CHA.
+  en: Finished by a master craftsman. +4 power, +6 AGI, +2 CHA.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +6 AGI, +2 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +6 GES, +2 CHA.
+  ja: 名匠が仕上げた品。威力+4、敏捷+6、魅力+2。
 - fr: Dague de cendracier
+  en: Ashsteel Dagger
+  es: Daga de acero ceniciento
+  de: Dolch aus Aschenstahl
+  ja: 灰鋼のダガー
 - fr: Dague / lame courte du palier VI. +4 de puissance, +6 AGI, +2 CHA.
+  en: Dagger / short blade, tier VI. +4 power, +6 AGI, +2 CHA.
+  es: Daga / hoja corta de nivel VI. +4 de potencia, +6 AGI, +2 CAR.
+  de: Dolch / kurze Klinge, Stufe VI. +4 Kraft, +6 GES, +2 CHA.
+  ja: ダガー／短剣（ティアVI）。威力+4、敏捷+6、魅力+2。
 - fr: Dague de cendracier de maître
+  en: Masterwork Ashsteel Dagger
+  es: Daga de acero ceniciento (obra maestra)
+  de: Dolch aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼のダガー
 - fr: Version soignée par un maître artisan. +5 de puissance, +8 AGI, +2 CHA.
+  en: Finished by a master craftsman. +5 power, +8 AGI, +2 CHA.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +8 AGI, +2 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +8 GES, +2 CHA.
+  ja: 名匠が仕上げた品。威力+5、敏捷+8、魅力+2。
 - fr: Arc court
+  en: Short Bow
+  es: Arco corto
+  de: Kurzbogen
+  ja: ショートボウ
 - fr: Arc court de maître
+  en: Masterwork Short Bow
+  es: Arco corto (obra maestra)
+  de: Kurzbogen (Meisterarbeit)
+  ja: 匠のショートボウ
 - fr: Version soignée par un maître artisan. +1 de puissance, +1 AGI, +1 ESP.
+  en: Finished by a master craftsman. +1 power, +1 AGI, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +1 AGI, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +1 GES, +1 GEI.
+  ja: 名匠が仕上げた品。威力+1、敏捷+1、精神+1。
 - fr: Arc composite du désert
+  en: Desert Composite Bow
+  es: Arco compuesto del desierto
+  de: Kompositbogen der Wüste
+  ja: 砂漠の複合弓
 - fr: Arc du palier II. +1 de puissance, +2 AGI, +1 ESP.
+  en: Bow, tier II. +1 power, +2 AGI, +1 SPI.
+  es: Arco de nivel II. +1 de potencia, +2 AGI, +1 ESP.
+  de: Bogen, Stufe II. +1 Kraft, +2 GES, +1 GEI.
+  ja: 弓（ティアII）。威力+1、敏捷+2、精神+1。
 - fr: Arc composite du désert de maître
+  en: Masterwork Desert Composite Bow
+  es: Arco compuesto del desierto (obra maestra)
+  de: Kompositbogen der Wüste (Meisterarbeit)
+  ja: 匠の砂漠の複合弓
 - fr: Version soignée par un maître artisan. +2 de puissance, +2 AGI, +1 ESP.
+  en: Finished by a master craftsman. +2 power, +2 AGI, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +2 AGI, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +2 GES, +1 GEI.
+  ja: 名匠が仕上げた品。威力+2、敏捷+2、精神+1。
 - fr: Arc long sylvain
+  en: Sylvan Longbow
+  es: Arco largo silvano
+  de: Langbogen der Wälder
+  ja: 森の長弓
 - fr: Arc du palier III. +2 de puissance, +4 AGI, +1 ESP.
+  en: Bow, tier III. +2 power, +4 AGI, +1 SPI.
+  es: Arco de nivel III. +2 de potencia, +4 AGI, +1 ESP.
+  de: Bogen, Stufe III. +2 Kraft, +4 GES, +1 GEI.
+  ja: 弓（ティアIII）。威力+2、敏捷+4、精神+1。
 - fr: Arc long sylvain de maître
+  en: Masterwork Sylvan Longbow
+  es: Arco largo silvano (obra maestra)
+  de: Langbogen der Wälder (Meisterarbeit)
+  ja: 匠の森の長弓
 - fr: Version soignée par un maître artisan. +3 de puissance, +4 AGI, +1 ESP.
+  en: Finished by a master craftsman. +3 power, +4 AGI, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +4 AGI, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +4 GES, +1 GEI.
+  ja: 名匠が仕上げた品。威力+3、敏捷+4、精神+1。
 - fr: Arc de fer-souple
+  en: Supple Iron Bow
+  es: Arco de hierro flexible
+  de: Bogen aus Federeisen
+  ja: しなり鉄の弓
 - fr: Arc du palier IV. +3 de puissance, +4 AGI, +2 ESP.
+  en: Bow, tier IV. +3 power, +4 AGI, +2 SPI.
+  es: Arco de nivel IV. +3 de potencia, +4 AGI, +2 ESP.
+  de: Bogen, Stufe IV. +3 Kraft, +4 GES, +2 GEI.
+  ja: 弓（ティアIV）。威力+3、敏捷+4、精神+2。
 - fr: Arc de fer-souple de maître
+  en: Masterwork Supple Iron Bow
+  es: Arco de hierro flexible (obra maestra)
+  de: Bogen aus Federeisen (Meisterarbeit)
+  ja: 匠のしなり鉄の弓
 - fr: Version soignée par un maître artisan. +3 de puissance, +5 AGI, +2 ESP.
+  en: Finished by a master craftsman. +3 power, +5 AGI, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +5 AGI, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +5 GES, +2 GEI.
+  ja: 名匠が仕上げた品。威力+3、敏捷+5、精神+2。
 - fr: Arc d'aube-bois
+  en: Dawnwood Bow
+  es: Arco de madera del alba
+  de: Bogen aus Morgenholz
+  ja: 暁木の弓
 - fr: Arc du palier V. +3 de puissance, +5 AGI, +2 ESP.
+  en: Bow, tier V. +3 power, +5 AGI, +2 SPI.
+  es: Arco de nivel V. +3 de potencia, +5 AGI, +2 ESP.
+  de: Bogen, Stufe V. +3 Kraft, +5 GES, +2 GEI.
+  ja: 弓（ティアV）。威力+3、敏捷+5、精神+2。
 - fr: Arc d'aube-bois de maître
+  en: Masterwork Dawnwood Bow
+  es: Arco de madera del alba (obra maestra)
+  de: Bogen aus Morgenholz (Meisterarbeit)
+  ja: 匠の暁木の弓
 - fr: Version soignée par un maître artisan. +4 de puissance, +6 AGI, +2 ESP.
+  en: Finished by a master craftsman. +4 power, +6 AGI, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +6 AGI, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +6 GES, +2 GEI.
+  ja: 名匠が仕上げた品。威力+4、敏捷+6、精神+2。
 - fr: Arc de cendre-if
+  en: Ash Yew Bow
+  es: Arco de tejo ceniciento
+  de: Bogen aus Ascheneibe
+  ja: 灰イチイの弓
 - fr: Arc du palier VI. +4 de puissance, +6 AGI, +2 ESP.
+  en: Bow, tier VI. +4 power, +6 AGI, +2 SPI.
+  es: Arco de nivel VI. +4 de potencia, +6 AGI, +2 ESP.
+  de: Bogen, Stufe VI. +4 Kraft, +6 GES, +2 GEI.
+  ja: 弓（ティアVI）。威力+4、敏捷+6、精神+2。
 - fr: Arc de cendre-if de maître
+  en: Masterwork Ash Yew Bow
+  es: Arco de tejo ceniciento (obra maestra)
+  de: Bogen aus Ascheneibe (Meisterarbeit)
+  ja: 匠の灰イチイの弓
 - fr: Version soignée par un maître artisan. +5 de puissance, +7 AGI, +3 ESP.
+  en: Finished by a master craftsman. +5 power, +7 AGI, +3 SPI.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +7 AGI, +3 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +7 GES, +3 GEI.
+  ja: 名匠が仕上げた品。威力+5、敏捷+7、精神+3。
 - fr: Arbalète de poing
+  en: Hand Crossbow
+  es: Ballesta de mano
+  de: Handarmbrust
+  ja: ハンドクロスボウ
 - fr: Arbalète / lance-fioles du palier I. +1 de puissance, +1 INT.
+  en: Crossbow / vial launcher, tier I. +1 power, +1 INT.
+  es: Ballesta / lanzafrascos de nivel I. +1 de potencia, +1 INT.
+  de: Armbrust / Phiolenwerfer, Stufe I. +1 Kraft, +1 INT.
+  ja: クロスボウ／小瓶射出器（ティアI）。威力+1、知力+1。
 - fr: Arbalète de poing de maître
+  en: Masterwork Hand Crossbow
+  es: Ballesta de mano (obra maestra)
+  de: Handarmbrust (Meisterarbeit)
+  ja: 匠のハンドクロスボウ
 - fr: Version soignée par un maître artisan. +1 de puissance, +1 AGI, +1 INT.
+  en: Finished by a master craftsman. +1 power, +1 AGI, +1 INT.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +1 AGI, +1 INT.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +1 GES, +1 INT.
+  ja: 名匠が仕上げた品。威力+1、敏捷+1、知力+1。
 - fr: Lance-fioles du bazar
+  en: Bazaar Vial Launcher
+  es: Lanzafrascos del bazar
+  de: Phiolenwerfer vom Basar
+  ja: バザールの小瓶射出器
 - fr: Arbalète / lance-fioles du palier II. +1 de puissance, +1 AGI, +2 INT.
+  en: Crossbow / vial launcher, tier II. +1 power, +1 AGI, +2 INT.
+  es: Ballesta / lanzafrascos de nivel II. +1 de potencia, +1 AGI, +2 INT.
+  de: Armbrust / Phiolenwerfer, Stufe II. +1 Kraft, +1 GES, +2 INT.
+  ja: クロスボウ／小瓶射出器（ティアII）。威力+1、敏捷+1、知力+2。
 - fr: Lance-fioles du bazar de maître
+  en: Masterwork Bazaar Vial Launcher
+  es: Lanzafrascos del bazar (obra maestra)
+  de: Phiolenwerfer vom Basar (Meisterarbeit)
+  ja: 匠のバザールの小瓶射出器
 - fr: Version soignée par un maître artisan. +2 de puissance, +1 AGI, +2 INT.
+  en: Finished by a master craftsman. +2 power, +1 AGI, +2 INT.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +1 AGI, +2 INT.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +1 GES, +2 INT.
+  ja: 名匠が仕上げた品。威力+2、敏捷+1、知力+2。
 - fr: Arbalète de bois-vif
+  en: Livewood Crossbow
+  es: Ballesta de madera viva
+  de: Armbrust aus Lebendholz
+  ja: 生木のクロスボウ
 - fr: Arbalète / lance-fioles du palier III. +2 de puissance, +2 AGI, +3 INT.
+  en: Crossbow / vial launcher, tier III. +2 power, +2 AGI, +3 INT.
+  es: Ballesta / lanzafrascos de nivel III. +2 de potencia, +2 AGI, +3 INT.
+  de: Armbrust / Phiolenwerfer, Stufe III. +2 Kraft, +2 GES, +3 INT.
+  ja: クロスボウ／小瓶射出器（ティアIII）。威力+2、敏捷+2、知力+3。
 - fr: Arbalète de bois-vif de maître
+  en: Masterwork Livewood Crossbow
+  es: Ballesta de madera viva (obra maestra)
+  de: Armbrust aus Lebendholz (Meisterarbeit)
+  ja: 匠の生木のクロスボウ
 - fr: Version soignée par un maître artisan. +3 de puissance, +2 AGI, +3 INT.
+  en: Finished by a master craftsman. +3 power, +2 AGI, +3 INT.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +2 AGI, +3 INT.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +2 GES, +3 INT.
+  ja: 名匠が仕上げた品。威力+3、敏捷+2、知力+3。
 - fr: Arbalète à vapeur
+  en: Steam Crossbow
+  es: Ballesta de vapor
+  de: Dampfarmbrust
+  ja: 蒸気式クロスボウ
 - fr: Arbalète / lance-fioles du palier IV. +3 de puissance, +2 AGI, +4 INT.
+  en: Crossbow / vial launcher, tier IV. +3 power, +2 AGI, +4 INT.
+  es: Ballesta / lanzafrascos de nivel IV. +3 de potencia, +2 AGI, +4 INT.
+  de: Armbrust / Phiolenwerfer, Stufe IV. +3 Kraft, +2 GES, +4 INT.
+  ja: クロスボウ／小瓶射出器（ティアIV）。威力+3、敏捷+2、知力+4。
 - fr: Arbalète à vapeur de maître
+  en: Masterwork Steam Crossbow
+  es: Ballesta de vapor (obra maestra)
+  de: Dampfarmbrust (Meisterarbeit)
+  ja: 匠の蒸気式クロスボウ
 - fr: Version soignée par un maître artisan. +3 de puissance, +3 AGI, +4 INT.
+  en: Finished by a master craftsman. +3 power, +3 AGI, +4 INT.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +3 AGI, +4 INT.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +3 GES, +4 INT.
+  ja: 名匠が仕上げた品。威力+3、敏捷+3、知力+4。
 - fr: Arbalète d'aube-acier
+  en: Dawnsteel Crossbow
+  es: Ballesta de acero del alba
+  de: Armbrust aus Morgenstahl
+  ja: 暁鋼のクロスボウ
 - fr: Arbalète / lance-fioles du palier V. +3 de puissance, +3 AGI, +4 INT.
+  en: Crossbow / vial launcher, tier V. +3 power, +3 AGI, +4 INT.
+  es: Ballesta / lanzafrascos de nivel V. +3 de potencia, +3 AGI, +4 INT.
+  de: Armbrust / Phiolenwerfer, Stufe V. +3 Kraft, +3 GES, +4 INT.
+  ja: クロスボウ／小瓶射出器（ティアV）。威力+3、敏捷+3、知力+4。
 - fr: Arbalète d'aube-acier de maître
+  en: Masterwork Dawnsteel Crossbow
+  es: Ballesta de acero del alba (obra maestra)
+  de: Armbrust aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼のクロスボウ
 - fr: Version soignée par un maître artisan. +4 de puissance, +3 AGI, +5 INT.
+  en: Finished by a master craftsman. +4 power, +3 AGI, +5 INT.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +3 AGI, +5 INT.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +3 GES, +5 INT.
+  ja: 名匠が仕上げた品。威力+4、敏捷+3、知力+5。
 - fr: Arbalète de cendracier
+  en: Ashsteel Crossbow
+  es: Ballesta de acero ceniciento
+  de: Armbrust aus Aschenstahl
+  ja: 灰鋼のクロスボウ
 - fr: Arbalète / lance-fioles du palier VI. +4 de puissance, +3 AGI, +5 INT.
+  en: Crossbow / vial launcher, tier VI. +4 power, +3 AGI, +5 INT.
+  es: Ballesta / lanzafrascos de nivel VI. +4 de potencia, +3 AGI, +5 INT.
+  de: Armbrust / Phiolenwerfer, Stufe VI. +4 Kraft, +3 GES, +5 INT.
+  ja: クロスボウ／小瓶射出器（ティアVI）。威力+4、敏捷+3、知力+5。
 - fr: Arbalète de cendracier de maître
+  en: Masterwork Ashsteel Crossbow
+  es: Ballesta de acero ceniciento (obra maestra)
+  de: Armbrust aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼のクロスボウ
 - fr: Version soignée par un maître artisan. +5 de puissance, +4 AGI, +6 INT.
+  en: Finished by a master craftsman. +5 power, +4 AGI, +6 INT.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +4 AGI, +6 INT.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +4 GES, +6 INT.
+  ja: 名匠が仕上げた品。威力+5、敏捷+4、知力+6。
 - fr: Bâton d'apprenti
+  en: Apprentice's Staff
+  es: Bastón de aprendiz
+  de: Lehrlingsstab
+  ja: 見習いの杖
 - fr: +1 INT, +1 ESP.
+  en: +1 INT, +1 SPI.
+  es: +1 INT, +1 ESP.
+  de: +1 INT, +1 GEI.
+  ja: 知力+1、精神+1。
 - fr: Bâton d'apprenti de maître
+  en: Masterwork Apprentice's Staff
+  es: Bastón de aprendiz (obra maestra)
+  de: Lehrlingsstab (Meisterarbeit)
+  ja: 匠の見習いの杖
 - fr: Version soignée par un maître artisan. +1 de puissance, +1 INT, +1 ESP.
+  en: Finished by a master craftsman. +1 power, +1 INT, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +1 INT, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +1 INT, +1 GEI.
+  ja: 名匠が仕上げた品。威力+1、知力+1、精神+1。
 - fr: Bâton de mage du désert
+  en: Desert Mage's Staff
+  es: Bastón de mago del desierto
+  de: Stab der Wüstenmagier
+  ja: 砂漠の魔術師の杖
 - fr: Bâton du palier II. +1 de puissance, +2 INT, +1 ESP.
+  en: Staff, tier II. +1 power, +2 INT, +1 SPI.
+  es: Bastón de nivel II. +1 de potencia, +2 INT, +1 ESP.
+  de: Stab, Stufe II. +1 Kraft, +2 INT, +1 GEI.
+  ja: 杖（ティアII）。威力+1、知力+2、精神+1。
 - fr: Bâton de mage du désert de maître
+  en: Masterwork Desert Mage's Staff
+  es: Bastón de mago del desierto (obra maestra)
+  de: Stab der Wüstenmagier (Meisterarbeit)
+  ja: 匠の砂漠の魔術師の杖
 - fr: Version soignée par un maître artisan. +2 de puissance, +2 INT, +1 ESP.
+  en: Finished by a master craftsman. +2 power, +2 INT, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +2 INT, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +2 INT, +1 GEI.
+  ja: 名匠が仕上げた品。威力+2、知力+2、精神+1。
 - fr: Bâton de bois-de-lune
+  en: Moonwood Staff
+  es: Bastón de madera de luna
+  de: Stab aus Mondholz
+  ja: 月木の杖
 - fr: Bâton du palier III. +2 de puissance, +3 INT, +2 ESP.
+  en: Staff, tier III. +2 power, +3 INT, +2 SPI.
+  es: Bastón de nivel III. +2 de potencia, +3 INT, +2 ESP.
+  de: Stab, Stufe III. +2 Kraft, +3 INT, +2 GEI.
+  ja: 杖（ティアIII）。威力+2、知力+3、精神+2。
 - fr: Bâton de bois-de-lune de maître
+  en: Masterwork Moonwood Staff
+  es: Bastón de madera de luna (obra maestra)
+  de: Stab aus Mondholz (Meisterarbeit)
+  ja: 匠の月木の杖
 - fr: Version soignée par un maître artisan. +3 de puissance, +3 INT, +2 ESP.
+  en: Finished by a master craftsman. +3 power, +3 INT, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +3 INT, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +3 INT, +2 GEI.
+  ja: 名匠が仕上げた品。威力+3、知力+3、精神+2。
 - fr: Bâton de basalte
+  en: Basalt Staff
+  es: Bastón de basalto
+  de: Basaltstab
+  ja: 玄武岩の杖
 - fr: Bâton du palier IV. +3 de puissance, +3 INT, +3 ESP.
+  en: Staff, tier IV. +3 power, +3 INT, +3 SPI.
+  es: Bastón de nivel IV. +3 de potencia, +3 INT, +3 ESP.
+  de: Stab, Stufe IV. +3 Kraft, +3 INT, +3 GEI.
+  ja: 杖（ティアIV）。威力+3、知力+3、精神+3。
 - fr: Bâton de basalte de maître
+  en: Masterwork Basalt Staff
+  es: Bastón de basalto (obra maestra)
+  de: Basaltstab (Meisterarbeit)
+  ja: 匠の玄武岩の杖
 - fr: Version soignée par un maître artisan. +3 de puissance, +4 INT, +3 ESP.
+  en: Finished by a master craftsman. +3 power, +4 INT, +3 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +4 INT, +3 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +4 INT, +3 GEI.
+  ja: 名匠が仕上げた品。威力+3、知力+4、精神+3。
 - fr: Bâton d'aube-cristal
+  en: Dawncrystal Staff
+  es: Bastón de cristal del alba
+  de: Stab aus Morgenkristall
+  ja: 暁晶の杖
 - fr: Bâton du palier V. +3 de puissance, +4 INT, +3 ESP.
+  en: Staff, tier V. +3 power, +4 INT, +3 SPI.
+  es: Bastón de nivel V. +3 de potencia, +4 INT, +3 ESP.
+  de: Stab, Stufe V. +3 Kraft, +4 INT, +3 GEI.
+  ja: 杖（ティアV）。威力+3、知力+4、精神+3。
 - fr: Bâton d'aube-cristal de maître
+  en: Masterwork Dawncrystal Staff
+  es: Bastón de cristal del alba (obra maestra)
+  de: Stab aus Morgenkristall (Meisterarbeit)
+  ja: 匠の暁晶の杖
 - fr: Version soignée par un maître artisan. +4 de puissance, +4 INT, +4 ESP.
+  en: Finished by a master craftsman. +4 power, +4 INT, +4 SPI.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +4 INT, +4 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +4 INT, +4 GEI.
+  ja: 名匠が仕上げた品。威力+4、知力+4、精神+4。
 - fr: Bâton de cendre-cristal
+  en: Ashcrystal Staff
+  es: Bastón de cristal ceniciento
+  de: Stab aus Aschenkristall
+  ja: 灰晶の杖
 - fr: Bâton du palier VI. +4 de puissance, +4 INT, +4 ESP.
+  en: Staff, tier VI. +4 power, +4 INT, +4 SPI.
+  es: Bastón de nivel VI. +4 de potencia, +4 INT, +4 ESP.
+  de: Stab, Stufe VI. +4 Kraft, +4 INT, +4 GEI.
+  ja: 杖（ティアVI）。威力+4、知力+4、精神+4。
 - fr: Bâton de cendre-cristal de maître
+  en: Masterwork Ashcrystal Staff
+  es: Bastón de cristal ceniciento (obra maestra)
+  de: Stab aus Aschenkristall (Meisterarbeit)
+  ja: 匠の灰晶の杖
 - fr: Version soignée par un maître artisan. +5 de puissance, +5 INT, +5 ESP.
+  en: Finished by a master craftsman. +5 power, +5 INT, +5 SPI.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +5 INT, +5 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +5 INT, +5 GEI.
+  ja: 名匠が仕上げた品。威力+5、知力+5、精神+5。
 - fr: Sceptre de novice
+  en: Novice's Sceptre
+  es: Cetro de novicio
+  de: Zepter der Novizen
+  ja: 修練者の笏
 - fr: Sceptre du palier I. +1 de puissance, +1 ESP.
+  en: Sceptre, tier I. +1 power, +1 SPI.
+  es: Cetro de nivel I. +1 de potencia, +1 ESP.
+  de: Zepter, Stufe I. +1 Kraft, +1 GEI.
+  ja: 笏（ティアI）。威力+1、精神+1。
 - fr: Sceptre de novice de maître
+  en: Masterwork Novice's Sceptre
+  es: Cetro de novicio (obra maestra)
+  de: Zepter der Novizen (Meisterarbeit)
+  ja: 匠の修練者の笏
 - fr: Version soignée par un maître artisan. +1 de puissance, +1 VIT, +1 ESP.
+  en: Finished by a master craftsman. +1 power, +1 VIT, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +1 VIT, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +1 VIT, +1 GEI.
+  ja: 名匠が仕上げた品。威力+1、体力+1、精神+1。
 - fr: Sceptre de l'oasis
+  en: Oasis Sceptre
+  es: Cetro del oasis
+  de: Zepter der Oase
+  ja: オアシスの笏
 - fr: Sceptre du palier II. +1 de puissance, +1 VIT, +2 ESP.
+  en: Sceptre, tier II. +1 power, +1 VIT, +2 SPI.
+  es: Cetro de nivel II. +1 de potencia, +1 VIT, +2 ESP.
+  de: Zepter, Stufe II. +1 Kraft, +1 VIT, +2 GEI.
+  ja: 笏（ティアII）。威力+1、体力+1、精神+2。
 - fr: Sceptre de l'oasis de maître
+  en: Masterwork Oasis Sceptre
+  es: Cetro del oasis (obra maestra)
+  de: Zepter der Oase (Meisterarbeit)
+  ja: 匠のオアシスの笏
 - fr: Version soignée par un maître artisan. +2 de puissance, +1 VIT, +2 ESP.
+  en: Finished by a master craftsman. +2 power, +1 VIT, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +1 VIT, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +1 VIT, +2 GEI.
+  ja: 名匠が仕上げた品。威力+2、体力+1、精神+2。
 - fr: Sceptre de sève
+  en: Sap Sceptre
+  es: Cetro de savia
+  de: Zepter aus Baumsaft
+  ja: 樹液の笏
 - fr: Sceptre du palier III. +2 de puissance, +1 VIT, +4 ESP.
+  en: Sceptre, tier III. +2 power, +1 VIT, +4 SPI.
+  es: Cetro de nivel III. +2 de potencia, +1 VIT, +4 ESP.
+  de: Zepter, Stufe III. +2 Kraft, +1 VIT, +4 GEI.
+  ja: 笏（ティアIII）。威力+2、体力+1、精神+4。
 - fr: Sceptre de sève de maître
+  en: Masterwork Sap Sceptre
+  es: Cetro de savia (obra maestra)
+  de: Zepter aus Baumsaft (Meisterarbeit)
+  ja: 匠の樹液の笏
 - fr: Version soignée par un maître artisan. +3 de puissance, +1 VIT, +4 ESP.
+  en: Finished by a master craftsman. +3 power, +1 VIT, +4 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +1 VIT, +4 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +1 VIT, +4 GEI.
+  ja: 名匠が仕上げた品。威力+3、体力+1、精神+4。
 - fr: Sceptre de cristal de mine
+  en: Mine Crystal Sceptre
+  es: Cetro de cristal de mina
+  de: Zepter aus Minenkristall
+  ja: 鉱山水晶の笏
 - fr: Sceptre du palier IV. +3 de puissance, +2 VIT, +4 ESP.
+  en: Sceptre, tier IV. +3 power, +2 VIT, +4 SPI.
+  es: Cetro de nivel IV. +3 de potencia, +2 VIT, +4 ESP.
+  de: Zepter, Stufe IV. +3 Kraft, +2 VIT, +4 GEI.
+  ja: 笏（ティアIV）。威力+3、体力+2、精神+4。
 - fr: Sceptre de cristal de mine de maître
+  en: Masterwork Mine Crystal Sceptre
+  es: Cetro de cristal de mina (obra maestra)
+  de: Zepter aus Minenkristall (Meisterarbeit)
+  ja: 匠の鉱山水晶の笏
 - fr: Version soignée par un maître artisan. +3 de puissance, +2 VIT, +5 ESP.
+  en: Finished by a master craftsman. +3 power, +2 VIT, +5 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +2 VIT, +5 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +2 VIT, +5 GEI.
+  ja: 名匠が仕上げた品。威力+3、体力+2、精神+5。
 - fr: Sceptre d'aube-cristal
+  en: Dawncrystal Sceptre
+  es: Cetro de cristal del alba
+  de: Zepter aus Morgenkristall
+  ja: 暁晶の笏
 - fr: Sceptre du palier V. +3 de puissance, +2 VIT, +5 ESP.
+  en: Sceptre, tier V. +3 power, +2 VIT, +5 SPI.
+  es: Cetro de nivel V. +3 de potencia, +2 VIT, +5 ESP.
+  de: Zepter, Stufe V. +3 Kraft, +2 VIT, +5 GEI.
+  ja: 笏（ティアV）。威力+3、体力+2、精神+5。
 - fr: Sceptre d'aube-cristal de maître
+  en: Masterwork Dawncrystal Sceptre
+  es: Cetro de cristal del alba (obra maestra)
+  de: Zepter aus Morgenkristall (Meisterarbeit)
+  ja: 匠の暁晶の笏
 - fr: Version soignée par un maître artisan. +4 de puissance, +2 VIT, +6 ESP.
+  en: Finished by a master craftsman. +4 power, +2 VIT, +6 SPI.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +2 VIT, +6 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +2 VIT, +6 GEI.
+  ja: 名匠が仕上げた品。威力+4、体力+2、精神+6。
 - fr: Sceptre de cendre-cristal
+  en: Ashcrystal Sceptre
+  es: Cetro de cristal ceniciento
+  de: Zepter aus Aschenkristall
+  ja: 灰晶の笏
 - fr: Sceptre du palier VI. +4 de puissance, +2 VIT, +6 ESP.
+  en: Sceptre, tier VI. +4 power, +2 VIT, +6 SPI.
+  es: Cetro de nivel VI. +4 de potencia, +2 VIT, +6 ESP.
+  de: Zepter, Stufe VI. +4 Kraft, +2 VIT, +6 GEI.
+  ja: 笏（ティアVI）。威力+4、体力+2、精神+6。
 - fr: Sceptre de cendre-cristal de maître
+  en: Masterwork Ashcrystal Sceptre
+  es: Cetro de cristal ceniciento (obra maestra)
+  de: Zepter aus Aschenkristall (Meisterarbeit)
+  ja: 匠の灰晶の笏
 - fr: Version soignée par un maître artisan. +5 de puissance, +3 VIT, +7 ESP.
+  en: Finished by a master craftsman. +5 power, +3 VIT, +7 SPI.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +3 VIT, +7 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +3 VIT, +7 GEI.
+  ja: 名匠が仕上げた品。威力+5、体力+3、精神+7。
 - fr: Orbe de verre
+  en: Glass Orb
+  es: Orbe de vidrio
+  de: Glaskugel
+  ja: ガラスのオーブ
 - fr: Orbe / grimoire du palier I. +1 de puissance, +1 INT.
+  en: Orb / grimoire, tier I. +1 power, +1 INT.
+  es: Orbe / grimorio de nivel I. +1 de potencia, +1 INT.
+  de: Kugel / Grimoire, Stufe I. +1 Kraft, +1 INT.
+  ja: オーブ／魔導書（ティアI）。威力+1、知力+1。
 - fr: Orbe de verre de maître
+  en: Masterwork Glass Orb
+  es: Orbe de vidrio (obra maestra)
+  de: Glaskugel (Meisterarbeit)
+  ja: 匠のガラスのオーブ
 - fr: Orbe de sable fondu
+  en: Molten Sand Orb
+  es: Orbe de arena fundida
+  de: Kugel aus geschmolzenem Sand
+  ja: 溶け砂のオーブ
 - fr: Orbe / grimoire du palier II. +1 de puissance, +2 INT, +1 ESP.
+  en: Orb / grimoire, tier II. +1 power, +2 INT, +1 SPI.
+  es: Orbe / grimorio de nivel II. +1 de potencia, +2 INT, +1 ESP.
+  de: Kugel / Grimoire, Stufe II. +1 Kraft, +2 INT, +1 GEI.
+  ja: オーブ／魔導書（ティアII）。威力+1、知力+2、精神+1。
 - fr: Orbe de sable fondu de maître
+  en: Masterwork Molten Sand Orb
+  es: Orbe de arena fundida (obra maestra)
+  de: Kugel aus geschmolzenem Sand (Meisterarbeit)
+  ja: 匠の溶け砂のオーブ
 - fr: Grimoire de feuilles
+  en: Grimoire of Leaves
+  es: Grimorio de hojas
+  de: Blättergrimoire
+  ja: 木の葉の魔導書
 - fr: Orbe / grimoire du palier III. +2 de puissance, +4 INT, +1 ESP.
+  en: Orb / grimoire, tier III. +2 power, +4 INT, +1 SPI.
+  es: Orbe / grimorio de nivel III. +2 de potencia, +4 INT, +1 ESP.
+  de: Kugel / Grimoire, Stufe III. +2 Kraft, +4 INT, +1 GEI.
+  ja: オーブ／魔導書（ティアIII）。威力+2、知力+4、精神+1。
 - fr: Grimoire de feuilles de maître
+  en: Masterwork Grimoire of Leaves
+  es: Grimorio de hojas (obra maestra)
+  de: Blättergrimoire (Meisterarbeit)
+  ja: 匠の木の葉の魔導書
 - fr: Version soignée par un maître artisan. +3 de puissance, +4 INT, +1 ESP.
+  en: Finished by a master craftsman. +3 power, +4 INT, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +4 INT, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +4 INT, +1 GEI.
+  ja: 名匠が仕上げた品。威力+3、知力+4、精神+1。
 - fr: Orbe de lave figée
+  en: Frozen Lava Orb
+  es: Orbe de lava petrificada
+  de: Kugel aus erstarrter Lava
+  ja: 固まった溶岩のオーブ
 - fr: Orbe / grimoire du palier IV. +3 de puissance, +4 INT, +2 ESP.
+  en: Orb / grimoire, tier IV. +3 power, +4 INT, +2 SPI.
+  es: Orbe / grimorio de nivel IV. +3 de potencia, +4 INT, +2 ESP.
+  de: Kugel / Grimoire, Stufe IV. +3 Kraft, +4 INT, +2 GEI.
+  ja: オーブ／魔導書（ティアIV）。威力+3、知力+4、精神+2。
 - fr: Orbe de lave figée de maître
+  en: Masterwork Frozen Lava Orb
+  es: Orbe de lava petrificada (obra maestra)
+  de: Kugel aus erstarrter Lava (Meisterarbeit)
+  ja: 匠の固まった溶岩のオーブ
 - fr: Version soignée par un maître artisan. +3 de puissance, +5 INT, +2 ESP.
+  en: Finished by a master craftsman. +3 power, +5 INT, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +5 INT, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +5 INT, +2 GEI.
+  ja: 名匠が仕上げた品。威力+3、知力+5、精神+2。
 - fr: Orbe d'aube-cristal
+  en: Dawncrystal Orb
+  es: Orbe de cristal del alba
+  de: Kugel aus Morgenkristall
+  ja: 暁晶のオーブ
 - fr: Orbe / grimoire du palier V. +3 de puissance, +5 INT, +2 ESP.
+  en: Orb / grimoire, tier V. +3 power, +5 INT, +2 SPI.
+  es: Orbe / grimorio de nivel V. +3 de potencia, +5 INT, +2 ESP.
+  de: Kugel / Grimoire, Stufe V. +3 Kraft, +5 INT, +2 GEI.
+  ja: オーブ／魔導書（ティアV）。威力+3、知力+5、精神+2。
 - fr: Orbe d'aube-cristal de maître
+  en: Masterwork Dawncrystal Orb
+  es: Orbe de cristal del alba (obra maestra)
+  de: Kugel aus Morgenkristall (Meisterarbeit)
+  ja: 匠の暁晶のオーブ
 - fr: Version soignée par un maître artisan. +4 de puissance, +6 INT, +2 ESP.
+  en: Finished by a master craftsman. +4 power, +6 INT, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +6 INT, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +6 INT, +2 GEI.
+  ja: 名匠が仕上げた品。威力+4、知力+6、精神+2。
 - fr: Grimoire de cendre
+  en: Grimoire of Ash
+  es: Grimorio de ceniza
+  de: Aschengrimoire
+  ja: 灰の魔導書
 - fr: Orbe / grimoire du palier VI. +4 de puissance, +6 INT, +2 ESP.
+  en: Orb / grimoire, tier VI. +4 power, +6 INT, +2 SPI.
+  es: Orbe / grimorio de nivel VI. +4 de potencia, +6 INT, +2 ESP.
+  de: Kugel / Grimoire, Stufe VI. +4 Kraft, +6 INT, +2 GEI.
+  ja: オーブ／魔導書（ティアVI）。威力+4、知力+6、精神+2。
 - fr: Grimoire de cendre de maître
+  en: Masterwork Grimoire of Ash
+  es: Grimorio de ceniza (obra maestra)
+  de: Aschengrimoire (Meisterarbeit)
+  ja: 匠の灰の魔導書
 - fr: Version soignée par un maître artisan. +5 de puissance, +7 INT, +3 ESP.
+  en: Finished by a master craftsman. +5 power, +7 INT, +3 SPI.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +7 INT, +3 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +7 INT, +3 GEI.
+  ja: 名匠が仕上げた品。威力+5、知力+7、精神+3。
 - fr: Flûte de roseau
+  en: Reed Flute
+  es: Flauta de caña
+  de: Schilfflöte
+  ja: 葦笛
 - fr: Instrument du palier I. +1 de puissance, +1 CHA.
+  en: Instrument, tier I. +1 power, +1 CHA.
+  es: Instrumento de nivel I. +1 de potencia, +1 CAR.
+  de: Instrument, Stufe I. +1 Kraft, +1 CHA.
+  ja: 楽器（ティアI）。威力+1、魅力+1。
 - fr: Flûte de roseau de maître
+  en: Masterwork Reed Flute
+  es: Flauta de caña (obra maestra)
+  de: Schilfflöte (Meisterarbeit)
+  ja: 匠の葦笛
 - fr: Version soignée par un maître artisan. +1 de puissance, +1 AGI, +1 CHA.
+  en: Finished by a master craftsman. +1 power, +1 AGI, +1 CHA.
+  es: Versión cuidada por un maestro artesano. +1 de potencia, +1 AGI, +1 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +1 Kraft, +1 GES, +1 CHA.
+  ja: 名匠が仕上げた品。威力+1、敏捷+1、魅力+1。
 - fr: Oud du bazar
+  en: Bazaar Oud
+  es: Laúd árabe del bazar
+  de: Oud vom Basar
+  ja: バザールのウード
 - fr: Instrument du palier II. +1 de puissance, +1 AGI, +2 CHA.
+  en: Instrument, tier II. +1 power, +1 AGI, +2 CHA.
+  es: Instrumento de nivel II. +1 de potencia, +1 AGI, +2 CAR.
+  de: Instrument, Stufe II. +1 Kraft, +1 GES, +2 CHA.
+  ja: 楽器（ティアII）。威力+1、敏捷+1、魅力+2。
 - fr: Oud du bazar de maître
+  en: Masterwork Bazaar Oud
+  es: Laúd árabe del bazar (obra maestra)
+  de: Oud vom Basar (Meisterarbeit)
+  ja: 匠のバザールのウード
 - fr: Version soignée par un maître artisan. +2 de puissance, +1 AGI, +2 CHA.
+  en: Finished by a master craftsman. +2 power, +1 AGI, +2 CHA.
+  es: Versión cuidada por un maestro artesano. +2 de potencia, +1 AGI, +2 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +2 Kraft, +1 GES, +2 CHA.
+  ja: 名匠が仕上げた品。威力+2、敏捷+1、魅力+2。
 - fr: Harpe sylvaine
+  en: Sylvan Harp
+  es: Arpa silvana
+  de: Harfe der Wälder
+  ja: 森の竪琴
 - fr: Instrument du palier III. +2 de puissance, +1 AGI, +4 CHA.
+  en: Instrument, tier III. +2 power, +1 AGI, +4 CHA.
+  es: Instrumento de nivel III. +2 de potencia, +1 AGI, +4 CAR.
+  de: Instrument, Stufe III. +2 Kraft, +1 GES, +4 CHA.
+  ja: 楽器（ティアIII）。威力+2、敏捷+1、魅力+4。
 - fr: Harpe sylvaine de maître
+  en: Masterwork Sylvan Harp
+  es: Arpa silvana (obra maestra)
+  de: Harfe der Wälder (Meisterarbeit)
+  ja: 匠の森の竪琴
 - fr: Version soignée par un maître artisan. +3 de puissance, +1 AGI, +4 CHA.
+  en: Finished by a master craftsman. +3 power, +1 AGI, +4 CHA.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +1 AGI, +4 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +1 GES, +4 CHA.
+  ja: 名匠が仕上げた品。威力+3、敏捷+1、魅力+4。
 - fr: Cornemuse de Grisfer
+  en: Greyiron Bagpipes
+  es: Gaita de Grisfer
+  de: Dudelsack aus Grauerz
+  ja: グリフェルのバグパイプ
 - fr: Instrument du palier IV. +3 de puissance, +2 AGI, +4 CHA.
+  en: Instrument, tier IV. +3 power, +2 AGI, +4 CHA.
+  es: Instrumento de nivel IV. +3 de potencia, +2 AGI, +4 CAR.
+  de: Instrument, Stufe IV. +3 Kraft, +2 GES, +4 CHA.
+  ja: 楽器（ティアIV）。威力+3、敏捷+2、魅力+4。
 - fr: Cornemuse de Grisfer de maître
+  en: Masterwork Greyiron Bagpipes
+  es: Gaita de Grisfer (obra maestra)
+  de: Dudelsack aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルのバグパイプ
 - fr: Version soignée par un maître artisan. +3 de puissance, +2 AGI, +5 CHA.
+  en: Finished by a master craftsman. +3 power, +2 AGI, +5 CHA.
+  es: Versión cuidada por un maestro artesano. +3 de potencia, +2 AGI, +5 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +3 Kraft, +2 GES, +5 CHA.
+  ja: 名匠が仕上げた品。威力+3、敏捷+2、魅力+5。
 - fr: Luth d'aube-bois
+  en: Dawnwood Lute
+  es: Laúd de madera del alba
+  de: Laute aus Morgenholz
+  ja: 暁木のリュート
 - fr: Instrument du palier V. +3 de puissance, +2 AGI, +5 CHA.
+  en: Instrument, tier V. +3 power, +2 AGI, +5 CHA.
+  es: Instrumento de nivel V. +3 de potencia, +2 AGI, +5 CAR.
+  de: Instrument, Stufe V. +3 Kraft, +2 GES, +5 CHA.
+  ja: 楽器（ティアV）。威力+3、敏捷+2、魅力+5。
 - fr: Luth d'aube-bois de maître
+  en: Masterwork Dawnwood Lute
+  es: Laúd de madera del alba (obra maestra)
+  de: Laute aus Morgenholz (Meisterarbeit)
+  ja: 匠の暁木のリュート
 - fr: Version soignée par un maître artisan. +4 de puissance, +2 AGI, +6 CHA.
+  en: Finished by a master craftsman. +4 power, +2 AGI, +6 CHA.
+  es: Versión cuidada por un maestro artesano. +4 de potencia, +2 AGI, +6 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +4 Kraft, +2 GES, +6 CHA.
+  ja: 名匠が仕上げた品。威力+4、敏捷+2、魅力+6。
 - fr: Luth de cendre-if
+  en: Ash Yew Lute
+  es: Laúd de tejo ceniciento
+  de: Laute aus Ascheneibe
+  ja: 灰イチイのリュート
 - fr: Instrument du palier VI. +4 de puissance, +2 AGI, +6 CHA.
+  en: Instrument, tier VI. +4 power, +2 AGI, +6 CHA.
+  es: Instrumento de nivel VI. +4 de potencia, +2 AGI, +6 CAR.
+  de: Instrument, Stufe VI. +4 Kraft, +2 GES, +6 CHA.
+  ja: 楽器（ティアVI）。威力+4、敏捷+2、魅力+6。
 - fr: Luth de cendre-if de maître
+  en: Masterwork Ash Yew Lute
+  es: Laúd de tejo ceniciento (obra maestra)
+  de: Laute aus Ascheneibe (Meisterarbeit)
+  ja: 匠の灰イチイのリュート
 - fr: Version soignée par un maître artisan. +5 de puissance, +3 AGI, +7 CHA.
+  en: Finished by a master craftsman. +5 power, +3 AGI, +7 CHA.
+  es: Versión cuidada por un maestro artesano. +5 de potencia, +3 AGI, +7 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +5 Kraft, +3 GES, +7 CHA.
+  ja: 名匠が仕上げた品。威力+5、敏捷+3、魅力+7。
 - fr: Cotte de mailles
+  en: Chainmail
+  es: Cota de malla
+  de: Kettenhemd
+  ja: チェインメイル
 - fr: Tenue lourde du palier I. +2 d'armure, +1 VIT.
+  en: Heavy armour, tier I. +2 armour, +1 VIT.
+  es: Armadura pesada de nivel I. +2 de armadura, +1 VIT.
+  de: Schwere Rüstung, Stufe I. +2 Rüstung, +1 VIT.
+  ja: 重装（ティアI）。防御力+2、体力+1。
 - fr: Cotte de mailles de maître
+  en: Masterwork Chainmail
+  es: Cota de malla (obra maestra)
+  de: Kettenhemd (Meisterarbeit)
+  ja: 匠のチェインメイル
 - fr: Version soignée par un maître artisan. +4 d'armure, +1 VIT.
+  en: Finished by a master craftsman. +4 armour, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +4 de armadura, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +4 Rüstung, +1 VIT.
+  ja: 名匠が仕上げた品。防御力+4、体力+1。
 - fr: Armure à écailles du désert
+  en: Desert Scale Armour
+  es: Armadura de escamas del desierto
+  de: Schuppenpanzer der Wüste
+  ja: 砂漠の鱗鎧
 - fr: Tenue lourde du palier II. +4 d'armure, +1 FOR, +1 VIT.
+  en: Heavy armour, tier II. +4 armour, +1 STR, +1 VIT.
+  es: Armadura pesada de nivel II. +4 de armadura, +1 FUE, +1 VIT.
+  de: Schwere Rüstung, Stufe II. +4 Rüstung, +1 STÄ, +1 VIT.
+  ja: 重装（ティアII）。防御力+4、筋力+1、体力+1。
 - fr: Armure à écailles du désert de maître
+  en: Masterwork Desert Scale Armour
+  es: Armadura de escamas del desierto (obra maestra)
+  de: Schuppenpanzer der Wüste (Meisterarbeit)
+  ja: 匠の砂漠の鱗鎧
 - fr: Version soignée par un maître artisan. +6 d'armure, +1 FOR, +1 VIT.
+  en: Finished by a master craftsman. +6 armour, +1 STR, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +6 de armadura, +1 FUE, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +6 Rüstung, +1 STÄ, +1 VIT.
+  ja: 名匠が仕上げた品。防御力+6、筋力+1、体力+1。
 - fr: Cuirasse d'écorce
+  en: Bark Cuirass
+  es: Coraza de corteza
+  de: Rindenharnisch
+  ja: 樹皮の胸甲
 - fr: Tenue lourde du palier III. +8 d'armure, +1 FOR, +2 VIT.
+  en: Heavy armour, tier III. +8 armour, +1 STR, +2 VIT.
+  es: Armadura pesada de nivel III. +8 de armadura, +1 FUE, +2 VIT.
+  de: Schwere Rüstung, Stufe III. +8 Rüstung, +1 STÄ, +2 VIT.
+  ja: 重装（ティアIII）。防御力+8、筋力+1、体力+2。
 - fr: Cuirasse d'écorce de maître
+  en: Masterwork Bark Cuirass
+  es: Coraza de corteza (obra maestra)
+  de: Rindenharnisch (Meisterarbeit)
+  ja: 匠の樹皮の胸甲
 - fr: Version soignée par un maître artisan. +10 d'armure, +1 FOR, +2 VIT.
+  en: Finished by a master craftsman. +10 armour, +1 STR, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +10 de armadura, +1 FUE, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +10 Rüstung, +1 STÄ, +2 VIT.
+  ja: 名匠が仕上げた品。防御力+10、筋力+1、体力+2。
 - fr: Plates de Grisfer
+  en: Greyiron Plate
+  es: Placas de Grisfer
+  de: Plattenpanzer aus Grauerz
+  ja: グリフェルの板金鎧
 - fr: Tenue lourde du palier IV. +10 d'armure, +2 FOR, +2 VIT.
+  en: Heavy armour, tier IV. +10 armour, +2 STR, +2 VIT.
+  es: Armadura pesada de nivel IV. +10 de armadura, +2 FUE, +2 VIT.
+  de: Schwere Rüstung, Stufe IV. +10 Rüstung, +2 STÄ, +2 VIT.
+  ja: 重装（ティアIV）。防御力+10、筋力+2、体力+2。
 - fr: Plates de Grisfer de maître
+  en: Masterwork Greyiron Plate
+  es: Placas de Grisfer (obra maestra)
+  de: Plattenpanzer aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルの板金鎧
 - fr: Version soignée par un maître artisan. +12 d'armure, +2 FOR, +2 VIT.
+  en: Finished by a master craftsman. +12 armour, +2 STR, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +12 de armadura, +2 FUE, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +12 Rüstung, +2 STÄ, +2 VIT.
+  ja: 名匠が仕上げた品。防御力+12、筋力+2、体力+2。
 - fr: Plates d'aube-acier
+  en: Dawnsteel Plate
+  es: Placas de acero del alba
+  de: Plattenpanzer aus Morgenstahl
+  ja: 暁鋼の板金鎧
 - fr: Tenue lourde du palier V. +12 d'armure, +2 FOR, +2 VIT.
+  en: Heavy armour, tier V. +12 armour, +2 STR, +2 VIT.
+  es: Armadura pesada de nivel V. +12 de armadura, +2 FUE, +2 VIT.
+  de: Schwere Rüstung, Stufe V. +12 Rüstung, +2 STÄ, +2 VIT.
+  ja: 重装（ティアV）。防御力+12、筋力+2、体力+2。
 - fr: Plates d'aube-acier de maître
+  en: Masterwork Dawnsteel Plate
+  es: Placas de acero del alba (obra maestra)
+  de: Plattenpanzer aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼の板金鎧
 - fr: Version soignée par un maître artisan. +14 d'armure, +2 FOR, +3 VIT.
+  en: Finished by a master craftsman. +14 armour, +2 STR, +3 VIT.
+  es: Versión cuidada por un maestro artesano. +14 de armadura, +2 FUE, +3 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +14 Rüstung, +2 STÄ, +3 VIT.
+  ja: 名匠が仕上げた品。防御力+14、筋力+2、体力+3。
 - fr: Plates de cendracier
+  en: Ashsteel Plate
+  es: Placas de acero ceniciento
+  de: Plattenpanzer aus Aschenstahl
+  ja: 灰鋼の板金鎧
 - fr: Tenue lourde du palier VI. +14 d'armure, +2 FOR, +3 VIT.
+  en: Heavy armour, tier VI. +14 armour, +2 STR, +3 VIT.
+  es: Armadura pesada de nivel VI. +14 de armadura, +2 FUE, +3 VIT.
+  de: Schwere Rüstung, Stufe VI. +14 Rüstung, +2 STÄ, +3 VIT.
+  ja: 重装（ティアVI）。防御力+14、筋力+2、体力+3。
 - fr: Plates de cendracier de maître
+  en: Masterwork Ashsteel Plate
+  es: Placas de acero ceniciento (obra maestra)
+  de: Plattenpanzer aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼の板金鎧
 - fr: Version soignée par un maître artisan. +18 d'armure, +3 FOR, +3 VIT.
+  en: Finished by a master craftsman. +18 armour, +3 STR, +3 VIT.
+  es: Versión cuidada por un maestro artesano. +18 de armadura, +3 FUE, +3 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +18 Rüstung, +3 STÄ, +3 VIT.
+  ja: 名匠が仕上げた品。防御力+18、筋力+3、体力+3。
 - fr: Armure de cuir
+  en: Leather Armour
+  es: Armadura de cuero
+  de: Lederrüstung
+  ja: 革鎧
 - fr: +4 d'armure.
+  en: +4 armour.
+  es: +4 de armadura.
+  de: +4 Rüstung.
+  ja: 防御力+4。
 - fr: Armure de cuir de maître
+  en: Masterwork Leather Armour
+  es: Armadura de cuero (obra maestra)
+  de: Lederrüstung (Meisterarbeit)
+  ja: 匠の革鎧
 - fr: Version soignée par un maître artisan. +2 d'armure, +1 AGI, +1 VIT.
+  en: Finished by a master craftsman. +2 armour, +1 AGI, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +2 de armadura, +1 AGI, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +2 Rüstung, +1 GES, +1 VIT.
+  ja: 名匠が仕上げた品。防御力+2、敏捷+1、体力+1。
 - fr: Cuir de nomade
+  en: Nomad Leather
+  es: Cuero de nómada
+  de: Nomadenleder
+  ja: 遊牧民の革鎧
 - fr: Tenue intermédiaire du palier II. +4 d'armure, +1 AGI, +1 VIT.
+  en: Medium armour, tier II. +4 armour, +1 AGI, +1 VIT.
+  es: Armadura intermedia de nivel II. +4 de armadura, +1 AGI, +1 VIT.
+  de: Mittlere Rüstung, Stufe II. +4 Rüstung, +1 GES, +1 VIT.
+  ja: 中装（ティアII）。防御力+4、敏捷+1、体力+1。
 - fr: Cuir de nomade de maître
+  en: Masterwork Nomad Leather
+  es: Cuero de nómada (obra maestra)
+  de: Nomadenleder (Meisterarbeit)
+  ja: 匠の遊牧民の革鎧
 - fr: Version soignée par un maître artisan. +6 d'armure, +1 AGI, +1 VIT.
+  en: Finished by a master craftsman. +6 armour, +1 AGI, +1 VIT.
+  es: Versión cuidada por un maestro artesano. +6 de armadura, +1 AGI, +1 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +6 Rüstung, +1 GES, +1 VIT.
+  ja: 名匠が仕上げた品。防御力+6、敏捷+1、体力+1。
 - fr: Cuir de cerf sylvain
+  en: Sylvan Deerskin
+  es: Cuero de ciervo silvano
+  de: Hirschleder der Wälder
+  ja: 森の鹿革鎧
 - fr: Tenue intermédiaire du palier III. +6 d'armure, +2 AGI, +2 VIT.
+  en: Medium armour, tier III. +6 armour, +2 AGI, +2 VIT.
+  es: Armadura intermedia de nivel III. +6 de armadura, +2 AGI, +2 VIT.
+  de: Mittlere Rüstung, Stufe III. +6 Rüstung, +2 GES, +2 VIT.
+  ja: 中装（ティアIII）。防御力+6、敏捷+2、体力+2。
 - fr: Cuir de cerf sylvain de maître
+  en: Masterwork Sylvan Deerskin
+  es: Cuero de ciervo silvano (obra maestra)
+  de: Hirschleder der Wälder (Meisterarbeit)
+  ja: 匠の森の鹿革鎧
 - fr: Version soignée par un maître artisan. +8 d'armure, +2 AGI, +2 VIT.
+  en: Finished by a master craftsman. +8 armour, +2 AGI, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +8 de armadura, +2 AGI, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +8 Rüstung, +2 GES, +2 VIT.
+  ja: 名匠が仕上げた品。防御力+8、敏捷+2、体力+2。
 - fr: Cuir renforcé de Grisfer
+  en: Reinforced Greyiron Leather
+  es: Cuero reforzado de Grisfer
+  de: Verstärktes Leder aus Grauerz
+  ja: グリフェルの強化革鎧
 - fr: Tenue intermédiaire du palier IV. +10 d'armure, +2 AGI, +2 VIT.
+  en: Medium armour, tier IV. +10 armour, +2 AGI, +2 VIT.
+  es: Armadura intermedia de nivel IV. +10 de armadura, +2 AGI, +2 VIT.
+  de: Mittlere Rüstung, Stufe IV. +10 Rüstung, +2 GES, +2 VIT.
+  ja: 中装（ティアIV）。防御力+10、敏捷+2、体力+2。
 - fr: Cuir renforcé de Grisfer de maître
+  en: Masterwork Reinforced Greyiron Leather
+  es: Cuero reforzado de Grisfer (obra maestra)
+  de: Verstärktes Leder aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルの強化革鎧
 - fr: Version soignée par un maître artisan. +10 d'armure, +3 AGI, +2 VIT.
+  en: Finished by a master craftsman. +10 armour, +3 AGI, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +10 de armadura, +3 AGI, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +10 Rüstung, +3 GES, +2 VIT.
+  ja: 名匠が仕上げた品。防御力+10、敏捷+3、体力+2。
 - fr: Brigandine d'aube-acier
+  en: Dawnsteel Brigandine
+  es: Brigantina de acero del alba
+  de: Brigantine aus Morgenstahl
+  ja: 暁鋼のブリガンダイン
 - fr: Tenue intermédiaire du palier V. +10 d'armure, +3 AGI, +2 VIT.
+  en: Medium armour, tier V. +10 armour, +3 AGI, +2 VIT.
+  es: Armadura intermedia de nivel V. +10 de armadura, +3 AGI, +2 VIT.
+  de: Mittlere Rüstung, Stufe V. +10 Rüstung, +3 GES, +2 VIT.
+  ja: 中装（ティアV）。防御力+10、敏捷+3、体力+2。
 - fr: Brigandine d'aube-acier de maître
+  en: Masterwork Dawnsteel Brigandine
+  es: Brigantina de acero del alba (obra maestra)
+  de: Brigantine aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼のブリガンダイン
 - fr: Version soignée par un maître artisan. +12 d'armure, +3 AGI, +3 VIT.
+  en: Finished by a master craftsman. +12 armour, +3 AGI, +3 VIT.
+  es: Versión cuidada por un maestro artesano. +12 de armadura, +3 AGI, +3 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +12 Rüstung, +3 GES, +3 VIT.
+  ja: 名匠が仕上げた品。防御力+12、敏捷+3、体力+3。
 - fr: Cuir de cendre
+  en: Ash Leather
+  es: Cuero de ceniza
+  de: Aschenleder
+  ja: 灰の革鎧
 - fr: Tenue intermédiaire du palier VI. +12 d'armure, +3 AGI, +3 VIT.
+  en: Medium armour, tier VI. +12 armour, +3 AGI, +3 VIT.
+  es: Armadura intermedia de nivel VI. +12 de armadura, +3 AGI, +3 VIT.
+  de: Mittlere Rüstung, Stufe VI. +12 Rüstung, +3 GES, +3 VIT.
+  ja: 中装（ティアVI）。防御力+12、敏捷+3、体力+3。
 - fr: Cuir de cendre de maître
+  en: Masterwork Ash Leather
+  es: Cuero de ceniza (obra maestra)
+  de: Aschenleder (Meisterarbeit)
+  ja: 匠の灰の革鎧
 - fr: Version soignée par un maître artisan. +14 d'armure, +4 AGI, +4 VIT.
+  en: Finished by a master craftsman. +14 armour, +4 AGI, +4 VIT.
+  es: Versión cuidada por un maestro artesano. +14 de armadura, +4 AGI, +4 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +14 Rüstung, +4 GES, +4 VIT.
+  ja: 名匠が仕上げた品。防御力+14、敏捷+4、体力+4。
 - fr: Robe de mage
+  en: Mage's Robe
+  es: Túnica de mago
+  de: Magierrobe
+  ja: 魔術師のローブ
 - fr: +1 d'armure, +1 ESP.
+  en: +1 armour, +1 SPI.
+  es: +1 de armadura, +1 ESP.
+  de: +1 Rüstung, +1 GEI.
+  ja: 防御力+1、精神+1。
 - fr: Robe de mage de maître
+  en: Masterwork Mage's Robe
+  es: Túnica de mago (obra maestra)
+  de: Magierrobe (Meisterarbeit)
+  ja: 匠の魔術師のローブ
 - fr: Version soignée par un maître artisan. +2 d'armure, +1 INT, +1 ESP.
+  en: Finished by a master craftsman. +2 armour, +1 INT, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +2 de armadura, +1 INT, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 Rüstung, +1 INT, +1 GEI.
+  ja: 名匠が仕上げた品。防御力+2、知力+1、精神+1。
 - fr: Robe de soie du désert
+  en: Desert Silk Robe
+  es: Túnica de seda del desierto
+  de: Robe aus Wüstenseide
+  ja: 砂漠の絹のローブ
 - fr: Tenue légère du palier II. +2 d'armure, +1 INT, +2 ESP.
+  en: Light armour, tier II. +2 armour, +1 INT, +2 SPI.
+  es: Armadura ligera de nivel II. +2 de armadura, +1 INT, +2 ESP.
+  de: Leichte Rüstung, Stufe II. +2 Rüstung, +1 INT, +2 GEI.
+  ja: 軽装（ティアII）。防御力+2、知力+1、精神+2。
 - fr: Robe de soie du désert de maître
+  en: Masterwork Desert Silk Robe
+  es: Túnica de seda del desierto (obra maestra)
+  de: Robe aus Wüstenseide (Meisterarbeit)
+  ja: 匠の砂漠の絹のローブ
 - fr: Version soignée par un maître artisan. +2 d'armure, +2 INT, +2 ESP.
+  en: Finished by a master craftsman. +2 armour, +2 INT, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +2 de armadura, +2 INT, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 Rüstung, +2 INT, +2 GEI.
+  ja: 名匠が仕上げた品。防御力+2、知力+2、精神+2。
 - fr: Robe de brume
+  en: Mist Robe
+  es: Túnica de bruma
+  de: Nebelrobe
+  ja: 霧のローブ
 - fr: Tenue légère du palier III. +4 d'armure, +2 INT, +3 ESP.
+  en: Light armour, tier III. +4 armour, +2 INT, +3 SPI.
+  es: Armadura ligera de nivel III. +4 de armadura, +2 INT, +3 ESP.
+  de: Leichte Rüstung, Stufe III. +4 Rüstung, +2 INT, +3 GEI.
+  ja: 軽装（ティアIII）。防御力+4、知力+2、精神+3。
 - fr: Robe de brume de maître
+  en: Masterwork Mist Robe
+  es: Túnica de bruma (obra maestra)
+  de: Nebelrobe (Meisterarbeit)
+  ja: 匠の霧のローブ
 - fr: Version soignée par un maître artisan. +4 d'armure, +3 INT, +3 ESP.
+  en: Finished by a master craftsman. +4 armour, +3 INT, +3 SPI.
+  es: Versión cuidada por un maestro artesano. +4 de armadura, +3 INT, +3 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +4 Rüstung, +3 INT, +3 GEI.
+  ja: 名匠が仕上げた品。防御力+4、知力+3、精神+3。
 - fr: Robe de laine de forge
+  en: Forge Wool Robe
+  es: Túnica de lana de forja
+  de: Robe aus Schmiedewolle
+  ja: 鍛冶羊毛のローブ
 - fr: Tenue légère du palier IV. +6 d'armure, +3 INT, +3 ESP.
+  en: Light armour, tier IV. +6 armour, +3 INT, +3 SPI.
+  es: Armadura ligera de nivel IV. +6 de armadura, +3 INT, +3 ESP.
+  de: Leichte Rüstung, Stufe IV. +6 Rüstung, +3 INT, +3 GEI.
+  ja: 軽装（ティアIV）。防御力+6、知力+3、精神+3。
 - fr: Robe de laine de forge de maître
+  en: Masterwork Forge Wool Robe
+  es: Túnica de lana de forja (obra maestra)
+  de: Robe aus Schmiedewolle (Meisterarbeit)
+  ja: 匠の鍛冶羊毛のローブ
 - fr: Version soignée par un maître artisan. +6 d'armure, +3 INT, +4 ESP.
+  en: Finished by a master craftsman. +6 armour, +3 INT, +4 SPI.
+  es: Versión cuidada por un maestro artesano. +6 de armadura, +3 INT, +4 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +6 Rüstung, +3 INT, +4 GEI.
+  ja: 名匠が仕上げた品。防御力+6、知力+3、精神+4。
 - fr: Robe d'aube-soie
+  en: Dawnsilk Robe
+  es: Túnica de seda del alba
+  de: Robe aus Morgenseide
+  ja: 暁絹のローブ
 - fr: Tenue légère du palier V. +6 d'armure, +3 INT, +4 ESP.
+  en: Light armour, tier V. +6 armour, +3 INT, +4 SPI.
+  es: Armadura ligera de nivel V. +6 de armadura, +3 INT, +4 ESP.
+  de: Leichte Rüstung, Stufe V. +6 Rüstung, +3 INT, +4 GEI.
+  ja: 軽装（ティアV）。防御力+6、知力+3、精神+4。
 - fr: Robe d'aube-soie de maître
+  en: Masterwork Dawnsilk Robe
+  es: Túnica de seda del alba (obra maestra)
+  de: Robe aus Morgenseide (Meisterarbeit)
+  ja: 匠の暁絹のローブ
 - fr: Version soignée par un maître artisan. +8 d'armure, +4 INT, +4 ESP.
+  en: Finished by a master craftsman. +8 armour, +4 INT, +4 SPI.
+  es: Versión cuidada por un maestro artesano. +8 de armadura, +4 INT, +4 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +8 Rüstung, +4 INT, +4 GEI.
+  ja: 名匠が仕上げた品。防御力+8、知力+4、精神+4。
 - fr: Robe de cendre-soie
+  en: Ashsilk Robe
+  es: Túnica de seda cenicienta
+  de: Robe aus Aschenseide
+  ja: 灰絹のローブ
 - fr: Tenue légère du palier VI. +8 d'armure, +4 INT, +4 ESP.
+  en: Light armour, tier VI. +8 armour, +4 INT, +4 SPI.
+  es: Armadura ligera de nivel VI. +8 de armadura, +4 INT, +4 ESP.
+  de: Leichte Rüstung, Stufe VI. +8 Rüstung, +4 INT, +4 GEI.
+  ja: 軽装（ティアVI）。防御力+8、知力+4、精神+4。
 - fr: Robe de cendre-soie de maître
+  en: Masterwork Ashsilk Robe
+  es: Túnica de seda cenicienta (obra maestra)
+  de: Robe aus Aschenseide (Meisterarbeit)
+  ja: 匠の灰絹のローブ
 - fr: Version soignée par un maître artisan. +10 d'armure, +5 INT, +5 ESP.
+  en: Finished by a master craftsman. +10 armour, +5 INT, +5 SPI.
+  es: Versión cuidada por un maestro artesano. +10 de armadura, +5 INT, +5 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +10 Rüstung, +5 INT, +5 GEI.
+  ja: 名匠が仕上げた品。防御力+10、知力+5、精神+5。
 - fr: Bouclier de bois
+  en: Wooden Shield
+  es: Escudo de madera
+  de: Holzschild
+  ja: 木の盾
 - fr: +3 d'armure.
+  en: +3 armour.
+  es: +3 de armadura.
+  de: +3 Rüstung.
+  ja: 防御力+3。
 - fr: Bouclier de bois de maître
+  en: Masterwork Wooden Shield
+  es: Escudo de madera (obra maestra)
+  de: Holzschild (Meisterarbeit)
+  ja: 匠の木の盾
 - fr: Rondache du désert
+  en: Desert Roundel
+  es: Rodela del desierto
+  de: Rundschild der Wüste
+  ja: 砂漠の円盾
 - fr: Bouclier du palier II. +4 d'armure, +2 VIT.
+  en: Shield, tier II. +4 armour, +2 VIT.
+  es: Escudo de nivel II. +4 de armadura, +2 VIT.
+  de: Schild, Stufe II. +4 Rüstung, +2 VIT.
+  ja: 盾（ティアII）。防御力+4、体力+2。
 - fr: Rondache du désert de maître
+  en: Masterwork Desert Roundel
+  es: Rodela del desierto (obra maestra)
+  de: Rundschild der Wüste (Meisterarbeit)
+  ja: 匠の砂漠の円盾
 - fr: Version soignée par un maître artisan. +6 d'armure, +2 VIT.
+  en: Finished by a master craftsman. +6 armour, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +6 de armadura, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +6 Rüstung, +2 VIT.
+  ja: 名匠が仕上げた品。防御力+6、体力+2。
 - fr: Bouclier de chêne
+  en: Oak Shield
+  es: Escudo de roble
+  de: Eichenschild
+  ja: 樫の盾
 - fr: Bouclier du palier III. +8 d'armure, +3 VIT.
+  en: Shield, tier III. +8 armour, +3 VIT.
+  es: Escudo de nivel III. +8 de armadura, +3 VIT.
+  de: Schild, Stufe III. +8 Rüstung, +3 VIT.
+  ja: 盾（ティアIII）。防御力+8、体力+3。
 - fr: Bouclier de chêne de maître
+  en: Masterwork Oak Shield
+  es: Escudo de roble (obra maestra)
+  de: Eichenschild (Meisterarbeit)
+  ja: 匠の樫の盾
 - fr: Version soignée par un maître artisan. +10 d'armure, +3 VIT.
+  en: Finished by a master craftsman. +10 armour, +3 VIT.
+  es: Versión cuidada por un maestro artesano. +10 de armadura, +3 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +10 Rüstung, +3 VIT.
+  ja: 名匠が仕上げた品。防御力+10、体力+3。
 - fr: Pavois de Grisfer
+  en: Greyiron Pavise
+  es: Pavés de Grisfer
+  de: Pavese aus Grauerz
+  ja: グリフェルの大盾
 - fr: Bouclier du palier IV. +10 d'armure, +4 VIT.
+  en: Shield, tier IV. +10 armour, +4 VIT.
+  es: Escudo de nivel IV. +10 de armadura, +4 VIT.
+  de: Schild, Stufe IV. +10 Rüstung, +4 VIT.
+  ja: 盾（ティアIV）。防御力+10、体力+4。
 - fr: Pavois de Grisfer de maître
+  en: Masterwork Greyiron Pavise
+  es: Pavés de Grisfer (obra maestra)
+  de: Pavese aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルの大盾
 - fr: Version soignée par un maître artisan. +12 d'armure, +4 VIT.
+  en: Finished by a master craftsman. +12 armour, +4 VIT.
+  es: Versión cuidada por un maestro artesano. +12 de armadura, +4 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +12 Rüstung, +4 VIT.
+  ja: 名匠が仕上げた品。防御力+12、体力+4。
 - fr: Bouclier d'aube-acier
+  en: Dawnsteel Shield
+  es: Escudo de acero del alba
+  de: Schild aus Morgenstahl
+  ja: 暁鋼の盾
 - fr: Bouclier du palier V. +12 d'armure, +4 VIT.
+  en: Shield, tier V. +12 armour, +4 VIT.
+  es: Escudo de nivel V. +12 de armadura, +4 VIT.
+  de: Schild, Stufe V. +12 Rüstung, +4 VIT.
+  ja: 盾（ティアV）。防御力+12、体力+4。
 - fr: Bouclier d'aube-acier de maître
+  en: Masterwork Dawnsteel Shield
+  es: Escudo de acero del alba (obra maestra)
+  de: Schild aus Morgenstahl (Meisterarbeit)
+  ja: 匠の暁鋼の盾
 - fr: Version soignée par un maître artisan. +14 d'armure, +5 VIT.
+  en: Finished by a master craftsman. +14 armour, +5 VIT.
+  es: Versión cuidada por un maestro artesano. +14 de armadura, +5 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +14 Rüstung, +5 VIT.
+  ja: 名匠が仕上げた品。防御力+14、体力+5。
 - fr: Bouclier de cendracier
+  en: Ashsteel Shield
+  es: Escudo de acero ceniciento
+  de: Schild aus Aschenstahl
+  ja: 灰鋼の盾
 - fr: Bouclier du palier VI. +14 d'armure, +5 VIT.
+  en: Shield, tier VI. +14 armour, +5 VIT.
+  es: Escudo de nivel VI. +14 de armadura, +5 VIT.
+  de: Schild, Stufe VI. +14 Rüstung, +5 VIT.
+  ja: 盾（ティアVI）。防御力+14、体力+5。
 - fr: Bouclier de cendracier de maître
+  en: Masterwork Ashsteel Shield
+  es: Escudo de acero ceniciento (obra maestra)
+  de: Schild aus Aschenstahl (Meisterarbeit)
+  ja: 匠の灰鋼の盾
 - fr: Version soignée par un maître artisan. +18 d'armure, +6 VIT.
+  en: Finished by a master craftsman. +18 armour, +6 VIT.
+  es: Versión cuidada por un maestro artesano. +18 de armadura, +6 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +18 Rüstung, +6 VIT.
+  ja: 名匠が仕上げた品。防御力+18、体力+6。
 - fr: Anneau de cuivre
+  en: Copper Ring
+  es: Anillo de cobre
+  de: Kupferring
+  ja: 銅の指輪
 - fr: Anneau du palier I. +1 AGI, +1 CHA.
+  en: Ring, tier I. +1 AGI, +1 CHA.
+  es: Anillo de nivel I. +1 AGI, +1 CAR.
+  de: Ring, Stufe I. +1 GES, +1 CHA.
+  ja: 指輪（ティアI）。敏捷+1、魅力+1。
 - fr: Anneau de cuivre de maître
+  en: Masterwork Copper Ring
+  es: Anillo de cobre (obra maestra)
+  de: Kupferring (Meisterarbeit)
+  ja: 匠の銅の指輪
 - fr: Version soignée par un maître artisan. +2 AGI, +1 CHA.
+  en: Finished by a master craftsman. +2 AGI, +1 CHA.
+  es: Versión cuidada por un maestro artesano. +2 AGI, +1 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +2 GES, +1 CHA.
+  ja: 名匠が仕上げた品。敏捷+2、魅力+1。
 - fr: Anneau de turquoise
+  en: Turquoise Ring
+  es: Anillo de turquesa
+  de: Türkisring
+  ja: トルコ石の指輪
 - fr: Anneau du palier II. +2 AGI, +2 CHA.
+  en: Ring, tier II. +2 AGI, +2 CHA.
+  es: Anillo de nivel II. +2 AGI, +2 CAR.
+  de: Ring, Stufe II. +2 GES, +2 CHA.
+  ja: 指輪（ティアII）。敏捷+2、魅力+2。
 - fr: Anneau de turquoise de maître
+  en: Masterwork Turquoise Ring
+  es: Anillo de turquesa (obra maestra)
+  de: Türkisring (Meisterarbeit)
+  ja: 匠のトルコ石の指輪
 - fr: Version soignée par un maître artisan. +3 AGI, +2 CHA.
+  en: Finished by a master craftsman. +3 AGI, +2 CHA.
+  es: Versión cuidada por un maestro artesano. +3 AGI, +2 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +3 GES, +2 CHA.
+  ja: 名匠が仕上げた品。敏捷+3、魅力+2。
 - fr: Anneau de bois-de-lune
+  en: Moonwood Ring
+  es: Anillo de madera de luna
+  de: Ring aus Mondholz
+  ja: 月木の指輪
 - fr: Anneau du palier III. +4 AGI, +3 CHA.
+  en: Ring, tier III. +4 AGI, +3 CHA.
+  es: Anillo de nivel III. +4 AGI, +3 CAR.
+  de: Ring, Stufe III. +4 GES, +3 CHA.
+  ja: 指輪（ティアIII）。敏捷+4、魅力+3。
 - fr: Anneau de bois-de-lune de maître
+  en: Masterwork Moonwood Ring
+  es: Anillo de madera de luna (obra maestra)
+  de: Ring aus Mondholz (Meisterarbeit)
+  ja: 匠の月木の指輪
 - fr: Version soignée par un maître artisan. +4 AGI, +4 CHA.
+  en: Finished by a master craftsman. +4 AGI, +4 CHA.
+  es: Versión cuidada por un maestro artesano. +4 AGI, +4 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +4 GES, +4 CHA.
+  ja: 名匠が仕上げた品。敏捷+4、魅力+4。
 - fr: Anneau de rubis de mine
+  en: Mine Ruby Ring
+  es: Anillo de rubí de mina
+  de: Ring mit Minenrubin
+  ja: 鉱山ルビーの指輪
 - fr: Anneau du palier IV. +5 AGI, +4 CHA.
+  en: Ring, tier IV. +5 AGI, +4 CHA.
+  es: Anillo de nivel IV. +5 AGI, +4 CAR.
+  de: Ring, Stufe IV. +5 GES, +4 CHA.
+  ja: 指輪（ティアIV）。敏捷+5、魅力+4。
 - fr: Anneau de rubis de mine de maître
+  en: Masterwork Mine Ruby Ring
+  es: Anillo de rubí de mina (obra maestra)
+  de: Ring mit Minenrubin (Meisterarbeit)
+  ja: 匠の鉱山ルビーの指輪
 - fr: Version soignée par un maître artisan. +5 AGI, +5 CHA.
+  en: Finished by a master craftsman. +5 AGI, +5 CHA.
+  es: Versión cuidada por un maestro artesano. +5 AGI, +5 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +5 GES, +5 CHA.
+  ja: 名匠が仕上げた品。敏捷+5、魅力+5。
 - fr: Anneau d'aube-or
+  en: Dawngold Ring
+  es: Anillo de oro del alba
+  de: Ring aus Morgengold
+  ja: 暁金の指輪
 - fr: Anneau du palier V. +5 AGI, +5 CHA.
+  en: Ring, tier V. +5 AGI, +5 CHA.
+  es: Anillo de nivel V. +5 AGI, +5 CAR.
+  de: Ring, Stufe V. +5 GES, +5 CHA.
+  ja: 指輪（ティアV）。敏捷+5、魅力+5。
 - fr: Anneau d'aube-or de maître
+  en: Masterwork Dawngold Ring
+  es: Anillo de oro del alba (obra maestra)
+  de: Ring aus Morgengold (Meisterarbeit)
+  ja: 匠の暁金の指輪
 - fr: Version soignée par un maître artisan. +6 AGI, +6 CHA.
+  en: Finished by a master craftsman. +6 AGI, +6 CHA.
+  es: Versión cuidada por un maestro artesano. +6 AGI, +6 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +6 GES, +6 CHA.
+  ja: 名匠が仕上げた品。敏捷+6、魅力+6。
 - fr: Anneau de cendre-or
+  en: Ashgold Ring
+  es: Anillo de oro ceniciento
+  de: Ring aus Aschengold
+  ja: 灰金の指輪
 - fr: Anneau du palier VI. +6 AGI, +6 CHA.
+  en: Ring, tier VI. +6 AGI, +6 CHA.
+  es: Anillo de nivel VI. +6 AGI, +6 CAR.
+  de: Ring, Stufe VI. +6 GES, +6 CHA.
+  ja: 指輪（ティアVI）。敏捷+6、魅力+6。
 - fr: Anneau de cendre-or de maître
+  en: Masterwork Ashgold Ring
+  es: Anillo de oro ceniciento (obra maestra)
+  de: Ring aus Aschengold (Meisterarbeit)
+  ja: 匠の灰金の指輪
 - fr: Version soignée par un maître artisan. +8 AGI, +7 CHA.
+  en: Finished by a master craftsman. +8 AGI, +7 CHA.
+  es: Versión cuidada por un maestro artesano. +8 AGI, +7 CAR.
+  de: Von einem Meisterhandwerker gefertigt. +8 GES, +7 CHA.
+  ja: 名匠が仕上げた品。敏捷+8、魅力+7。
 - fr: Amulette de bois
+  en: Wooden Amulet
+  es: Amuleto de madera
+  de: Holzamulett
+  ja: 木の首飾り
 - fr: Amulette du palier I. +1 INT, +1 ESP.
+  en: Amulet, tier I. +1 INT, +1 SPI.
+  es: Amuleto de nivel I. +1 INT, +1 ESP.
+  de: Amulett, Stufe I. +1 INT, +1 GEI.
+  ja: 首飾り（ティアI）。知力+1、精神+1。
 - fr: Amulette de bois de maître
+  en: Masterwork Wooden Amulet
+  es: Amuleto de madera (obra maestra)
+  de: Holzamulett (Meisterarbeit)
+  ja: 匠の木の首飾り
 - fr: Version soignée par un maître artisan. +1 INT, +2 ESP.
+  en: Finished by a master craftsman. +1 INT, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +1 INT, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +1 INT, +2 GEI.
+  ja: 名匠が仕上げた品。知力+1、精神+2。
 - fr: Amulette de verre-sable
+  en: Sandglass Amulet
+  es: Amuleto de vidrio de arena
+  de: Amulett aus Sandglas
+  ja: 砂ガラスの首飾り
 - fr: Amulette du palier II. +2 INT, +2 ESP.
+  en: Amulet, tier II. +2 INT, +2 SPI.
+  es: Amuleto de nivel II. +2 INT, +2 ESP.
+  de: Amulett, Stufe II. +2 INT, +2 GEI.
+  ja: 首飾り（ティアII）。知力+2、精神+2。
 - fr: Amulette de verre-sable de maître
+  en: Masterwork Sandglass Amulet
+  es: Amuleto de vidrio de arena (obra maestra)
+  de: Amulett aus Sandglas (Meisterarbeit)
+  ja: 匠の砂ガラスの首飾り
 - fr: Version soignée par un maître artisan. +2 INT, +3 ESP.
+  en: Finished by a master craftsman. +2 INT, +3 SPI.
+  es: Versión cuidada por un maestro artesano. +2 INT, +3 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 INT, +3 GEI.
+  ja: 名匠が仕上げた品。知力+2、精神+3。
 - fr: Amulette de sève
+  en: Sap Amulet
+  es: Amuleto de savia
+  de: Amulett aus Baumsaft
+  ja: 樹液の首飾り
 - fr: Amulette du palier III. +3 INT, +4 ESP.
+  en: Amulet, tier III. +3 INT, +4 SPI.
+  es: Amuleto de nivel III. +3 INT, +4 ESP.
+  de: Amulett, Stufe III. +3 INT, +4 GEI.
+  ja: 首飾り（ティアIII）。知力+3、精神+4。
 - fr: Amulette de sève de maître
+  en: Masterwork Sap Amulet
+  es: Amuleto de savia (obra maestra)
+  de: Amulett aus Baumsaft (Meisterarbeit)
+  ja: 匠の樹液の首飾り
 - fr: Version soignée par un maître artisan. +4 INT, +4 ESP.
+  en: Finished by a master craftsman. +4 INT, +4 SPI.
+  es: Versión cuidada por un maestro artesano. +4 INT, +4 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +4 INT, +4 GEI.
+  ja: 名匠が仕上げた品。知力+4、精神+4。
 - fr: Amulette de basalte
+  en: Basalt Amulet
+  es: Amuleto de basalto
+  de: Basaltamulett
+  ja: 玄武岩の首飾り
 - fr: Amulette du palier IV. +4 INT, +5 ESP.
+  en: Amulet, tier IV. +4 INT, +5 SPI.
+  es: Amuleto de nivel IV. +4 INT, +5 ESP.
+  de: Amulett, Stufe IV. +4 INT, +5 GEI.
+  ja: 首飾り（ティアIV）。知力+4、精神+5。
 - fr: Amulette de basalte de maître
+  en: Masterwork Basalt Amulet
+  es: Amuleto de basalto (obra maestra)
+  de: Basaltamulett (Meisterarbeit)
+  ja: 匠の玄武岩の首飾り
 - fr: Version soignée par un maître artisan. +5 INT, +5 ESP.
+  en: Finished by a master craftsman. +5 INT, +5 SPI.
+  es: Versión cuidada por un maestro artesano. +5 INT, +5 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +5 INT, +5 GEI.
+  ja: 名匠が仕上げた品。知力+5、精神+5。
 - fr: Amulette d'aube-cristal
+  en: Dawncrystal Amulet
+  es: Amuleto de cristal del alba
+  de: Amulett aus Morgenkristall
+  ja: 暁晶の首飾り
 - fr: Amulette du palier V. +5 INT, +5 ESP.
+  en: Amulet, tier V. +5 INT, +5 SPI.
+  es: Amuleto de nivel V. +5 INT, +5 ESP.
+  de: Amulett, Stufe V. +5 INT, +5 GEI.
+  ja: 首飾り（ティアV）。知力+5、精神+5。
 - fr: Amulette d'aube-cristal de maître
+  en: Masterwork Dawncrystal Amulet
+  es: Amuleto de cristal del alba (obra maestra)
+  de: Amulett aus Morgenkristall (Meisterarbeit)
+  ja: 匠の暁晶の首飾り
 - fr: Version soignée par un maître artisan. +6 INT, +6 ESP.
+  en: Finished by a master craftsman. +6 INT, +6 SPI.
+  es: Versión cuidada por un maestro artesano. +6 INT, +6 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +6 INT, +6 GEI.
+  ja: 名匠が仕上げた品。知力+6、精神+6。
 - fr: Amulette de cendre-cristal
+  en: Ashcrystal Amulet
+  es: Amuleto de cristal ceniciento
+  de: Amulett aus Aschenkristall
+  ja: 灰晶の首飾り
 - fr: Amulette du palier VI. +6 INT, +6 ESP.
+  en: Amulet, tier VI. +6 INT, +6 SPI.
+  es: Amuleto de nivel VI. +6 INT, +6 ESP.
+  de: Amulett, Stufe VI. +6 INT, +6 GEI.
+  ja: 首飾り（ティアVI）。知力+6、精神+6。
 - fr: Amulette de cendre-cristal de maître
+  en: Masterwork Ashcrystal Amulet
+  es: Amuleto de cristal ceniciento (obra maestra)
+  de: Amulett aus Aschenkristall (Meisterarbeit)
+  ja: 匠の灰晶の首飾り
 - fr: Version soignée par un maître artisan. +7 INT, +8 ESP.
+  en: Finished by a master craftsman. +7 INT, +8 SPI.
+  es: Versión cuidada por un maestro artesano. +7 INT, +8 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +7 INT, +8 GEI.
+  ja: 名匠が仕上げた品。知力+7、精神+8。
 - fr: Talisman d'os
+  en: Bone Talisman
+  es: Talismán de hueso
+  de: Knochentalisman
+  ja: 骨の護符
 - fr: Talisman du palier I. +1 FOR, +1 VIT.
+  en: Talisman, tier I. +1 STR, +1 VIT.
+  es: Talismán de nivel I. +1 FUE, +1 VIT.
+  de: Talisman, Stufe I. +1 STÄ, +1 VIT.
+  ja: 護符（ティアI）。筋力+1、体力+1。
 - fr: Talisman d'os de maître
+  en: Masterwork Bone Talisman
+  es: Talismán de hueso (obra maestra)
+  de: Knochentalisman (Meisterarbeit)
+  ja: 匠の骨の護符
 - fr: Version soignée par un maître artisan. +1 FOR, +2 VIT.
+  en: Finished by a master craftsman. +1 STR, +2 VIT.
+  es: Versión cuidada por un maestro artesano. +1 FUE, +2 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +1 STÄ, +2 VIT.
+  ja: 名匠が仕上げた品。筋力+1、体力+2。
 - fr: Talisman de croc de chacal
+  en: Jackal Fang Talisman
+  es: Talismán de colmillo de chacal
+  de: Talisman aus Schakalzahn
+  ja: ジャッカルの牙の護符
 - fr: Talisman du palier II. +2 FOR, +2 VIT.
+  en: Talisman, tier II. +2 STR, +2 VIT.
+  es: Talismán de nivel II. +2 FUE, +2 VIT.
+  de: Talisman, Stufe II. +2 STÄ, +2 VIT.
+  ja: 護符（ティアII）。筋力+2、体力+2。
 - fr: Talisman de croc de chacal de maître
+  en: Masterwork Jackal Fang Talisman
+  es: Talismán de colmillo de chacal (obra maestra)
+  de: Talisman aus Schakalzahn (Meisterarbeit)
+  ja: 匠のジャッカルの牙の護符
 - fr: Version soignée par un maître artisan. +2 FOR, +3 VIT.
+  en: Finished by a master craftsman. +2 STR, +3 VIT.
+  es: Versión cuidada por un maestro artesano. +2 FUE, +3 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +2 STÄ, +3 VIT.
+  ja: 名匠が仕上げた品。筋力+2、体力+3。
 - fr: Talisman de racine
+  en: Root Talisman
+  es: Talismán de raíz
+  de: Wurzeltalisman
+  ja: 根の護符
 - fr: Talisman du palier III. +3 FOR, +4 VIT.
+  en: Talisman, tier III. +3 STR, +4 VIT.
+  es: Talismán de nivel III. +3 FUE, +4 VIT.
+  de: Talisman, Stufe III. +3 STÄ, +4 VIT.
+  ja: 護符（ティアIII）。筋力+3、体力+4。
 - fr: Talisman de racine de maître
+  en: Masterwork Root Talisman
+  es: Talismán de raíz (obra maestra)
+  de: Wurzeltalisman (Meisterarbeit)
+  ja: 匠の根の護符
 - fr: Version soignée par un maître artisan. +3 FOR, +5 VIT.
+  en: Finished by a master craftsman. +3 STR, +5 VIT.
+  es: Versión cuidada por un maestro artesano. +3 FUE, +5 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +3 STÄ, +5 VIT.
+  ja: 名匠が仕上げた品。筋力+3、体力+5。
 - fr: Talisman de fer de forge
+  en: Forge Iron Talisman
+  es: Talismán de hierro de forja
+  de: Talisman aus Schmiedeeisen
+  ja: 鍛鉄の護符
 - fr: Talisman du palier IV. +4 FOR, +5 VIT.
+  en: Talisman, tier IV. +4 STR, +5 VIT.
+  es: Talismán de nivel IV. +4 FUE, +5 VIT.
+  de: Talisman, Stufe IV. +4 STÄ, +5 VIT.
+  ja: 護符（ティアIV）。筋力+4、体力+5。
 - fr: Talisman de fer de forge de maître
+  en: Masterwork Forge Iron Talisman
+  es: Talismán de hierro de forja (obra maestra)
+  de: Talisman aus Schmiedeeisen (Meisterarbeit)
+  ja: 匠の鍛鉄の護符
 - fr: Version soignée par un maître artisan. +4 FOR, +6 VIT.
+  en: Finished by a master craftsman. +4 STR, +6 VIT.
+  es: Versión cuidada por un maestro artesano. +4 FUE, +6 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +4 STÄ, +6 VIT.
+  ja: 名匠が仕上げた品。筋力+4、体力+6。
 - fr: Talisman d'aube-pierre
+  en: Dawnstone Talisman
+  es: Talismán de piedra del alba
+  de: Talisman aus Morgenstein
+  ja: 暁石の護符
 - fr: Talisman du palier V. +4 FOR, +6 VIT.
+  en: Talisman, tier V. +4 STR, +6 VIT.
+  es: Talismán de nivel V. +4 FUE, +6 VIT.
+  de: Talisman, Stufe V. +4 STÄ, +6 VIT.
+  ja: 護符（ティアV）。筋力+4、体力+6。
 - fr: Talisman d'aube-pierre de maître
+  en: Masterwork Dawnstone Talisman
+  es: Talismán de piedra del alba (obra maestra)
+  de: Talisman aus Morgenstein (Meisterarbeit)
+  ja: 匠の暁石の護符
 - fr: Version soignée par un maître artisan. +5 FOR, +7 VIT.
+  en: Finished by a master craftsman. +5 STR, +7 VIT.
+  es: Versión cuidada por un maestro artesano. +5 FUE, +7 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +5 STÄ, +7 VIT.
+  ja: 名匠が仕上げた品。筋力+5、体力+7。
 - fr: Talisman de cendre-pierre
+  en: Ashstone Talisman
+  es: Talismán de piedra cenicienta
+  de: Talisman aus Aschenstein
+  ja: 灰石の護符
 - fr: Talisman du palier VI. +5 FOR, +7 VIT.
+  en: Talisman, tier VI. +5 STR, +7 VIT.
+  es: Talismán de nivel VI. +5 FUE, +7 VIT.
+  de: Talisman, Stufe VI. +5 STÄ, +7 VIT.
+  ja: 護符（ティアVI）。筋力+5、体力+7。
 - fr: Talisman de cendre-pierre de maître
+  en: Masterwork Ashstone Talisman
+  es: Talismán de piedra cenicienta (obra maestra)
+  de: Talisman aus Aschenstein (Meisterarbeit)
+  ja: 匠の灰石の護符
 - fr: Version soignée par un maître artisan. +6 FOR, +9 VIT.
+  en: Finished by a master craftsman. +6 STR, +9 VIT.
+  es: Versión cuidada por un maestro artesano. +6 FUE, +9 VIT.
+  de: Von einem Meisterhandwerker gefertigt. +6 STÄ, +9 VIT.
+  ja: 名匠が仕上げた品。筋力+6、体力+9。
 - fr: Carquois de cuir
+  en: Leather Quiver
+  es: Carcaj de cuero
+  de: Lederköcher
+  ja: 革の矢筒
 - fr: Carquois du palier I. +1 AGI, +1 ESP.
+  en: Quiver, tier I. +1 AGI, +1 SPI.
+  es: Carcaj de nivel I. +1 AGI, +1 ESP.
+  de: Köcher, Stufe I. +1 GES, +1 GEI.
+  ja: 矢筒（ティアI）。敏捷+1、精神+1。
 - fr: Carquois de cuir de maître
+  en: Masterwork Leather Quiver
+  es: Carcaj de cuero (obra maestra)
+  de: Lederköcher (Meisterarbeit)
+  ja: 匠の革の矢筒
 - fr: Version soignée par un maître artisan. +2 AGI, +1 ESP.
+  en: Finished by a master craftsman. +2 AGI, +1 SPI.
+  es: Versión cuidada por un maestro artesano. +2 AGI, +1 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +2 GES, +1 GEI.
+  ja: 名匠が仕上げた品。敏捷+2、精神+1。
 - fr: Carquois du nomade
+  en: Nomad's Quiver
+  es: Carcaj del nómada
+  de: Köcher der Nomaden
+  ja: 遊牧民の矢筒
 - fr: Carquois du palier II. +2 AGI, +2 ESP.
+  en: Quiver, tier II. +2 AGI, +2 SPI.
+  es: Carcaj de nivel II. +2 AGI, +2 ESP.
+  de: Köcher, Stufe II. +2 GES, +2 GEI.
+  ja: 矢筒（ティアII）。敏捷+2、精神+2。
 - fr: Carquois du nomade de maître
+  en: Masterwork Nomad's Quiver
+  es: Carcaj del nómada (obra maestra)
+  de: Köcher der Nomaden (Meisterarbeit)
+  ja: 匠の遊牧民の矢筒
 - fr: Version soignée par un maître artisan. +3 AGI, +2 ESP.
+  en: Finished by a master craftsman. +3 AGI, +2 SPI.
+  es: Versión cuidada por un maestro artesano. +3 AGI, +2 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +3 GES, +2 GEI.
+  ja: 名匠が仕上げた品。敏捷+3、精神+2。
 - fr: Carquois sylvain
+  en: Sylvan Quiver
+  es: Carcaj silvano
+  de: Köcher der Wälder
+  ja: 森の矢筒
 - fr: Carquois du palier III. +4 AGI, +3 ESP.
+  en: Quiver, tier III. +4 AGI, +3 SPI.
+  es: Carcaj de nivel III. +4 AGI, +3 ESP.
+  de: Köcher, Stufe III. +4 GES, +3 GEI.
+  ja: 矢筒（ティアIII）。敏捷+4、精神+3。
 - fr: Carquois sylvain de maître
+  en: Masterwork Sylvan Quiver
+  es: Carcaj silvano (obra maestra)
+  de: Köcher der Wälder (Meisterarbeit)
+  ja: 匠の森の矢筒
 - fr: Version soignée par un maître artisan. +5 AGI, +3 ESP.
+  en: Finished by a master craftsman. +5 AGI, +3 SPI.
+  es: Versión cuidada por un maestro artesano. +5 AGI, +3 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +5 GES, +3 GEI.
+  ja: 名匠が仕上げた品。敏捷+5、精神+3。
 - fr: Carquois de Grisfer
+  en: Greyiron Quiver
+  es: Carcaj de Grisfer
+  de: Köcher aus Grauerz
+  ja: グリフェルの矢筒
 - fr: Carquois du palier IV. +5 AGI, +4 ESP.
+  en: Quiver, tier IV. +5 AGI, +4 SPI.
+  es: Carcaj de nivel IV. +5 AGI, +4 ESP.
+  de: Köcher, Stufe IV. +5 GES, +4 GEI.
+  ja: 矢筒（ティアIV）。敏捷+5、精神+4。
 - fr: Carquois de Grisfer de maître
+  en: Masterwork Greyiron Quiver
+  es: Carcaj de Grisfer (obra maestra)
+  de: Köcher aus Grauerz (Meisterarbeit)
+  ja: 匠のグリフェルの矢筒
 - fr: Version soignée par un maître artisan. +6 AGI, +4 ESP.
+  en: Finished by a master craftsman. +6 AGI, +4 SPI.
+  es: Versión cuidada por un maestro artesano. +6 AGI, +4 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +6 GES, +4 GEI.
+  ja: 名匠が仕上げた品。敏捷+6、精神+4。
 - fr: Carquois d'aube-cuir
+  en: Dawnleather Quiver
+  es: Carcaj de cuero del alba
+  de: Köcher aus Morgenleder
+  ja: 暁革の矢筒
 - fr: Carquois du palier V. +6 AGI, +4 ESP.
+  en: Quiver, tier V. +6 AGI, +4 SPI.
+  es: Carcaj de nivel V. +6 AGI, +4 ESP.
+  de: Köcher, Stufe V. +6 GES, +4 GEI.
+  ja: 矢筒（ティアV）。敏捷+6、精神+4。
 - fr: Carquois d'aube-cuir de maître
+  en: Masterwork Dawnleather Quiver
+  es: Carcaj de cuero del alba (obra maestra)
+  de: Köcher aus Morgenleder (Meisterarbeit)
+  ja: 匠の暁革の矢筒
 - fr: Version soignée par un maître artisan. +7 AGI, +5 ESP.
+  en: Finished by a master craftsman. +7 AGI, +5 SPI.
+  es: Versión cuidada por un maestro artesano. +7 AGI, +5 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +7 GES, +5 GEI.
+  ja: 名匠が仕上げた品。敏捷+7、精神+5。
 - fr: Carquois de cendre-cuir
+  en: Ashleather Quiver
+  es: Carcaj de cuero ceniciento
+  de: Köcher aus Aschenleder
+  ja: 灰革の矢筒
 - fr: Carquois du palier VI. +7 AGI, +5 ESP.
+  en: Quiver, tier VI. +7 AGI, +5 SPI.
+  es: Carcaj de nivel VI. +7 AGI, +5 ESP.
+  de: Köcher, Stufe VI. +7 GES, +5 GEI.
+  ja: 矢筒（ティアVI）。敏捷+7、精神+5。
 - fr: Carquois de cendre-cuir de maître
+  en: Masterwork Ashleather Quiver
+  es: Carcaj de cuero ceniciento (obra maestra)
+  de: Köcher aus Aschenleder (Meisterarbeit)
+  ja: 匠の灰革の矢筒
 - fr: Version soignée par un maître artisan. +9 AGI, +6 ESP.
+  en: Finished by a master craftsman. +9 AGI, +6 SPI.
+  es: Versión cuidada por un maestro artesano. +9 AGI, +6 ESP.
+  de: Von einem Meisterhandwerker gefertigt. +9 GES, +6 GEI.
+  ja: 名匠が仕上げた品。敏捷+9、精神+6。
 - fr: Sacoche d'herboriste
+  en: Herbalist's Satchel
+  es: Bolsa de herborista
+  de: Kräutertasche
+  ja: 薬草師の鞄
 - fr: Sacoche du palier I. +1 AGI, +1 INT.
+  en: Satchel, tier I. +1 AGI, +1 INT.
+  es: Bolsa de nivel I. +1 AGI, +1 INT.
+  de: Tasche, Stufe I. +1 GES, +1 INT.
+  ja: 鞄（ティアI）。敏捷+1、知力+1。
 - fr: Sacoche d'herboriste de maître
+  en: Masterwork Herbalist's Satchel
+  es: Bolsa de herborista (obra maestra)
+  de: Kräutertasche (Meisterarbeit)
+  ja: 匠の薬草師の鞄
 - fr: Version soignée par un maître artisan. +1 AGI, +2 INT.
+  en: Finished by a master craftsman. +1 AGI, +2 INT.
+  es: Versión cuidada por un maestro artesano. +1 AGI, +2 INT.
+  de: Von einem Meisterhandwerker gefertigt. +1 GES, +2 INT.
+  ja: 名匠が仕上げた品。敏捷+1、知力+2。
 - fr: Sacoche du bazar
+  en: Bazaar Satchel
+  es: Bolsa del bazar
+  de: Tasche vom Basar
+  ja: バザールの鞄
 - fr: Sacoche du palier II. +2 AGI, +2 INT.
+  en: Satchel, tier II. +2 AGI, +2 INT.
+  es: Bolsa de nivel II. +2 AGI, +2 INT.
+  de: Tasche, Stufe II. +2 GES, +2 INT.
+  ja: 鞄（ティアII）。敏捷+2、知力+2。
 - fr: Sacoche du bazar de maître
+  en: Masterwork Bazaar Satchel
+  es: Bolsa del bazar (obra maestra)
+  de: Tasche vom Basar (Meisterarbeit)
+  ja: 匠のバザールの鞄
 - fr: Version soignée par un maître artisan. +2 AGI, +3 INT.
+  en: Finished by a master craftsman. +2 AGI, +3 INT.
+  es: Versión cuidada por un maestro artesano. +2 AGI, +3 INT.
+  de: Von einem Meisterhandwerker gefertigt. +2 GES, +3 INT.
+  ja: 名匠が仕上げた品。敏捷+2、知力+3。
 - fr: Sacoche de feuilles
+  en: Leaf Satchel
+  es: Bolsa de hojas
+  de: Blättertasche
+  ja: 木の葉の鞄
 - fr: Sacoche du palier III. +3 AGI, +4 INT.
+  en: Satchel, tier III. +3 AGI, +4 INT.
+  es: Bolsa de nivel III. +3 AGI, +4 INT.
+  de: Tasche, Stufe III. +3 GES, +4 INT.
+  ja: 鞄（ティアIII）。敏捷+3、知力+4。
 - fr: Sacoche de feuilles de maître
+  en: Masterwork Leaf Satchel
+  es: Bolsa de hojas (obra maestra)
+  de: Blättertasche (Meisterarbeit)
+  ja: 匠の木の葉の鞄
 - fr: Version soignée par un maître artisan. +3 AGI, +5 INT.
+  en: Finished by a master craftsman. +3 AGI, +5 INT.
+  es: Versión cuidada por un maestro artesano. +3 AGI, +5 INT.
+  de: Von einem Meisterhandwerker gefertigt. +3 GES, +5 INT.
+  ja: 名匠が仕上げた品。敏捷+3、知力+5。
 - fr: Sacoche de forge
+  en: Forge Satchel
+  es: Bolsa de forja
+  de: Schmiedetasche
+  ja: 鍛冶の鞄
 - fr: Sacoche du palier IV. +4 AGI, +5 INT.
+  en: Satchel, tier IV. +4 AGI, +5 INT.
+  es: Bolsa de nivel IV. +4 AGI, +5 INT.
+  de: Tasche, Stufe IV. +4 GES, +5 INT.
+  ja: 鞄（ティアIV）。敏捷+4、知力+5。
 - fr: Sacoche de forge de maître
+  en: Masterwork Forge Satchel
+  es: Bolsa de forja (obra maestra)
+  de: Schmiedetasche (Meisterarbeit)
+  ja: 匠の鍛冶の鞄
 - fr: Version soignée par un maître artisan. +4 AGI, +6 INT.
+  en: Finished by a master craftsman. +4 AGI, +6 INT.
+  es: Versión cuidada por un maestro artesano. +4 AGI, +6 INT.
+  de: Von einem Meisterhandwerker gefertigt. +4 GES, +6 INT.
+  ja: 名匠が仕上げた品。敏捷+4、知力+6。
 - fr: Sacoche d'aube-cuir
+  en: Dawnleather Satchel
+  es: Bolsa de cuero del alba
+  de: Tasche aus Morgenleder
+  ja: 暁革の鞄
 - fr: Sacoche du palier V. +4 AGI, +6 INT.
+  en: Satchel, tier V. +4 AGI, +6 INT.
+  es: Bolsa de nivel V. +4 AGI, +6 INT.
+  de: Tasche, Stufe V. +4 GES, +6 INT.
+  ja: 鞄（ティアV）。敏捷+4、知力+6。
 - fr: Sacoche d'aube-cuir de maître
+  en: Masterwork Dawnleather Satchel
+  es: Bolsa de cuero del alba (obra maestra)
+  de: Tasche aus Morgenleder (Meisterarbeit)
+  ja: 匠の暁革の鞄
 - fr: Version soignée par un maître artisan. +5 AGI, +7 INT.
+  en: Finished by a master craftsman. +5 AGI, +7 INT.
+  es: Versión cuidada por un maestro artesano. +5 AGI, +7 INT.
+  de: Von einem Meisterhandwerker gefertigt. +5 GES, +7 INT.
+  ja: 名匠が仕上げた品。敏捷+5、知力+7。
 - fr: Sacoche de cendre-cuir
+  en: Ashleather Satchel
+  es: Bolsa de cuero ceniciento
+  de: Tasche aus Aschenleder
+  ja: 灰革の鞄
 - fr: Sacoche du palier VI. +5 AGI, +7 INT.
+  en: Satchel, tier VI. +5 AGI, +7 INT.
+  es: Bolsa de nivel VI. +5 AGI, +7 INT.
+  de: Tasche, Stufe VI. +5 GES, +7 INT.
+  ja: 鞄（ティアVI）。敏捷+5、知力+7。
 - fr: Sacoche de cendre-cuir de maître
+  en: Masterwork Ashleather Satchel
+  es: Bolsa de cuero ceniciento (obra maestra)
+  de: Tasche aus Aschenleder (Meisterarbeit)
+  ja: 匠の灰革の鞄
 - fr: Version soignée par un maître artisan. +6 AGI, +9 INT.
+  en: Finished by a master craftsman. +6 AGI, +9 INT.
+  es: Versión cuidada por un maestro artesano. +6 AGI, +9 INT.
+  de: Von einem Meisterhandwerker gefertigt. +6 GES, +9 INT.
+  ja: 名匠が仕上げた品。敏捷+6、知力+9。
 - fr: Lame du Guet de Lysmont
+  en: Blade of the Lysmont Watch
+  es: Hoja de la Guardia de Lysmont
+  de: Klinge der Wache von Lysmont
+  ja: リスモン夜警の剣
 - fr: L'épée réglementaire des sergents du guet, gravée d'une première rune par un forgeron curieux.
+  en: The standard sword of the watch sergeants, engraved with a first rune by a curious smith.
+  es: La espada reglamentaria de los sargentos de la guardia, grabada con una primera runa por un herrero curioso.
+  de: Das Dienstschwert der Wachfeldwebel, von einem neugierigen Schmied mit einer ersten Rune versehen.
+  ja: 夜警の軍曹の制式剣。好奇心旺盛な鍛冶師が最初のルーンを刻んだ。
 - fr: Haubert du Temple du Seuil
+  en: Hauberk of the Temple of the Threshold
+  es: Loriga del Templo del Umbral
+  de: Kettenpanzer des Tempels der Schwelle
+  ja: 境界の神殿の鎖帷子
 - fr: Une cotte de mailles bénite le jour de l'Appel ; ses anneaux vibrent quand une rune s'allume.
+  en: A mail coat blessed on the day of the Calling; its rings quiver when a rune lights up.
+  es: Una cota de malla bendecida el día de la Llamada; sus anillas vibran cuando se enciende una runa.
+  de: Ein Kettenhemd, am Tag des Rufs geweiht; seine Ringe vibrieren, wenn eine Rune aufleuchtet.
+  ja: 召喚の日に祝福された鎖帷子。ルーンが灯ると輪が震える。
 - fr: Rondache des caravaniers
+  en: Caravaners' Roundel
+  es: Rodela de los caravaneros
+  de: Rundschild der Karawanenleute
+  ja: 隊商の円盾
 - fr: Un petit bouclier de bronze martelé, poli par le sable de la Marche.
+  en: A small hammered bronze shield, polished by the sand of the Marches.
+  es: Un pequeño escudo de bronce martillado, pulido por la arena de la Marca.
+  de: Ein kleiner Schild aus gehämmerter Bronze, vom Sand der Mark poliert.
+  ja: 槌で打った青銅の小盾。辺境の砂に磨かれている。
 - fr: Fendeuse de Qarzim
+  en: Cleaver of Qarzim
+  es: Hendedora de Qarzim
+  de: Spalterin von Qarzim
+  ja: カルジムの断ち割り
 - fr: Une lame courbe à deux mains, forgée pour un champion des arènes du Grand Bazar.
+  en: A curved two-handed blade, forged for a champion of the Grand Bazaar's arenas.
+  es: Una hoja curva a dos manos, forjada para un campeón de las arenas del Gran Bazar.
+  de: Eine geschwungene Zweihandklinge, geschmiedet für einen Meister der Arenen des Großen Basars.
+  ja: 大バザールの闘技場の王者のために鍛えられた、両手持ちの曲刀。
 - fr: Cuirasse d'écorce-fer
+  en: Ironbark Cuirass
+  es: Coraza de corteza de hierro
+  de: Harnisch aus Eisenrinde
+  ja: 鉄樹皮の胸甲
 - fr: Des plaques taillées dans l'écorce durcie des arbres géants de Sylvenoire.
+  en: Plates cut from the hardened bark of Sylvenoire's giant trees.
+  es: Placas talladas en la corteza endurecida de los árboles gigantes de Sylvenoire.
+  de: Platten aus der gehärteten Rinde der Riesenbäume von Sylvenoire.
+  ja: シルヴェノワールの巨木の硬い樹皮から切り出した板金。
 - fr: Anneau des Racines
+  en: Ring of Roots
+  es: Anillo de las Raíces
+  de: Ring der Wurzeln
+  ja: 根の指輪・追憶
 - fr: Un anneau de bois vivant qui garde la mémoire de chaque rune qu'il a vue.
+  en: A ring of living wood that remembers every rune it has seen.
+  es: Un anillo de madera viva que guarda memoria de cada runa que ha visto.
+  de: Ein Ring aus lebendem Holz, der sich an jede gesehene Rune erinnert.
+  ja: 見たルーンをすべて覚えている、生きた木の指輪。
 - fr: Épée des Mille Marches
+  en: Sword of the Thousand Steps
+  es: Espada de los Mil Escalones
+  de: Schwert der Tausend Stufen
+  ja: 千の階の剣
 - fr: Forgée à Ardenclume, une marche gravée sur la lame pour chaque étage conquis.
+  en: Forged in Ardenclume, with a step engraved on the blade for every floor conquered.
+  es: Forjada en Ardenclume, con un escalón grabado en la hoja por cada piso conquistado.
+  de: In Ardenclume geschmiedet, mit einer eingravierten Stufe für jedes eroberte Stockwerk.
+  ja: アルダンクリュームで鍛えられた剣。制した階ごとに、刃に段が刻まれている。
 - fr: Plates de la forge volcanique
+  en: Plate of the Volcanic Forge
+  es: Placas de la forja volcánica
+  de: Plattenpanzer der Vulkanschmiede
+  ja: 火山鍛冶の板金鎧
 - fr: Une armure trempée dans la lave des Monts Grisfer, encore tiède au toucher.
+  en: Armour quenched in the lava of the Greyiron Mountains, still warm to the touch.
+  es: Una armadura templada en la lava de los Montes Grisfer, aún tibia al tacto.
+  de: Eine in der Lava der Grauerz-Berge gehärtete Rüstung, noch warm bei Berührung.
+  ja: グリフェル山脈の溶岩で焼き入れた鎧。触るとまだ温かい。
 - fr: Pavois du Mur d'Aube
+  en: Dawnwall Pavise
+  es: Pavés del Muro del Alba
+  de: Pavese des Morgenwalls
+  ja: 暁の壁の大盾
 - fr: Le grand bouclier des sentinelles de la frontière, couvert de sceaux de garde.
+  en: The great shield of the border sentinels, covered in warding seals.
+  es: El gran escudo de los centinelas de la frontera, cubierto de sellos protectores.
+  de: Der große Schild der Grenzwächter, bedeckt mit Schutzsiegeln.
+  ja: 守りの印に覆われた、国境の哨兵の大盾。
 - fr: Sceau-lame des Sentinelles
+  en: Sealblade of the Sentinels
+  es: Hoja-sello de los Centinelas
+  de: Siegelklinge der Wächter
+  ja: 哨兵の封印剣
 - fr: Chaque rune gravée sur cette lame scelle un démon tombé sur le Mur.
+  en: Each rune engraved on this blade seals a demon that fell at the Wall.
+  es: Cada runa grabada en esta hoja sella a un demonio caído en el Muro.
+  de: Jede Rune auf dieser Klinge versiegelt einen Dämon, der am Wall fiel.
+  ja: 刃に刻まれたルーンの一つひとつが、壁で倒れた魔族を封じている。
 - fr: Armure de cendre trempée
+  en: Tempered Ash Armour
+  es: Armadura de ceniza templada
+  de: Rüstung aus gehärteter Asche
+  ja: 鍛え灰の鎧
 - fr: Une armure récupérée dans les forteresses noires et purifiée par les runes.
+  en: Armour recovered from the black fortresses and purified by runes.
+  es: Una armadura recuperada en las fortalezas negras y purificada por las runas.
+  de: Eine Rüstung aus den schwarzen Festungen, durch Runen gereinigt.
+  ja: 黒い要塞で回収され、ルーンで清められた鎧。
 - fr: Anneau du Premier Sceau
+  en: Ring of the First Seal
+  es: Anillo del Primer Sello
+  de: Ring des Ersten Siegels
+  ja: 最初の封印の指輪
 - fr: On dit qu'il a fermé la première brèche du Voile.
+  en: They say it closed the first breach in the Veil.
+  es: Dicen que cerró la primera brecha del Velo.
+  de: Man sagt, er habe die erste Bresche im Schleier geschlossen.
+  ja: ヴェールの最初の裂け目を閉じたと言われている。
 - fr: Velgraive, la Lame-Grimoire
+  en: Velgraive, the Grimoire Blade
+  es: Velgraive, la Hoja-Grimorio
+  de: Velgraive, die Grimoireklinge
+  ja: 魔導書の剣ヴェルグレーヴ
 - fr: Une épée dont la lame est un livre de runes ; elle se réécrit à chaque combat.
+  en: A sword whose blade is a book of runes; it rewrites itself in every battle.
+  es: Una espada cuya hoja es un libro de runas; se reescribe en cada combate.
+  de: Ein Schwert, dessen Klinge ein Runenbuch ist; es schreibt sich in jedem Kampf neu.
+  ja: 刃がルーンの書になっている剣。戦いのたびに書き換わる。
 - fr: Commence chaque combat avec 1 charge de rune.
+  en: Starts each fight with 1 rune charge.
+  es: Empieza cada combate con 1 carga de runa.
+  de: Beginnt jeden Kampf mit 1 Runenladung.
+  ja: 各戦闘をルーンのチャージ1で開始する。
 - fr: Bâton de l'apprenti prodige
+  en: Staff of the Prodigy Apprentice
+  es: Bastón del aprendiz prodigio
+  de: Stab des Wunderlehrlings
+  ja: 神童の杖
 - fr: Le bâton d'un élève du Temple qui a fait exploser trois salles d'étude.
+  en: The staff of a Temple student who blew up three study rooms.
+  es: El bastón de un alumno del Templo que hizo explotar tres salas de estudio.
+  de: Der Stab eines Tempelschülers, der drei Studierzimmer in die Luft gejagt hat.
+  ja: 勉強部屋を三つ吹き飛ばした、神殿の学生の杖。
 - fr: Robe des étincelles
+  en: Robe of Sparks
+  es: Túnica de las chispas
+  de: Funkenrobe
+  ja: 火花のローブ
 - fr: Une robe d'étude dont les ourlets crépitent d'étincelles bleues.
+  en: A study robe whose hems crackle with blue sparks.
+  es: Una túnica de estudio cuyos dobladillos crepitan con chispas azules.
+  de: Eine Studierrobe, deren Säume von blauen Funken knistern.
+  ja: 裾で青い火花がはじける学習用ローブ。
 - fr: Pendentif de verre-sable
+  en: Sandglass Pendant
+  es: Colgante de vidrio de arena
+  de: Anhänger aus Sandglas
+  ja: 砂ガラスのペンダント
 - fr: Du sable fondu par un éclair, monté en pendentif par un orfèvre de Qarzim.
+  en: Sand melted by lightning, set as a pendant by a goldsmith of Qarzim.
+  es: Arena fundida por un rayo, montada en colgante por un orfebre de Qarzim.
+  de: Von einem Blitz geschmolzener Sand, von einem Goldschmied aus Qarzim zum Anhänger gefasst.
+  ja: 稲妻に溶けた砂を、カルジムの金細工師がペンダントに仕立てた。
 - fr: Orbe des mirages
+  en: Orb of Mirages
+  es: Orbe de los espejismos
+  de: Kugel der Trugbilder
+  ja: 蜃気楼のオーブ
 - fr: Une sphère où dansent les mirages du désert ; elle trouble les sorts ennemis.
+  en: A sphere where desert mirages dance; it confuses enemy spells.
+  es: Una esfera donde bailan los espejismos del desierto; perturba los hechizos enemigos.
+  de: Eine Kugel, in der Wüstentrugbilder tanzen; sie stört feindliche Zauber.
+  ja: 砂漠の蜃気楼が踊る球。敵の呪文を惑わせる。
 - fr: Manteau de brume bleue
+  en: Blue Mist Cloak
+  es: Manto de bruma azul
+  de: Mantel aus blauem Nebel
+  ja: 青霧のマント
 - fr: Tissé avec la brume des sous-bois de Sylvenoire, il ne se mouille jamais.
+  en: Woven from the mist of Sylvenoire's undergrowth, it never gets wet.
+  es: Tejido con la bruma del sotobosque de Sylvenoire, no se moja nunca.
+  de: Aus dem Nebel des Unterholzes von Sylvenoire gewebt, wird er niemals nass.
+  ja: シルヴェノワールの下生えの霧で織られ、決して濡れない。
 - fr: Larme d'Ithrael
+  en: Tear of Ithrael
+  es: Lágrima de Ithrael
+  de: Träne von Ithrael
+  ja: イスレールの涙
 - fr: Une goutte de sève cristallisée, offerte par la cité-arbre.
+  en: A drop of crystallised sap, a gift from the tree city.
+  es: Una gota de savia cristalizada, regalo de la ciudad-árbol.
+  de: Ein Tropfen kristallisierter Baumsaft, ein Geschenk der Baumstadt.
+  ja: 樹の都から贈られた、樹液の結晶の一滴。
 - fr: Bâton de basalte chantant
+  en: Staff of Singing Basalt
+  es: Bastón de basalto cantarín
+  de: Stab aus singendem Basalt
+  ja: 歌う玄武岩の杖
 - fr: Taillé dans une colonne de basalte qui résonne à chaque éruption.
+  en: Carved from a basalt column that resonates with every eruption.
+  es: Tallado en una columna de basalto que resuena con cada erupción.
+  de: Aus einer Basaltsäule gehauen, die bei jedem Ausbruch mitschwingt.
+  ja: 噴火のたびに鳴り響く玄武岩の柱から削り出された。
 - fr: Robe des Brumes salées
+  en: Robe of the Salt Mists
+  es: Túnica de las Brumas saladas
+  de: Robe der Salznebel
+  ja: 潮霧のローブ
 - fr: La robe des mages de Port-Vérane, cousue d'écailles de sirène.
+  en: The robe of the mages of Port-Vérane, sewn with siren scales.
+  es: La túnica de los magos de Port-Vérane, cosida con escamas de sirena.
+  de: Die Robe der Magier von Port-Vérane, mit Sirenenschuppen benäht.
+  ja: 人魚の鱗を縫い込んだ、ポール＝ヴェラーヌの魔術師のローブ。
 - fr: Médaillon de garde du Mur
+  en: Wall Guard's Medallion
+  es: Medallón de guardia del Muro
+  de: Medaillon der Wallwache
+  ja: 壁の守りのメダリオン
 - fr: Les mages de la frontière y gravent un sort de bouclier.
+  en: The mages of the border engrave a shield spell on it.
+  es: Los magos de la frontera graban en él un hechizo de escudo.
+  de: Die Magier der Grenze gravieren einen Schildzauber hinein.
+  ja: 国境の魔術師が盾の呪文を刻み込む。
 - fr: Bâton des trois tempêtes
+  en: Staff of the Three Storms
+  es: Bastón de las tres tormentas
+  de: Stab der drei Stürme
+  ja: 三つの嵐の杖
 - fr: Feu, glace et foudre tournent autour de sa pointe sans jamais se mélanger.
+  en: Fire, ice and lightning circle its tip without ever mixing.
+  es: Fuego, hielo y rayo giran en torno a su punta sin mezclarse nunca.
+  de: Feuer, Eis und Blitz kreisen um seine Spitze, ohne sich je zu vermischen.
+  ja: 炎と氷と雷が、決して混ざらず先端を巡っている。
 - fr: Robe tissée de cendre
+  en: Ashwoven Robe
+  es: Túnica tejida de ceniza
+  de: Aus Asche gewebte Robe
+  ja: 灰織りのローブ
 - fr: Une robe que les flammes des Terres Cendrées n'arrivent pas à consumer.
+  en: A robe that the flames of the Ashlands cannot consume.
+  es: Una túnica que las llamas de las Tierras Cenicientas no logran consumir.
+  de: Eine Robe, die die Flammen der Aschelande nicht verzehren können.
+  ja: 灰の大地の炎でも焼けないローブ。
 - fr: Cœur d'éther pur
+  en: Heart of Pure Ether
+  es: Corazón de éter puro
+  de: Herz aus reinem Äther
+  ja: 純エーテルの心臓
 - fr: Un cristal d'éther intact, rare depuis que la Concorde les exploite.
+  en: An intact ether crystal, rare since the Concord began mining them.
+  es: Un cristal de éter intacto, raro desde que la Concordia los explota.
+  de: Ein unversehrter Ätherkristall, selten, seit die Konkordia sie abbaut.
+  ja: 傷ひとつないエーテルの結晶。協和会が採掘を始めてからは珍しい。
 - fr: Ysgarde, Bâton des Quatre Vents
+  en: Ysgarde, Staff of the Four Winds
+  es: Ysgarde, Bastón de los Cuatro Vientos
+  de: Ysgarde, Stab der Vier Winde
+  ja: 四方の風の杖イスガルド
 - fr: Un bâton qui a appartenu à la fondatrice de l'école élémentaire du Temple.
+  en: A staff that belonged to the founder of the Temple's elemental school.
+  es: Un bastón que perteneció a la fundadora de la escuela elemental del Templo.
+  de: Ein Stab, der der Gründerin der Elementarschule des Tempels gehörte.
+  ja: 神殿の元素学派を開いた女性が持っていた杖。
 - fr: Les sorts de zone coûtent 15 % de mana en moins.
+  en: Area spells cost 15% less mana.
+  es: Los hechizos de área cuestan un 15 % menos de maná.
+  de: Flächenzauber kosten 15 % weniger Mana.
+  ja: 範囲呪文のマナ消費が15%減る。
 - fr: Orbe du familier timide
+  en: Orb of the Shy Familiar
+  es: Orbe del familiar tímido
+  de: Kugel des scheuen Vertrauten
+  ja: 内気な使い魔のオーブ
 - fr: Une petite sphère où vit un esprit qui sort seulement quand on a peur.
+  en: A small sphere housing a spirit that only comes out when you are scared.
+  es: Una pequeña esfera donde vive un espíritu que solo sale cuando uno tiene miedo.
+  de: Eine kleine Kugel mit einem Geist, der nur herauskommt, wenn man Angst hat.
+  ja: 怖い思いをしたときだけ出てくる精霊が住む小さな球。
 - fr: Tunique des liens
+  en: Tunic of Bonds
+  es: Túnica de los lazos
+  de: Tunika der Bande
+  ja: 絆のチュニック
 - fr: Brodée de cercles d'invocation qui s'illuminent quand un esprit est proche.
+  en: Embroidered with summoning circles that light up when a spirit is near.
+  es: Bordada con círculos de invocación que se iluminan cuando hay un espíritu cerca.
+  de: Bestickt mit Beschwörungskreisen, die leuchten, wenn ein Geist nahe ist.
+  ja: 精霊が近づくと光る召喚陣の刺繍入り。
 - fr: Talisman de l'esprit du puits
+  en: Talisman of the Well Spirit
+  es: Talismán del espíritu del pozo
+  de: Talisman des Brunnengeistes
+  ja: 井戸の精の護符
 - fr: Un talisman offert par les gardiens d'une oasis ; un esprit y dort.
+  en: A talisman given by the guardians of an oasis; a spirit sleeps within.
+  es: Un talismán regalado por los guardianes de un oasis; un espíritu duerme en él.
+  de: Ein Talisman von den Hütern einer Oase; ein Geist schläft darin.
+  ja: オアシスの守り手から贈られた護符。中で精霊が眠っている。
 - fr: Bâton des chacals d'ombre
+  en: Staff of the Shadow Jackals
+  es: Bastón de los chacales de sombra
+  de: Stab der Schattenschakale
+  ja: 影ジャッカルの杖
 - fr: Les nomades disent qu'il appelle les esprits des chacals du canyon.
+  en: The nomads say it calls the spirits of the canyon's jackals.
+  es: Los nómadas dicen que llama a los espíritus de los chacales del cañón.
+  de: Die Nomaden sagen, er rufe die Geister der Schakale aus der Schlucht.
+  ja: 峡谷のジャッカルの霊を呼ぶと遊牧民は言う。
 - fr: Robe de mousse ancienne
+  en: Robe of Ancient Moss
+  es: Túnica de musgo antiguo
+  de: Robe aus altem Moos
+  ja: 古苔のローブ
 - fr: Une robe vivante où poussent des mousses qui murmurent les noms des esprits.
+  en: A living robe on which grow mosses that whisper the names of spirits.
+  es: Una túnica viva donde crecen musgos que susurran los nombres de los espíritus.
+  de: Eine lebende Robe, auf der Moose wachsen, die die Namen der Geister flüstern.
+  ja: 精霊の名をささやく苔が生える、生きたローブ。
 - fr: Pendentif de la dryade
+  en: The Dryad's Pendant
+  es: Colgante de la dríade
+  de: Anhänger der Dryade
+  ja: ドライアドのペンダント
 - fr: Le présent d'une dryade de Sylvenoire à qui l'on a rendu service.
+  en: The gift of a dryad of Sylvenoire to someone who did her a service.
+  es: El regalo de una dríade de Sylvenoire a quien le hizo un favor.
+  de: Das Geschenk einer Dryade aus Sylvenoire für einen erwiesenen Dienst.
+  ja: 恩を受けたシルヴェノワールのドライアドからの贈り物。
 - fr: Orbe du wyrmling
+  en: Wyrmling Orb
+  es: Orbe del wyrmling
+  de: Kugel des Wyrmlings
+  ja: 幼竜のオーブ
 - fr: Un œuf de wyrm vide, qui garde encore la chaleur de son occupant.
+  en: An empty wyrm egg that still holds the warmth of its occupant.
+  es: Un huevo de wyrm vacío, que aún conserva el calor de su ocupante.
+  de: Ein leeres Wyrm-Ei, das noch die Wärme seines Bewohners bewahrt.
+  ja: 主のぬくもりがまだ残る、空のワームの卵。
 - fr: Manteau du Nid des Wyrms
+  en: Cloak of the Wyrms' Nest
+  es: Manto del Nido de los Wyrms
+  de: Mantel des Nests der Wyrms
+  ja: ワームの巣のマント
 - fr: Taillé dans la mue d'un jeune dragon de l'Archipel.
+  en: Cut from the shed skin of a young dragon of the Archipelago.
+  es: Cortado de la muda de un joven dragón del Archipiélago.
+  de: Aus der abgestreiften Haut eines jungen Drachen des Archipels geschnitten.
+  ja: 群島の若い竜の抜け殻から仕立てられた。
 - fr: Talisman des âmes gardiennes
+  en: Talisman of the Guardian Souls
+  es: Talismán de las almas guardianas
+  de: Talisman der Wächterseelen
+  ja: 守護霊の護符
 - fr: Les âmes des sentinelles tombées veillent sur celui qui le porte.
+  en: The souls of fallen sentinels watch over whoever wears it.
+  es: Las almas de los centinelas caídos velan por quien lo lleva.
+  de: Die Seelen gefallener Wächter wachen über den, der ihn trägt.
+  ja: 倒れた哨兵の魂が、身につけた者を見守る。
 - fr: Orbe du Pacte brisé
+  en: Orb of the Broken Pact
+  es: Orbe del Pacto roto
+  de: Kugel des gebrochenen Pakts
+  ja: 破られた契約のオーブ
 - fr: Une sphère fêlée qui contient un esprit libéré d'un pacte démoniaque.
+  en: A cracked sphere holding a spirit freed from a demonic pact.
+  es: Una esfera agrietada que contiene un espíritu liberado de un pacto demoníaco.
+  de: Eine rissige Kugel mit einem Geist, der aus einem Dämonenpakt befreit wurde.
+  ja: 魔族の契約から解かれた精霊が宿る、ひびの入った球。
 - fr: Robe du Lien éternel
+  en: Robe of the Eternal Bond
+  es: Túnica del Lazo eterno
+  de: Robe des ewigen Bandes
+  ja: 永遠の絆のローブ
 - fr: Les cercles brodés de cette robe ne s'éteignent jamais.
+  en: The embroidered circles on this robe never go out.
+  es: Los círculos bordados de esta túnica no se apagan nunca.
+  de: Die gestickten Kreise dieser Robe erlöschen nie.
+  ja: 刺繍された陣の光は決して消えない。
 - fr: Sceau des mille esprits
+  en: Seal of the Thousand Spirits
+  es: Sello de los mil espíritus
+  de: Siegel der tausend Geister
+  ja: 千の精霊の印
 - fr: Un sceau de pierre où chaque invocateur du Temple a laissé une trace.
+  en: A stone seal on which every summoner of the Temple has left a mark.
+  es: Un sello de piedra donde cada invocador del Templo ha dejado una huella.
+  de: Ein Steinsiegel, auf dem jeder Beschwörer des Tempels eine Spur hinterlassen hat.
+  ja: 神殿の歴代の召喚師が跡を残してきた石の印。
 - fr: Nyxaliel, l'Orbe-Portail
+  en: Nyxaliel, the Portal Orb
+  es: Nyxaliel, el Orbe-Portal
+  de: Nyxaliel, die Portalkugel
+  ja: 門のオーブ・ニクサリエル
 - fr: Une sphère qui ouvre une porte vers un monde d'esprits encore inconnu.
+  en: A sphere that opens a door to a spirit world still unknown.
+  es: Una esfera que abre una puerta a un mundo de espíritus aún desconocido.
+  de: Eine Kugel, die ein Tor in eine noch unbekannte Geisterwelt öffnet.
+  ja: まだ誰も知らない精霊の世界への扉を開く球。
 - fr: Les invocations commencent le combat avec 20 % de PV en plus.
+  en: Summons start the fight with 20% more HP.
+  es: Las invocaciones empiezan el combate con un 20 % más de PV.
+  de: Beschwörungen beginnen den Kampf mit 20 % mehr LP.
+  ja: 召喚獣はHP+20%で戦闘を始める。
 - fr: Surin des ruelles
+  en: Alley Shiv
+  es: Pincho de los callejones
+  de: Gassenmesser
+  ja: 路地裏の短刀
 - fr: Une lame fine retrouvée dans une ruelle de Lysmont, sans propriétaire connu.
+  en: A thin blade found in an alley of Lysmont, owner unknown.
+  es: Una hoja fina encontrada en un callejón de Lysmont, sin dueño conocido.
+  de: Eine schmale Klinge aus einer Gasse von Lysmont, Besitzer unbekannt.
+  ja: リスモンの路地で見つかった細身の刃。持ち主は不明。
 - fr: Pourpoint du voleur de minuit
+  en: Midnight Thief's Doublet
+  es: Jubón del ladrón de medianoche
+  de: Wams des Mitternachtsdiebs
+  ja: 真夜中の盗賊の胴着
 - fr: Un pourpoint noir aux coutures silencieuses, qui ne craque jamais.
+  en: A black doublet with silent seams that never creaks.
+  es: Un jubón negro de costuras silenciosas, que nunca cruje.
+  de: Ein schwarzes Wams mit lautlosen Nähten, das niemals knarzt.
+  ja: 縫い目まで音のしない黒い胴着。決してきしまない。
 - fr: Anneau du Vulpin rieur
+  en: Ring of the Laughing Vulpin
+  es: Anillo del Vulpin risueño
+  de: Ring des lachenden Vulpin
+  ja: 笑うヴュルパンの指輪
 - fr: Une bague à tête de renard, gagnée aux dés ou volée, selon qui raconte.
+  en: A fox-headed ring, won at dice or stolen, depending on who tells the story.
+  es: Un anillo con cabeza de zorro, ganado a los dados o robado, según quién lo cuente.
+  de: Ein Ring mit Fuchskopf, beim Würfeln gewonnen oder gestohlen, je nachdem, wer erzählt.
+  ja: 狐の頭の指輪。賽で勝ち取ったか盗んだかは、語る者しだい。
 - fr: Crocs jumeaux du canyon
+  en: Twin Fangs of the Canyon
+  es: Colmillos gemelos del cañón
+  de: Zwillingszähne der Schlucht
+  ja: 峡谷の双牙
 - fr: Deux dagues taillées dans les crocs d'un grand chacal du désert.
+  en: Two daggers carved from the fangs of a great desert jackal.
+  es: Dos dagas talladas en los colmillos de un gran chacal del desierto.
+  de: Zwei Dolche aus den Fängen eines großen Wüstenschakals.
+  ja: 砂漠の大ジャッカルの牙から削り出した二本のダガー。
 - fr: Cape de feuilles mortes
+  en: Cape of Dead Leaves
+  es: Capa de hojas secas
+  de: Umhang aus welkem Laub
+  ja: 枯れ葉のケープ
 - fr: Une cape qui prend la couleur du sous-bois de Sylvenoire.
+  en: A cape that takes on the colours of Sylvenoire's undergrowth.
+  es: Una capa que toma el color del sotobosque de Sylvenoire.
+  de: Ein Umhang, der die Farbe des Unterholzes von Sylvenoire annimmt.
+  ja: シルヴェノワールの下生えの色に変わるケープ。
 - fr: Anneau du dernier souffle
+  en: Ring of the Last Breath
+  es: Anillo del último aliento
+  de: Ring des letzten Atemzugs
+  ja: 最期の吐息の指輪
 - fr: Il refroidit d'un coup quand un ennemi tourne le dos.
+  en: It suddenly turns cold when an enemy's back is turned.
+  es: Se enfría de golpe cuando un enemigo da la espalda.
+  de: Er wird schlagartig kalt, wenn ein Feind den Rücken kehrt.
+  ja: 敵が背を向けると、ふいに冷たくなる。
 - fr: Stylet du brouillard
+  en: Fog Stiletto
+  es: Estilete de la niebla
+  de: Nebelstilett
+  ja: 霧のスティレット
 - fr: Une lame de pirate, aussi grise que la brume de l'Archipel.
+  en: A pirate's blade, as grey as the mist of the Archipelago.
+  es: Una hoja de pirata, tan gris como la bruma del Archipiélago.
+  de: Eine Piratenklinge, so grau wie der Nebel des Archipels.
+  ja: 群島の霧のように灰色の、海賊の刃。
 - fr: Gilet de maille de grisargent
+  en: Greysilver Mail Vest
+  es: Chaleco de malla de plata gris
+  de: Kettenweste aus Grausilber
+  ja: 灰銀の鎖ベスト
 - fr: Une maille naine si fine qu'elle tient dans une main.
+  en: Dwarven mail so fine it fits in one hand.
+  es: Una malla enana tan fina que cabe en una mano.
+  de: Zwergenkettengeflecht, so fein, dass es in eine Hand passt.
+  ja: 片手に収まるほど細かいドワーフの鎖帷子。
 - fr: Anneau de l'éclaireur du Mur
+  en: Ring of the Wall Scout
+  es: Anillo del explorador del Muro
+  de: Ring des Wallspähers
+  ja: 壁の斥候の指輪
 - fr: Porté par les éclaireurs qui passent de l'autre côté du Mur d'Aube.
+  en: Worn by the scouts who cross to the other side of the Dawnwall.
+  es: Lo llevan los exploradores que pasan al otro lado del Muro del Alba.
+  de: Getragen von den Spähern, die auf die andere Seite des Morgenwalls gehen.
+  ja: 暁の壁の向こう側へ渡る斥候が身につける。
 - fr: Lame-sans-reflet
+  en: Blade Without Reflection
+  es: Hoja sin reflejo
+  de: Klinge ohne Spiegelbild
+  ja: 映らずの刃
 - fr: Une dague noire qui n'apparaît pas dans les miroirs.
+  en: A black dagger that does not appear in mirrors.
+  es: Una daga negra que no aparece en los espejos.
+  de: Ein schwarzer Dolch, der in keinem Spiegel erscheint.
+  ja: 鏡に映らない黒いダガー。
 - fr: Tenue de l'infiltré cendré
+  en: Ashen Infiltrator's Garb
+  es: Atuendo del infiltrado ceniciento
+  de: Gewand des Ascheninfiltrators
+  ja: 灰の潜入者の装束
 - fr: Un cuir teint à la cendre pour se fondre dans les plaines du nord.
+  en: Leather dyed with ash to blend into the plains of the north.
+  es: Un cuero teñido con ceniza para fundirse en las llanuras del norte.
+  de: Mit Asche gefärbtes Leder, um in den Ebenen des Nordens zu verschwinden.
+  ja: 北の平原に溶け込むよう、灰で染めた革。
 - fr: Anneau du Prince disparu
+  en: Ring of the Lost Prince
+  es: Anillo del Príncipe desaparecido
+  de: Ring des verschollenen Prinzen
+  ja: 消えた王子の指輪
 - fr: Une chevalière aux armes d'Aubeclaire, trouvée là où personne ne l'attendait.
+  en: A signet ring bearing the arms of Aubeclaire, found where nobody expected it.
+  es: Un sello con las armas de Aubeclaire, encontrado donde nadie lo esperaba.
+  de: Ein Siegelring mit dem Wappen von Aubeclaire, gefunden, wo ihn niemand erwartete.
+  ja: 思いもよらぬ場所で見つかった、オーブクレールの紋章入り印章指輪。
 - fr: Murmure, la Dague du Silence
+  en: Whisper, the Dagger of Silence
+  es: Murmullo, la Daga del Silencio
+  de: Flüstern, der Dolch der Stille
+  ja: 沈黙のダガー「ささやき」
 - fr: Personne n'a jamais entendu le bruit qu'elle fait en frappant.
+  en: Nobody has ever heard the sound it makes when it strikes.
+  es: Nadie ha oído jamás el ruido que hace al golpear.
+  de: Niemand hat je das Geräusch gehört, das er beim Zustechen macht.
+  ja: 突き立てる音を聞いた者は、誰もいない。
 - fr: La première attaque du combat est toujours un coup critique.
+  en: The first attack of the fight is always a critical hit.
+  es: El primer ataque del combate siempre es un golpe crítico.
+  de: Der erste Angriff des Kampfes ist immer ein kritischer Treffer.
+  ja: 戦闘の最初の攻撃は必ずクリティカルになる。
 - fr: Masse du sacristain
+  en: The Sacristan's Mace
+  es: Maza del sacristán
+  de: Streitkolben des Küsters
+  ja: 聖具係のメイス
 - fr: La masse d'un sacristain du Temple, bénite plus souvent que nécessaire.
+  en: The mace of a Temple sacristan, blessed more often than necessary.
+  es: La maza de un sacristán del Templo, bendecida más veces de lo necesario.
+  de: Der Streitkolben eines Tempelküsters, öfter gesegnet als nötig.
+  ja: 必要以上に何度も祝福された、神殿の聖具係のメイス。
 - fr: Cuirasse de la Lumière Sereine
+  en: Cuirass of the Serene Light
+  es: Coraza de la Luz Serena
+  de: Harnisch des Heiteren Lichts
+  ja: 静謐なる光の胸甲
 - fr: L'armure de parade de l'Ordre, plus solide qu'elle n'en a l'air.
+  en: The Order's parade armour, sturdier than it looks.
+  es: La armadura de gala de la Orden, más sólida de lo que parece.
+  de: Die Paraderüstung des Ordens, stabiler, als sie aussieht.
+  ja: 教団の儀礼用の鎧。見た目より頑丈。
 - fr: Écu de l'oasis
+  en: Oasis Shield
+  es: Escudo del oasis
+  de: Schild der Oase
+  ja: オアシスの盾
 - fr: Un bouclier peint d'un palmier, qui a protégé une caravane entière.
+  en: A shield painted with a palm tree that once protected an entire caravan.
+  es: Un escudo con una palmera pintada, que protegió a una caravana entera.
+  de: Ein Schild mit aufgemalter Palme, der eine ganze Karawane beschützt hat.
+  ja: 椰子の木が描かれた盾。隊商を丸ごと守ったことがある。
 - fr: Épée du serment des sables
+  en: Sword of the Oath of Sands
+  es: Espada del juramento de las arenas
+  de: Schwert des Sandschwurs
+  ja: 砂の誓いの剣
 - fr: Les gardes des caravanes jurent sur cette lame de ne jamais abandonner un voyageur.
+  en: Caravan guards swear on this blade never to abandon a traveller.
+  es: Los guardias de las caravanas juran sobre esta hoja no abandonar nunca a un viajero.
+  de: Karawanenwachen schwören auf diese Klinge, nie einen Reisenden im Stich zu lassen.
+  ja: 旅人を決して見捨てないと、隊商の護衛はこの刃に誓う。
 - fr: Harnois du gardien des racines
+  en: Harness of the Root Guardian
+  es: Arnés del guardián de las raíces
+  de: Harnisch des Wurzelwächters
+  ja: 根の守護者の甲冑
 - fr: Une armure de plaques ornée de feuilles, portée par les protecteurs d'Ithrael.
+  en: Plate armour adorned with leaves, worn by the protectors of Ithrael.
+  es: Una armadura de placas adornada con hojas, que llevan los protectores de Ithrael.
+  de: Eine mit Blättern verzierte Plattenrüstung, getragen von den Beschützern Ithraels.
+  ja: イスレールの守り手がまとう、木の葉をあしらった板金鎧。
 - fr: Bouclier-chêne
+  en: Oakshield
+  es: Escudo-roble
+  de: Eichenwehr
+  ja: 千年樫の盾
 - fr: Taillé d'une seule pièce dans un chêne millénaire qui a accepté de le donner.
+  en: Carved in one piece from a thousand-year-old oak that agreed to give it.
+  es: Tallado de una sola pieza en un roble milenario que aceptó darlo.
+  de: Aus einem Stück einer tausendjährigen Eiche, die einverstanden war, es herzugeben.
+  ja: 与えることを承知した樹齢千年の樫から、一枚で切り出された。
 - fr: Marteau de l'enclume-mère
+  en: Hammer of the Mother Anvil
+  es: Martillo del yunque madre
+  de: Hammer des Mutterambosses
+  ja: 母なる金床の槌
 - fr: Le marteau cérémoniel des forgerons d'Ardenclume.
+  en: The ceremonial hammer of the smiths of Ardenclume.
+  es: El martillo ceremonial de los herreros de Ardenclume.
+  de: Der Zeremonienhammer der Schmiede von Ardenclume.
+  ja: アルダンクリュームの鍛冶師たちの儀式用の槌。
 - fr: Plates du Rempart nain
+  en: Plate of the Dwarven Bulwark
+  es: Placas del Baluarte enano
+  de: Plattenpanzer des Zwergenbollwerks
+  ja: ドワーフの砦の板金鎧
 - fr: Une armure si lourde qu'il faut deux nains pour aider à l'enfiler.
+  en: Armour so heavy it takes two dwarves to help you into it.
+  es: Una armadura tan pesada que hacen falta dos enanos para ayudar a ponérsela.
+  de: Eine Rüstung, so schwer, dass zwei Zwerge beim Anlegen helfen müssen.
+  ja: 重すぎて、着るのにドワーフ二人の手が要る鎧。
 - fr: Bouclier de l'Aube
+  en: Shield of Dawn
+  es: Escudo del Alba
+  de: Schild der Morgenröte
+  ja: 暁の盾
 - fr: Il brille d'un éclat doré quand un démon approche.
+  en: It shines with a golden gleam when a demon draws near.
+  es: Brilla con un destello dorado cuando se acerca un demonio.
+  de: Er leuchtet golden auf, wenn sich ein Dämon nähert.
+  ja: 魔族が近づくと金色に輝く。
 - fr: Sceptre de la sainte garde
+  en: Sceptre of the Holy Guard
+  es: Cetro de la santa guardia
+  de: Zepter der heiligen Garde
+  ja: 聖なる守りの笏
 - fr: Le sceptre des capitaines de l'Ordre sur le Mur d'Aube.
+  en: The sceptre of the Order's captains on the Dawnwall.
+  es: El cetro de los capitanes de la Orden en el Muro del Alba.
+  de: Das Zepter der Ordenshauptleute auf dem Morgenwall.
+  ja: 暁の壁に立つ教団の隊長たちの笏。
 - fr: Armure du dernier rempart
+  en: Armour of the Last Bulwark
+  es: Armadura del último baluarte
+  de: Rüstung des letzten Bollwerks
+  ja: 最後の砦の鎧
 - fr: Portée par celui qui reste debout quand tous les autres ont reculé.
+  en: Worn by the one left standing when everyone else has fallen back.
+  es: La lleva quien sigue en pie cuando todos los demás han retrocedido.
+  de: Getragen von dem, der noch steht, wenn alle anderen zurückgewichen sind.
+  ja: 皆が退いた後も立ち続ける者がまとう。
 - fr: Égide d'Obsidienne
+  en: Obsidian Aegis
+  es: Égida de Obsidiana
+  de: Obsidianägis
+  ja: 黒曜石のイージス
 - fr: Un bouclier taillé dans un éclat de la Citadelle d'Obsidienne, purifié.
+  en: A shield carved from a shard of the Obsidian Citadel, purified.
+  es: Un escudo tallado en un fragmento de la Ciudadela de Obsidiana, purificado.
+  de: Ein Schild aus einem Splitter der Obsidianzitadelle, gereinigt.
+  ja: 黒曜石の城塞の欠片を清めて削り出した盾。
 - fr: Solenne, le Marteau de l'Aube
+  en: Solenne, the Hammer of Dawn
+  es: Solenne, el Martillo del Alba
+  de: Solenne, der Hammer der Morgenröte
+  ja: 暁の槌ソレンヌ
 - fr: Le marteau du premier gardien du Mur, qui a tenu seul une nuit entière.
+  en: The hammer of the Wall's first guardian, who held alone for a whole night.
+  es: El martillo del primer guardián del Muro, que resistió solo una noche entera.
+  de: Der Hammer des ersten Wächters des Walls, der eine ganze Nacht allein standhielt.
+  ja: たったひとりで一晩持ちこたえた、壁の最初の守護者の槌。
 - fr: "Rempart protège aussi le héros : il subit 10 % de dégâts en moins."
+  en: "Rampart also protects the hero: they take 10% less damage."
+  es: "Baluarte también protege al héroe: recibe un 10 % menos de daño."
+  de: "Bollwerk schützt auch den Helden: Er erleidet 10 % weniger Schaden."
+  ja: 「城壁」がヒーロー自身も守り、受けるダメージ−10％。
 - fr: Lance-fioles bricolé
+  en: Makeshift Vial Launcher
+  es: Lanzafrascos casero
+  de: Selbst gebauter Phiolenwerfer
+  ja: 手作りの小瓶射出器
 - fr: Un mécanisme de récupération qui projette les fioles plus loin qu'un bras.
+  en: A salvaged mechanism that throws vials farther than any arm.
+  es: Un mecanismo de desguace que lanza los frascos más lejos que un brazo.
+  de: Ein Mechanismus aus Altteilen, der Phiolen weiter wirft als jeder Arm.
+  ja: 腕で投げるより遠くへ小瓶を飛ばす、廃品利用の仕掛け。
 - fr: Tablier ignifugé de Halvine
+  en: Halvine's Fireproof Apron
+  es: Delantal ignífugo de Halvine
+  de: Halvines feuerfeste Schürze
+  ja: アルヴィーヌの耐火エプロン
 - fr: Halvine jure qu'il a résisté à trois explosions et demie.
+  en: Halvine swears it has survived three and a half explosions.
+  es: Halvine jura que ha resistido tres explosiones y media.
+  de: Halvine schwört, sie habe dreieinhalb Explosionen überstanden.
+  ja: 三回半の爆発に耐えたと、アルヴィーヌは断言する。
 - fr: Sacoche du marchand d'épices
+  en: Spice Merchant's Satchel
+  es: Bolsa del mercader de especias
+  de: Tasche des Gewürzhändlers
+  ja: 香辛料商人の鞄
 - fr: Une sacoche aux mille poches, qui sent toujours le cumin.
+  en: A satchel with a thousand pockets that always smells of cumin.
+  es: Una bolsa de mil bolsillos, que siempre huele a comino.
+  de: Eine Tasche mit tausend Fächern, die immer nach Kreuzkümmel riecht.
+  ja: いつもクミンの匂いがする、ポケットだらけの鞄。
 - fr: Arbalète à éther de la Concorde
+  en: The Concord's Ether Crossbow
+  es: Ballesta de éter de la Concordia
+  de: Ätherarmbrust der Konkordia
+  ja: 協和会のエーテルクロスボウ
 - fr: Une arme de marchand, alimentée par un petit cristal d'éther.
+  en: A merchant's weapon, powered by a small ether crystal.
+  es: Un arma de mercader, alimentada por un pequeño cristal de éter.
+  de: Eine Händlerwaffe, betrieben von einem kleinen Ätherkristall.
+  ja: 小さなエーテルの結晶で動く、商人の武器。
 - fr: Veste d'herboriste
+  en: Herbalist's Jacket
+  es: Chaqueta de herborista
+  de: Kräuterkundlerjacke
+  ja: 薬草師の上着
 - fr: Une veste couverte de poches à graines, cousue par un botaniste elfe.
+  en: A jacket covered in seed pockets, sewn by an elven botanist.
+  es: Una chaqueta llena de bolsillos para semillas, cosida por un botánico elfo.
+  de: Eine Jacke voller Samentaschen, genäht von einem elfischen Botaniker.
+  ja: エルフの植物学者が縫った、種入れポケットだらけの上着。
 - fr: Besace des racines
+  en: Root Pouch
+  es: Zurrón de las raíces
+  de: Wurzelbeutel
+  ja: 根の袋
 - fr: Les ingrédients qu'on y range ne pourrissent jamais.
+  en: Ingredients stored inside never rot.
+  es: Los ingredientes que se guardan en él no se pudren nunca.
+  de: Zutaten, die man darin aufbewahrt, verderben nie.
+  ja: 中に入れた材料は決して腐らない。
 - fr: Arbalète-soufflet naine
+  en: Dwarven Bellows Crossbow
+  es: Ballesta de fuelle enana
+  de: Zwergische Blasebalgarmbrust
+  ja: ドワーフのふいごクロスボウ
 - fr: Une arbalète à vapeur conçue par des ingénieurs gnomes d'Ardenclume.
+  en: A steam crossbow designed by the gnome engineers of Ardenclume.
+  es: Una ballesta de vapor diseñada por ingenieros gnomos de Ardenclume.
+  de: Eine Dampfarmbrust, entworfen von Gnomeningenieuren aus Ardenclume.
+  ja: アルダンクリュームのノーム技師が設計した蒸気式クロスボウ。
 - fr: Combinaison du plongeur de l'Archipel
+  en: Archipelago Diver's Suit
+  es: Traje de buzo del Archipiélago
+  de: Taucheranzug des Archipels
+  ja: 群島の潜水服
 - fr: Cuir huilé et casque de verre, pour récolter les algues du Phare noyé.
+  en: Oiled leather and a glass helmet, for gathering seaweed at the Drowned Lighthouse.
+  es: Cuero aceitado y casco de vidrio, para recoger las algas del Faro ahogado.
+  de: Geöltes Leder und ein Glashelm, um die Algen am Ertrunkenen Leuchtturm zu ernten.
+  ja: 油を引いた革とガラスの兜。沈んだ灯台の海藻を採るためのもの。
 - fr: Sacoche de l'artificier du Mur
+  en: Wall Bombardier's Satchel
+  es: Bolsa del artificiero del Muro
+  de: Tasche des Wallfeuerwerkers
+  ja: 壁の火薬師の鞄
 - fr: Les artificiers de la frontière y rangent leurs bombes de siège.
+  en: The border bombardiers keep their siege bombs in it.
+  es: Los artificieros de la frontera guardan en ella sus bombas de asedio.
+  de: Die Feuerwerker der Grenze bewahren darin ihre Belagerungsbomben auf.
+  ja: 国境の火薬師が攻城用の爆弾を入れておく。
 - fr: Canon de poing à cristal
+  en: Crystal Hand Cannon
+  es: Cañón de mano de cristal
+  de: Kristall-Handkanone
+  ja: 水晶の手砲
 - fr: "Plus une arbalète, plus tout à fait un canon : une invention interdite à Lysmont."
+  en: "No longer a crossbow, not quite a cannon: an invention banned in Lysmont."
+  es: "Ya no es una ballesta, aún no es del todo un cañón: un invento prohibido en Lysmont."
+  de: "Keine Armbrust mehr, noch keine richtige Kanone: eine in Lysmont verbotene Erfindung."
+  ja: もうクロスボウではなく、まだ大砲でもない。リスモンでは禁じられた発明品。
 - fr: Tenue anti-cendre
+  en: Anti-Ash Suit
+  es: Traje anticenizas
+  de: Aschenschutzanzug
+  ja: 防灰服
 - fr: Masque à filtre et cuir doublé, pour respirer dans les Terres Cendrées.
+  en: A filter mask and lined leather, for breathing in the Ashlands.
+  es: Máscara con filtro y cuero forrado, para respirar en las Tierras Cenicientas.
+  de: Filtermaske und gefüttertes Leder, um in den Aschelanden zu atmen.
+  ja: 灰の大地で息をするための、濾過マスクと裏張りの革。
 - fr: Laboratoire portatif
+  en: Portable Laboratory
+  es: Laboratorio portátil
+  de: Tragbares Labor
+  ja: 携帯実験室
 - fr: Une sacoche qui se déplie en petit atelier complet.
+  en: A satchel that unfolds into a complete little workshop.
+  es: Una bolsa que se despliega en un pequeño taller completo.
+  de: Eine Tasche, die sich zu einer kompletten kleinen Werkstatt ausklappen lässt.
+  ja: 広げると小さな工房になる鞄。
 - fr: Prisme, l'Arbalète-Alambic
+  en: Prism, the Alembic Crossbow
+  es: Prisma, la Ballesta-Alambique
+  de: Prisma, die Destillierarmbrust
+  ja: 蒸留クロスボウ「プリズム」
 - fr: Elle distille ses propres fioles pendant qu'on la recharge.
+  en: It distils its own vials while you reload it.
+  es: Destila sus propios frascos mientras la recargan.
+  de: Sie destilliert ihre eigenen Phiolen, während man nachlädt.
+  ja: 装填している間に、自分で薬液を蒸留する。
 - fr: Les objets de soin et les bombes utilisés par le héros sont 25 % plus efficaces.
+  en: Healing items and bombs used by the hero are 25% more effective.
+  es: Los objetos de curación y las bombas que usa el héroe son un 25 % más eficaces.
+  de: Vom Helden benutzte Heilgegenstände und Bomben sind 25 % wirksamer.
+  ja: ヒーローが使う回復アイテムと爆弾の効果＋25％。
 - fr: Arc du chasseur de la plaine
+  en: Plains Hunter's Bow
+  es: Arco del cazador de la llanura
+  de: Bogen des Steppenjägers
+  ja: 平原の狩人の弓
 - fr: Un arc de frêne tendu par un chasseur des plaines d'Aubeclaire.
+  en: An ash bow strung by a hunter from the plains of Aubeclaire.
+  es: Un arco de fresno tensado por un cazador de las llanuras de Aubeclaire.
+  de: Ein Eschenbogen, gespannt von einem Jäger aus den Ebenen von Aubeclaire.
+  ja: オーブクレールの平原の狩人が弦を張った、トネリコの弓。
 - fr: Cape du guetteur
+  en: Lookout's Cape
+  es: Capa del vigía
+  de: Umhang des Spähers
+  ja: 見張りのケープ
 - fr: La cape des guetteurs royaux, qui guettent sans être vus.
+  en: The cape of the royal lookouts, who watch without being seen.
+  es: La capa de los vigías reales, que vigilan sin ser vistos.
+  de: Der Umhang der königlichen Späher, die sehen, ohne gesehen zu werden.
+  ja: 姿を見せずに見張る、王の見張り番のケープ。
 - fr: Carquois du vent du sud
+  en: Quiver of the South Wind
+  es: Carcaj del viento del sur
+  de: Köcher des Südwinds
+  ja: 南風の矢筒
 - fr: Les flèches qu'il contient sifflent comme le vent du désert.
+  en: The arrows it holds whistle like the desert wind.
+  es: Las flechas que contiene silban como el viento del desierto.
+  de: Die Pfeile darin pfeifen wie der Wüstenwind.
+  ja: 中の矢は砂漠の風のように鳴る。
 - fr: Arc de corne d'Ourvalis
+  en: Ourvalis Horn Bow
+  es: Arco de cuerno de Ourvalis
+  de: Hornbogen der Ourvalis
+  ja: ウルヴァリスの角弓
 - fr: Un arc composite des peuples-loups, en corne et en tendon.
+  en: A composite bow of the wolf peoples, made of horn and sinew.
+  es: Un arco compuesto de los pueblos lobo, de cuerno y tendón.
+  de: Ein Kompositbogen der Wolfsvölker aus Horn und Sehne.
+  ja: 角と腱で作られた、狼の民の複合弓。
 - fr: Tunique de l'éclaireur sylvain
+  en: Sylvan Scout's Tunic
+  es: Túnica del explorador silvano
+  de: Tunika des Waldspähers
+  ja: 森の斥候のチュニック
 - fr: Elle garde l'odeur de la forêt, et les bêtes ne la sentent pas.
+  en: It keeps the scent of the forest, and beasts cannot smell it.
+  es: Conserva el olor del bosque, y las bestias no la huelen.
+  de: Sie bewahrt den Duft des Waldes, und Tiere wittern sie nicht.
+  ja: 森の香りが染みつき、獣に気づかれない。
 - fr: Carquois des esprits
+  en: Quiver of Spirits
+  es: Carcaj de los espíritus
+  de: Köcher der Geister
+  ja: 精霊の矢筒
 - fr: Un esprit de la forêt y remplace chaque flèche tirée.
+  en: A forest spirit replaces every arrow fired from it.
+  es: Un espíritu del bosque repone cada flecha disparada.
+  de: Ein Waldgeist ersetzt darin jeden verschossenen Pfeil.
+  ja: 射た矢を森の精霊が補充してくれる。
 - fr: Arc de fer-cerf
+  en: Iron Stag Bow
+  es: Arco de ciervo de hierro
+  de: Eisenhirschbogen
+  ja: 鉄鹿の弓
 - fr: Un arc nain en métal souple, inventé pour tirer dans les mines.
+  en: A dwarven bow of supple metal, invented for shooting in the mines.
+  es: Un arco enano de metal flexible, inventado para disparar en las minas.
+  de: Ein Zwergenbogen aus biegsamem Metall, erfunden zum Schießen in Minen.
+  ja: 坑道で射るために考案された、しなる金属のドワーフの弓。
 - fr: Armure de plumes de wyrm
+  en: Wyrm Feather Armour
+  es: Armadura de plumas de wyrm
+  de: Rüstung aus Wyrmfedern
+  ja: ワームの羽根の鎧
 - fr: Des plumes de dragon tissées sur du cuir, pour tirer en plein vol.
+  en: Dragon feathers woven onto leather, for shooting in mid-flight.
+  es: Plumas de dragón tejidas sobre cuero, para disparar en pleno vuelo.
+  de: Drachenfedern auf Leder gewebt, um im Flug zu schießen.
+  ja: 飛びながら射るために、竜の羽根を革に織り込んだ鎧。
 - fr: Carquois des flèches bénites
+  en: Quiver of Blessed Arrows
+  es: Carcaj de las flechas benditas
+  de: Köcher der gesegneten Pfeile
+  ja: 祝福の矢筒
 - fr: Les prêtres du Mur bénissent chaque flèche avant la bataille.
+  en: The priests of the Wall bless every arrow before battle.
+  es: Los sacerdotes del Muro bendicen cada flecha antes de la batalla.
+  de: Die Priester des Walls segnen jeden Pfeil vor der Schlacht.
+  ja: 戦いの前に、壁の司祭が一本ずつ矢を祝福する。
 - fr: Arc de l'Étoile du Mur
+  en: Bow of the Wall's Star
+  es: Arco de la Estrella del Muro
+  de: Bogen des Wallsterns
+  ja: 壁の星の弓
 - fr: On dit qu'une de ses flèches a touché un démon à une lieue de distance.
+  en: They say one of its arrows hit a demon a league away.
+  es: Dicen que una de sus flechas alcanzó a un demonio a una legua de distancia.
+  de: Einer seiner Pfeile soll einen Dämon aus einer Meile Entfernung getroffen haben.
+  ja: 一里先の魔族を射抜いた矢があるという。
 - fr: Cuirasse de cuir cendré
+  en: Ashen Leather Cuirass
+  es: Coraza de cuero ceniciento
+  de: Harnisch aus Aschenleder
+  ja: 灰革の胸甲
 - fr: Un cuir noir, durci au feu des plaines du nord.
+  en: Black leather, hardened in the fire of the northern plains.
+  es: Un cuero negro, endurecido al fuego de las llanuras del norte.
+  de: Schwarzes Leder, gehärtet im Feuer der nördlichen Ebenen.
+  ja: 北の平原の火で固めた黒い革。
 - fr: Carquois sans fond
+  en: Bottomless Quiver
+  es: Carcaj sin fondo
+  de: Bodenloser Köcher
+  ja: 底なしの矢筒
 - fr: Personne n'a jamais vu le fond de ce carquois.
+  en: Nobody has ever seen the bottom of this quiver.
+  es: Nadie ha visto jamás el fondo de este carcaj.
+  de: Niemand hat je den Boden dieses Köchers gesehen.
+  ja: この矢筒の底を見た者はいない。
 - fr: Kestrévane, l'Arc du Faucon d'Âme
+  en: Kestrévane, the Soul Falcon's Bow
+  es: Kestrévane, el Arco del Halcón del Alma
+  de: Kestrévane, der Bogen des Seelenfalken
+  ja: 魂の鷹の弓ケストレヴァーヌ
 - fr: L'arc d'un esprit faucon, qui guide la flèche jusqu'au cœur de la cible.
+  en: The bow of a falcon spirit, which guides the arrow to the target's heart.
+  es: El arco de un espíritu halcón, que guía la flecha hasta el corazón del blanco.
+  de: Der Bogen eines Falkengeistes, der den Pfeil ins Herz des Ziels lenkt.
+  ja: 矢を標的の心臓へ導く、鷹の精霊の弓。
 - fr: Œil du faucon touche toujours, même un ennemi caché.
+  en: Hawk Eye always hits, even a hidden enemy.
+  es: Ojo de halcón acierta siempre, incluso a un enemigo oculto.
+  de: Falkenauge trifft immer, selbst einen versteckten Feind.
+  ja: 「鷹の目」が必ず命中する。隠れた敵にも当たる。
 - fr: Bâton du dispensaire
+  en: Dispensary Staff
+  es: Bastón del dispensario
+  de: Stab der Krankenstube
+  ja: 診療所の杖
 - fr: Le bâton de marche des soigneurs du dispensaire de Lysmont.
+  en: The walking staff of the healers of Lysmont's dispensary.
+  es: El bastón de marcha de los sanadores del dispensario de Lysmont.
+  de: Der Wanderstab der Heiler der Krankenstube von Lysmont.
+  ja: リスモンの診療所の癒し手が使う歩行杖。
 - fr: Aube de la novice
+  en: Novice's Alb
+  es: Alba de la novicia
+  de: Albe der Novizin
+  ja: 修練女の白衣
 - fr: La robe blanche des novices de l'Ordre, cousue de fils de lumière.
+  en: The white robe of the Order's novices, sewn with threads of light.
+  es: La túnica blanca de las novicias de la Orden, cosida con hilos de luz.
+  de: Die weiße Robe der Novizinnen des Ordens, mit Lichtfäden genäht.
+  ja: 光の糸で縫われた、教団の修練者の白いローブ。
 - fr: Talisman du puits sacré
+  en: Talisman of the Sacred Well
+  es: Talismán del pozo sagrado
+  de: Talisman des heiligen Brunnens
+  ja: 聖なる井戸の護符
 - fr: Une pierre plongée dans le puits sacré d'une oasis.
+  en: A stone dipped in the sacred well of an oasis.
+  es: Una piedra sumergida en el pozo sagrado de un oasis.
+  de: Ein Stein, in den heiligen Brunnen einer Oase getaucht.
+  ja: オアシスの聖なる井戸に浸した石。
 - fr: Sceptre de l'eau vive
+  en: Sceptre of Living Water
+  es: Cetro del agua viva
+  de: Zepter des lebendigen Wassers
+  ja: 生命の水の笏
 - fr: Un sceptre d'argent qui fait jaillir quelques gouttes fraîches quand on soigne.
+  en: A silver sceptre that sprinkles a few cool drops when you heal.
+  es: Un cetro de plata que hace brotar unas gotas frescas cuando se cura.
+  de: Ein silbernes Zepter, aus dem beim Heilen ein paar kühle Tropfen perlen.
+  ja: 癒しのたびに、冷たいしずくがこぼれる銀の笏。
 - fr: Robe de sève
+  en: Sap Robe
+  es: Túnica de savia
+  de: Robe aus Baumsaft
+  ja: 樹液のローブ
 - fr: Une robe qui guérit doucement les égratignures de celui qui la porte.
+  en: A robe that gently heals its wearer's scratches.
+  es: Una túnica que cura suavemente los rasguños de quien la lleva.
+  de: Eine Robe, die sanft die Kratzer ihres Trägers heilt.
+  ja: 着る者のかすり傷をゆっくり癒すローブ。
 - fr: Graine du Premier Arbre
+  en: Seed of the First Tree
+  es: Semilla del Primer Árbol
+  de: Samen des Ersten Baumes
+  ja: 始まりの樹の種
 - fr: Une graine qui n'a jamais germé et ne germera peut-être jamais.
+  en: A seed that has never sprouted and perhaps never will.
+  es: Una semilla que nunca ha germinado y quizá no germine jamás.
+  de: Ein Samen, der nie gekeimt hat und vielleicht nie keimen wird.
+  ja: 一度も芽吹かず、これからも芽吹かないかもしれない種。
 - fr: Bâton de corail blanc
+  en: White Coral Staff
+  es: Bastón de coral blanco
+  de: Stab aus weißer Koralle
+  ja: 白珊瑚の杖
 - fr: Taillé dans un corail des récifs de l'Archipel, il apaise les brûlures.
+  en: Carved from a coral of the Archipelago's reefs, it soothes burns.
+  es: Tallado en un coral de los arrecifes del Archipiélago, alivia las quemaduras.
+  de: Aus einer Koralle der Riffe des Archipels geschnitzt, lindert er Verbrennungen.
+  ja: 群島の礁の珊瑚から削り出され、火傷を和らげる。
 - fr: Chasuble de la source chaude
+  en: Chasuble of the Hot Spring
+  es: Casulla de la fuente termal
+  de: Kasel der heißen Quelle
+  ja: 温泉の祭服
 - fr: Les guérisseurs nains la trempent dans les sources des Monts Grisfer.
+  en: Dwarven healers soak it in the springs of the Greyiron Mountains.
+  es: Los sanadores enanos la sumergen en las fuentes de los Montes Grisfer.
+  de: Zwergische Heiler tauchen sie in die Quellen der Grauerz-Berge.
+  ja: ドワーフの癒し手がグリフェル山脈の湯に浸す。
 - fr: Médaillon de la sœur de garde
+  en: Medallion of the Sister on Watch
+  es: Medallón de la hermana de guardia
+  de: Medaillon der wachhabenden Schwester
+  ja: 当直シスターのメダリオン
 - fr: Porté par les soigneuses qui suivent les sentinelles au combat.
+  en: Worn by the healers who follow the sentinels into battle.
+  es: Lo llevan las sanadoras que siguen a los centinelas al combate.
+  de: Getragen von den Heilerinnen, die den Wächtern in den Kampf folgen.
+  ja: 哨兵に従って戦場へ赴く癒し手が身につける。
 - fr: Sceptre de la lumière première
+  en: Sceptre of the First Light
+  es: Cetro de la luz primera
+  de: Zepter des ersten Lichts
+  ja: 原初の光の笏
 - fr: Une relique de l'Ordre, d'avant que l'Ordre ait des secrets.
+  en: A relic of the Order, from before the Order had secrets.
+  es: Una reliquia de la Orden, de antes de que la Orden tuviera secretos.
+  de: Eine Reliquie des Ordens aus der Zeit, bevor er Geheimnisse hatte.
+  ja: 教団が秘密を持つ前の時代の聖遺物。
 - fr: Robe de l'espérance
+  en: Robe of Hope
+  es: Túnica de la esperanza
+  de: Robe der Hoffnung
+  ja: 希望のローブ
 - fr: Une robe simple, que les flammes et la cendre ne salissent jamais.
+  en: A simple robe that flames and ash never soil.
+  es: Una túnica sencilla, que ni las llamas ni la ceniza ensucian nunca.
+  de: Eine schlichte Robe, die weder Flammen noch Asche je beflecken.
+  ja: 炎にも灰にも決して汚れない、質素なローブ。
 - fr: Cœur de l'Aube
+  en: Heart of Dawn
+  es: Corazón del Alba
+  de: Herz der Morgenröte
+  ja: 暁の心臓
 - fr: Un talisman qui bat doucement, comme un cœur, quand un allié est en danger.
+  en: A talisman that beats softly, like a heart, when an ally is in danger.
+  es: Un talismán que late suavemente, como un corazón, cuando un aliado está en peligro.
+  de: Ein Talisman, der leise wie ein Herz schlägt, wenn ein Verbündeter in Gefahr ist.
+  ja: 味方が危ないとき、心臓のように静かに脈打つ護符。
 - fr: Lumenaë, le Sceptre de Miséricorde
+  en: Lumenaë, the Sceptre of Mercy
+  es: Lumenaë, el Cetro de la Misericordia
+  de: Lumenaë, das Zepter der Barmherzigkeit
+  ja: 慈悲の笏ルメナエ
 - fr: Le sceptre d'une sainte oubliée, qui soignait amis et ennemis.
+  en: The sceptre of a forgotten saint who healed friends and enemies alike.
+  es: El cetro de una santa olvidada, que curaba a amigos y enemigos.
+  de: Das Zepter einer vergessenen Heiligen, die Freund und Feind heilte.
+  ja: 敵も味方も癒した、忘れられた聖女の笏。
 - fr: Les soins du héros rendent 15 % de PV en plus.
+  en: The hero's heals restore 15% more HP.
+  es: Las curaciones del héroe devuelven un 15 % más de PV.
+  de: Die Heilungen des Helden stellen 15 % mehr LP wieder her.
+  ja: ヒーローの回復量が15%増える。
 - fr: Hache du bûcheron colérique
+  en: Angry Woodcutter's Axe
+  es: Hacha del leñador colérico
+  de: Axt des zornigen Holzfällers
+  ja: 怒れる木こりの斧
 - fr: Une hache de bûcheron si lourde que son propriétaire l'a lâchée de rage.
+  en: A woodcutter's axe so heavy that its owner dropped it in a rage.
+  es: Un hacha de leñador tan pesada que su dueño la soltó de rabia.
+  de: Eine Holzfälleraxt, so schwer, dass ihr Besitzer sie vor Wut fallen ließ.
+  ja: 重すぎて、持ち主が腹を立てて放り出した木こりの斧。
 - fr: Cuir clouté de la fosse
+  en: Studded Leather of the Pit
+  es: Cuero tachonado del foso
+  de: Beschlagenes Leder der Grube
+  ja: 闘技穴の鋲打ち革鎧
 - fr: L'armure des combattants de la fosse aux paris, sous le Chaudron Fêlé.
+  en: The armour of the fighters of the betting pit beneath the Cracked Cauldron.
+  es: La armadura de los luchadores del foso de apuestas, bajo el Caldero Rajado.
+  de: Die Rüstung der Kämpfer aus der Wettgrube unter dem Gesprungenen Kessel.
+  ja: ひび割れ釜亭の地下、賭け試合の闘士の鎧。
 - fr: Croc de lion des sables
+  en: Sand Lion's Fang
+  es: Colmillo de león de las arenas
+  de: Zahn des Sandlöwen
+  ja: 砂獅子の牙
 - fr: Un croc porté en pendentif, arraché au roi des fauves du désert.
+  en: A fang worn as a pendant, torn from the king of the desert beasts.
+  es: Un colmillo llevado como colgante, arrancado al rey de las fieras del desierto.
+  de: Ein als Anhänger getragener Fangzahn vom König der Wüstentiere.
+  ja: 砂漠の獣の王から奪った、首飾りの牙。
 - fr: Espadon du soleil brûlant
+  en: Greatsword of the Burning Sun
+  es: Mandoble del sol ardiente
+  de: Zweihänder der brennenden Sonne
+  ja: 灼熱の太陽の大剣
 - fr: Sa lame chauffe au soleil jusqu'à brûler ce qu'elle touche.
+  en: Its blade heats up in the sun until it burns whatever it touches.
+  es: Su hoja se calienta al sol hasta quemar lo que toca.
+  de: Seine Klinge erhitzt sich in der Sonne, bis sie alles verbrennt, was sie berührt.
+  ja: 日を浴びた刃は、触れたものを焼くほど熱くなる。
 - fr: Armure d'écailles de sanglier-roi
+  en: Boar King Scale Armour
+  es: Armadura de escamas del jabalí rey
+  de: Schuppenrüstung des Eberkönigs
+  ja: 猪王の鱗鎧
 - fr: Taillée dans le cuir d'un sanglier géant des forêts de l'ouest.
+  en: Cut from the hide of a giant boar from the western forests.
+  es: Tallada en el cuero de un jabalí gigante de los bosques del oeste.
+  de: Aus dem Leder eines Riesenebers aus den Wäldern des Westens geschnitten.
+  ja: 西の森の巨大イノシシの皮から仕立てられた。
 - fr: Anneau du cri sauvage
+  en: Ring of the Savage Cry
+  es: Anillo del grito salvaje
+  de: Ring des wilden Schreis
+  ja: 野生の叫びの指輪
 - fr: Quand on le serre, on entend un rugissement lointain.
+  en: Squeeze it and you hear a distant roar.
+  es: Al apretarlo se oye un rugido lejano.
+  de: Drückt man ihn, hört man ein fernes Brüllen.
+  ja: 握りしめると遠い咆哮が聞こえる。
 - fr: Marteau-volcan
+  en: Volcano Hammer
+  es: Martillo-volcán
+  de: Vulkanhammer
+  ja: 火山の槌
 - fr: Un marteau de forge naine, qui crache des étincelles à chaque coup.
+  en: A dwarven forge hammer that spits sparks with every blow.
+  es: Un martillo de forja enana, que escupe chispas a cada golpe.
+  de: Ein zwergischer Schmiedehammer, der bei jedem Schlag Funken sprüht.
+  ja: 一打ちごとに火花を吐く、ドワーフの鍛冶槌。
 - fr: Plates d'écailles de dragon
+  en: Dragonscale Plate
+  es: Placas de escamas de dragón
+  de: Plattenpanzer aus Drachenschuppen
+  ja: 竜鱗の板金鎧
 - fr: Une armure taillée dans les écailles d'un dragon de l'Archipel, avec sa permission.
+  en: Armour cut from the scales of a dragon of the Archipelago, with its permission.
+  es: Una armadura tallada en las escamas de un dragón del Archipiélago, con su permiso.
+  de: Eine Rüstung aus den Schuppen eines Drachen des Archipels – mit seiner Erlaubnis.
+  ja: 群島の竜の鱗から作られた鎧。もちろん本人の許しを得て。
 - fr: Talisman de sang-dragon
+  en: Dragonblood Talisman
+  es: Talismán de sangre de dragón
+  de: Drachenbluttalisman
+  ja: 竜血の護符
 - fr: Une écaille qui réchauffe le sang de celui qui la porte.
+  en: A scale that warms its wearer's blood.
+  es: Una escama que calienta la sangre de quien la lleva.
+  de: Eine Schuppe, die das Blut ihres Trägers wärmt.
+  ja: 身につけた者の血を熱くする鱗。
 - fr: Fléau des Cendres
+  en: Scourge of the Ashes
+  es: Azote de las Cenizas
+  de: Geißel der Asche
+  ja: 灰の災い
 - fr: Une grande hache forgée pour fendre les démons les plus massifs.
+  en: A great axe forged to cleave the most massive demons.
+  es: Una gran hacha forjada para hendir a los demonios más corpulentos.
+  de: Eine große Axt, geschmiedet, um die massigsten Dämonen zu spalten.
+  ja: 最も巨大な魔族を断ち割るために鍛えられた大斧。
 - fr: Armure de l'enragé
+  en: Armour of the Enraged
+  es: Armadura del enfurecido
+  de: Rüstung des Rasenden
+  ja: 狂戦士の鎧
 - fr: Elle a été réparée tant de fois qu'il ne reste presque rien de l'originale.
+  en: It has been repaired so often that almost nothing of the original remains.
+  es: La han reparado tantas veces que casi no queda nada de la original.
+  de: Sie wurde so oft geflickt, dass vom Original fast nichts mehr übrig ist.
+  ja: 直しすぎて、元の部分はほとんど残っていない。
 - fr: Anneau du feu intérieur
+  en: Ring of Inner Fire
+  es: Anillo del fuego interior
+  de: Ring des inneren Feuers
+  ja: 内なる炎の指輪
 - fr: Un anneau d'écaille qui brûle quand le porteur est blessé.
+  en: A scale ring that burns when its wearer is wounded.
+  es: Un anillo de escama que arde cuando su portador está herido.
+  de: Ein Schuppenring, der brennt, wenn sein Träger verletzt ist.
+  ja: 持ち主が傷つくと燃える、鱗の指輪。
 - fr: Drakhaar, la Hache des Dragons-Rois
+  en: Drakhaar, the Axe of the Dragon Kings
+  es: Drakhaar, el Hacha de los Reyes Dragón
+  de: Drakhaar, die Axt der Drachenkönige
+  ja: 竜王の斧ドラカール
 - fr: La hache d'un ancien pacte entre les dragons-rois et les hommes.
+  en: The axe of an ancient pact between the dragon kings and humankind.
+  es: El hacha de un antiguo pacto entre los reyes dragón y los hombres.
+  de: Die Axt eines uralten Pakts zwischen den Drachenkönigen und den Menschen.
+  ja: 竜王と人とのいにしえの盟約の斧。
 - fr: Sang de dragon se déclenche dès 50 % de PV au lieu du seuil habituel.
+  en: Dragon Blood triggers at 50% HP instead of the usual threshold.
+  es: Sangre de dragón se activa al 50 % de PV en lugar del umbral habitual.
+  de: Drachenblut wird schon bei 50 % LP ausgelöst statt bei der üblichen Schwelle.
+  ja: 「竜の血」が通常より早く、HP50％で発動する。
 - fr: Luth du Chaudron Fêlé
+  en: Lute of the Cracked Cauldron
+  es: Laúd del Caldero Rajado
+  de: Laute des Gesprungenen Kessels
+  ja: ひび割れ釜亭のリュート
 - fr: Le luth que Bram garde derrière son comptoir, pour les soirs de fête.
+  en: The lute Bram keeps behind his counter for festive nights.
+  es: El laúd que Bram guarda detrás del mostrador para las noches de fiesta.
+  de: Die Laute, die Bram für Festabende hinter dem Tresen aufbewahrt.
+  ja: 祭りの夜のためにブラムがカウンターの奥にしまっているリュート。
 - fr: Pourpoint du ménestrel
+  en: Minstrel's Doublet
+  es: Jubón del juglar
+  de: Wams des Spielmanns
+  ja: 吟遊詩人の胴着
 - fr: Un pourpoint de velours aux couleurs vives, impossible à ne pas remarquer.
+  en: A brightly coloured velvet doublet, impossible not to notice.
+  es: Un jubón de terciopelo de vivos colores, imposible de no ver.
+  de: Ein Samtwams in leuchtenden Farben, unmöglich zu übersehen.
+  ja: 目立たずにはいられない、鮮やかなビロードの胴着。
 - fr: Anneau des contes du bazar
+  en: Ring of the Bazaar's Tales
+  es: Anillo de los cuentos del bazar
+  de: Ring der Basargeschichten
+  ja: バザールの物語の指輪
 - fr: Le conteur du Grand Bazar le portait en racontant mille et une histoires.
+  en: The storyteller of the Grand Bazaar wore it while telling his thousand and one stories.
+  es: El narrador del Gran Bazar lo llevaba al contar sus mil y una historias.
+  de: Der Erzähler des Großen Basars trug ihn, wenn er seine tausendundeine Geschichten erzählte.
+  ja: 大バザールの語り部が千と一つの話をするときにはめていた。
 - fr: Flûte des dunes chantantes
+  en: Flute of the Singing Dunes
+  es: Flauta de las dunas cantarinas
+  de: Flöte der singenden Dünen
+  ja: 歌う砂丘の笛
 - fr: Sa mélodie imite le chant des dunes de la Marche.
+  en: Its melody imitates the song of the dunes of the Marches.
+  es: Su melodía imita el canto de las dunas de la Marca.
+  de: Ihre Melodie ahmt den Gesang der Dünen der Mark nach.
+  ja: その調べは、辺境の砂丘の歌をまねる。
 - fr: Cape du conteur sylvain
+  en: Sylvan Storyteller's Cape
+  es: Capa del narrador silvano
+  de: Umhang des Walderzählers
+  ja: 森の語り部のケープ
 - fr: Une cape brodée de toutes les légendes de Sylvenoire.
+  en: A cape embroidered with all the legends of Sylvenoire.
+  es: Una capa bordada con todas las leyendas de Sylvenoire.
+  de: Ein Umhang, bestickt mit allen Legenden von Sylvenoire.
+  ja: シルヴェノワールの伝説をすべて刺繍したケープ。
 - fr: Anneau de la dryade chanteuse
+  en: Ring of the Singing Dryad
+  es: Anillo de la dríade cantora
+  de: Ring der singenden Dryade
+  ja: 歌うドライアドの指輪
 - fr: Il fredonne tout seul quand le porteur se tait trop longtemps.
+  en: It hums by itself when its wearer stays silent too long.
+  es: Tararea solo cuando su portador calla demasiado tiempo.
+  de: Er summt von allein, wenn sein Träger zu lange schweigt.
+  ja: 持ち主が黙りすぎると、ひとりでに鼻歌を歌う。
 - fr: Rapière du corsaire
+  en: Corsair's Rapier
+  es: Estoque del corsario
+  de: Rapier des Korsaren
+  ja: 私掠船乗りのレイピア
 - fr: Une lame fine et élégante, gagnée à un capitaine pirate en duel de chansons.
+  en: A fine, elegant blade, won from a pirate captain in a duel of songs.
+  es: Una hoja fina y elegante, ganada a un capitán pirata en un duelo de canciones.
+  de: Eine feine, elegante Klinge, einem Piratenkapitän im Liederduell abgewonnen.
+  ja: 歌の決闘で海賊船長から勝ち取った、細く優雅な刃。
 - fr: Habit de gala de Port-Vérane
+  en: Port-Vérane Gala Outfit
+  es: Traje de gala de Port-Vérane
+  de: Galagewand von Port-Vérane
+  ja: ポール＝ヴェラーヌの晴れ着
 - fr: La tenue de cérémonie des fêtes des sirènes.
+  en: The ceremonial outfit of the siren festivals.
+  es: El traje de ceremonia de las fiestas de las sirenas.
+  de: Das Festgewand der Sirenenfeste.
+  ja: 人魚の祭りの儀礼装束。
 - fr: Anneau de l'hymne du Mur
+  en: Ring of the Wall's Anthem
+  es: Anillo del himno del Muro
+  de: Ring der Wallhymne
+  ja: 壁の賛歌の指輪
 - fr: Il porte gravées les paroles de l'hymne que chantent les sentinelles.
+  en: It is engraved with the words of the anthem the sentinels sing.
+  es: Lleva grabada la letra del himno que cantan los centinelas.
+  de: In ihn sind die Worte der Hymne graviert, die die Wächter singen.
+  ja: 哨兵が歌う賛歌の詞が刻まれている。
 - fr: Harpe de l'Aube
+  en: Harp of Dawn
+  es: Arpa del Alba
+  de: Harfe der Morgenröte
+  ja: 暁の竪琴
 - fr: Ses cordes en fil d'or donnent du courage à tout un bataillon.
+  en: Its strings of gold thread give courage to a whole battalion.
+  es: Sus cuerdas de hilo de oro dan valor a todo un batallón.
+  de: Ihre Saiten aus Golddraht machen einem ganzen Bataillon Mut.
+  ja: 金糸の弦が、一個大隊に勇気を与える。
 - fr: Manteau du dernier refrain
+  en: Cloak of the Last Refrain
+  es: Manto del último estribillo
+  de: Mantel des letzten Refrains
+  ja: 最後のリフレインのマント
 - fr: Le manteau d'un barde qui a chanté jusqu'aux portes de la Citadelle.
+  en: The cloak of a bard who sang all the way to the gates of the Citadel.
+  es: El manto de un bardo que cantó hasta las puertas de la Ciudadela.
+  de: Der Mantel eines Barden, der bis vor die Tore der Zitadelle sang.
+  ja: 城塞の門まで歌い続けた吟遊詩人のマント。
 - fr: Anneau des voix perdues
+  en: Ring of Lost Voices
+  es: Anillo de las voces perdidas
+  de: Ring der verlorenen Stimmen
+  ja: 失われた声の指輪
 - fr: Il garde les voix des héros tombés, qui chantent encore pour les vivants.
+  en: It keeps the voices of fallen heroes, who still sing for the living.
+  es: Guarda las voces de los héroes caídos, que aún cantan para los vivos.
+  de: Er bewahrt die Stimmen gefallener Helden, die noch immer für die Lebenden singen.
+  ja: 今も生者のために歌う、倒れた英雄たちの声を宿す。
 - fr: Mélisande, le Luth des Âges
+  en: Mélisande, the Lute of Ages
+  es: Mélisande, el Laúd de las Edades
+  de: Mélisande, die Laute der Zeitalter
+  ja: 時代のリュート・メリザンド
 - fr: Un luth qui joue les chansons de toutes les époques, même celles à venir.
+  en: A lute that plays the songs of every age, even those to come.
+  es: Un laúd que toca las canciones de todas las épocas, incluso las venideras.
+  de: Eine Laute, die die Lieder aller Zeiten spielt, sogar der kommenden.
+  ja: あらゆる時代の歌を、まだ来ぬ時代の歌までも奏でるリュート。
 - fr: Refrain dure 1 tour de plus.
+  en: Refrain lasts 1 more turn.
+  es: Estribillo dura 1 turno más.
+  de: Refrain hält 1 Runde länger.
+  ja: 「リフレイン」の持続が1ターン延びる。
 - fr: Aube-Première, l'Épée du Premier Serment
+  en: First Dawn, the Sword of the First Oath
+  es: Alba Primera, la Espada del Primer Juramento
+  de: Erste Morgenröte, das Schwert des Ersten Eides
+  ja: 最初の誓いの剣「始まりの暁」
 - fr: La lame sur laquelle fut prêté le premier serment de protéger le monde, bien avant le Voile.
+  en: The blade on which the first oath to protect the world was sworn, long before the Veil.
+  es: La hoja sobre la que se prestó el primer juramento de proteger el mundo, mucho antes del Velo.
+  de: Die Klinge, auf die der erste Eid zum Schutz der Welt geschworen wurde, lange vor dem Schleier.
+  ja: ヴェールよりはるか昔、世界を守る最初の誓いが立てられた刃。
 - fr: Une fois par combat, quand un allié tombe K.O., le porteur le relève avec 30 % de ses PV.
+  en: Once per combat, when an ally is knocked out, the wielder raises them with 30% of their HP.
+  es: Una vez por combate, cuando un aliado cae K.O., el portador lo levanta con el 30 % de sus PV.
+  de: Einmal pro Kampf, wenn ein Verbündeter K. o. geht, richtet der Träger ihn mit 30 % seiner LP wieder auf.
+  ja: 戦闘中一度だけ、味方が戦闘不能になったとき、HP30％で復活させる。
 - fr: Brise-Monde, la Hache du Premier Pacte
+  en: Worldbreaker, the Axe of the First Pact
+  es: Rompemundos, el Hacha del Primer Pacto
+  de: Weltenbrecher, die Axt des Ersten Pakts
+  ja: 最初の盟約の斧「世界砕き」
 - fr: Forgée dans le souffle du premier dragon-roi, pour sceller l'alliance entre les dragons et les hommes.
+  en: Forged in the breath of the first dragon king, to seal the alliance between dragons and humankind.
+  es: Forjada en el aliento del primer rey dragón, para sellar la alianza entre los dragones y los hombres.
+  de: Im Odem des ersten Drachenkönigs geschmiedet, um das Bündnis zwischen Drachen und Menschen zu besiegeln.
+  ja: 竜と人の同盟の証に、初代竜王の息吹の中で鍛えられた斧。
 - fr: Chaque ennemi vaincu par le porteur lui rend 10 % de ses PV max.
+  en: Each enemy defeated by the wearer restores 10% of their max HP.
+  es: Cada enemigo vencido por el portador le devuelve un 10 % de sus PV máx.
+  de: Jeder vom Träger besiegte Gegner stellt 10 % seiner max. LP wieder her.
+  ja: 装備者が敵を倒すたび、最大HPの10%を回復する。
 - fr: Nuit-Première, le Croc d'avant le Voile
+  en: First Night, the Fang from Before the Veil
+  es: Noche Primera, el Colmillo anterior al Velo
+  de: Erste Nacht, der Fangzahn aus der Zeit vor dem Schleier
+  ja: ヴェール以前の牙「始まりの夜」
 - fr: Une lame taillée dans la première ombre du monde, quand la nuit n'avait pas encore de nom.
+  en: A blade cut from the world's first shadow, when night did not yet have a name.
+  es: Una hoja tallada en la primera sombra del mundo, cuando la noche aún no tenía nombre.
+  de: Eine Klinge aus dem ersten Schatten der Welt, als die Nacht noch keinen Namen hatte.
+  ja: 夜にまだ名がなかった頃の、世界で最初の影から削り出した刃。
 - fr: Les coups critiques du porteur infligent × 2 au lieu de × 1,5.
+  en: The wielder's critical hits deal × 2 instead of × 1.5.
+  es: Los golpes críticos del portador infligen × 2 en lugar de × 1,5.
+  de: Kritische Treffer des Trägers verursachen × 2 statt × 1,5.
+  ja: 使い手のクリティカルが×1.5ではなく×2になる。
 - fr: Lointain, l'Arc de l'Horizon Perdu
+  en: Faraway, the Bow of the Lost Horizon
+  es: Lontananza, el Arco del Horizonte Perdido
+  de: Weitferne, der Bogen des verlorenen Horizonts
+  ja: 失われた地平の弓「彼方」
 - fr: Un arc dont les flèches atteignaient, dit-on, des terres que le Voile a effacées des cartes.
+  en: A bow whose arrows, they say, reached lands the Veil has erased from the maps.
+  es: Un arco cuyas flechas alcanzaban, según dicen, tierras que el Velo borró de los mapas.
+  de: Ein Bogen, dessen Pfeile angeblich Länder erreichten, die der Schleier von den Karten getilgt hat.
+  ja: ヴェールが地図から消した土地にまで矢が届いたという弓。
 - fr: Chaque attaque a 25 % de chances de tirer une seconde flèche sur un autre ennemi.
+  en: Every attack has a 25% chance to fire a second arrow at another enemy.
+  es: Cada ataque tiene un 25 % de probabilidad de disparar una segunda flecha a otro enemigo.
+  de: Jeder Angriff hat 25 % Chance, einen zweiten Pfeil auf einen anderen Feind zu schießen.
+  ja: 攻撃のたびに25％の確率で、別の敵に二本目の矢を放つ。
 - fr: Œil-du-Voile, l'Arbalète des Étoiles fixes
+  en: Eye of the Veil, the Crossbow of the Fixed Stars
+  es: Ojo del Velo, la Ballesta de las Estrellas fijas
+  de: Auge des Schleiers, die Armbrust der Fixsterne
+  ja: 恒星のクロスボウ「ヴェールの眼」
 - fr: Un mécanisme d'avant le Voile, que personne n'a jamais su démonter ni reproduire.
+  en: A mechanism from before the Veil that nobody has ever managed to take apart or copy.
+  es: Un mecanismo anterior al Velo, que nadie ha sabido desmontar ni reproducir.
+  de: Ein Mechanismus aus der Zeit vor dem Schleier, den noch niemand zerlegen oder nachbauen konnte.
+  ja: 誰ひとり分解も複製もできなかった、ヴェール以前の機構。
 - fr: Les tirs du porteur ignorent 30 % de la défense et des résistances de la cible.
+  en: The wielder's shots ignore 30% of the target's defence and resistances.
+  es: Los disparos del portador ignoran el 30 % de la defensa y las resistencias del objetivo.
+  de: Schüsse des Trägers ignorieren 30 % der Verteidigung und Resistenzen des Ziels.
+  ja: 使い手の射撃は対象の防御と耐性を30％無視する。
 - fr: Ylvarae, le Bâton des Premières Racines
+  en: Ylvarae, the Staff of the First Roots
+  es: Ylvarae, el Bastón de las Primeras Raíces
+  de: Ylvarae, der Stab der Ersten Wurzeln
+  ja: 始まりの根の杖イルヴァラエ
 - fr: Une branche de l'arbre-monde dont toutes les forêts descendent, Sylvenoire comprise.
+  en: A branch of the world tree from which all forests descend, Sylvenoire included.
+  es: Una rama del árbol del mundo del que descienden todos los bosques, incluido Sylvenoire.
+  de: Ein Ast des Weltenbaums, von dem alle Wälder abstammen, auch Sylvenoire.
+  ja: シルヴェノワールを含むすべての森の祖、世界樹の枝。
 - fr: Les compétences du porteur coûtent 20 % de mana en moins.
+  en: The wielder's skills cost 20% less mana.
+  es: Las habilidades del portador cuestan un 20 % menos de maná.
+  de: Fähigkeiten des Trägers kosten 20 % weniger Mana.
+  ja: 使い手のスキルの消費マナ−20％。

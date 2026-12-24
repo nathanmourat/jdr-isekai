@@ -1,24 +1,112 @@
 # Textes de content/monde/archipel-des-brumes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Archipel des Brumes
+  en: Mist Archipelago
+  es: Archipiélago de las Brumas
+  de: Nebelarchipel
+  ja: 霧の群島
 - fr: Îles volcaniques, récifs et brouillard permanent. Des pirates, des sirènes… et les derniers dragons.
+  en: Volcanic islands, reefs and never-ending fog. Pirates, sirens… and the last dragons.
+  es: Islas volcánicas, arrecifes y niebla permanente. Piratas, sirenas… y los últimos dragones.
+  de: Vulkaninseln, Riffe und ewiger Nebel. Piraten, Sirenen … und die letzten Drachen.
+  ja: 火山の島々と暗礁、晴れない霧。海賊に人魚……そして最後の竜たち。
 - fr: Port-Vérane
+  en: Port-Vérane
+  es: Port-Vérane
+  de: Port-Vérane
+  ja: ポール＝ヴェラーヌ
 - fr: "Un port de pirates bâti sur des épaves : des ponts de cordes, des tavernes, et personne ne pose de questions."
+  en: "A pirate port built on shipwrecks: rope bridges, taverns, and nobody asks questions."
+  es: "Un puerto pirata construido sobre pecios: puentes de cuerda, tabernas, y nadie hace preguntas."
+  de: "Ein Piratenhafen, auf Wracks gebaut: Seilbrücken, Tavernen, und niemand stellt Fragen."
+  ja: 難破船の上に築かれた海賊の港。縄の橋に酒場、そして誰も余計なことは聞かない。
 - fr: Les Quais
+  en: The Docks
+  es: Los Muelles
+  de: Die Kais
+  ja: 波止場
 - fr: Des pontons de bois, des navires de toutes les couleurs, et l'odeur du sel et du goudron.
+  en: Wooden jetties, ships of every colour, and the smell of salt and tar.
+  es: Pontones de madera, barcos de todos los colores y olor a sal y alquitrán.
+  de: Holzstege, Schiffe in allen Farben und der Geruch von Salz und Teer.
+  ja: 木の桟橋、色とりどりの船、潮とタールの匂い。
 - fr: Le Requin Ivre
+  en: The Drunken Shark
+  es: El Tiburón Borracho
+  de: Der Betrunkene Hai
+  ja: 酔いどれ鮫亭
 - fr: Une taverne construite dans la coque d'un galion échoué. Les hamacs tanguent, même à terre.
+  en: A tavern built inside the hull of a stranded galleon. The hammocks sway, even on land.
+  es: Una taberna construida en el casco de un galeón varado. Las hamacas se mecen, incluso en tierra.
+  de: Eine Taverne im Rumpf einer gestrandeten Galeone. Die Hängematten schaukeln, sogar an Land.
+  ja: 座礁したガレオン船の船体を使った酒場。陸の上でもハンモックは揺れる。
 - fr: Marché aux épaves
+  en: Wreck Market
+  es: Mercado de los pecios
+  de: Wrackmarkt
+  ja: 難破船市場
 - fr: "On y vend tout ce que la mer rapporte : des trésors, des armes, et des choses qu'il vaut mieux ne pas toucher."
+  en: "Everything the sea brings in is sold here: treasures, weapons, and things better left untouched."
+  es: "Aquí se vende todo lo que trae el mar: tesoros, armas y cosas que más vale no tocar."
+  de: "Hier wird alles verkauft, was das Meer anschwemmt: Schätze, Waffen und Dinge, die man besser nicht anfasst."
+  ja: 海がもたらすものは何でも売っている。宝、武器、触らないほうがいい物まで。
 - fr: Comptoir de la Guilde (Port-Vérane)
+  en: Guild Office (Port-Vérane)
+  es: Oficina del Gremio (Port-Vérane)
+  de: Gildenkontor (Port-Vérane)
+  ja: ギルド支部（ポール＝ヴェラーヌ）
 - fr: Un comptoir flottant, amarré entre deux navires. Le tableau des contrats est cloué au mât.
+  en: A floating office moored between two ships. The contract board is nailed to the mast.
+  es: Una oficina flotante, amarrada entre dos barcos. El tablón de contratos está clavado al mástil.
+  de: Ein schwimmendes Kontor, zwischen zwei Schiffen vertäut. Das Auftragsbrett ist an den Mast genagelt.
+  ja: 二隻の船の間につながれた水上の支部。依頼の掲示板は帆柱に打ちつけられている。
 - fr: Nid des Wyrms
+  en: The Wyrms' Nest
+  es: Nido de los Wyrms
+  de: Nest der Wyrms
+  ja: ワームの巣
 - fr: Une île volcanique couverte de nids de pierre, où dorment les derniers dragons.
+  en: A volcanic island covered in stone nests, where the last dragons sleep.
+  es: Una isla volcánica cubierta de nidos de piedra, donde duermen los últimos dragones.
+  de: Eine Vulkaninsel voller Steinnester, in denen die letzten Drachen schlafen.
+  ja: 石の巣に覆われ、最後の竜たちが眠る火山島。
 - fr: Phare noyé
+  en: Drowned Lighthouse
+  es: Faro ahogado
+  de: Ertrunkener Leuchtturm
+  ja: 沈んだ灯台
 - fr: Un phare à moitié englouti, dont la lumière s'allume encore certaines nuits. Personne ne sait qui l'allume.
+  en: A half-sunken lighthouse whose light still comes on some nights. Nobody knows who lights it.
+  es: Un faro medio hundido, cuya luz aún se enciende algunas noches. Nadie sabe quién la enciende.
+  de: Ein halb versunkener Leuchtturm, dessen Licht in manchen Nächten noch angeht. Niemand weiß, wer es entzündet.
+  ja: 半ば水没した灯台。今も夜ごと灯がともることがあるが、誰がともすのかは分からない。
 - fr: Récif des sirènes
+  en: Siren Reef
+  es: Arrecife de las sirenas
+  de: Sirenenriff
+  ja: 人魚の礁
 - fr: Des rochers noirs à fleur d'eau, où l'on entend chanter à la tombée du jour.
+  en: Black rocks just above the water, where singing is heard at nightfall.
+  es: Rocas negras a ras de agua, donde se oye cantar al caer la tarde.
+  de: Schwarze Felsen knapp über dem Wasser, von denen bei Einbruch der Dämmerung Gesang erklingt.
+  ja: 水面すれすれの黒い岩場。日暮れになると歌声が聞こえる。
 - fr: Île aux épaves
+  en: Isle of Wrecks
+  es: Isla de los pecios
+  de: Insel der Wracks
+  ja: 難破船の島
 - fr: Une île faite de navires échoués, empilés comme des jouets cassés.
+  en: An island made of stranded ships, piled up like broken toys.
+  es: Una isla hecha de barcos encallados, apilados como juguetes rotos.
+  de: Eine Insel aus gestrandeten Schiffen, aufgetürmt wie zerbrochenes Spielzeug.
+  ja: 座礁した船が、壊れたおもちゃのように積み重なってできた島。
 - fr: Plage noire
+  en: Black Beach
+  es: Playa negra
+  de: Schwarzer Strand
+  ja: 黒い浜
 - fr: Une plage de sable volcanique, chaude sous les pieds, où pondent les tortues de feu.
+  en: A beach of volcanic sand, warm underfoot, where fire turtles lay their eggs.
+  es: Una playa de arena volcánica, cálida bajo los pies, donde desovan las tortugas de fuego.
+  de: Ein Strand aus Vulkansand, warm unter den Füßen, wo die Feuerschildkröten ihre Eier legen.
+  ja: 足の裏に温かい火山砂の浜。炎ガメが卵を産みに来る。

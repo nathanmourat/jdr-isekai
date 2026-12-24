@@ -1,21 +1,97 @@
 # Textes de content/compagnons/ysoria.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Ysoria
+  en: Ysoria
+  es: Ysoria
+  de: Ysoria
+  ja: イゾリア
 - fr: Dragonne de l'Archipel, sous forme humaine
+  en: Dragoness of the Archipelago, in human form
+  es: Dragona del Archipiélago, en forma humana
+  de: Drachin des Archipels in Menschengestalt
+  ja: 人の姿をした、群島の雌竜
 - fr: Majestueuse, directe, ignore tout des coutumes humaines (elle mange avec les mains, dort sur les tas d'or, dit exactement ce qu'elle pense). Adore tout ce qui brille.
+  en: Majestic, direct, knows nothing of human customs (she eats with her hands, sleeps on piles of gold, says exactly what she thinks). Loves anything that shines.
+  es: Majestuosa, directa, lo ignora todo de las costumbres humanas (come con las manos, duerme sobre montones de oro, dice exactamente lo que piensa). Adora todo lo que brilla.
+  de: Majestätisch, direkt, kennt keinerlei menschliche Sitten (sie isst mit den Händen, schläft auf Goldhaufen und sagt genau, was sie denkt). Liebt alles, was glänzt.
+  ja: 威厳があり率直。人間の習慣はまるで知らない（手づかみで食べ、金貨の山で眠り、思ったままを言う）。光るものに目がない。
 - fr: Une des dernières dragonnes. Elle dormait depuis trois siècles au Nid des Wyrms. À son réveil, son œuf avait disparu.
+  en: One of the last dragonesses. She had slept for three centuries in the Wyrms' Nest. When she woke, her egg was gone.
+  es: Una de las últimas dragonas. Dormía desde hacía tres siglos en el Nido de los Wyrms. Al despertar, su huevo había desaparecido.
+  de: Eine der letzten Drachinnen. Drei Jahrhunderte schlief sie im Nest der Wyrms. Als sie erwachte, war ihr Ei verschwunden.
+  ja: 最後の雌竜のひとり。ワームの巣で三百年眠っていた。目覚めると、卵が消えていた。
 - fr: Retrouver son œuf, puis décider si les dragons doivent revenir dans le monde.
+  en: Find her egg, then decide whether dragons should return to the world.
+  es: Encontrar su huevo y luego decidir si los dragones deben volver al mundo.
+  de: Ihr Ei finden und dann entscheiden, ob die Drachen in die Welt zurückkehren sollen.
+  ja: 卵を見つけ、竜が再び世に戻るべきかを決める。
 - fr: « Tu as chassé l'un des miens. Je sens son sang sur toi. Ne me parle plus. »
+  en: “You hunted one of my kind. I smell their blood on you. Do not speak to me again.”
+  es: «Has cazado a uno de los míos. Huelo su sangre en ti. No vuelvas a hablarme.»
+  de: „Du hast einen der Meinen gejagt. Ich rieche sein Blut an dir. Sprich nicht mehr mit mir.“
+  ja: 「我が同族を狩ったな。その血の匂いがする。もう話しかけるな」
 - fr: « Tu as VENDU une écaille de mes ancêtres ? À un marchand ? » Elle crache une petite flamme, très en colère.
+  en: “You SOLD a scale of my ancestors? To a merchant?” She spits a small flame, very angry.
+  es: «¿Has VENDIDO una escama de mis antepasados? ¿A un mercader?» Escupe una llamita, muy enfadada.
+  de: „Du hast eine Schuppe meiner Ahnen VERKAUFT? An einen Händler?“ Sie spuckt eine kleine Flamme, sehr wütend.
+  ja: 「先祖の鱗を、売った？商人に？」彼女は激怒し、小さな炎を吐く。
 - fr: Souffle de braise
+  en: Ember Breath
+  es: Aliento de brasas
+  de: Glutodem
+  ja: 熾火の息吹
 - fr: Elle reprend un instant sa vraie forme et crache un torrent de feu. Une seule fois par combat.
+  en: She takes her true form for a moment and breathes a torrent of fire. Once per combat.
+  es: Recupera un instante su verdadera forma y escupe un torrente de fuego. Una sola vez por combate.
+  de: Sie nimmt kurz ihre wahre Gestalt an und speit einen Feuerstrom. Nur einmal pro Kampf.
+  ja: 一瞬だけ本来の姿に戻り、炎の奔流を吐く。戦闘中一度だけ。
 - fr: Griffes d'écailles
+  en: Scaled Claws
+  es: Garras de escamas
+  de: Schuppenkrallen
+  ja: 鱗の爪
 - fr: Ses mains se couvrent d'écailles dorées le temps d'un coup.
+  en: Her hands are covered in golden scales for the space of one blow.
+  es: Sus manos se cubren de escamas doradas durante un golpe.
+  de: Für einen Schlag überziehen goldene Schuppen ihre Hände.
+  ja: 一撃の間だけ、両手が金の鱗に覆われる。
 - fr: Écailles partagées
+  en: Shared Scales
+  es: Escamas compartidas
+  de: Geteilte Schuppen
+  ja: 分かち合う鱗
 - fr: +6 % de défense pour tout le groupe.
+  en: +6% defence for the whole group.
+  es: +6 % de defensa para todo el grupo.
+  de: +6 % Verteidigung für die ganze Gruppe.
+  ja: パーティー全員の防御＋6％。
 - fr: Fierté draconique
+  en: Draconic Pride
+  es: Orgullo dracónico
+  de: Drachenstolz
+  ja: 竜の誇り
 - fr: +8 % de dégâts pour tout le groupe.
+  en: +8% damage for the whole group.
+  es: +8 % de daño para todo el grupo.
+  de: +8 % Schaden für die ganze Gruppe.
+  ja: パーティー全員のダメージ＋8％。
 - fr: Chaleur du nid
+  en: Warmth of the Nest
+  es: Calor del nido
+  de: Nestwärme
+  ja: 巣のぬくもり
 - fr: Le groupe regagne 2 % de ses PV à chaque tour.
+  en: The group regains 2% of its HP every turn.
+  es: El grupo recupera el 2 % de sus PV cada turno.
+  de: Die Gruppe erhält jede Runde 2 % ihrer LP zurück.
+  ja: パーティーは毎ターンHPの2％を回復する。
 - fr: Vol à deux
+  en: Flight for Two
+  es: Vuelo a dos
+  de: Flug zu zweit
+  ja: 二人の飛翔
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

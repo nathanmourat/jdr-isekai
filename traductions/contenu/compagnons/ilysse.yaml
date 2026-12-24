@@ -1,21 +1,97 @@
 # Textes de content/compagnons/ilysse.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Ilyssë Vaëlnor
+  en: Ilyssë Vaëlnor
+  es: Ilyssë Vaëlnor
+  de: Ilyssë Vaëlnor
+  ja: イリッセ・ヴァエルノール
 - fr: Mage elfe, bannie d'Ithrael
+  en: Elven mage, banished from Ithrael
+  es: Maga elfa, desterrada de Ithrael
+  de: Elfenmagierin, aus Ithrael verbannt
+  ja: イスレールを追放されたエルフの魔術師
 - fr: Érudite, sarcastique, curieuse jusqu'à l'imprudence. Elle compte en siècles et s'ennuie en heures. Les Appelés la fascinent.
+  en: Learned, sarcastic, curious to the point of recklessness. She counts in centuries and gets bored in hours. The Summoned fascinate her.
+  es: Erudita, sarcástica, curiosa hasta la imprudencia. Cuenta en siglos y se aburre en horas. Los Llamados la fascinan.
+  de: Gelehrt, sarkastisch, neugierig bis zum Leichtsinn. Sie zählt in Jahrhunderten und langweilt sich nach Stunden. Die Gerufenen faszinieren sie.
+  ja: 博識で皮肉屋、無謀なほど好奇心が強い。数える単位は世紀、退屈するのは数時間。召喚者に夢中。
 - fr: Bannie d'Ithrael il y a cinquante ans pour avoir étudié la Déchirure, un sujet tabou chez les elfes. Elle vit seule à la lisière de la forêt, avec ses livres.
+  en: Banished from Ithrael fifty years ago for studying the Rending, a taboo subject among elves. She lives alone at the edge of the forest with her books.
+  es: Desterrada de Ithrael hace cincuenta años por estudiar el Desgarro, un tema tabú entre los elfos. Vive sola en la linde del bosque, con sus libros.
+  de: Vor fünfzig Jahren aus Ithrael verbannt, weil sie den Riss erforschte, ein Tabu unter den Elfen. Sie lebt allein mit ihren Büchern am Waldrand.
+  ja: エルフの禁忌である「裂け目」を研究し、五十年前にイスレールを追放された。森の端で本に囲まれ、ひとりで暮らしている。
 - fr: Comprendre — et peut-être réparer — le Voile.
+  en: Understand the Veil — and perhaps mend it.
+  es: Comprender el Velo, y quizá repararlo.
+  de: Den Schleier verstehen – und vielleicht flicken.
+  ja: ヴェールを理解する。そして、できるなら修復する。
 - fr: « Vous avez brûlé des livres. Des LIVRES. Vous ne valez pas mieux que ceux qui m'ont bannie. »
+  en: “You burned books. BOOKS. You are no better than those who banished me.”
+  es: «Has quemado libros. LIBROS. No vales más que quienes me desterraron.»
+  de: „Du hast Bücher verbrannt. BÜCHER. Du bist nicht besser als die, die mich verbannt haben.“
+  ja: 「本を燃やしたのね。本をよ。私を追放した連中と同じだわ」
 - fr: « La forêt se souviendra de ce feu. Moi aussi. »
+  en: “The forest will remember that fire. So will I.”
+  es: «El bosque recordará ese fuego. Yo también.»
+  de: „Der Wald wird sich an dieses Feuer erinnern. Ich auch.“
+  ja: 「森はあの火を忘れない。私もよ」
 - fr: Éclat de Voile
+  en: Shard of the Veil
+  es: Fragmento del Velo
+  de: Schleiersplitter
+  ja: ヴェールの欠片
 - fr: Un éclat de lumière violette, arraché au Voile lui-même.
+  en: A shard of violet light, torn from the Veil itself.
+  es: Un fragmento de luz violeta, arrancado al propio Velo.
+  de: Ein Splitter violetten Lichts, aus dem Schleier selbst gerissen.
+  ja: ヴェールそのものから引きちぎった、紫の光の欠片。
 - fr: Tempête de runes
+  en: Rune Storm
+  es: Tormenta de runas
+  de: Runensturm
+  ja: ルーンの嵐
 - fr: Des runes elfiques explosent sur tous les ennemis.
+  en: Elven runes explode on all enemies.
+  es: Unas runas élficas explotan sobre todos los enemigos.
+  de: Elfenrunen explodieren auf allen Feinden.
+  ja: エルフのルーンが敵全体で爆発する。
 - fr: Savoir des runes
+  en: Rune Lore
+  es: Saber de las runas
+  de: Runenkunde
+  ja: ルーンの知識
 - fr: +6 % de dégâts pour tout le groupe.
+  en: +6% damage for the whole group.
+  es: +6 % de daño para todo el grupo.
+  de: +6 % Schaden für die ganze Gruppe.
+  ja: パーティー全員のダメージ＋6％。
 - fr: Analyse des sceaux
+  en: Seal Analysis
+  es: Análisis de los sellos
+  de: Siegelanalyse
+  ja: 印の解析
 - fr: +6 % de précision pour le groupe.
+  en: +6% accuracy for the group.
+  es: +6 % de precisión para el grupo.
+  de: +6 % Präzision für die Gruppe.
+  ja: パーティーの命中＋6％。
 - fr: Bouclier de runes
+  en: Rune Shield
+  es: Escudo de runas
+  de: Runenschild
+  ja: ルーンの盾
 - fr: +8 % de défense pour tout le groupe.
+  en: +8% defence for the whole group.
+  es: +8 % de defensa para todo el grupo.
+  de: +8 % Verteidigung für die ganze Gruppe.
+  ja: パーティー全員の防御＋8％。
 - fr: Deux mondes, un sort
+  en: Two Worlds, One Spell
+  es: Dos mundos, un hechizo
+  de: Zwei Welten, ein Zauber
+  ja: 二つの世界、ひとつの呪文
 - fr: "Attaque combinée avec son héros : +25 % de dégâts."
+  en: "Combined attack with her hero: +25% damage."
+  es: "Ataque combinado con su héroe: +25 % de daño."
+  de: "Kombinierter Angriff mit ihrem Helden: +25 % Schaden."
+  ja: パートナーのヒーローとの連携攻撃。ダメージ＋25％。

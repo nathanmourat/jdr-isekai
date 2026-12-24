@@ -1,21 +1,97 @@
 # Textes de content/objets/reliques.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Phalange de Saint Aldebrand
+  en: Finger Bone of Saint Aldebrand
+  es: Falange de San Aldebrand
+  de: Fingerknochen des heiligen Aldebrand
+  ja: 聖アルデブランの指の骨
 - fr: Une vraie relique du Premier Appelé, enchâssée dans de l'argent noirci. Elle tient chaud au cœur.
+  en: A true relic of the First Summoned, set in blackened silver. It warms the heart.
+  es: Una auténtica reliquia del Primer Llamado, engastada en plata ennegrecida. Da calor al corazón.
+  de: Eine echte Reliquie des Ersten Gerufenen, in geschwärztes Silber gefasst. Sie wärmt das Herz.
+  ja: 黒ずんだ銀にはめ込まれた、最初の召喚者の本物の聖遺物。心を温めてくれる。
 - fr: "Relique authentique (palier I) : +1 INT, +2 ESP, +8 % de PV max."
+  en: "Authentic relic (tier I): +1 INT, +2 SPI, +8% max HP."
+  es: "Reliquia auténtica (nivel I): +1 INT, +2 ESP, +8 % de PV máx."
+  de: "Echte Reliquie (Stufe I): +1 INT, +2 GEI, +8 % max. LP."
+  ja: 本物の聖遺物（ティアI）：知力+1、精神+2、最大HP+8％。
 - fr: Clou de la Porte d'Aube
+  en: Nail from the Dawn Gate
+  es: Clavo de la Puerta del Alba
+  de: Nagel vom Morgentor
+  ja: 暁の門の釘
 - fr: Un clou de fer forgé, arraché à la Porte d'Aube la nuit où le Mur a tenu. Les ombres s'en écartent.
+  en: A wrought-iron nail, torn from the Dawn Gate the night the Wall held. Shadows shrink from it.
+  es: Un clavo de hierro forjado, arrancado de la Puerta del Alba la noche en que el Muro resistió. Las sombras se apartan de él.
+  de: Ein schmiedeeiserner Nagel, aus dem Morgentor gerissen in der Nacht, als der Wall standhielt. Schatten weichen vor ihm zurück.
+  ja: 壁が持ちこたえた夜、暁の門から引き抜かれた鍛鉄の釘。影はこれを避ける。
 - fr: "Relique authentique (palier I) : +1 FOR, +2 VIT, résistance à l'ombre 12 %."
+  en: "Authentic relic (tier I): +1 STR, +2 VIT, shadow resistance 12%."
+  es: "Reliquia auténtica (nivel I): +1 FUE, +2 VIT, resistencia a la sombra 12 %."
+  de: "Echte Reliquie (Stufe I): +1 STÄ, +2 VIT, Schattenresistenz 12 %."
+  ja: 本物の聖遺物（ティアI）：筋力+1、体力+2、影耐性12％。
 - fr: "Relique authentique (palier II) : +2 INT, +3 ESP, +8 % de PV max."
+  en: "Authentic relic (tier II): +2 INT, +3 SPI, +8% max HP."
+  es: "Reliquia auténtica (nivel II): +2 INT, +3 ESP, +8 % de PV máx."
+  de: "Echte Reliquie (Stufe II): +2 INT, +3 GEI, +8 % max. LP."
+  ja: 本物の聖遺物（ティアII）：知力+2、精神+3、最大HP+8％。
 - fr: "Relique authentique (palier II) : +2 FOR, +3 VIT, résistance à l'ombre 12 %."
+  en: "Authentic relic (tier II): +2 STR, +3 VIT, shadow resistance 12%."
+  es: "Reliquia auténtica (nivel II): +2 FUE, +3 VIT, resistencia a la sombra 12 %."
+  de: "Echte Reliquie (Stufe II): +2 STÄ, +3 VIT, Schattenresistenz 12 %."
+  ja: 本物の聖遺物（ティアII）：筋力+2、体力+3、影耐性12％。
 - fr: "Relique authentique (palier III) : +4 INT, +4 ESP, +8 % de PV max."
+  en: "Authentic relic (tier III): +4 INT, +4 SPI, +8% max HP."
+  es: "Reliquia auténtica (nivel III): +4 INT, +4 ESP, +8 % de PV máx."
+  de: "Echte Reliquie (Stufe III): +4 INT, +4 GEI, +8 % max. LP."
+  ja: 本物の聖遺物（ティアIII）：知力+4、精神+4、最大HP+8％。
 - fr: "Relique authentique (palier III) : +3 FOR, +5 VIT, résistance à l'ombre 12 %."
+  en: "Authentic relic (tier III): +3 STR, +5 VIT, shadow resistance 12%."
+  es: "Reliquia auténtica (nivel III): +3 FUE, +5 VIT, resistencia a la sombra 12 %."
+  de: "Echte Reliquie (Stufe III): +3 STÄ, +5 VIT, Schattenresistenz 12 %."
+  ja: 本物の聖遺物（ティアIII）：筋力+3、体力+5、影耐性12％。
 - fr: "Relique authentique (palier IV) : +5 INT, +5 ESP, +8 % de PV max."
+  en: "Authentic relic (tier IV): +5 INT, +5 SPI, +8% max HP."
+  es: "Reliquia auténtica (nivel IV): +5 INT, +5 ESP, +8 % de PV máx."
+  de: "Echte Reliquie (Stufe IV): +5 INT, +5 GEI, +8 % max. LP."
+  ja: 本物の聖遺物（ティアIV）：知力+5、精神+5、最大HP+8％。
 - fr: "Relique authentique (palier IV) : +4 FOR, +6 VIT, résistance à l'ombre 12 %."
+  en: "Authentic relic (tier IV): +4 STR, +6 VIT, shadow resistance 12%."
+  es: "Reliquia auténtica (nivel IV): +4 FUE, +6 VIT, resistencia a la sombra 12 %."
+  de: "Echte Reliquie (Stufe IV): +4 STÄ, +6 VIT, Schattenresistenz 12 %."
+  ja: 本物の聖遺物（ティアIV）：筋力+4、体力+6、影耐性12％。
 - fr: "Relique authentique (palier V) : +6 INT, +6 ESP, +8 % de PV max."
+  en: "Authentic relic (tier V): +6 INT, +6 SPI, +8% max HP."
+  es: "Reliquia auténtica (nivel V): +6 INT, +6 ESP, +8 % de PV máx."
+  de: "Echte Reliquie (Stufe V): +6 INT, +6 GEI, +8 % max. LP."
+  ja: 本物の聖遺物（ティアV）：知力+6、精神+6、最大HP+8％。
 - fr: "Relique authentique (palier V) : +5 FOR, +7 VIT, résistance à l'ombre 12 %."
+  en: "Authentic relic (tier V): +5 STR, +7 VIT, shadow resistance 12%."
+  es: "Reliquia auténtica (nivel V): +5 FUE, +7 VIT, resistencia a la sombra 12 %."
+  de: "Echte Reliquie (Stufe V): +5 STÄ, +7 VIT, Schattenresistenz 12 %."
+  ja: 本物の聖遺物（ティアV）：筋力+5、体力+7、影耐性12％。
 - fr: "Relique authentique (palier VI) : +7 INT, +8 ESP, +8 % de PV max."
+  en: "Authentic relic (tier VI): +7 INT, +8 SPI, +8% max HP."
+  es: "Reliquia auténtica (nivel VI): +7 INT, +8 ESP, +8 % de PV máx."
+  de: "Echte Reliquie (Stufe VI): +7 INT, +8 GEI, +8 % max. LP."
+  ja: 本物の聖遺物（ティアVI）：知力+7、精神+8、最大HP+8％。
 - fr: "Relique authentique (palier VI) : +6 FOR, +9 VIT, résistance à l'ombre 12 %."
+  en: "Authentic relic (tier VI): +6 STR, +9 VIT, shadow resistance 12%."
+  es: "Reliquia auténtica (nivel VI): +6 FUE, +9 VIT, resistencia a la sombra 12 %."
+  de: "Echte Reliquie (Stufe VI): +6 STÄ, +9 VIT, Schattenresistenz 12 %."
+  ja: 本物の聖遺物（ティアVI）：筋力+6、体力+9、影耐性12％。
 - fr: Larme de Sainte Ysolde
+  en: Tear of Saint Ysolde
+  es: Lágrima de Santa Ysolde
+  de: Träne der heiligen Ysolde
+  ja: 聖イゾルドの涙
 - fr: Une goutte d'eau claire, scellée dans une fiole de cristal. Elle ne s'évapore jamais.
+  en: A drop of clear water, sealed in a crystal vial. It never evaporates.
+  es: Una gota de agua clara, sellada en un frasco de cristal. No se evapora nunca.
+  de: Ein Tropfen klaren Wassers, in einem Kristallfläschchen versiegelt. Er verdunstet nie.
+  ja: 水晶の小瓶に封じられた澄んだ一滴。決して乾かない。
 - fr: "Une seule utilisation. En combat : relève un allié K.O. avec 50 % de ses PV (bouton du sac). Hors combat : rend tous les PV et guérit la blessure (fiche « Personnage »)."
+  en: "Single use. In combat: raises a KO'd ally with 50% of their HP (bag button). Outside combat: restores all HP and heals the injury (“Character” sheet)."
+  es: "Un solo uso. En combate: levanta a un aliado K.O. con el 50 % de sus PV (botón de la bolsa). Fuera de combate: devuelve todos los PV y cura la herida (ficha «Personaje»)."
+  de: "Einmalig. Im Kampf: richtet einen K. o. gegangenen Verbündeten mit 50 % seiner LP wieder auf (Taschenschaltfläche). Außerhalb des Kampfes: stellt alle LP wieder her und heilt die Verletzung (Bogen „Charakter“)."
+  ja: 一度だけ使用可能。戦闘中：戦闘不能の味方をHP50％で復活させる（袋ボタン）。戦闘外：HPを全回復し、負傷を治す（「キャラクター」画面）。
