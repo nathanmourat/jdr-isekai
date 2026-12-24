@@ -1,34 +1,142 @@
 # Textes de content/campagne/saison-1/chapitre-5/quetes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chapitre 5 — La Guerre des Cendres
+  en: Chapter 5 — The War of Ashes
+  es: Capítulo 5 — La Guerra de las Cenizas
+  de: Kapitel 5 — Der Aschenkrieg
+  ja: 第5章 — 灰の戦争
 - fr: La Légion Cendrée va attaquer le Mur d'Aube. Toutes les alliances que vous avez nouées vont être mises à l'épreuve.
+  en: The Ashen Legion is about to attack the Dawnwall. Every alliance you have forged will be put to the test.
+  es: La Legión Cenicienta va a atacar el Muro del Alba. Todas las alianzas que habéis forjado se pondrán a prueba.
+  de: Die Aschenlegion wird den Morgenwall angreifen. Alle Bündnisse, die ihr geschlossen habt, werden auf die Probe gestellt.
+  ja: 灰の軍団が暁の壁に攻めてくる。これまで結んだ同盟のすべてが試される。
 - fr: Se présenter au château de Lysmont pour le conseil de guerre (Germinal 1024).
+  en: Report to Lysmont Castle for the war council (Germinal 1024).
+  es: Presentarse en el castillo de Lysmont para el consejo de guerra (Germinal de 1024).
+  de: Sich zum Kriegsrat im Schloss von Lysmont einfinden (Keimmond 1024).
+  ja: 軍議のためリスモン城へ出向く（1024年芽吹月）。
 - fr: Rejoindre la Maréchale à l'État-major de Fort-Aube.
+  en: Join the Marshal at the Fort-Aube Headquarters.
+  es: Reunirse con la Mariscala en el Estado Mayor de Fort-Aube.
+  de: Die Marschallin im Hauptquartier von Fort-Aube aufsuchen.
+  ja: フォール＝オーブの司令部で元帥と合流する。
 - fr: Défendre le chemin de ronde pendant l'assaut (Floréal 1025).
+  en: Defend the wall walk during the assault (Floreal 1025).
+  es: Defender el camino de ronda durante el asalto (Floreal de 1025).
+  de: Den Wehrgang während des Sturmangriffs verteidigen (Blütenmond 1025).
+  ja: 総攻撃の中、城壁の歩廊を守る（1025年花月）。
 - fr: Passer l'épreuve du rang S à l'Arène de Lysmont (Germinal 1026).
+  en: Take the rank S trial at the Lysmont Arena (Germinal 1026).
+  es: Pasar la prueba del rango S en la Arena de Lysmont (Germinal de 1026).
+  de: Die Prüfung für Rang S in der Arena von Lysmont ablegen (Keimmond 1026).
+  ja: リスモン闘技場でSランクの試練を受ける（1026年芽吹月）。
 - fr: Suivre la piste du chevalier noir jusqu'aux ruines de Valgrane (Ardent 1026).
+  en: Follow the trail of the black knight to the ruins of Valgrane (Ardent 1026).
+  es: Seguir la pista del caballero negro hasta las ruinas de Valgrane (Ardiente de 1026).
+  de: Der Spur des schwarzen Ritters bis zu den Ruinen von Valgrane folgen (Glutmond 1026).
+  ja: 黒騎士を追ってヴァルグランの廃墟へ向かう（1026年灼熱月）。
 - fr: Mener la contre-offensive dans la plaine cendrée (Aurore 1026).
+  en: Lead the counter-offensive on the ashen plain (Aurora 1026).
+  es: Dirigir la contraofensiva en la llanura cenicienta (Aurora de 1026).
+  de: Die Gegenoffensive in der Aschenebene anführen (Morgenrot 1026).
+  ja: 灰の平原で反攻を率いる（1026年曙月）。
 - fr: Chapitre terminé.
   en: Chapter complete.
   es: Capítulo terminado.
   de: Kapitel abgeschlossen.
   ja: 章クリア。
 - fr: La soupe de Mère Brisac
+  en: Mother Brisac's Soup
+  es: La sopa de la Madre Brisac
+  de: Mutter Brisacs Suppe
+  ja: ブリザック母さんのスープ
 - fr: Le convoi de vivres de la Gamelle n'est pas arrivé. Sans soupe, dit Mère Brisac, le Mur tombera avant la Légion.
+  en: The Mess Tin's supply convoy has not arrived. Without soup, says Mother Brisac, the Wall will fall before the Legion does.
+  es: El convoy de víveres de la Escudilla no ha llegado. Sin sopa, dice la Madre Brisac, el Muro caerá antes que la Legión.
+  de: Der Proviantkonvoi des Blechnapfs ist nicht angekommen. Ohne Suppe, sagt Mutter Brisac, fällt der Wall noch vor der Legion.
+  ja: 飯ごう亭の食糧隊が届かない。スープがなければ、軍団より先に壁が落ちる、とブリザック母さんは言う。
 - fr: Écouter Mère Brisac, à la Gamelle.
+  en: Listen to Mother Brisac at the Mess Tin.
+  es: Escuchar a la Madre Brisac, en la Escudilla.
+  de: Mutter Brisac im Blechnapf anhören.
+  ja: 飯ごう亭でブリザック母さんの話を聞く。
 - fr: Retrouver le convoi au village évacué.
+  en: Find the convoy in the evacuated village.
+  es: Encontrar el convoy en el pueblo evacuado.
+  de: Den Konvoi im evakuierten Dorf finden.
+  ja: 避難した村で食糧隊を見つける。
 - fr: Ramener le convoi à la Gamelle.
+  en: Bring the convoy back to the Mess Tin.
+  es: Llevar el convoy a la Escudilla.
+  de: Den Konvoi zum Blechnapf bringen.
+  ja: 食糧隊を飯ごう亭まで連れ帰る。
 - fr: L'armure du premier maréchal
+  en: The First Marshal's Armour
+  es: La armadura del primer mariscal
+  de: Die Rüstung des ersten Marschalls
+  ja: 初代元帥の鎧
 - fr: L'armure du premier maréchal du Mur est restée à Valgrane en 1003. Tolvan jure qu'elle porte chance.
+  en: The armour of the Wall's first marshal was left behind in Valgrane in 1003. Tolvan swears it brings luck.
+  es: La armadura del primer mariscal del Muro se quedó en Valgrane en 1003. Tolvan jura que trae suerte.
+  de: Die Rüstung des ersten Marschalls des Walls blieb 1003 in Valgrane zurück. Tolvan schwört, sie bringe Glück.
+  ja: 壁の初代元帥の鎧は、1003年にヴァルグランへ置き去りにされた。幸運を呼ぶ鎧だと、トルヴァンは言い張る。
 - fr: Écouter Tolvan, à l'Armurerie du Mur.
+  en: Listen to Tolvan at the Wall Armoury.
+  es: Escuchar a Tolvan, en la Armería del Muro.
+  de: Tolvan in der Waffenkammer des Walls anhören.
+  ja: 壁の武具庫でトルヴァンの話を聞く。
 - fr: Chercher l'armure dans les ruines de Valgrane.
+  en: Look for the armour in the ruins of Valgrane.
+  es: Buscar la armadura en las ruinas de Valgrane.
+  de: Die Rüstung in den Ruinen von Valgrane suchen.
+  ja: ヴァルグランの廃墟で鎧を探す。
 - fr: Rapporter l'armure à Tolvan.
+  en: Bring the armour back to Tolvan.
+  es: Llevar la armadura a Tolvan.
+  de: Tolvan die Rüstung bringen.
+  ja: 鎧をトルヴァンに届ける。
 - fr: Un espion à Fort-Aube
+  en: A Spy at Fort-Aube
+  es: Un espía en Fort-Aube
+  de: Ein Spion in Fort-Aube
+  ja: フォール＝オーブの密偵
 - fr: Quelqu'un envoie des signaux lumineux depuis une tour abandonnée du Mur. La Légion sait trop de choses.
+  en: Someone is sending light signals from an abandoned tower on the Wall. The Legion knows too much.
+  es: Alguien envía señales luminosas desde una torre abandonada del Muro. La Legión sabe demasiado.
+  de: Jemand sendet Lichtsignale von einem verlassenen Turm des Walls. Die Legion weiß zu viel.
+  ja: 壁の打ち捨てられた塔から、誰かが光の合図を送っている。軍団は知りすぎている。
 - fr: Écouter la Sergente Valka, au comptoir de la Guilde.
+  en: Listen to Sergeant Valka at the Guild office.
+  es: Escuchar a la sargento Valka, en la oficina del Gremio.
+  de: Feldwebel Valka im Gildenkontor anhören.
+  ja: ギルド支部でヴァルカ軍曹の話を聞く。
 - fr: Surprendre l'espion à la tour de guet abandonnée.
+  en: Surprise the spy at the abandoned watchtower.
+  es: Sorprender al espía en la torre de vigilancia abandonada.
+  de: Den Spion im verlassenen Wachturm überraschen.
+  ja: 打ち捨てられた見張り塔で密偵の不意をつく。
 - fr: Faire votre rapport à Valka.
+  en: Report to Valka.
+  es: Informar a Valka.
+  de: Valka Bericht erstatten.
+  ja: ヴァルカに報告する。
 - fr: La meute de braise
+  en: The Ember Pack
+  es: La jauría de brasa
+  de: Die Glutmeute
+  ja: 熾火の群れ
 - fr: Depuis la chute du Mur, une meute de chiens des enfers rôde autour du camp des alliés et emporte les sentinelles.
+  en: Since the fall of the Wall, a pack of hellhounds has been prowling around the allied camp and carrying off the sentries.
+  es: Desde la caída del Muro, una jauría de perros infernales ronda el campamento de los aliados y se lleva a los centinelas.
+  de: Seit dem Fall des Walls streift eine Meute Höllenhunde um das Lager der Verbündeten und verschleppt die Wachposten.
+  ja: 壁が落ちてから、地獄の猟犬の群れが同盟軍の陣営をうろつき、歩哨をさらっていく。
 - fr: Enquêter au camp des alliés.
+  en: Investigate at the allied camp.
+  es: Investigar en el campamento de los aliados.
+  de: Im Lager der Verbündeten nachforschen.
+  ja: 同盟軍の陣営で調べる。
 - fr: Traquer la meute dans la plaine cendrée.
+  en: Hunt the pack across the ashen plain.
+  es: Rastrear a la jauría en la llanura cenicienta.
+  de: Die Meute in der Aschenebene aufspüren.
+  ja: 灰の平原で群れを追う。

@@ -1,52 +1,252 @@
 # Textes de content/campagne/saison-1/chapitre-5/secondaires.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: La soupe de Mère Brisac
+  en: Mother Brisac's Soup
+  es: La sopa de la Madre Brisac
+  de: Mutter Brisacs Suppe
+  ja: ブリザック母さんのスープ
 - fr: Mère Brisac frappe sa louche contre la marmite vide. « Trois jours. Trois jours que le convoi du village de Hautepierre devait arriver. Des pommes de terre, des oignons, du lard. Sans ça, je fais de la soupe à l'eau chaude. »
+  en: Mother Brisac bangs her ladle against the empty pot. “Three days. Three days the convoy from the village of Hautepierre has been due. Potatoes, onions, bacon. Without that, I'm making hot water soup.”
+  es: La Madre Brisac golpea la olla vacía con el cucharón. «Tres días. Hace tres días que tenía que llegar el convoy del pueblo de Hautepierre. Patatas, cebollas, tocino. Sin eso, hago sopa de agua caliente.»
+  de: Mutter Brisac schlägt mit der Kelle gegen den leeren Topf. „Drei Tage. Seit drei Tagen müsste der Konvoi aus dem Dorf Hautepierre hier sein. Kartoffeln, Zwiebeln, Speck. Ohne das koche ich Suppe aus heißem Wasser.“
+  ja: ブリザック母さんが空の鍋を玉杓子で叩く。「三日だよ。オートピエールの村から食糧隊が着くはずの日から、もう三日。芋に玉ねぎ、燻製肉。あれがなきゃ、お湯のスープしか作れないよ」
 - fr: « Le village a été évacué la semaine dernière. Les charrettes devaient partir les dernières. » Elle baisse la voix. « Les éclaireurs ont vu des diablotins par là-bas. »
+  en: “The village was evacuated last week. The carts were supposed to leave last.” She lowers her voice. “The scouts have seen imps over there.”
+  es: «Evacuaron el pueblo la semana pasada. Las carretas tenían que salir las últimas.» Baja la voz. «Los exploradores han visto diablillos por allí.»
+  de: „Das Dorf wurde letzte Woche evakuiert. Die Karren sollten als Letzte losfahren.“ Sie senkt die Stimme. „Die Späher haben dort Teufelchen gesehen.“
+  ja: 「村の避難は先週さ。荷車は最後に出る手はずだった」声をひそめる。「斥候が、あのあたりで小悪魔を見たって」
 - fr: « Nous ramènerons votre convoi. »
+  en: “We'll bring your convoy back.”
+  es: «Traeremos vuestro convoy.»
+  de: „Wir bringen euren Konvoi zurück.“
+  ja: 「食糧隊を連れて帰ります」
 - fr: « Et si les charretiers ont faim, donnez-leur ça. » Elle vous fourre des quignons de pain dans les poches. « Personne ne se bat le ventre vide. Même pas les charretiers. »
+  en: “And if the carters are hungry, give them this.” She stuffs crusts of bread into your pockets. “Nobody fights on an empty stomach. Not even carters.”
+  es: «Y si los carreteros tienen hambre, dadles esto.» Os llena los bolsillos de mendrugos de pan. «Nadie lucha con el estómago vacío. Ni siquiera los carreteros.»
+  de: „Und wenn die Fuhrleute Hunger haben, gebt ihnen das.“ Sie stopft euch Brotkanten in die Taschen. „Niemand kämpft mit leerem Magen. Nicht mal Fuhrleute.“
+  ja: 「荷車引きが腹を空かせてたら、これをやっとくれ」ポケットにパンの切れ端を詰め込まれる。「空きっ腹じゃ誰も戦えない。荷車引きだって同じさ」
 - fr: Le village évacué
+  en: The Evacuated Village
+  es: El pueblo evacuado
+  de: Das evakuierte Dorf
+  ja: 避難した村
 - fr: Le village est vide. Sur la place, trois charrettes renversées, des pommes de terre partout. Les charretiers sont réfugiés dans le clocher. Autour, des diablotins ricanent en jonglant avec des oignons.
+  en: The village is empty. In the square, three overturned carts, potatoes everywhere. The carters have taken refuge in the bell tower. Around it, imps snigger as they juggle with onions.
+  es: El pueblo está vacío. En la plaza, tres carretas volcadas, patatas por todas partes. Los carreteros se han refugiado en el campanario. Alrededor, unos diablillos ríen con malicia mientras hacen malabares con cebollas.
+  de: Das Dorf ist leer. Auf dem Platz drei umgekippte Karren, überall Kartoffeln. Die Fuhrleute haben sich in den Glockenturm geflüchtet. Ringsum jonglieren kichernde Teufelchen mit Zwiebeln.
+  ja: 村は空っぽだ。広場には横倒しの荷車が三台、芋がそこらじゅうに散らばっている。荷車引きたちは鐘楼に逃げ込んでいた。そのまわりで、小悪魔どもが玉ねぎをお手玉にして、せせら笑っている。
 - fr: Chasser les diablotins.
+  en: Drive off the imps.
+  es: Ahuyentar a los diablillos.
+  de: Die Teufelchen vertreiben.
+  ja: 小悪魔を追い払う。
 - fr: Les diablotins vous repoussent… jusqu'à ce que les charretiers descendent du clocher avec des fourches. À vous tous, vous mettez la nuée en fuite.
+  en: The imps drive you back… until the carters come down from the bell tower with pitchforks. All together, you put the swarm to flight.
+  es: Los diablillos os hacen retroceder… hasta que los carreteros bajan del campanario con horcas. Entre todos, ponéis en fuga a la nube.
+  de: Die Teufelchen drängen euch zurück … bis die Fuhrleute mit Mistgabeln vom Glockenturm herabkommen. Gemeinsam schlagt ihr den Schwarm in die Flucht.
+  ja: 小悪魔に押し返される……が、荷車引きたちが熊手を手に鐘楼から下りてきた。力を合わせ、群れを追い散らす。
 - fr: On relève les charrettes, on ramasse les pommes de terre une à une. Les charretiers rient nerveusement. L'un d'eux pleure un peu. Personne ne se moque de lui.
+  en: You right the carts and pick up the potatoes one by one. The carters laugh nervously. One of them cries a little. Nobody makes fun of him.
+  es: Levantáis las carretas, recogéis las patatas una a una. Los carreteros ríen, nerviosos. Uno de ellos llora un poco. Nadie se burla de él.
+  de: Ihr richtet die Karren auf und sammelt die Kartoffeln einzeln ein. Die Fuhrleute lachen nervös. Einer von ihnen weint ein wenig. Niemand macht sich über ihn lustig.
+  ja: 荷車を起こし、芋をひとつずつ拾う。荷車引きたちは、こわばった笑い声を上げている。一人は少し泣いていた。からかう者はいない。
 - fr: La soupe du soir
+  en: The Evening Soup
+  es: La sopa de la noche
+  de: Die Abendsuppe
+  ja: 夜のスープ
 - fr: Le soir, la Gamelle sent l'oignon et le lard. Mille soldats font la queue, le bol à la main. Mère Brisac vous sert en premier, double portion.
+  en: That evening, the Mess Tin smells of onions and bacon. A thousand soldiers queue up, bowls in hand. Mother Brisac serves you first, a double helping.
+  es: Por la noche, la Escudilla huele a cebolla y a tocino. Mil soldados hacen cola con el cuenco en la mano. La Madre Brisac os sirve los primeros, ración doble.
+  de: Am Abend duftet der Blechnapf nach Zwiebeln und Speck. Tausend Soldaten stehen mit der Schüssel in der Hand an. Mutter Brisac bedient euch zuerst, mit doppelter Portion.
+  ja: その晩、飯ごう亭には玉ねぎと燻製肉の匂いが立ちこめる。千人の兵が椀を手に列を作った。ブリザック母さんは真っ先に、大盛りでよそってくれる。
 - fr: « Vous savez ce qui gagne une guerre ? Pas les épées. La soupe. » Elle vous tend une petite bourse. « Les officiers m'ont donné ça pour vous. Moi, je vous donne une place à ma table pour toujours. »
+  en: “Do you know what wins a war? Not swords. Soup.” She hands you a small purse. “The officers gave me this for you. Me, I'm giving you a place at my table for ever.”
+  es: «¿Sabéis lo que gana una guerra? No las espadas. La sopa.» Os tiende una bolsita. «Los oficiales me han dado esto para vosotros. Yo os doy un sitio en mi mesa para siempre.»
+  de: „Wisst ihr, was einen Krieg gewinnt? Nicht die Schwerter. Die Suppe.“ Sie reicht euch einen kleinen Geldbeutel. „Das haben mir die Offiziere für euch gegeben. Von mir bekommt ihr einen Platz an meinem Tisch, für immer.“
+  ja: 「戦に勝つのに要るもの、知ってるかい？剣じゃない。スープさ」小さな財布を差し出す。「将校たちから、あんたらにって。あたしからは、うちの食卓の席だ。いつまでもね」
 - fr: L'armure du premier maréchal
+  en: The First Marshal's Armour
+  es: La armadura del primer mariscal
+  de: Die Rüstung des ersten Marschalls
+  ja: 初代元帥の鎧
 - fr: Tolvan pose la main sur un mannequin vide, au fond de l'Armurerie. « Ici, il y avait l'armure du premier maréchal du Mur. Six cents ans qu'elle protège ceux qui la portent. Le maréchal de Valgrane l'avait empruntée, en 1003. »
+  en: Tolvan lays his hand on an empty mannequin at the back of the Armoury. “Here stood the armour of the Wall's first marshal. Six hundred years it has protected those who wear it. The marshal of Valgrane borrowed it, in 1003.”
+  es: Tolvan pone la mano en un maniquí vacío, al fondo de la Armería. «Aquí estaba la armadura del primer mariscal del Muro. Seiscientos años protegiendo a quienes la llevan. El mariscal de Valgrane la tomó prestada, en 1003.»
+  de: Tolvan legt die Hand auf eine leere Rüstungspuppe hinten in der Waffenkammer. „Hier stand die Rüstung des ersten Marschalls des Walls. Seit sechshundert Jahren schützt sie ihre Träger. Der Marschall von Valgrane hatte sie sich geliehen, 1003.“
+  ja: トルヴァンが武具庫の奥で、空の鎧掛けに手を置く。「ここに、壁の初代元帥の鎧があった。六百年、着る者を守ってきた鎧だ。1003年に、ヴァルグランの元帥が借りていってな」
 - fr: « Elle est restée là-bas. Dans les ruines. Je suis trop vieux pour aller la chercher, et les jeunes ont peur des ruines. » Il vous regarde par-dessus sa loupe. « Vous n'avez peur de rien, vous, paraît-il. »
+  en: “It stayed there. In the ruins. I'm too old to go and fetch it, and the young ones are afraid of the ruins.” He looks at you over his magnifying glass. “You're not afraid of anything, I hear.”
+  es: «Se quedó allí. En las ruinas. Soy demasiado viejo para ir a buscarla, y a los jóvenes les dan miedo las ruinas.» Os mira por encima de su lupa. «Vosotros no le tenéis miedo a nada, según dicen.»
+  de: „Sie ist dort geblieben. In den Ruinen. Ich bin zu alt, um sie zu holen, und die Jungen fürchten sich vor den Ruinen.“ Er sieht euch über seine Lupe hinweg an. „Ihr fürchtet euch ja vor nichts, heißt es.“
+  ja: 「それきり、廃墟に置き去りだ。取りに行くには、わしは年を取りすぎた。若い連中は廃墟を怖がる」拡大鏡越しにこちらを見る。「怖いものなしだそうだな、あんたらは」
 - fr: « Nous irons à Valgrane. »
+  en: “We'll go to Valgrane.”
+  es: «Iremos a Valgrane.»
+  de: „Wir gehen nach Valgrane.“
+  ja: 「ヴァルグランへ行きます」
 - fr: Les ruines de Valgrane
+  en: The Ruins of Valgrane
+  es: Las ruinas de Valgrane
+  de: Die Ruinen von Valgrane
+  ja: ヴァルグランの廃墟
 - fr: Dans la caserne effondrée de Valgrane, l'armure est là, debout sur son mannequin, comme si elle montait la garde depuis vingt ans. Autour d'elle, des gelées de cendre violette se sont installées.
+  en: In the collapsed barracks of Valgrane, the armour is there, standing on its mannequin, as if it had been on guard for twenty years. Around it, violet ash jellies have settled in.
+  es: En el cuartel derrumbado de Valgrane, la armadura está allí, de pie en su maniquí, como si llevara veinte años montando guardia. A su alrededor se han instalado unas gelatinas de ceniza violeta.
+  de: In der eingestürzten Kaserne von Valgrane steht die Rüstung auf ihrer Puppe, als hielte sie seit zwanzig Jahren Wache. Um sie herum haben sich violette Ascheglibber eingenistet.
+  ja: 崩れたヴァルグランの兵舎に、鎧はあった。二十年間ずっと見張りに立っていたかのように、鎧掛けの上に立っている。そのまわりに、紫の灰のゼリーが棲みついていた。
 - fr: Aveline s'arrête net devant la porte nord, à moitié écroulée. « C'est ici que mon père a tenu. » Elle pose la main sur la pierre. Puis elle dégaine. « Allons chercher cette armure. »
+  en: Aveline stops dead before the half-collapsed north gate. “This is where my father held.” She lays her hand on the stone. Then she draws her sword. “Let's go and get that armour.”
+  es: Aveline se detiene en seco ante la puerta norte, medio derruida. «Aquí es donde resistió mi padre.» Pone la mano en la piedra. Luego desenvaina. «Vamos a buscar esa armadura.»
+  de: Aveline bleibt abrupt vor dem halb eingestürzten Nordtor stehen. „Hier hat mein Vater standgehalten.“ Sie legt die Hand auf den Stein. Dann zieht sie ihr Schwert. „Holen wir diese Rüstung.“
+  ja: 半ば崩れた北門の前で、アヴリーヌがぴたりと足を止める。「ここだ。父が守り抜いたのは」石に手を触れ、それから剣を抜いた。「行こう。あの鎧を取り戻す」
 - fr: Nettoyer la caserne.
+  en: Clear out the barracks.
+  es: Limpiar el cuartel.
+  de: Die Kaserne säubern.
+  ja: 兵舎を片づける。
 - fr: Les gelées vous chassent de la caserne. Mais l'une d'elles a renversé le mannequin, et l'armure a roulé jusqu'à la porte. Vous la traînez dehors.
+  en: The jellies drive you out of the barracks. But one of them has knocked over the mannequin, and the armour has rolled to the door. You drag it outside.
+  es: Las gelatinas os echan del cuartel. Pero una de ellas ha volcado el maniquí, y la armadura ha rodado hasta la puerta. La sacáis a rastras.
+  de: Die Glibber vertreiben euch aus der Kaserne. Doch einer hat die Rüstungspuppe umgeworfen, und die Rüstung ist bis zur Tür gerollt. Ihr schleift sie hinaus.
+  ja: ゼリーに兵舎から追い出される。だが一匹が鎧掛けを倒し、鎧は戸口まで転がってきていた。引きずって外へ出す。
 - fr: "L'armure est bosselée, noircie, mais intacte. Sous le plastron, quelqu'un a gravé au couteau : « Gauvain de Castelroc a tenu la porte. Que personne ne l'oublie. »"
+  en: "The armour is dented, blackened, but intact. Under the breastplate, someone has carved with a knife: “Gauvain de Castelroc held the gate. Let no one forget it.”"
+  es: "La armadura está abollada, ennegrecida, pero intacta. Bajo el peto, alguien grabó a cuchillo: «Gauvain de Castelroc defendió la puerta. Que nadie lo olvide.»"
+  de: "Die Rüstung ist verbeult und geschwärzt, aber heil. Unter dem Brustpanzer hat jemand mit dem Messer eingeritzt: „Gauvain de Castelroc hat das Tor gehalten. Niemand soll es vergessen.“"
+  ja: 鎧はへこみ、黒ずんでいるが、壊れてはいない。胸当ての裏に、誰かが小刀で刻んでいた。「ゴーヴァン・ド・カステルロック、門を守り抜く。誰も忘れるな」
 - fr: Aveline lit l'inscription trois fois. Elle ne dit rien. Elle la recopie dans son carnet, très lentement.
+  en: Aveline reads the inscription three times. She says nothing. She copies it into her notebook, very slowly.
+  es: Aveline lee la inscripción tres veces. No dice nada. La copia en su cuaderno, muy despacio.
+  de: Aveline liest die Inschrift dreimal. Sie sagt nichts. Sie schreibt sie ganz langsam in ihr Notizbuch ab.
+  ja: アヴリーヌはその文字を三度読んだ。何も言わない。手帳に、ゆっくりと、ゆっくりと書き写した。
 - fr: Le retour de l'armure
+  en: The Return of the Armour
+  es: El regreso de la armadura
+  de: Die Rückkehr der Rüstung
+  ja: 鎧の帰還
 - fr: Tolvan pose l'armure sur son mannequin et recule de trois pas. Il retire sa loupe. Il a les yeux mouillés. « Bienvenue chez toi, vieille amie. »
+  en: Tolvan sets the armour on its mannequin and takes three steps back. He removes his magnifying glass. His eyes are wet. “Welcome home, old friend.”
+  es: Tolvan coloca la armadura en su maniquí y retrocede tres pasos. Se quita la lupa. Tiene los ojos húmedos. «Bienvenida a casa, vieja amiga.»
+  de: Tolvan setzt die Rüstung auf ihre Puppe und tritt drei Schritte zurück. Er nimmt seine Lupe ab. Seine Augen sind feucht. „Willkommen zu Hause, alte Freundin.“
+  ja: トルヴァンは鎧を鎧掛けに据え、三歩下がる。拡大鏡を外した目が、潤んでいた。「おかえり、古き友よ」
 - fr: « Elle sera portée par le prochain maréchal du Mur. Et vous, prenez ce que vous voulez dans mon arrière-boutique. Enfin… pas tout. »
+  en: “It will be worn by the next marshal of the Wall. As for you, take whatever you like from my back room. Well… not everything.”
+  es: «La llevará el próximo mariscal del Muro. Y vosotros, coged lo que queráis de mi trastienda. Bueno… no todo.»
+  de: „Der nächste Marschall des Walls wird sie tragen. Und ihr nehmt euch aus meinem Hinterzimmer, was ihr wollt. Na ja … nicht alles.“
+  ja: 「次の壁の元帥が着ることになる。あんたらは、奥の部屋から好きなものを持っていけ。いや……全部じゃないぞ」
 - fr: Un espion à Fort-Aube
+  en: A Spy at Fort-Aube
+  es: Un espía en Fort-Aube
+  de: Ein Spion in Fort-Aube
+  ja: フォール＝オーブの密偵
 - fr: La Sergente Valka ferme la toile de la tente derrière vous. « Trois fois, la Légion a attaqué là où nos troupes venaient de partir. Trois fois. Quelqu'un les renseigne. »
+  en: Sergeant Valka closes the tent flap behind you. “Three times, the Legion attacked just where our troops had left. Three times. Someone is feeding them information.”
+  es: La sargento Valka cierra la lona de la tienda detrás de vosotros. «Tres veces, la Legión ha atacado justo donde nuestras tropas acababan de marcharse. Tres veces. Alguien los informa.»
+  de: Feldwebel Valka zieht die Zeltplane hinter euch zu. „Dreimal hat die Legion genau dort angegriffen, wo unsere Truppen gerade abgezogen waren. Dreimal. Jemand gibt ihnen Informationen.“
+  ja: ヴァルカ軍曹が、入ってきた天幕の垂れ幕を閉じる。「三度だ。こっちの部隊が離れた直後の場所を、軍団は三度も襲ってきた。誰かが情報を流してる」
 - fr: « Une sentinelle a vu des signaux lumineux, la nuit, depuis la vieille tour de guet de l'est. Une tour vide depuis dix ans. Allez voir. Discrètement. »
+  en: “A sentry saw light signals at night, from the old eastern watchtower. A tower that's been empty for ten years. Go and look. Discreetly.”
+  es: «Un centinela ha visto señales luminosas, de noche, desde la vieja torre de vigilancia del este. Una torre vacía desde hace diez años. Id a ver. Con discreción.»
+  de: „Eine Wache hat nachts Lichtsignale gesehen, vom alten Wachturm im Osten. Der Turm steht seit zehn Jahren leer. Seht nach. Unauffällig.“
+  ja: 「歩哨が夜中に光の合図を見た。東の古い見張り塔からだ。十年も前から空の塔だぞ。見てこい。こっそりとな」
 - fr: « Nous y serons cette nuit. »
+  en: “We'll be there tonight.”
+  es: «Estaremos allí esta noche.»
+  de: „Wir sind heute Nacht dort.“
+  ja: 「今夜、行ってみます」
 - fr: La tour de guet
+  en: The Watchtower
+  es: La torre de vigilancia
+  de: Der Wachturm
+  ja: 見張り塔
 - fr: Minuit. En haut de la tour abandonnée, un homme en manteau de marchand agite une lanterne vers le nord. En bas, une patrouille de la Légion attend sa réponse.
+  en: Midnight. At the top of the abandoned tower, a man in a merchant's coat is waving a lantern towards the north. Below, a Legion patrol awaits his answer.
+  es: Medianoche. En lo alto de la torre abandonada, un hombre con abrigo de mercader agita una linterna hacia el norte. Abajo, una patrulla de la Legión espera su respuesta.
+  de: Mitternacht. Oben auf dem verlassenen Turm schwenkt ein Mann im Händlermantel eine Laterne nach Norden. Unten wartet eine Patrouille der Legion auf seine Antwort.
+  ja: 真夜中。打ち捨てられた塔の上で、商人の外套を着た男が北へ向かって灯りを振っている。下では、軍団の巡回兵が返事を待っていた。
 - fr: Monter en silence et l'arrêter. (Agilité, difficulté 31)
+  en: Climb up silently and arrest him. (Agility, difficulty 31)
+  es: Subir en silencio y detenerlo. (Agilidad, dificultad 31)
+  de: Lautlos hinaufsteigen und ihn festnehmen. (Geschick, Schwierigkeit 31)
+  ja: 音を立てずに登り、取り押さえる。（敏捷、難易度31）
 - fr: S'occuper d'abord de la patrouille.
+  en: Deal with the patrol first.
+  es: Ocuparse primero de la patrulla.
+  de: Sich zuerst um die Patrouille kümmern.
+  ja: まず巡回兵を片づける。
 - fr: La patrouille vous repousse et s'enfuit vers le nord. Mais l'espion, lui, a glissé dans l'escalier en voulant fuir. Il est là, la cheville tordue.
+  en: The patrol drives you back and flees north. But the spy slipped on the stairs while trying to escape. There he is, with a twisted ankle.
+  es: La patrulla os rechaza y huye hacia el norte. Pero el espía ha resbalado en la escalera al intentar escapar. Ahí está, con el tobillo torcido.
+  de: Die Patrouille schlägt euch zurück und flieht nach Norden. Doch der Spion ist beim Fluchtversuch auf der Treppe ausgerutscht. Da liegt er, mit verstauchtem Knöchel.
+  ja: 巡回兵に押し返され、北へ逃げられた。だが密偵のほうは、逃げようとして階段で足を滑らせていた。足首をひねって、そこに座り込んでいる。
 - fr: L'espion tremble. Dans sa poche, une lettre chiffrée et une bourse pleine de pièces d'obsidienne. Sur sa bague, le sceau de la Concorde de Qarzim.
+  en: The spy is trembling. In his pocket, a coded letter and a purse full of obsidian coins. On his ring, the seal of the Concord of Qarzim.
+  es: El espía tiembla. En su bolsillo, una carta cifrada y una bolsa llena de monedas de obsidiana. En su anillo, el sello de la Concordia de Qarzim.
+  de: Der Spion zittert. In seiner Tasche ein verschlüsselter Brief und ein Beutel voller Obsidianmünzen. Auf seinem Ring das Siegel der Konkordia von Qarzim.
+  ja: 密偵は震えていた。懐には暗号の手紙と、黒曜石の貨幣が詰まった財布。指輪には、カルジムの協和会の印がある。
 - fr: Nadja lui prend la bague, la retourne entre ses doigts. « Bonsoir, cousin. » Elle sourit. « Tu vas beaucoup m'aider. »
+  en: Nadja takes the ring from him and turns it between her fingers. “Good evening, cousin.” She smiles. “You are going to help me a great deal.”
+  es: Nadja le quita el anillo y le da vueltas entre los dedos. «Buenas noches, primo.» Sonríe. «Vas a ayudarme mucho.»
+  de: Nadja nimmt ihm den Ring ab und dreht ihn zwischen den Fingern. „Guten Abend, Vetter.“ Sie lächelt. „Du wirst mir eine große Hilfe sein.“
+  ja: ナジャが指輪を抜き取り、指の間で回す。「こんばんは、いとこさん」微笑む。「たっぷり協力してもらうわよ」
 - fr: Le rapport
+  en: The Report
+  es: El informe
+  de: Der Bericht
+  ja: 報告
 - fr: Valka lit la lettre déchiffrée, et ses oreilles se couchent. « La Concorde vend nos positions à la Légion. Contre de l'obsidienne. » Elle froisse la lettre. « Les marchands. Toujours les marchands. »
+  en: Valka reads the deciphered letter, and her ears flatten. “The Concord is selling our positions to the Legion. For obsidian.” She crumples the letter. “Merchants. Always the merchants.”
+  es: Valka lee la carta descifrada, y se le agachan las orejas. «La Concordia vende nuestras posiciones a la Legión. A cambio de obsidiana.» Arruga la carta. «Los mercaderes. Siempre los mercaderes.»
+  de: Valka liest den entschlüsselten Brief, und ihre Ohren legen sich an. „Die Konkordia verkauft unsere Stellungen an die Legion. Gegen Obsidian.“ Sie zerknüllt den Brief. „Händler. Immer die Händler.“
+  ja: 解読された手紙を読み、ヴァルカの耳が伏せる。「協和会が、こっちの配置を軍団に売ってやがる。黒曜石と引き換えにな」手紙を握りつぶす。「商人か。いつだって商人だ」
 - fr: « Bon travail. La Guilde s'en souviendra. Moi aussi. »
+  en: “Good work. The Guild will remember this. So will I.”
+  es: «Buen trabajo. El Gremio lo recordará. Yo también.»
+  de: „Gute Arbeit. Die Gilde wird sich daran erinnern. Ich auch.“
+  ja: 「よくやった。ギルドは忘れない。私もだ」
 - fr: La meute de braise
+  en: The Ember Pack
+  es: La jauría de brasa
+  de: Die Glutmeute
+  ja: 熾火の群れ
 - fr: Au camp des alliés, une sentinelle naine montre des traces de pattes brûlées dans la boue. « Trois sentinelles en une semaine. On n'entend rien. On trouve juste… des traces fumantes. »
+  en: At the allied camp, a dwarven sentry points out scorched paw prints in the mud. “Three sentries in a week. You don't hear a thing. You just find… smoking tracks.”
+  es: En el campamento de los aliados, un centinela enano señala unas huellas de patas quemadas en el barro. «Tres centinelas en una semana. No se oye nada. Solo se encuentran… huellas humeantes.»
+  de: Im Lager der Verbündeten zeigt ein Zwergenposten auf verbrannte Pfotenabdrücke im Schlamm. „Drei Wachen in einer Woche. Man hört nichts. Man findet nur … rauchende Spuren.“
+  ja: 同盟軍の陣営で、ドワーフの歩哨が泥に残る焦げた足跡を指さす。「一週間で歩哨が三人だ。音はしねえ。残ってるのは……煙の立つ足跡だけさ」
 - fr: "Un vieil archer elfe, plus loin : « Des chiens des enfers. Ils chassent en meute, la nuit. Il faut les traquer jusque dans la plaine, ou ils reviendront. »"
+  en: "An old elven archer, further off: “Hellhounds. They hunt in packs, at night. You have to track them right into the plain, or they'll be back.”"
+  es: "Un viejo arquero elfo, más allá: «Perros infernales. Cazan en jauría, de noche. Hay que rastrearlos hasta la llanura, o volverán.»"
+  de: "Ein alter Elfenschütze etwas weiter: „Höllenhunde. Sie jagen nachts im Rudel. Man muss sie bis in die Ebene verfolgen, sonst kommen sie wieder.“"
+  ja: 少し離れたところで、老いたエルフの弓兵が言う。「地獄の猟犬だ。夜、群れで狩りをする。平原まで追い詰めねば、また来るぞ」
 - fr: Partir sur les traces de la meute.
+  en: Follow the tracks of the pack.
+  es: Seguir las huellas de la jauría.
+  de: Den Spuren der Meute folgen.
+  ja: 群れの足跡を追う。
 - fr: La chasse dans la plaine
+  en: The Hunt on the Plain
+  es: La caza en la llanura
+  de: Die Jagd in der Ebene
+  ja: 平原の狩り
 - fr: Dans la plaine cendrée, les traces mènent à un vieux cratère. Des yeux de braise s'allument dans le noir. La meute vous attendait.
+  en: On the ashen plain, the tracks lead to an old crater. Ember eyes light up in the dark. The pack was waiting for you.
+  es: En la llanura cenicienta, las huellas llevan a un viejo cráter. Unos ojos de brasa se encienden en la oscuridad. La jauría os esperaba.
+  de: In der Aschenebene führen die Spuren zu einem alten Krater. Glutaugen leuchten im Dunkeln auf. Die Meute hat euch erwartet.
+  ja: 灰の平原で、足跡は古い窪地へ続いていた。闇の中に熾火の目がともる。群れは、待ち伏せていたのだ。
 - fr: Affronter la meute.
+  en: Face the pack.
+  es: Enfrentarse a la jauría.
+  de: Sich der Meute stellen.
+  ja: 群れに立ち向かう。
 - fr: Les chiens vous renversent… mais un hurlement de loup répond aux leurs, puis dix. Les guerriers Lunecroc du camp vous ont suivis. La meute s'enfuit pour de bon.
+  en: The hounds knock you down… but a wolf's howl answers theirs, then ten. The Mooncrest warriors from the camp have followed you. The pack flees for good.
+  es: Los perros os derriban… pero un aullido de lobo responde a los suyos, y luego diez. Los guerreros Colmillo de Luna del campamento os han seguido. La jauría huye para siempre.
+  de: Die Hunde werfen euch um … doch ein Wolfsgeheul antwortet dem ihren, dann zehn. Die Krieger der Mondzahns aus dem Lager sind euch gefolgt. Die Meute flieht endgültig.
+  ja: 猟犬に押し倒される……が、その遠吠えに狼の遠吠えが応えた。ひとつ、そして十。陣営のルヌクロ族の戦士たちが後を追ってきていたのだ。群れは二度と戻らなかった。
 - fr: "Au cratère, sous des cendres chaudes, les sentinelles disparues : vivantes, attachées, à moitié mortes de soif. Les chiens les gardaient pour plus tard."
+  en: "In the crater, under warm ashes, the missing sentries: alive, bound, half dead of thirst. The hounds were saving them for later."
+  es: "En el cráter, bajo cenizas calientes, los centinelas desaparecidos: vivos, atados, medio muertos de sed. Los perros los guardaban para más tarde."
+  de: "Im Krater, unter warmer Asche, die verschwundenen Wachen: am Leben, gefesselt, halb verdurstet. Die Hunde hatten sie sich für später aufgehoben."
+  ja: 窪地の温かい灰の下に、行方知れずの歩哨たちがいた。縛られ、渇きで死にかけていたが、生きている。猟犬は、後の楽しみに取っておいたのだ。

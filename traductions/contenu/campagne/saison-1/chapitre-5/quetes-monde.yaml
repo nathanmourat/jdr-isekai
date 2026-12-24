@@ -1,26 +1,122 @@
 # Textes de content/campagne/saison-1/chapitre-5/quetes-monde.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: L'hôpital de la Gamelle
+  en: The Mess Tin Hospital
+  es: El hospital de la Escudilla
+  de: Das Lazarett im Blechnapf
+  ja: 飯ごう亭の救護所
 - fr: Depuis la chute du Mur, la cantine de Mère Brisac est devenue un hôpital. Il n'y a plus de bandages, plus d'onguents, et chaque nuit amène de nouveaux blessés.
+  en: Since the fall of the Wall, Mother Brisac's canteen has become a hospital. There are no more bandages, no more ointments, and every night brings new wounded.
+  es: Desde la caída del Muro, la cantina de la Madre Brisac se ha convertido en un hospital. Ya no quedan vendas ni ungüentos, y cada noche trae nuevos heridos.
+  de: Seit dem Fall des Walls ist Mutter Brisacs Kantine ein Lazarett. Es gibt keine Verbände mehr, keine Salben, und jede Nacht bringt neue Verwundete.
+  ja: 壁が落ちてから、ブリザック母さんの食堂は救護所になった。包帯も軟膏も尽き、夜ごとに新たな負傷者が運び込まれる。
 - fr: Écouter Mère Brisac, à la Gamelle.
+  en: Listen to Mother Brisac at the Mess Tin.
+  es: Escuchar a la Madre Brisac, en la Escudilla.
+  de: Mutter Brisac im Blechnapf anhören.
+  ja: 飯ごう亭でブリザック母さんの話を聞く。
 - fr: Fouiller l'apothicairerie du village évacué.
+  en: Search the apothecary's shop in the evacuated village.
+  es: Registrar la botica del pueblo evacuado.
+  de: Die Apotheke im evakuierten Dorf durchsuchen.
+  ja: 避難した村の薬屋を調べる。
 - fr: Rapporter les remèdes à Mère Brisac.
+  en: Bring the remedies back to Mother Brisac.
+  es: Llevar los remedios a la Madre Brisac.
+  de: Mutter Brisac die Heilmittel bringen.
+  ja: 薬をブリザック母さんに届ける。
 - fr: "L'hôpital de la Gamelle : les blessés"
+  en: "The Mess Tin Hospital: The Wounded"
+  es: "El hospital de la Escudilla: los heridos"
+  de: "Das Lazarett im Blechnapf: Die Verwundeten"
+  ja: 飯ごう亭の救護所：負傷者
 - fr: Les tables de la cantine ont été poussées contre les murs. Des blessés partout, des soldats, des fermiers, deux enfants. Mère Brisac a remplacé sa louche par des ciseaux. « Les chirurgiens sont au rempart. Ici, c'est moi, et ce que j'ai. C'est-à-dire plus rien. »
+  en: "The canteen tables have been pushed against the walls. Wounded everywhere: soldiers, farmers, two children. Mother Brisac has swapped her ladle for scissors. “The surgeons are on the rampart. Here, there's me, and what I have. Which is to say, nothing left.”"
+  es: Las mesas de la cantina están arrimadas a las paredes. Heridos por todas partes, soldados, granjeros, dos niños. La Madre Brisac ha cambiado el cucharón por unas tijeras. «Los cirujanos están en la muralla. Aquí estoy yo, y lo que tengo. Es decir, ya nada.»
+  de: "Die Kantinentische sind an die Wände geschoben. Überall Verwundete: Soldaten, Bauern, zwei Kinder. Mutter Brisac hat ihre Kelle gegen eine Schere getauscht. „Die Feldschere sind auf dem Wall. Hier bin ich und das, was ich habe. Also nichts mehr.“"
+  ja: 食堂の卓は壁際に寄せられ、どこもかしこも負傷者だらけだ。兵士、農夫、子どもが二人。ブリザック母さんは玉杓子を鋏に持ち替えている。「医者は城壁に出払ってる。ここにはあたしと、手持ちの品だけさ。つまり、もう何もないってことだよ」
 - fr: « L'apothicaire du village a été évacué sans ses réserves. Des onguents, des bandes, de l'eau-de-vie de soin. Mais les chiens des Cendres rôdent dans les rues vides. »
+  en: “The village apothecary was evacuated without his supplies. Ointments, bandages, healing spirits. But the hounds of the Ashes prowl the empty streets.”
+  es: «Al boticario del pueblo lo evacuaron sin sus reservas. Ungüentos, vendas, aguardiente medicinal. Pero los perros de las Cenizas rondan por las calles vacías.»
+  de: „Der Apotheker des Dorfs wurde ohne seine Vorräte evakuiert. Salben, Binden, Heilbranntwein. Aber die Hunde der Asche streifen durch die leeren Straßen.“
+  ja: 「村の薬屋は、在庫を置いたまま避難しちまった。軟膏に包帯、薬用の蒸留酒。でもね、空っぽの通りを灰の犬がうろついてるんだよ」
 - fr: « On va chercher les remèdes. »
+  en: “We'll go and get the remedies.”
+  es: «Vamos a buscar los remedios.»
+  de: „Wir holen die Heilmittel.“
+  ja: 「薬を取ってきます」
 - fr: "« Faites vite. Et revenez entiers : je n'ai plus de lit. »"
+  en: "“Be quick. And come back in one piece: I've no beds left.”"
+  es: "«Daos prisa. Y volved enteros: no me quedan camas.»"
+  de: "„Beeilt euch. Und kommt heil zurück: Ich habe kein Bett mehr frei.“"
+  ja: 「急いどくれ。それと、無傷で帰っておいで。空いてる寝床はないんだからね」
 - fr: "L'hôpital de la Gamelle : le village évacué"
+  en: "The Mess Tin Hospital: The Evacuated Village"
+  es: "El hospital de la Escudilla: el pueblo evacuado"
+  de: "Das Lazarett im Blechnapf: Das evakuierte Dorf"
+  ja: 飯ごう亭の救護所：避難した村
 - fr: "Le village est intact, ce qui le rend plus sinistre encore : du linge sèche toujours aux fenêtres. Devant l'apothicairerie, deux chiens des enfers grattent la porte, attirés par l'odeur des herbes."
+  en: "The village is intact, which makes it all the more sinister: laundry is still drying at the windows. In front of the apothecary's shop, two hellhounds scratch at the door, drawn by the smell of herbs."
+  es: "El pueblo está intacto, lo que lo hace aún más siniestro: todavía hay ropa secándose en las ventanas. Ante la botica, dos perros infernales arañan la puerta, atraídos por el olor de las hierbas."
+  de: "Das Dorf ist unversehrt, was es noch unheimlicher macht: An den Fenstern trocknet noch Wäsche. Vor der Apotheke kratzen zwei Höllenhunde an der Tür, vom Geruch der Kräuter angelockt."
+  ja: 村は無傷で、それがかえって不気味だ。窓辺には今も洗濯物が干してある。薬草の匂いに引かれて、二頭の地獄の猟犬が薬屋の戸を引っかいていた。
 - fr: Les chiens finissent par s'enfuir, blessés, mais ils ont eu le temps de renverser une partie des étagères.
+  en: The hounds finally flee, wounded, but not before knocking over some of the shelves.
+  es: Los perros acaban huyendo, heridos, pero han tenido tiempo de volcar parte de los estantes.
+  de: Schließlich fliehen die Hunde verwundet, doch sie haben vorher noch einen Teil der Regale umgeworfen.
+  ja: 猟犬は手負いで逃げていったが、棚の一部は倒されてしまった。
 - fr: Dans la cave, des caisses d'onguents, des rouleaux de bandes, quelques flacons d'eau-de-vie de soin. C'est beaucoup. Ce n'est pas assez pour tout le monde.
+  en: In the cellar, crates of ointment, rolls of bandages, a few flasks of healing spirits. It is a lot. It is not enough for everyone.
+  es: En la bodega, cajas de ungüentos, rollos de vendas, algunos frascos de aguardiente medicinal. Es mucho. No es suficiente para todos.
+  de: Im Keller Kisten mit Salben, Rollen mit Binden, ein paar Fläschchen Heilbranntwein. Es ist viel. Es reicht nicht für alle.
+  ja: 地下室には、軟膏の箱、巻いた包帯、薬用蒸留酒の小瓶がいくつか。ずいぶんある。だが、全員には足りない。
 - fr: "L'hôpital de la Gamelle : le triage"
+  en: "The Mess Tin Hospital: The Triage"
+  es: "El hospital de la Escudilla: el triaje"
+  de: "Das Lazarett im Blechnapf: Die Auswahl"
+  ja: 飯ごう亭の救護所：選別
 - fr: Mère Brisac compte les flacons deux fois. Puis elle vous regarde, et pour la première fois, elle a l'air vieille. « Il y en a pour la moitié. La Maréchale veut ses soldats sur le rempart demain. Les familles du village veulent leurs enfants vivants. Moi, je ne choisis pas. Pas cette fois. Choisissez, vous. »
+  en: Mother Brisac counts the flasks twice. Then she looks at you and, for the first time, she looks old. “There's enough for half. The Marshal wants her soldiers on the rampart tomorrow. The village families want their children alive. I'm not choosing. Not this time. You choose.”
+  es: La Madre Brisac cuenta los frascos dos veces. Luego os mira y, por primera vez, parece vieja. «Hay para la mitad. La Mariscala quiere a sus soldados en la muralla mañana. Las familias del pueblo quieren vivos a sus hijos. Yo no elijo. Esta vez no. Elegid vosotros.»
+  de: Mutter Brisac zählt die Fläschchen zweimal. Dann sieht sie euch an, und zum ersten Mal wirkt sie alt. „Es reicht für die Hälfte. Die Marschallin will ihre Soldaten morgen auf dem Wall. Die Familien aus dem Dorf wollen ihre Kinder lebend. Ich wähle nicht. Diesmal nicht. Wählt ihr.“
+  ja: ブリザック母さんは小瓶を二度数え、こちらを見た。初めて、老けて見えた。「足りるのは半分だよ。元帥は明日、兵を城壁に戻したがってる。村の家族は、子どもを死なせたくない。あたしは選ばない。今度ばかりはね。あんたたちが選んどくれ」
 - fr: "Les soldats d'abord : sans eux, le fort tombe, et tout le monde avec."
+  en: "The soldiers first: without them, the fort falls, and everyone with it."
+  es: "Primero los soldados: sin ellos, el fuerte cae, y todos con él."
+  de: "Zuerst die Soldaten: Ohne sie fällt das Fort, und alle mit ihm."
+  ja: まず兵士を。彼らがいなければ砦は落ち、皆も道連れだ。
 - fr: "Les civils et les enfants d'abord : on se bat pour eux."
+  en: "The civilians and the children first: they are who we fight for."
+  es: "Primero los civiles y los niños: luchamos por ellos."
+  de: "Zuerst die Zivilisten und Kinder: Für sie kämpfen wir."
+  ja: まず民間人と子どもを。戦うのは、彼らのためだ。
 - fr: Utiliser le regard du Seuil pour voir qui peut attendre et qui ne peut pas. (Esprit, difficulté 30)
+  en: Use the sight of the Threshold to see who can wait and who cannot. (Spirit, difficulty 30)
+  es: Usar la mirada del Umbral para ver quién puede esperar y quién no. (Espíritu, dificultad 30)
+  de: Den Blick der Schwelle nutzen, um zu sehen, wer warten kann und wer nicht. (Geist, Schwierigkeit 30)
+  ja: 境界の眼で、待てる者と待てない者を見極める。（精神、難易度30）
 - fr: Le lendemain, quarante soldats remontent sur le rempart, pansés de frais. Le soir, trois familles du village ne parlent plus à personne de la Guilde. La guerre fait ses comptes, et ils ne tombent jamais juste.
+  en: The next day, forty soldiers go back up to the rampart, freshly bandaged. That evening, three village families no longer speak to anyone from the Guild. War keeps its accounts, and they never balance.
+  es: Al día siguiente, cuarenta soldados vuelven a subir a la muralla, recién vendados. Por la noche, tres familias del pueblo ya no le hablan a nadie del Gremio. La guerra echa sus cuentas, y nunca cuadran.
+  de: Am nächsten Tag steigen vierzig Soldaten frisch verbunden wieder auf den Wall. Am Abend sprechen drei Familien aus dem Dorf mit niemandem von der Gilde mehr. Der Krieg macht seine Rechnung, und sie geht nie auf.
+  ja: 翌日、新しい包帯を巻いた四十人の兵が城壁へ戻った。その晩から、村の三家族はギルドの誰とも口をきかなくなった。戦には戦の勘定がある。だが、帳尻が合うことはない。
 - fr: Les enfants guérissent. Les familles pleurent de soulagement. Le lendemain, le rempart est un peu plus vide, et la Maréchale vous regarde passer sans un mot.
+  en: The children recover. The families weep with relief. The next day, the rampart is a little emptier, and the Marshal watches you go by without a word.
+  es: Los niños se curan. Las familias lloran de alivio. Al día siguiente, la muralla está un poco más vacía, y la Mariscala os mira pasar sin decir palabra.
+  de: Die Kinder werden gesund. Die Familien weinen vor Erleichterung. Am nächsten Tag ist der Wall ein wenig leerer, und die Marschallin sieht euch wortlos vorbeigehen.
+  ja: 子どもたちは回復し、家族は安堵の涙を流す。翌日、城壁の人影は少し減っていた。通り過ぎる姿を、元帥は無言で見ていた。
 - fr: "Le regard du Seuil se brouille : trop de douleur, trop de visages. Vous choisissez à l'instinct, et l'instinct vous dit : les plus petits d'abord. Les enfants guérissent. Le rempart, lui, devra tenir avec ce qu'il a."
+  en: "The sight of the Threshold blurs: too much pain, too many faces. You choose by instinct, and instinct tells you: the smallest first. The children recover. As for the rampart, it will have to hold with what it has."
+  es: "La mirada del Umbral se nubla: demasiado dolor, demasiados rostros. Elegís por instinto, y el instinto os dice: primero los más pequeños. Los niños se curan. La muralla tendrá que aguantar con lo que tiene."
+  de: "Der Blick der Schwelle verschwimmt: zu viel Schmerz, zu viele Gesichter. Ihr wählt nach Instinkt, und der Instinkt sagt euch: die Kleinsten zuerst. Die Kinder werden gesund. Der Wall aber muss mit dem halten, was er hat."
+  ja: 境界の眼がかすむ。痛みが多すぎる。顔が多すぎる。直感で選んだ。いちばん小さい者から、と。子どもたちは回復した。城壁は、今ある戦力で持ちこたえるしかない。
 - fr: "Les fenêtres d'état ne sont pas faites pour ça, mais elles le font : au-dessus de chaque blessé, une lueur, plus ou moins vive. Vous soignez d'abord ceux dont la lueur vacille, quels qu'ils soient. Personne n'est oublié. Pas cette nuit."
+  en: "Status windows are not made for this, but they do it: above each of the wounded, a glow, brighter or dimmer. You treat first those whose glow is flickering, whoever they are. Nobody is forgotten. Not tonight."
+  es: "Las ventanas de estado no están hechas para esto, pero lo hacen: sobre cada herido, un resplandor, más o menos vivo. Curáis primero a aquellos cuyo resplandor vacila, sean quienes sean. Nadie queda olvidado. Esta noche no."
+  de: "Statusfenster sind dafür nicht gemacht, aber sie tun es: Über jedem Verwundeten ein Leuchten, mal heller, mal schwächer. Ihr versorgt zuerst die, deren Leuchten flackert, wer sie auch sind. Niemand wird vergessen. Nicht in dieser Nacht."
+  ja: ステータス画面は、こんなことのためにあるのではない。それでも役に立った。負傷者の上に、強く、あるいは弱く、ほのかな光が見える。誰であろうと、光の揺らぐ者から手当てしていく。忘れられた者はいない。今夜だけは。
 - fr: Mère Brisac vous pose un bol de soupe devant chacun, sans rien demander. « Mangez. Ça, au moins, il y en a pour tout le monde. »
+  en: Mother Brisac sets a bowl of soup down in front of each of you, without asking. “Eat. Of that, at least, there's enough for everyone.”
+  es: La Madre Brisac pone un cuenco de sopa delante de cada uno, sin preguntar nada. «Comed. De esto, al menos, hay para todos.»
+  de: Mutter Brisac stellt jedem von euch eine Schüssel Suppe hin, ohne zu fragen. „Esst. Davon gibt es wenigstens genug für alle.“
+  ja: ブリザック母さんは何も聞かず、一人ひとりの前にスープの椀を置く。「お食べ。これだけは、みんなの分があるからね」

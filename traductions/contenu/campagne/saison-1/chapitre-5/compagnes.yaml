@@ -1,64 +1,312 @@
 # Textes de content/campagne/saison-1/chapitre-5/compagnes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Aveline — Gauvain de Castelroc
+  en: Aveline — Gauvain de Castelroc
+  es: Aveline — Gauvain de Castelroc
+  de: Aveline — Gauvain de Castelroc
+  ja: アヴリーヌ — ゴーヴァン・ド・カステルロック
 - fr: Une lettre est arrivée de Lysmont, scellée du sceau royal. Aveline la tient sans l'ouvrir depuis une heure. « Lis-la, toi. Je n'y arrive pas. »
+  en: A letter has arrived from Lysmont, sealed with the royal seal. Aveline has been holding it for an hour without opening it. “You read it. I can't.”
+  es: Ha llegado una carta de Lysmont, con el sello real. Aveline lleva una hora con ella en la mano, sin abrirla. «Léela tú. Yo no puedo.»
+  de: Ein Brief ist aus Lysmont gekommen, mit dem königlichen Siegel. Aveline hält ihn seit einer Stunde in der Hand, ohne ihn zu öffnen. „Lies du ihn. Ich schaffe es nicht.“
+  ja: リスモンから、王家の封印のある手紙が届いた。アヴリーヌは一時間も、開けずに持ったままだ。「読んでくれないか。私には、できない」
 - fr: « Par décision du roi Edmund IV, le chevalier Gauvain de Castelroc, qui tint la porte nord de Valgrane en l'an 1003 et sauva trois mille âmes, est lavé de toute accusation. Son nom sera gravé sur le Mur d'Aube, parmi ceux de ses défenseurs. »
+  en: “By decision of King Edmund IV, the knight Gauvain de Castelroc, who held the north gate of Valgrane in the year 1003 and saved three thousand souls, is cleared of all accusations. His name shall be engraved on the Dawnwall, among those of its defenders.”
+  es: «Por decisión del rey Edmundo IV, el caballero Gauvain de Castelroc, que defendió la puerta norte de Valgrane en el año 1003 y salvó tres mil almas, queda limpio de toda acusación. Su nombre será grabado en el Muro del Alba, entre los de sus defensores.»
+  de: „Auf Beschluss König Edmunds IV. wird der Ritter Gauvain de Castelroc, der im Jahr 1003 das Nordtor von Valgrane hielt und dreitausend Seelen rettete, von jeder Anschuldigung freigesprochen. Sein Name wird in den Morgenwall gemeißelt, zu denen seiner Verteidiger.“
+  ja: 「国王エドマンド四世の裁定により、1003年にヴァルグランの北門を守り、三千の命を救った騎士ゴーヴァン・ド・カステルロックの、一切の嫌疑を晴らす。その名は暁の壁に、守護者たちの名とともに刻まれる」
 - fr: « Le peuple connaît la vérité. Il l'a exigé. »
+  en: “The people know the truth. They demanded it.”
+  es: «El pueblo conoce la verdad. Lo ha exigido.»
+  de: „Das Volk kennt die Wahrheit. Es hat es verlangt.“
+  ja: 「民が真実を知り、これを求めたんだ」
 - fr: « Le roi l'a fait sans dire pourquoi. Je sais pourquoi. Ça me suffit. »
+  en: “The king did it without saying why. I know why. That's enough for me.”
+  es: «El rey lo ha hecho sin decir por qué. Yo sé por qué. Me basta.»
+  de: „Der König hat es getan, ohne zu sagen, warum. Ich weiß, warum. Das genügt mir.“
+  ja: 「王は理由を言わなかった。だが、私は知っている。それで十分だ」
 - fr: La prendre dans vos bras.
+  en: Take her in your arms.
+  es: Abrazarla.
+  de: Sie in die Arme nehmen.
+  ja: 抱きしめる。
 - fr: « Ton père serait fier de toi, Aveline. »
+  en: “Your father would be proud of you, Aveline.”
+  es: «Tu padre estaría orgulloso de ti, Aveline.»
+  de: „Dein Vater wäre stolz auf dich, Aveline.“
+  ja: 「お父さんは誇りに思うはずだよ、アヴリーヌ」
 - fr: Elle pleure, puis elle rit, puis elle pleure encore. « Vingt-deux ans. » Elle s'essuie les yeux avec sa manche, comme une enfant. « Je n'ai plus rien à prouver. » Elle vous regarde. « Alors maintenant… je peux choisir ce que je veux vraiment. »
+  en: She cries, then she laughs, then she cries again. “Twenty-two years.” She wipes her eyes with her sleeve, like a child. “I have nothing left to prove.” She looks at you. “So now… I can choose what I really want.”
+  es: Llora, luego ríe, luego vuelve a llorar. «Veintidós años.» Se seca los ojos con la manga, como una niña. «Ya no tengo nada que demostrar.» Te mira. «Así que ahora… puedo elegir lo que quiero de verdad.»
+  de: Sie weint, dann lacht sie, dann weint sie wieder. „Zweiundzwanzig Jahre.“ Sie wischt sich wie ein Kind mit dem Ärmel über die Augen. „Ich muss nichts mehr beweisen.“ Sie sieht dich an. „Also kann ich jetzt … wählen, was ich wirklich will.“
+  ja: 泣き、笑い、また泣く。「二十二年だ」子どものように袖で目をぬぐう。「もう、証明すべきことは何もない」こちらを見る。「だから今は……本当に望むものを、選べる」
 - fr: Elianne — La foi et la vérité
+  en: Elianne — Faith and Truth
+  es: Elianne — La fe y la verdad
+  de: Elianne — Glaube und Wahrheit
+  ja: エリアンヌ — 信仰と真実
 - fr: Elianne a soigné quatre cents blessés depuis la chute du Mur. Ce soir, une lettre de l'Ordre lui demande de rentrer à Lysmont. « On me propose de devenir prieure. Moi. » Elle rit, sans joie.
+  en: Elianne has tended four hundred wounded since the fall of the Wall. Tonight, a letter from the Order asks her to return to Lysmont. “They're offering to make me a prioress. Me.” She laughs, joylessly.
+  es: Elianne ha curado a cuatrocientos heridos desde la caída del Muro. Esta noche, una carta de la Orden le pide que vuelva a Lysmont. «Me proponen ser priora. A mí.» Ríe, sin alegría.
+  de: Elianne hat seit dem Fall des Walls vierhundert Verwundete versorgt. Heute Abend bittet ein Brief des Ordens sie, nach Lysmont zurückzukehren. „Man bietet mir an, Priorin zu werden. Mir.“ Sie lacht freudlos.
+  ja: 壁が落ちてから、エリアンヌは四百人の負傷者を癒してきた。今夜、リスモンへ戻るよう求める教団からの手紙が届いた。「修道院長にならないか、ですって。私が」笑うが、喜びはない。
 - fr: « Je pourrais changer l'Ordre de l'intérieur. Ou le quitter, et soigner les gens ici, sans voile, sans mensonges. » Elle vous regarde. « Qu'est-ce que tu ferais ? »
+  en: “I could change the Order from within. Or leave it, and heal people here, with no veil and no lies.” She looks at you. “What would you do?”
+  es: «Podría cambiar la Orden desde dentro. O dejarla, y curar a la gente aquí, sin velo, sin mentiras.» Te mira. «¿Qué harías tú?»
+  de: „Ich könnte den Orden von innen verändern. Oder ihn verlassen und die Menschen hier heilen, ohne Schleier, ohne Lügen.“ Sie sieht dich an. „Was würdest du tun?“
+  ja: 「内側から教団を変えられるかもしれません。それとも教団を離れて、ここで人を癒すか。頭巾もなく、嘘もなく」こちらを見る。「あなたなら、どうしますか？」
 - fr: « Deviens prieure. Fais de l'Ordre ce qu'il aurait dû être. »
+  en: “Become prioress. Make the Order what it should have been.”
+  es: «Acepta ser priora. Haz de la Orden lo que debería haber sido.»
+  de: „Werde Priorin. Mach aus dem Orden, was er hätte sein sollen.“
+  ja: 「修道院長になるんだ。教団を、本来あるべき姿にして」
 - fr: « Quitte-le. Ta lumière n'a pas besoin d'eux. »
+  en: “Leave it. Your light doesn't need them.”
+  es: «Déjala. Tu luz no los necesita.»
+  de: „Verlass ihn. Dein Licht braucht sie nicht.“
+  ja: 「離れよう。君の光に、教団はいらない」
 - fr: « Prieure. » Elle pèse le mot. « Ils vont détester ça. Une prieure qui dit la vérité. » Elle sourit pour de bon. « Après la guerre. Pas avant. Ma place est ici. »
+  en: “Prioress.” She weighs the word. “They're going to hate that. A prioress who tells the truth.” She smiles, for real. “After the war. Not before. My place is here.”
+  es: «Priora.» Sopesa la palabra. «Lo van a odiar. Una priora que dice la verdad.» Sonríe de verdad. «Después de la guerra. No antes. Mi lugar está aquí.»
+  de: „Priorin.“ Sie wägt das Wort ab. „Sie werden es hassen. Eine Priorin, die die Wahrheit sagt.“ Sie lächelt, diesmal richtig. „Nach dem Krieg. Nicht vorher. Mein Platz ist hier.“
+  ja: 「修道院長」その言葉の重みを確かめる。「きっと嫌がられますね。本当のことを言う修道院長なんて」今度は心から微笑んだ。「戦が終わってからにします。それまでは、ここが私の居場所ですから」
 - fr: Elle déchire la lettre, lentement, en tout petits morceaux, et les jette au vent du nord. « Voilà. » Elle respire. « Je me sens légère. Comme si j'avais posé un sac que je portais depuis l'enfance. »
+  en: She tears up the letter, slowly, into tiny pieces, and throws them to the north wind. “There.” She breathes. “I feel light. As if I'd put down a bag I'd been carrying since childhood.”
+  es: Rompe la carta, despacio, en trocitos muy pequeños, y los lanza al viento del norte. «Ya está.» Respira. «Me siento ligera. Como si hubiera dejado un saco que cargaba desde la infancia.»
+  de: Sie zerreißt den Brief langsam in winzige Stücke und wirft sie in den Nordwind. „So.“ Sie atmet auf. „Ich fühle mich leicht. Als hätte ich einen Sack abgesetzt, den ich seit der Kindheit trage.“
+  ja: 手紙をゆっくりと細かくちぎり、北風に放つ。「これでいいんです」息をつく。「体が軽い。子どもの頃から背負ってきた荷物を、下ろしたみたいです」
 - fr: « Merci d'avoir cherché la vérité avec moi. Elle faisait mal. Elle fait toujours mal. Mais elle est à nous, maintenant. »
+  en: “Thank you for seeking the truth with me. It hurt. It still hurts. But it's ours now.”
+  es: «Gracias por buscar la verdad conmigo. Dolía. Sigue doliendo. Pero ahora es nuestra.»
+  de: „Danke, dass du mit mir die Wahrheit gesucht hast. Sie tat weh. Sie tut noch immer weh. Aber jetzt gehört sie uns.“
+  ja: 「一緒に真実を探してくれて、ありがとうございます。痛かったです。今も痛い。でももう、私たちのものです」
 - fr: Ilyssë — Recoudre le Voile
+  en: Ilyssë — Mending the Veil
+  es: Ilyssë — Recoser el Velo
+  de: Ilyssë — Den Schleier wieder zusammennähen
+  ja: イリッセ — ヴェールを縫い直す
 - fr: Ilyssë n'a pas dormi depuis trois jours. Autour d'elle, des pages couvertes de schémas, de fils dessinés, de cercles. « J'ai trouvé. » Elle a les yeux rouges et la voix qui tremble. « J'ai trouvé comment on recoud le Voile. »
+  en: Ilyssë has not slept for three days. Around her, pages covered in diagrams, drawn threads, circles. “I've found it.” Her eyes are red and her voice is trembling. “I've found out how to mend the Veil.”
+  es: Ilyssë lleva tres días sin dormir. A su alrededor, páginas cubiertas de esquemas, de hilos dibujados, de círculos. «Lo he encontrado.» Tiene los ojos rojos y la voz temblorosa. «He encontrado cómo recoser el Velo.»
+  de: Ilyssë hat seit drei Tagen nicht geschlafen. Um sie herum Seiten voller Skizzen, gezeichneter Fäden, Kreise. „Ich habe es gefunden.“ Ihre Augen sind rot, ihre Stimme zittert. „Ich weiß, wie man den Schleier wieder zusammennäht.“
+  ja: イリッセは三日も眠っていない。まわりには、図や糸の絵や円で埋まった紙が散らばっている。「見つけた」目は赤く、声は震えている。「ヴェールを縫い直す方法を、見つけたの」
 - fr: "« Il faut quelqu'un qui vient de l'autre côté. Quelqu'un dont le passage a déchiré le Voile. Il tient le fil. Et il faut le cœur du Voile : là où la première déchirure a été faite. »"
+  en: "“It takes someone who comes from the other side. Someone whose passage tore the Veil. They hold the thread. And it takes the heart of the Veil: the place where the first tear was made.”"
+  es: "«Hace falta alguien que venga del otro lado. Alguien cuyo paso haya desgarrado el Velo. Esa persona sostiene el hilo. Y hace falta el corazón del Velo: allí donde se hizo el primer desgarro.»"
+  de: "„Es braucht jemanden, der von der anderen Seite kommt. Jemanden, dessen Übergang den Schleier zerrissen hat. Diese Person hält den Faden. Und es braucht das Herz des Schleiers: den Ort, wo der erste Riss entstand.“"
+  ja: 「向こう側から来た人が要るの。渡るときにヴェールを裂いた人。その人が糸を持つ。それから、ヴェールの心臓。最初の裂け目が開いた場所よ」
 - fr: Elle pose le doigt sur la carte, au nord. « La Citadelle d'Obsidienne. Orvan s'y est installé exactement au-dessus. Évidemment. »
+  en: She puts her finger on the map, in the north. “The Obsidian Citadel. Orvan settled exactly above it. Of course.”
+  es: Pone el dedo en el mapa, al norte. «La Ciudadela de Obsidiana. Orvan se instaló exactamente encima. Evidentemente.»
+  de: Sie legt den Finger auf die Karte, im Norden. „Die Obsidianzitadelle. Orvan hat sich genau darüber niedergelassen. Natürlich.“
+  ja: 地図の北に指を置く。「黒曜石の城塞。オルヴァンは、ちょうどその真上に居座っている。当然ね」
 - fr: « Alors nous irons recoudre le Voile dans la Citadelle. »
+  en: “Then we'll go and mend the Veil in the Citadel.”
+  es: «Entonces iremos a recoser el Velo en la Ciudadela.»
+  de: „Dann nähen wir den Schleier in der Zitadelle wieder zusammen.“
+  ja: 「なら、城塞へ行ってヴェールを縫い直そう」
 - fr: « Et si on recoud le Voile… on ne pourra plus jamais rentrer chez nous ? »
+  en: “And if we mend the Veil… we can never go home again?”
+  es: «¿Y si recosemos el Velo… ya nunca podremos volver a casa?»
+  de: „Und wenn wir den Schleier zusammennähen … können wir nie wieder nach Hause?“
+  ja: 「ヴェールを縫い直したら……もう二度と、元の世界には帰れない？」
 - fr: Ilyssë se tait longtemps. « Avant de le recoudre, on pourrait l'ouvrir une dernière fois. Proprement. Une porte, juste le temps de passer. » Elle détourne les yeux. « Si certains d'entre vous veulent partir. »
+  en: Ilyssë is silent for a long time. “Before mending it, we could open it one last time. Cleanly. A door, just long enough to pass through.” She looks away. “If some of you want to leave.”
+  es: Ilyssë calla largo rato. «Antes de recoserlo, podríamos abrirlo una última vez. Limpiamente. Una puerta, el tiempo justo de pasar.» Aparta la mirada. «Si alguno de vosotros quiere marcharse.»
+  de: Ilyssë schweigt lange. „Bevor wir ihn zusammennähen, könnten wir ihn ein letztes Mal öffnen. Sauber. Eine Tür, gerade lange genug, um hindurchzugehen.“ Sie wendet den Blick ab. „Falls einige von euch gehen wollen.“
+  ja: イリッセは長いこと黙っていた。「縫い直す前に、最後に一度だけ開けることはできるわ。きれいにね。通り抜ける間だけの扉を」目をそらす。「帰りたい人が、いるのなら」
 - fr: Elle range ses pages, et pour la première fois depuis trois jours, elle s'allonge dans l'herbe. « Cinquante ans de bannissement pour ça. » Elle sourit au ciel. « Ça valait le coup. »
+  en: She puts her pages away and, for the first time in three days, lies down in the grass. “Fifty years of banishment for that.” She smiles at the sky. “It was worth it.”
+  es: Guarda sus páginas y, por primera vez en tres días, se tumba en la hierba. «Cincuenta años de destierro por esto.» Sonríe al cielo. «Ha valido la pena.»
+  de: Sie räumt ihre Seiten weg und legt sich zum ersten Mal seit drei Tagen ins Gras. „Fünfzig Jahre Verbannung dafür.“ Sie lächelt den Himmel an. „Das war es wert.“
+  ja: 紙をしまい、三日ぶりに草の上へ寝転がる。「このために、五十年の追放」空に向かって微笑む。「その甲斐は、あったわ」
 - fr: Kaya — Le hurlement des ancêtres
+  en: Kaya — The Howl of the Ancestors
+  es: Kaya — El aullido de los antepasados
+  de: Kaya — Das Heulen der Ahnen
+  ja: カヤ — 祖霊の遠吠え
 - fr: Kaya porte sa broche du rang S sur son cœur, et elle la touche toutes les cinq minutes pour vérifier qu'elle est toujours là. « La tribu a écrit. Sorha dit que les ancêtres ont hurlé toute la nuit de l'épreuve. Les vieux ont pleuré. »
+  en: Kaya wears her rank S brooch over her heart, and she touches it every five minutes to check it is still there. “The tribe wrote. Sorha says the ancestors howled all night after the trial. The old ones cried.”
+  es: Kaya lleva su broche de rango S sobre el corazón, y lo toca cada cinco minutos para comprobar que sigue ahí. «Ha escrito la tribu. Sorha dice que los antepasados aullaron toda la noche de la prueba. Los viejos lloraron.»
+  de: Kaya trägt ihre Brosche des Rangs S über dem Herzen und fasst sie alle fünf Minuten an, um sicherzugehen, dass sie noch da ist. „Der Stamm hat geschrieben. Sorha sagt, die Ahnen haben in der Nacht der Prüfung durchgeheult. Die Alten haben geweint.“
+  ja: カヤは胸にSランクのブローチをつけ、五分おきに触っては、まだあるか確かめている。「部族から手紙が来たんだ。試練の夜、祖霊が一晩じゅう吠えてたって、ソラが。年寄りたちは泣いたってさ」
 - fr: Elle se tait. Ses oreilles se baissent. « J'ai eu ce que je voulais. Depuis que je suis petite. Et maintenant… » Elle vous regarde. « Maintenant, je ne veux plus que ça. Je te veux, toi, dans ma meute. Pour toujours. »
+  en: She falls silent. Her ears droop. “I got what I wanted. Since I was little. And now…” She looks at you. “Now, I don't want only that any more. I want you, in my pack. For ever.”
+  es: Se calla. Se le bajan las orejas. «He conseguido lo que quería. Desde que era pequeña. Y ahora…» Te mira. «Ahora ya no quiero solo eso. Te quiero a ti, en mi manada. Para siempre.»
+  de: Sie verstummt. Ihre Ohren sinken herab. „Ich habe bekommen, was ich wollte. Seit ich klein bin. Und jetzt …“ Sie sieht dich an. „Jetzt will ich nicht mehr nur das. Ich will dich, in meinem Rudel. Für immer.“
+  ja: 黙り込み、耳が垂れる。「欲しかったもの、手に入れたんだ。ちっちゃい頃からの夢。でも今は……」こちらを見る。「今は、それだけじゃ足りない。あんたに、あたしの群れにいてほしい。ずっと」
 - fr: « Je suis déjà dans ta meute, Kaya. »
+  en: “I'm already in your pack, Kaya.”
+  es: «Ya estoy en tu manada, Kaya.»
+  de: „Ich bin schon in deinem Rudel, Kaya.“
+  ja: 「もう群れの一員だよ、カヤ」
 - fr: Hurler à la lune avec elle.
+  en: Howl at the moon with her.
+  es: Aullar a la luna con ella.
+  de: Mit ihr den Mond anheulen.
+  ja: 一緒に月に吠える。
 - fr: Kaya hurle. Vous hurlez. Toute la Gamelle s'arrête, puis les soldats Lunecroc reprennent, puis tout le camp. Mère Brisac lève les yeux au ciel. Elle sourit.
+  en: Kaya howls. You howl. The whole Mess Tin stops, then the Mooncrest soldiers join in, then the whole camp. Mother Brisac rolls her eyes. She is smiling.
+  es: Kaya aúlla. Tú aúllas. Toda la Escudilla se detiene, luego se suman los soldados Colmillo de Luna, luego todo el campamento. La Madre Brisac pone los ojos en blanco. Sonríe.
+  de: Kaya heult. Du heulst. Der ganze Blechnapf hält inne, dann stimmen die Soldaten der Mondzahns ein, dann das ganze Lager. Mutter Brisac verdreht die Augen. Sie lächelt.
+  ja: カヤが吠える。一緒に吠える。飯ごう亭じゅうが静まり、ルヌクロ族の兵士が続き、やがて陣営全体が吠えた。ブリザック母さんは天を仰ぐ。でも、笑っていた。
 - fr: Nadja — Le prix de la liberté
+  en: Nadja — The Price of Freedom
+  es: Nadja — El precio de la libertad
+  de: Nadja — Der Preis der Freiheit
+  ja: ナジャ — 自由の値段
 - fr: Nadja pose le Grand Livre rouge sur la table de la Gamelle. « Trente ans de trafic. Les caisses du camp. Le sceau. Les lettres. Tout y est. » Elle tapote la couverture. « Envoyé en copie au roi, à la Reine-Sève et à Bardrek. Ce matin. »
+  en: Nadja sets the Red Great Ledger on a table at the Mess Tin. “Thirty years of trafficking. The crates from the camp. The seal. The letters. It's all there.” She taps the cover. “Copies sent to the king, the Sap Queen and Bardrek. This morning.”
+  es: Nadja pone el Gran Libro rojo en la mesa de la Escudilla. «Treinta años de tráfico. Las cajas del campamento. El sello. Las cartas. Está todo.» Da golpecitos en la tapa. «Con copia al rey, a la Reina Savia y a Bardrek. Esta mañana.»
+  de: Nadja legt das rote Große Buch auf den Tisch im Blechnapf. „Dreißig Jahre Schmuggel. Die Kisten aus dem Lager. Das Siegel. Die Briefe. Alles steht drin.“ Sie tippt auf den Einband. „Abschriften gingen an den König, die Saftkönigin und Bardrek. Heute Morgen.“
+  ja: ナジャが飯ごう亭の卓に赤い大帳簿を置く。「三十年分の密売よ。野営地の箱、印、手紙。全部ここにあるわ」表紙を指で叩く。「写しは王と、樹液の女王と、バルドレクに送ったの。今朝ね」
 - fr: « La Concorde est finie. Le Prévôt Hassad a fui vers les îles du Levant. Et devine quoi ? » Elle sort un parchemin. « Ma dette a disparu avec eux. Plus personne pour la réclamer. »
+  en: “The Concord is finished. Provost Hassad has fled to the isles of the Levant. And guess what?” She takes out a parchment. “My debt disappeared with them. Nobody left to claim it.”
+  es: «La Concordia está acabada. El Preboste Hassad ha huido a las islas del Levante. ¿Y adivina qué?» Saca un pergamino. «Mi deuda ha desaparecido con ellos. Ya no queda nadie para reclamarla.»
+  de: „Die Konkordia ist erledigt. Vogt Hassad ist zu den Inseln der Levante geflohen. Und weißt du was?“ Sie holt ein Pergament hervor. „Meine Schulden sind mit ihnen verschwunden. Niemand ist mehr da, um sie einzutreiben.“
+  ja: 「協和会はおしまい。ハサド長官は東の果ての島々へ逃げたわ。それで、どうなったと思う？」羊皮紙を取り出す。「私の借金も一緒に消えたの。取り立てる人が、もういないんだもの」
 - fr: « Tu es libre, Nadja. »
+  en: “You're free, Nadja.”
+  es: «Eres libre, Nadja.»
+  de: „Du bist frei, Nadja.“
+  ja: 「自由だよ、ナジャ」
 - fr: « Et maintenant, que fait une marchande libre ? »
+  en: “And now, what does a free merchant do?”
+  es: «Y ahora, ¿qué hace una mercader libre?»
+  de: „Und was macht eine freie Händlerin jetzt?“
+  ja: 「それで、自由な商人はこれからどうする？」
 - fr: « Elle ouvre sa propre maison de commerce. Honnête. Enfin… honnête à quatre-vingts pour cent. » Elle sourit. « Et elle cherche un associé. Pour la vie. Les contrats à vie, c'est très rentable. »
+  en: “She opens her own trading house. An honest one. Well… eighty per cent honest.” She smiles. “And she's looking for a partner. For life. Lifetime contracts are very profitable.”
+  es: «Abre su propia casa de comercio. Honrada. Bueno… honrada al ochenta por ciento.» Sonríe. «Y busca a alguien con quien asociarse. De por vida. Los contratos de por vida son muy rentables.»
+  de: „Sie eröffnet ihr eigenes Handelshaus. Ein ehrliches. Na ja … zu achtzig Prozent ehrlich.“ Sie lächelt. „Und sie sucht jemanden als Partner. Fürs Leben. Lebenslange Verträge sind sehr einträglich.“
+  ja: 「自分の商会を開くのよ。正直な商会を。まあ……八割くらいは正直な」微笑む。「それで、共同経営者を探しているの。一生のね。終身契約って、とても儲かるのよ」
 - fr: Pour la première fois, Nadja ne compte rien. Elle reste assise, les mains à plat sur le Grand Livre, et elle respire. « Libre. C'est un drôle de mot. Je vais m'y habituer. »
+  en: For once, Nadja is not counting anything. She just sits there, her hands flat on the Great Ledger, and breathes. “Free. It's a funny word. I'll get used to it.”
+  es: Por primera vez, Nadja no cuenta nada. Se queda sentada, con las manos sobre el Gran Libro, y respira. «Libre. Es una palabra rara. Me acostumbraré.»
+  de: Zum ersten Mal zählt Nadja nichts. Sie sitzt nur da, die Hände flach auf dem Großen Buch, und atmet. „Frei. Ein komisches Wort. Ich werde mich daran gewöhnen.“
+  ja: 初めて、ナジャは何も数えていない。大帳簿に両手を置いて座り、ただ息をしている。「自由。変な言葉ね。そのうち慣れるわ」
 - fr: Séraphine — Mon frère
+  en: Séraphine — My Brother
+  es: Serafina — Mi hermano
+  de: Séraphine — Mein Bruder
+  ja: セラフィーヌ — 兄
 - fr: "Une lettre de Lysmont : les prêtres ont soigné Aldric. La lueur violette est partie. Il dort beaucoup, il parle peu. Le premier mot qu'il a dit, c'est son prénom à elle. « Séraphine. »"
+  en: "A letter from Lysmont: the priests have treated Aldric. The violet glow is gone. He sleeps a lot, he speaks little. The first word he said was her name. “Séraphine.”"
+  es: "Una carta de Lysmont: los sacerdotes han curado a Aldric. El resplandor violeta ha desaparecido. Duerme mucho, habla poco. La primera palabra que dijo fue el nombre de ella. «Serafina.»"
+  de: "Ein Brief aus Lysmont: Die Priester haben Aldric behandelt. Das violette Leuchten ist verschwunden. Er schläft viel, er spricht wenig. Das erste Wort, das er sagte, war ihr Name. „Séraphine.“"
+  ja: リスモンからの手紙だ。神官たちがアルドリックを治療し、紫の光は消えた。よく眠り、ほとんど話さない。最初に口にした言葉は、妹の名だった。「セラフィーヌ」
 - fr: Séraphine relit la lettre en souriant et en pleurant en même temps. « Il est vivant. Il est revenu. Pas entier. Mais revenu. »
+  en: Séraphine rereads the letter, smiling and crying at the same time. “He's alive. He's come back. Not whole. But back.”
+  es: Serafina relee la carta, sonriendo y llorando a la vez. «Está vivo. Ha vuelto. No entero. Pero ha vuelto.»
+  de: Séraphine liest den Brief noch einmal, lächelnd und weinend zugleich. „Er lebt. Er ist zurück. Nicht heil. Aber zurück.“
+  ja: セラフィーヌは手紙を読み返し、笑いながら泣いている。「兄様は生きてる。帰ってきたの。元どおりではないけれど、帰ってきたのよ」
 - fr: Séraphine regarde vers le nord. « Il est quelque part là-bas. Il s'est arrêté, à Valgrane. Il s'est arrêté deux fois. » Elle serre la cape bleue. « Il reviendra. Je le sais. »
+  en: Séraphine looks north. “He's out there somewhere. He stopped, in Valgrane. He stopped twice.” She clutches the blue cape. “He'll come back. I know it.”
+  es: Serafina mira hacia el norte. «Está en alguna parte, allá lejos. Se detuvo, en Valgrane. Se detuvo dos veces.» Aprieta la capa azul. «Volverá. Lo sé.»
+  de: Séraphine blickt nach Norden. „Er ist irgendwo dort draußen. In Valgrane hat er innegehalten. Zweimal.“ Sie drückt den blauen Umhang an sich. „Er wird zurückkommen. Ich weiß es.“
+  ja: セラフィーヌが北を見つめる。「兄様はあのどこかにいる。ヴァルグランで、止まったの。二度も止まったわ」青いマントを抱きしめる。「きっと帰ってくる。分かるの」
 - fr: Séraphine regarde vers le nord. « Il est quelque part là-bas. Il s'est arrêté, à Valgrane. » Elle serre les poings. « La prochaine fois, je le ramènerai. »
+  en: Séraphine looks north. “He's out there somewhere. He stopped, in Valgrane.” She clenches her fists. “Next time, I'll bring him back.”
+  es: Serafina mira hacia el norte. «Está en alguna parte, allá lejos. Se detuvo, en Valgrane.» Aprieta los puños. «La próxima vez, lo traeré de vuelta.»
+  de: Séraphine blickt nach Norden. „Er ist irgendwo dort draußen. In Valgrane hat er innegehalten.“ Sie ballt die Fäuste. „Nächstes Mal bringe ich ihn zurück.“
+  ja: セラフィーヌが北を見つめる。「兄様はあのどこかにいる。ヴァルグランで、止まったの」拳を握る。「次は、連れて帰るわ」
 - fr: Séraphine a enterré la cape bleue de son frère sous un pommier, derrière le Mur. Elle y vient tous les soirs. Ce soir, elle vous a demandé de venir.
+  en: Séraphine buried her brother's blue cape under an apple tree, behind the Wall. She goes there every evening. Tonight, she has asked you to come.
+  es: Serafina ha enterrado la capa azul de su hermano bajo un manzano, detrás del Muro. Va allí todas las tardes. Esta tarde te ha pedido que vengas.
+  de: Séraphine hat den blauen Umhang ihres Bruders unter einem Apfelbaum hinter dem Wall begraben. Sie geht jeden Abend dorthin. Heute Abend hat sie dich gebeten mitzukommen.
+  ja: セラフィーヌは兄の青いマントを、壁の裏手の林檎の木の下に埋めた。毎晩そこへ通っている。今夜は、一緒に来てほしいと頼まれた。
 - fr: « Je voulais une Couronne qui ne traite pas les héros comme des armes. » Elle vous prend la main. « Aldric était une arme, pour Orvan. Je ne laisserai plus jamais personne faire ça. À personne. »
+  en: “I wanted a Crown that doesn't treat heroes like weapons.” She takes your hand. “Aldric was a weapon, to Orvan. I'll never let anyone do that again. To anyone.”
+  es: «Quería una Corona que no tratara a los héroes como armas.» Te toma la mano. «Aldric era un arma, para Orvan. Nunca más dejaré que nadie haga eso. A nadie.»
+  de: „Ich wollte eine Krone, die Helden nicht wie Waffen behandelt.“ Sie nimmt deine Hand. „Aldric war für Orvan eine Waffe. Ich lasse nie wieder zu, dass jemand so etwas tut. Mit niemandem.“
+  ja: 「英雄を武器扱いしない王家にしたかったの」手を取られる。「オルヴァンにとって、兄様は武器だった。もう二度と、誰にもそんなことはさせない。誰に対してもよ」
 - fr: « Alors construisons ce royaume-là, ensemble. »
+  en: “Then let's build that kingdom, together.”
+  es: «Entonces construyamos ese reino, juntos.»
+  de: „Dann bauen wir dieses Königreich, gemeinsam.“
+  ja: 「それなら、そんな王国を一緒に築こう」
 - fr: La serrer contre vous, sans rien dire.
+  en: Hold her close, without a word.
+  es: Estrecharla contra ti, sin decir nada.
+  de: Sie wortlos an dich drücken.
+  ja: 何も言わず、抱き寄せる。
 - fr: « Quand tout ça sera fini, mon père voudra me marier à un prince. » Elle rit. « Il va être très déçu. »
+  en: “When all this is over, my father will want to marry me off to a prince.” She laughs. “He's going to be very disappointed.”
+  es: «Cuando todo esto acabe, mi padre querrá casarme con un príncipe.» Ríe. «Se va a llevar una gran decepción.»
+  de: „Wenn das alles vorbei ist, will mein Vater mich mit einem Prinzen verheiraten.“ Sie lacht. „Er wird sehr enttäuscht sein.“
+  ja: 「全部終わったら、お父様はどこかの王子に嫁がせたがるわ」笑う。「さぞ、がっかりなさるでしょうね」
 - fr: Ysoria — L'éclosion
+  en: Ysoria — The Hatching
+  es: Ysoria — La eclosión
+  de: Ysoria — Das Schlüpfen
+  ja: イゾリア — 孵化
 - fr: Ysoria a couvé l'œuf dans la cheminée de la Gamelle pendant six semaines. Mère Brisac a protesté, puis abandonné. Cette nuit, la coquille craque.
+  en: Ysoria has been brooding the egg in the Mess Tin's fireplace for six weeks. Mother Brisac protested, then gave up. Tonight, the shell is cracking.
+  es: Ysoria lleva seis semanas incubando el huevo en la chimenea de la Escudilla. La Madre Brisac protestó, y luego se rindió. Esta noche, la cáscara cruje.
+  de: Ysoria hat das Ei sechs Wochen lang im Kamin des Blechnapfs ausgebrütet. Mutter Brisac hat protestiert und dann aufgegeben. Heute Nacht knackt die Schale.
+  ja: イゾリアは六週間、飯ごう亭の暖炉で卵を温めてきた。ブリザック母さんは文句を言い、やがて諦めた。今夜、殻にひびが入る。
 - fr: Une petite tête rouge et or sort de l'œuf. Deux yeux de braise, immenses. Le dragonneau éternue une flamme minuscule, regarde Ysoria… puis vous. Et rampe dans vos mains.
+  en: A little red and gold head emerges from the egg. Two ember eyes, enormous. The baby dragon sneezes a tiny flame, looks at Ysoria… then at you. And crawls into your hands.
+  es: Una cabecita roja y dorada sale del huevo. Dos ojos de brasa, inmensos. La cría de dragón estornuda una llama minúscula, mira a Ysoria… y luego a ti. Y repta hasta tus manos.
+  de: Ein kleiner rot-goldener Kopf kommt aus dem Ei. Zwei riesige Glutaugen. Das Drachenjunge niest eine winzige Flamme, sieht Ysoria an … dann dich. Und kriecht in deine Hände.
+  ja: 赤と金の小さな頭が、卵からのぞく。熾火色の、とても大きな二つの目。子竜はちっぽけな炎のくしゃみをして、イゾリアを見て……それからこちらを見た。そして、手の中へ這ってくる。
 - fr: Ysoria a les larmes aux yeux, ce qui fait de la vapeur. « Il t'a choisi en deuxième. Chez les dragons, c'est… c'est la famille. » Elle renifle. « Maintenant, il faut décider. Les dragons doivent-ils revenir dans le monde ? Ou retourner dormir dans l'Archipel ? »
+  en: Ysoria has tears in her eyes, which makes steam. “It chose you second. Among dragons, that's… that's family.” She sniffs. “Now we must decide. Should the dragons return to the world? Or go back to sleep in the Archipelago?”
+  es: Ysoria tiene lágrimas en los ojos, lo que produce vapor. «Te ha elegido en segundo lugar. Entre los dragones, eso es… es la familia.» Se sorbe la nariz. «Ahora hay que decidir. ¿Deben los dragones volver al mundo? ¿O regresar a dormir en el Archipiélago?»
+  de: Ysoria hat Tränen in den Augen, was Dampf erzeugt. „Es hat dich als Zweites gewählt. Bei Drachen ist das … das ist Familie.“ Sie schnieft. „Nun müssen wir entscheiden. Sollen die Drachen in die Welt zurückkehren? Oder im Archipel weiterschlafen?“
+  ja: イゾリアの目に涙が浮かび、湯気が立つ。「二番目に、お前を選んだ。竜にとってそれは……家族ということだ」鼻をすする。「さて、決めねばならぬ。竜は世に戻るべきか？それとも、群島で再び眠るべきか？」
 - fr: « Qu'ils reviennent. Le monde a besoin de vous. »
+  en: “Let them return. The world needs you.”
+  es: «Que vuelvan. El mundo os necesita.»
+  de: „Sie sollen zurückkehren. Die Welt braucht euch.“
+  ja: 「戻ってきてほしい。世界には竜が必要だ」
 - fr: « Qu'ils restent dans l'Archipel, en paix. Le monde ne vous mérite pas encore. »
+  en: “Let them stay in the Archipelago, in peace. The world doesn't deserve you yet.”
+  es: «Que se queden en el Archipiélago, en paz. El mundo todavía no os merece.»
+  de: „Sie sollen im Archipel bleiben, in Frieden. Die Welt verdient euch noch nicht.“
+  ja: 「群島で、平和に暮らしてほしい。世界はまだ、竜にふさわしくない」
 - fr: « Alors nous reviendrons. » Elle gratte doucement la tête du petit. « Il volera au-dessus des villes, et les enfants lui feront signe. Ce sera bien. »
+  en: “Then we shall return.” She gently scratches the little one's head. “It will fly over the cities, and children will wave to it. That will be good.”
+  es: «Entonces volveremos.» Rasca con suavidad la cabeza del pequeño. «Volará sobre las ciudades, y los niños lo saludarán. Estará bien.»
+  de: „Dann kehren wir zurück.“ Sie krault dem Kleinen sanft den Kopf. „Er wird über die Städte fliegen, und die Kinder werden ihm winken. Das wird schön.“
+  ja: 「ならば、戻ろう」小さな頭をそっと掻いてやる。「この子は街の空を飛び、子どもらが手を振る。よい眺めだろう」
 - fr: « En paix. » Elle hoche la tête, lentement. « Tu as peut-être raison. Mais moi, je resterai avec toi. Il faut bien qu'un dragon surveille les humains. »
+  en: “In peace.” She nods slowly. “You may be right. But I shall stay with you. A dragon has to keep an eye on the humans, after all.”
+  es: «En paz.» Asiente despacio. «Quizá tengas razón. Pero yo me quedaré contigo. Algún dragón tiene que vigilar a los humanos.»
+  de: „In Frieden.“ Sie nickt langsam. „Vielleicht hast du recht. Aber ich bleibe bei dir. Irgendein Drache muss ja auf die Menschen aufpassen.“
+  ja: 「平和に、か」ゆっくりとうなずく。「お前の言うとおりかもしれぬ。だが、私はお前のそばに残る。人間を見張る竜が、一頭は要るからな」
 - fr: « Il faut lui donner un nom. » Elle vous regarde, très sérieuse. « Un nom de dragon. Long. Avec beaucoup de syllabes. » Le dragonneau éternue. Vous l'appelez Atchoum. Ysoria est scandalisée pendant trois jours.
+  en: “We must give it a name.” She looks at you, very serious. “A dragon's name. Long. With many syllables.” The baby dragon sneezes. You name it Achoo. Ysoria is outraged for three days.
+  es: «Hay que ponerle un nombre.» Te mira, muy seria. «Un nombre de dragón. Largo. Con muchas sílabas.» La cría de dragón estornuda. Lo llamas Achís. Ysoria pasa tres días escandalizada.
+  de: „Er braucht einen Namen.“ Sie sieht dich sehr ernst an. „Einen Drachennamen. Lang. Mit vielen Silben.“ Das Drachenjunge niest. Du nennst es Hatschi. Ysoria ist drei Tage lang empört.
+  ja: 「名をつけねばな」大まじめな顔だ。「竜の名だ。長くて、音の多いやつがいい」子竜がくしゃみをする。ハクションと名づけた。イゾリアは三日間、憤慨していた。
 - fr: Morra — La clé de braise
+  en: Morra — The Ember Key
+  es: Morra — La llave de brasa
+  de: Morra — Der Glutschlüssel
+  ja: モッラ — 熾火の鍵
 - fr: Maîtresse Durna a préparé un moule en forme de clé. « Le feu d'un dragon. Plus vieux que les Cendres. » Elle regarde Ysoria, qui croise les bras. « Si madame veut bien. »
+  en: Mistress Durna has prepared a mould in the shape of a key. “A dragon's fire. Older than the Ashes.” She looks at Ysoria, who crosses her arms. “If madam would be so kind.”
+  es: La maestra Durna ha preparado un molde con forma de llave. «El fuego de un dragón. Más viejo que las Cenizas.» Mira a Ysoria, que se cruza de brazos. «Si la señora tiene a bien.»
+  de: Meisterin Durna hat eine Gussform in Gestalt eines Schlüssels vorbereitet. „Das Feuer eines Drachen. Älter als die Asche.“ Sie sieht Ysoria an, die die Arme verschränkt. „Wenn die Dame so freundlich wäre.“
+  ja: ドゥルナ親方が鍵の形の鋳型を用意していた。「竜の火だ。灰よりも古いやつさ」腕組みするイゾリアを見る。「奥方さまさえよろしければ、ね」
 - fr: Ysoria regarde Morra, longuement. « Une démone. » Puis elle hausse les épaules. « Une démone qui veut sauver sa petite sœur. Les dragons comprennent ça. » Elle souffle dans la forge.
+  en: Ysoria looks at Morra for a long time. “A demoness.” Then she shrugs. “A demoness who wants to save her little sister. Dragons understand that.” She breathes into the forge.
+  es: Ysoria mira a Morra largo rato. «Una demonia.» Luego se encoge de hombros. «Una demonia que quiere salvar a su hermana pequeña. Los dragones entienden eso.» Sopla en la forja.
+  de: Ysoria sieht Morra lange an. „Eine Dämonin.“ Dann zuckt sie mit den Schultern. „Eine Dämonin, die ihre kleine Schwester retten will. Das verstehen Drachen.“ Sie haucht in die Schmiede.
+  ja: イゾリアが長いことモッラを見つめる。「魔族か」やがて肩をすくめた。「妹を救いたい魔族。それなら、竜にも分かる」炉に息を吹き込む。
 - fr: La forge devient blanche. Durna frappe, frappe, frappe, en hurlant une chanson naine. Quand elle plonge la clé dans l'eau, la vapeur remplit toute la forge.
+  en: The forge turns white. Durna strikes, strikes, strikes, bellowing a dwarven song. When she plunges the key into the water, steam fills the whole forge.
+  es: La forja se vuelve blanca. Durna golpea, golpea, golpea, aullando una canción enana. Cuando sumerge la llave en el agua, el vapor llena toda la forja.
+  de: Die Schmiede wird weiß. Durna schlägt, schlägt, schlägt und brüllt dabei ein Zwergenlied. Als sie den Schlüssel ins Wasser taucht, füllt Dampf die ganze Schmiede.
+  ja: 炉が白く燃え上がる。ドゥルナはドワーフの歌をがなり、打って、打って、打ち続ける。鍵を水に沈めると、鍛冶場じゅうに湯気が立ちこめた。
 - fr: Tendre la clé à Morra.
+  en: Hand the key to Morra.
+  es: Tenderle la llave a Morra.
+  de: Morra den Schlüssel reichen.
+  ja: モッラに鍵を差し出す。
 - fr: "Morra prend la clé dans ses deux mains, comme quelque chose de fragile. Elle ne dit rien pendant longtemps. Puis : « Trois cents ans que personne ne m'a rien donné. » Elle vous regarde. « Je ne sais pas comment on dit merci. Je vais apprendre. »"
+  en: "Morra takes the key in both hands, like something fragile. She says nothing for a long time. Then: “Three hundred years since anyone gave me anything.” She looks at you. “I don't know how to say thank you. I'll learn.”"
+  es: "Morra toma la llave con las dos manos, como algo frágil. No dice nada durante mucho tiempo. Luego: «Hacía trescientos años que nadie me daba nada.» Te mira. «No sé cómo se dan las gracias. Aprenderé.»"
+  de: "Morra nimmt den Schlüssel in beide Hände, wie etwas Zerbrechliches. Lange sagt sie nichts. Dann: „Seit dreihundert Jahren hat mir niemand etwas geschenkt.“ Sie sieht dich an. „Ich weiß nicht, wie man Danke sagt. Ich lerne es.“"
+  ja: モッラは壊れ物のように、両手で鍵を受け取る。長い沈黙のあと、言った。「三百年、誰からも何かをもらったことはなかった」こちらを見る。「礼の言い方を知らん。これから覚える」

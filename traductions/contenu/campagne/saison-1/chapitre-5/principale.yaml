@@ -1,112 +1,492 @@
 # Textes de content/campagne/saison-1/chapitre-5/principale.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Le conseil de guerre
+  en: The War Council
+  es: El consejo de guerra
+  de: Der Kriegsrat
+  ja: 軍議
 - fr: "Germinal 1024. Douze ans depuis l'Appel. La salle du trône est devenue une salle de guerre : des cartes partout, des capitaines qui crient, et le roi Edmund au milieu, qui ne crie plus."
+  en: "Germinal 1024. Twelve years since the Calling. The throne room has become a war room: maps everywhere, captains shouting, and in the middle King Edmund, who no longer shouts."
+  es: "Germinal de 1024. Doce años desde la Llamada. La sala del trono se ha convertido en una sala de guerra: mapas por todas partes, capitanes que gritan y, en medio, el rey Edmundo, que ya no grita."
+  de: "Keimmond 1024. Zwölf Jahre seit dem Ruf. Der Thronsaal ist zum Kriegssaal geworden: überall Karten, schreiende Hauptleute und in der Mitte König Edmund, der nicht mehr schreit."
+  ja: 1024年芽吹月。召喚から十二年。玉座の間は作戦室と化した。いたるところに地図が広がり、隊長たちが怒鳴り合う。その真ん中で、エドマンド王はもう怒鳴らない。
 - fr: « Depuis que vous avez lu les Registres sur la place, le peuple ne fait plus confiance au Temple. Mais il vous fait confiance, à vous. Les volontaires affluent. »
+  en: “Since you read the Registers in the square, the people no longer trust the Temple. But they trust you. Volunteers are pouring in.”
+  es: «Desde que leísteis los Registros en la plaza, el pueblo ya no confía en el Templo. Pero confía en vosotros. Los voluntarios no dejan de llegar.»
+  de: „Seit ihr auf dem Platz die Register verlesen habt, traut das Volk dem Tempel nicht mehr. Aber euch traut es. Die Freiwilligen strömen herbei.“
+  ja: 「そなたらが広場で記録を読み上げて以来、民は神殿を信じておらぬ。だが、そなたらのことは信じている。志願者が続々と集まっておる」
 - fr: "« Le Grand Prieur a tenu parole : plus aucun Appel. Le peuple ne sait rien. Je prie pour que ce silence ne nous coûte rien. »"
+  en: "“The Grand Prior has kept his word: no more Callings. The people know nothing. I pray that this silence costs us nothing.”"
+  es: "«El Gran Prior ha cumplido su palabra: ninguna Llamada más. El pueblo no sabe nada. Ruego que este silencio no nos cueste nada.»"
+  de: "„Der Großprior hat Wort gehalten: kein einziger Ruf mehr. Das Volk weiß nichts. Ich bete, dass uns dieses Schweigen nichts kostet.“"
+  ja: 「大修道院長は約束を守り、召喚は行われておらぬ。民は何も知らぬ。この沈黙が高くつかぬよう、祈るばかりだ」
 - fr: « Le Grand Prieur prépare le nouvel Appel. Dans un an, des dizaines de héros. » Il se frotte les yeux. « J'espère que nous serons encore là pour les accueillir. »
+  en: “The Grand Prior is preparing the new Calling. In a year, dozens of heroes.” He rubs his eyes. “I hope we will still be here to welcome them.”
+  es: «El Gran Prior prepara la nueva Llamada. Dentro de un año, decenas de héroes.» Se frota los ojos. «Espero que sigamos aquí para recibirlos.»
+  de: „Der Großprior bereitet den neuen Ruf vor. In einem Jahr Dutzende Helden.“ Er reibt sich die Augen. „Ich hoffe, wir sind dann noch da, um sie zu empfangen.“
+  ja: 「大修道院長は新たな召喚の支度を進めておる。一年後には、何十人もの英雄が来よう」目をこする。「それを迎える我らが、まだおればよいのだが」
 - fr: « La Légion attaquera le Mur d'Aube au printemps prochain. Vous avez apporté les nains, les elfes, les dragons. Je vous demande maintenant d'aller là-bas, et de tenir. »
+  en: “The Legion will attack the Dawnwall next spring. You have brought the dwarves, the elves, the dragons. Now I ask you to go there, and to hold.”
+  es: «La Legión atacará el Muro del Alba la próxima primavera. Habéis traído a los enanos, a los elfos, a los dragones. Ahora os pido que vayáis allí, y que resistáis.»
+  de: „Die Legion wird im nächsten Frühling den Morgenwall angreifen. Ihr habt die Zwerge gebracht, die Elfen, die Drachen. Nun bitte ich euch, dorthin zu gehen und standzuhalten.“
+  ja: 「来年の春、軍団が暁の壁を襲う。そなたらはドワーフを、エルフを、竜を連れてきてくれた。次は、かの地へ赴き、持ちこたえてほしい」
 - fr: Séraphine pose la main sur la carte, au nord. « Et si Aldric est de l'autre côté du Mur… je veux être là quand il reviendra. Quel que soit le côté où il revient. »
+  en: Séraphine lays her hand on the map, in the north. “And if Aldric is on the other side of the Wall… I want to be there when he comes back. Whichever side he comes back on.”
+  es: Serafina pone la mano en el mapa, al norte. «Y si Aldric está al otro lado del Muro… quiero estar allí cuando vuelva. Sea cual sea el bando en el que vuelva.»
+  de: Séraphine legt die Hand auf die Karte, im Norden. „Und wenn Aldric auf der anderen Seite des Walls ist … will ich da sein, wenn er zurückkommt. Ganz gleich, auf welcher Seite.“
+  ja: セラフィーヌが地図の北に手を置く。「もしアルドリックが壁の向こうにいるなら……帰ってくるとき、そこにいたいの。どちらの側に立って帰ってくるとしても」
 - fr: « Nous partons pour le Mur. Envoyez les troupes de nos domaines avec nous. »
+  en: “We're leaving for the Wall. Send the troops from our domains with us.”
+  es: «Partimos hacia el Muro. Enviad con nosotros las tropas de nuestros dominios.»
+  de: „Wir brechen zum Wall auf. Schickt die Truppen unserer Ländereien mit uns.“
+  ja: 「壁へ発ちます。領地の兵も一緒に送ってください」
 - fr: "« Nous partons. Et que la Couronne s'occupe des réfugiés : le Mur ne doit pas être le seul à tenir. »"
+  en: "“We're leaving. And let the Crown take care of the refugees: the Wall must not be the only one to hold.”"
+  es: "«Partimos. Y que la Corona se ocupe de los refugiados: el Muro no debe ser el único que resista.»"
+  de: "„Wir brechen auf. Und die Krone soll sich um die Flüchtlinge kümmern: Nicht nur der Wall darf standhalten.“"
+  ja: 「発ちます。王家は避難民を頼みます。踏ん張るのが壁だけであってはなりません」
 - fr: "Trois semaines de route vers le nord. Les villages se vident à mesure que vous montez : des familles entières descendent vers le sud avec leurs charrettes. Elles vous saluent comme on salue des gens qu'on ne reverra pas."
+  en: "Three weeks on the road north. The villages empty as you go up: whole families are heading south with their carts. They wave to you the way one waves to people one will not see again."
+  es: "Tres semanas de camino hacia el norte. Los pueblos se vacían a medida que subís: familias enteras bajan hacia el sur con sus carretas. Os saludan como se saluda a quien no se volverá a ver."
+  de: "Drei Wochen Marsch nach Norden. Die Dörfer leeren sich, je weiter ihr kommt: Ganze Familien ziehen mit ihren Karren nach Süden. Sie grüßen euch wie Menschen, die man nicht wiedersehen wird."
+  ja: 北へ三週間の道のり。進むほどに村は空になり、荷車を引いた一家が次々と南へ下っていく。もう会えない者を見送るように、手を振ってくれる。
 - fr: "Germinal 1024 : le roi Edmund envoie {groupe} défendre le Mur d'Aube."
+  en: "Germinal 1024: King Edmund sends {groupe} to defend the Dawnwall."
+  es: "Germinal de 1024: el rey Edmundo envía a {groupe} a defender el Muro del Alba."
+  de: "Keimmond 1024: König Edmund schickt {groupe} zur Verteidigung des Morgenwalls."
+  ja: 1024年芽吹月：エドマンド王が{groupe}を暁の壁の守りに送る。
 - fr: Fort-Aube
   en: Fort-Aube
   es: Fort-Aube
   de: Fort-Aube
   ja: フォール＝オーブ
 - fr: La Maréchale Corvin ne lève pas les yeux de sa carte. « Les Appelés. On m'a dit que vous arriviez. On m'a dit beaucoup de choses. » Elle plante une figurine noire au-delà du Mur. « Quarante mille. Voilà ce qu'ils sont. Nous sommes dix mille. »
+  en: Marshal Corvin does not look up from her map. “The Summoned. I was told you were coming. I've been told a lot of things.” She plants a black figurine beyond the Wall. “Forty thousand. That's how many they are. We are ten thousand.”
+  es: La Mariscala Corvin no levanta los ojos de su mapa. «Los Llamados. Me dijeron que veníais. Me han dicho muchas cosas.» Planta una figurita negra más allá del Muro. «Cuarenta mil. Eso son ellos. Nosotros somos diez mil.»
+  de: Marschallin Corvin blickt nicht von ihrer Karte auf. „Die Gerufenen. Man sagte mir, dass ihr kommt. Man hat mir vieles gesagt.“ Sie setzt eine schwarze Figur jenseits des Walls. „Vierzigtausend. So viele sind sie. Wir sind zehntausend.“
+  ja: コルヴァン元帥は地図から目を上げない。「召喚者か。来るとは聞いていた。いろいろと聞いているよ」壁の向こうに黒い駒を立てる。「四万。それが敵の数だ。こちらは一万」
 - fr: « Les nains ont promis de renforcer les portes. Les elfes, de tenir les tours. Les dragons… » Elle a un petit rire. « Je n'ai jamais commandé de dragons. »
+  en: “The dwarves have promised to reinforce the gates. The elves, to hold the towers. The dragons…” She gives a little laugh. “I have never commanded dragons.”
+  es: «Los enanos han prometido reforzar las puertas. Los elfos, defender las torres. Los dragones…» Suelta una risita. «Nunca he mandado dragones.»
+  de: „Die Zwerge haben versprochen, die Tore zu verstärken. Die Elfen, die Türme zu halten. Die Drachen …“ Sie lacht kurz auf. „Ich habe noch nie Drachen befehligt.“
+  ja: 「ドワーフは門の補強を、エルフは塔の守りを約束してくれた。竜は……」小さく笑う。「竜の指揮など、したことがない」
 - fr: Une voix tonne depuis la porte. « Les nains d'Ardenclume sont arrivés ! Trois mille marteaux ! Où sont les tonneaux ? »
+  en: A voice booms from the door. “The dwarves of Ardenclume have arrived! Three thousand hammers! Where are the barrels?”
+  es: Una voz truena desde la puerta. «¡Los enanos de Ardenclume han llegado! ¡Tres mil martillos! ¿Dónde están los toneles?»
+  de: Eine Stimme dröhnt von der Tür. „Die Zwerge von Ardenclume sind da! Dreitausend Hämmer! Wo sind die Fässer?“
+  ja: 戸口から声がとどろく。「アルダンクリュームのドワーフ、ただいま到着！槌が三千だ！で、樽はどこだ？」
 - fr: Le capitaine Vaelor entre sans bruit. « Les archers d'Ithrael sont dans les tours. La Reine-Sève vous salue. »
+  en: Captain Vaelor enters without a sound. “The archers of Ithrael are in the towers. The Sap Queen sends her greetings.”
+  es: El capitán Vaelor entra sin hacer ruido. «Los arqueros de Ithrael están en las torres. La Reina Savia os saluda.»
+  de: Hauptmann Vaelor tritt lautlos ein. „Die Schützen von Ithrael sind in den Türmen. Die Saftkönigin grüßt euch.“
+  ja: ヴァエロル隊長が音もなく入ってくる。「イスレールの弓兵は塔についた。樹液の女王陛下より、よろしくとのことだ」
 - fr: Ysoria s'assoit sur la table, sur la carte, sur les figurines. « Mes cousins dorment sur les collines. Quand vous voudrez du feu, appelez. » La Maréchale la regarde, longtemps. Puis elle sourit, pour la première fois.
+  en: Ysoria sits down on the table, on the map, on the figurines. “My cousins are asleep on the hills. When you want fire, call.” The Marshal looks at her for a long time. Then she smiles, for the first time.
+  es: Ysoria se sienta en la mesa, sobre el mapa, sobre las figuritas. «Mis primos duermen en las colinas. Cuando queráis fuego, llamad.» La Mariscala la mira largo rato. Luego sonríe, por primera vez.
+  de: Ysoria setzt sich auf den Tisch, auf die Karte, auf die Figuren. „Meine Vettern schlafen auf den Hügeln. Wenn ihr Feuer wollt, ruft.“ Die Marschallin sieht sie lange an. Dann lächelt sie, zum ersten Mal.
+  ja: イゾリアが卓の上に座る。地図も駒もお構いなしだ。「いとこたちは丘で眠っている。火が欲しければ呼べ」元帥は長いこと彼女を見つめ、初めて微笑んだ。
 - fr: « Mettez-nous là où ce sera le plus dur. »
+  en: “Put us where it will be hardest.”
+  es: «Ponednos donde vaya a ser más duro.»
+  de: „Stellt uns dorthin, wo es am härtesten wird.“
+  ja: 「いちばん厳しい場所に配置してください」
 - fr: « Nous allons d'abord inspecter le Mur, pierre par pierre. » (Intelligence, difficulté 30)
+  en: “First we're going to inspect the Wall, stone by stone.” (Intelligence, difficulty 30)
+  es: «Primero vamos a inspeccionar el Muro, piedra a piedra.» (Inteligencia, dificultad 30)
+  de: „Zuerst untersuchen wir den Wall, Stein für Stein.“ (Intelligenz, Schwierigkeit 30)
+  ja: 「まず壁を調べます。石のひとつひとつまで」（知力、難易度30）
 - fr: Au troisième jour d'inspection, vous trouvez une fissure dans les fondations, sous la tour centrale. Fraîche. Quelqu'un a creusé de l'autre côté.
+  en: On the third day of inspection, you find a crack in the foundations, beneath the central tower. A fresh one. Someone has been digging from the other side.
+  es: Al tercer día de inspección, encontráis una grieta en los cimientos, bajo la torre central. Reciente. Alguien ha cavado desde el otro lado.
+  de: Am dritten Tag der Untersuchung findet ihr einen Riss im Fundament, unter dem Mittelturm. Frisch. Jemand hat von der anderen Seite gegraben.
+  ja: 調べはじめて三日目、中央の塔の下、土台に亀裂を見つける。新しい。向こう側から誰かが掘ったのだ。
 - fr: La Maréchale pâlit. « Ils ne vont pas escalader le Mur. Ils vont le faire tomber. » Elle frappe la table. « Bien vu, Appelés. Nous aurons au moins le temps de reculer les réserves. »
+  en: The Marshal turns pale. “They're not going to scale the Wall. They're going to bring it down.” She strikes the table. “Well spotted, Summoned. At least we'll have time to pull back the reserves.”
+  es: La Mariscala palidece. «No van a escalar el Muro. Van a derribarlo.» Golpea la mesa. «Buen ojo, Llamados. Al menos tendremos tiempo de retirar las reservas.»
+  de: Die Marschallin erbleicht. „Sie wollen den Wall nicht erklimmen. Sie wollen ihn zum Einsturz bringen.“ Sie schlägt auf den Tisch. „Gut gesehen, Gerufene. So bleibt uns wenigstens Zeit, die Reserven zurückzuziehen.“
+  ja: 元帥が青ざめる。「登る気はないのだ。崩す気だ」卓を叩く。「よく見つけた、召喚者。せめて予備隊を下げる時間はできる」
 - fr: « Le chemin de ronde, au-dessus de la porte centrale. C'est là qu'ils frapperont. C'est là que vous serez. » Elle vous regarde enfin. « Ils attaqueront au printemps. D'ici là, entraînez-vous. Mangez. Dormez. Et écrivez à ceux que vous aimez. »
+  en: “The wall walk, above the central gate. That's where they'll strike. That's where you'll be.” She looks at you at last. “They'll attack in spring. Until then, train. Eat. Sleep. And write to the people you love.”
+  es: «El camino de ronda, encima de la puerta central. Ahí es donde golpearán. Ahí es donde estaréis.» Por fin os mira. «Atacarán en primavera. Hasta entonces, entrenad. Comed. Dormid. Y escribid a quienes amáis.»
+  de: „Der Wehrgang über dem Mitteltor. Dort schlagen sie zu. Dort werdet ihr sein.“ Endlich sieht sie euch an. „Sie greifen im Frühling an. Bis dahin trainiert. Esst. Schlaft. Und schreibt denen, die ihr liebt.“
+  ja: 「中央門の上、城壁の歩廊。敵はそこを突く。君たちにはそこにいてもらう」ようやく目が合う。「攻撃は春だ。それまで鍛え、食べ、眠れ。それから、愛する者に手紙を書いておけ」
 - fr: "{groupe} arrivent à Fort-Aube. La Maréchale Corvin leur confie le chemin de ronde de la porte centrale."
+  en: "{groupe} arrive at Fort-Aube. Marshal Corvin entrusts them with the wall walk above the central gate."
+  es: "{groupe} llegan a Fort-Aube. La Mariscala Corvin les confía el camino de ronda de la puerta central."
+  de: "{groupe} erreichen Fort-Aube. Marschallin Corvin vertraut ihnen den Wehrgang über dem Mitteltor an."
+  ja: "{groupe}がフォール＝オーブに到着。コルヴァン元帥から中央門の歩廊を任される。"
 - fr: La chute du Mur d'Aube
+  en: The Fall of the Dawnwall
+  es: La caída del Muro del Alba
+  de: Der Fall des Morgenwalls
+  ja: 暁の壁、陥落
 - fr: Floréal 1025. À l'aube, l'horizon devient noir. Puis il avance. Quarante mille soldats, des chiens de flammes, des diablotins par nuées, et au milieu, poussés par des centaines de démons, des colosses d'obsidienne hauts comme des tours.
+  en: Floreal 1025. At dawn, the horizon turns black. Then it moves forward. Forty thousand soldiers, hounds of flame, swarms of imps, and in the middle, pushed by hundreds of demons, obsidian colossi as tall as towers.
+  es: Floreal de 1025. Al alba, el horizonte se vuelve negro. Luego avanza. Cuarenta mil soldados, perros de llamas, nubes de diablillos y, en medio, empujados por cientos de demonios, colosos de obsidiana altos como torres.
+  de: Blütenmond 1025. Im Morgengrauen wird der Horizont schwarz. Dann rückt er vor. Vierzigtausend Soldaten, Flammenhunde, Schwärme von Teufelchen und in der Mitte, von Hunderten Dämonen geschoben, Kolosse aus Obsidian, hoch wie Türme.
+  ja: 1025年花月。夜明けに、地平線が黒く染まる。そして、動き出す。四万の兵、炎の犬、群れをなす小悪魔。その真ん中を、何百もの魔族に押されて、塔のように高い黒曜石の巨兵が進んでくる。
 - fr: La Maréchale lève son épée. « Pour le royaume. Pour ceux qui dorment derrière nous. Tenez ! »
+  en: The Marshal raises her sword. “For the kingdom. For those who sleep behind us. Hold!”
+  es: La Mariscala alza su espada. «Por el reino. Por quienes duermen a nuestras espaldas. ¡Resistid!»
+  de: Die Marschallin hebt ihr Schwert. „Für das Königreich. Für die, die hinter uns schlafen. Haltet stand!“
+  ja: 元帥が剣を掲げる。「王国のために。我らの後ろで眠る者たちのために。持ちこたえよ！」
 - fr: Le premier colosse arrive au pied du Mur, juste sous vous. Il lève ses poings.
+  en: The first colossus reaches the foot of the Wall, right below you. It raises its fists.
+  es: El primer coloso llega al pie del Muro, justo debajo de vosotros. Levanta los puños.
+  de: Der erste Koloss erreicht den Fuß des Walls, direkt unter euch. Er hebt die Fäuste.
+  ja: 最初の巨兵が壁の真下に到達する。両の拳が振り上がる。
 - fr: Sauter sur le colosse avant qu'il frappe le Mur.
+  en: Leap onto the colossus before it strikes the Wall.
+  es: Saltar sobre el coloso antes de que golpee el Muro.
+  de: Auf den Koloss springen, bevor er den Wall trifft.
+  ja: 壁を打たれる前に巨兵へ飛び移る。
 - fr: Le colosse s'effondre. Mais sous vos pieds, le sol gronde. Une explosion, très loin dessous, dans les fondations. La tour centrale vacille… et s'écroule, entraînant cent pas de Mur avec elle.
+  en: The colossus collapses. But beneath your feet, the ground rumbles. An explosion, far below, in the foundations. The central tower sways… and crumbles, taking a hundred paces of Wall with it.
+  es: El coloso se derrumba. Pero bajo vuestros pies, el suelo retumba. Una explosión, muy abajo, en los cimientos. La torre central vacila… y se desploma, arrastrando con ella cien pasos de Muro.
+  de: Der Koloss bricht zusammen. Doch unter euren Füßen grollt der Boden. Eine Explosion, tief unten im Fundament. Der Mittelturm wankt … und stürzt ein und reißt hundert Schritt Wall mit sich.
+  ja: 巨兵が崩れ落ちる。だが足の下で地面がうなった。はるか下、土台の中で爆発が起きたのだ。中央の塔が揺らぎ……壁を百歩分も巻き込んで崩れ落ちた。
 - fr: Le Mur d'Aube, debout depuis six siècles, a une brèche. La Légion s'y engouffre en hurlant. À sa tête, un démon aux cornes immenses, épée entourée de flammes violettes. Vous le reconnaissez.
+  en: The Dawnwall, which has stood for six centuries, has a breach. The Legion pours in, howling. At its head, a demon with immense horns, his sword wreathed in violet flames. You recognise him.
+  es: El Muro del Alba, en pie desde hace seis siglos, tiene una brecha. La Legión se precipita por ella aullando. A la cabeza, un demonio de cuernos inmensos, con la espada envuelta en llamas violetas. Lo reconocéis.
+  de: Der Morgenwall, der sechs Jahrhunderte stand, hat eine Bresche. Brüllend strömt die Legion hinein. An ihrer Spitze ein Dämon mit riesigen Hörnern, das Schwert von violetten Flammen umhüllt. Ihr erkennt ihn.
+  ja: 六世紀の間そびえてきた暁の壁に、破口が開いた。雄叫びを上げて軍団がなだれ込む。先頭には、巨大な角の魔族。剣は紫の炎をまとっている。見覚えがある。
 - fr: « Les Appelés ! » Vorthak éclate de rire. « Douze ans que j'attends ça ! À la Fête des Lanternes, vous étiez des enfants. Montrez-moi ce que vous êtes devenus ! »
+  en: “The Summoned!” Vorthak roars with laughter. “Twelve years I've waited for this! At the Lantern Festival, you were children. Show me what you've become!”
+  es: «¡Los Llamados!» Vorthak suelta una carcajada. «¡Doce años llevo esperando esto! En la Fiesta de las Linternas erais unos niños. ¡Mostradme en qué os habéis convertido!»
+  de: „Die Gerufenen!“ Vorthak lacht schallend. „Zwölf Jahre warte ich darauf! Beim Laternenfest wart ihr Kinder. Zeigt mir, was aus euch geworden ist!“
+  ja: 「召喚者ども！」ヴォルサックが高らかに笑う。「十二年、この時を待ったぞ！灯籠祭のころは、まだひよっこだった。どう育ったか、見せてみろ！」
 - fr: Barrer la brèche à Vorthak.
+  en: Bar the breach to Vorthak.
+  es: Cerrar la brecha a Vorthak.
+  de: Vorthak den Weg durch die Bresche versperren.
+  ja: 破口でヴォルサックの行く手を阻む。
 - fr: Vorthak vous renverse et passe… mais trois dragons tombent du ciel sur la brèche dans un torrent de feu. Le seigneur de guerre recule, brûlé, en jurant.
+  en: Vorthak knocks you down and goes past… but three dragons drop from the sky onto the breach in a torrent of fire. The warlord falls back, burned, cursing.
+  es: Vorthak os derriba y pasa… pero tres dragones caen del cielo sobre la brecha en un torrente de fuego. El señor de la guerra retrocede, quemado, maldiciendo.
+  de: Vorthak wirft euch um und zieht vorbei … doch drei Drachen stoßen in einem Feuersturm vom Himmel auf die Bresche herab. Verbrannt und fluchend weicht der Kriegsherr zurück.
+  ja: ヴォルサックに倒され、突破される……が、三頭の竜が空から破口へ舞い降り、炎の奔流を浴びせた。戦の将は焼かれ、悪態をつきながら退いていく。
 - fr: Vorthak tombe à genoux dans les décombres. Il rit encore, avec du sang noir aux lèvres. « Le Souverain… avait raison… vous êtes ses meilleurs enfants. » Il ne se relève pas.
+  en: Vorthak falls to his knees in the rubble. He is still laughing, black blood on his lips. “The Sovereign… was right… you are his finest children.” He does not get up again.
+  es: Vorthak cae de rodillas entre los escombros. Todavía ríe, con sangre negra en los labios. «El Soberano… tenía razón… sois sus mejores hijos.» No vuelve a levantarse.
+  de: Vorthak fällt in den Trümmern auf die Knie. Er lacht noch immer, schwarzes Blut auf den Lippen. „Der Herrscher … hatte recht … ihr seid seine besten Kinder.“ Er steht nicht wieder auf.
+  ja: ヴォルサックが瓦礫に膝をつく。唇を黒い血で濡らしながら、まだ笑っている。「君主の……言うとおりだ……お前たちは、あの方の最高の子らだ」二度と立ち上がることはなかった。
 - fr: La bataille dure jusqu'au soir. Ce qui la décide, ce sont ceux qui sont venus pour vous.
+  en: The battle lasts until evening. What decides it are those who came for you.
+  es: La batalla dura hasta la noche. Quienes la deciden son los que han venido por vosotros.
+  de: Die Schlacht dauert bis zum Abend. Entschieden wird sie von denen, die euretwegen gekommen sind.
+  ja: 戦いは日暮れまで続いた。勝敗を決めたのは、自分たちのために駆けつけてくれた者たちだった。
 - fr: Les nains d'Ardenclume referment la brèche avec un mur de boucliers qui ne recule pas d'un pouce.
+  en: The dwarves of Ardenclume close the breach with a wall of shields that does not give an inch.
+  es: Los enanos de Ardenclume cierran la brecha con un muro de escudos que no cede ni una pulgada.
+  de: Die Zwerge von Ardenclume schließen die Bresche mit einem Schildwall, der keinen Zoll weicht.
+  ja: アルダンクリュームのドワーフが盾の壁で破口をふさぎ、一寸も退かない。
 - fr: Les archers d'Ithrael tirent depuis les tours, si vite que le ciel se couvre de flèches.
+  en: The archers of Ithrael shoot from the towers, so fast that the sky is covered with arrows.
+  es: Los arqueros de Ithrael disparan desde las torres, tan deprisa que el cielo se cubre de flechas.
+  de: Die Schützen von Ithrael schießen von den Türmen, so schnell, dass sich der Himmel mit Pfeilen bedeckt.
+  ja: イスレールの弓兵が塔から射続け、空は矢で埋め尽くされる。
 - fr: Les dragons de l'Archipel brûlent les arrières de la Légion. Ysoria, en forme de dragonne d'or, plonge sur les colosses.
+  en: The dragons of the Archipelago burn the Legion's rear. Ysoria, in the form of a golden dragoness, dives on the colossi.
+  es: Los dragones del Archipiélago queman la retaguardia de la Legión. Ysoria, en su forma de dragona dorada, se lanza en picado sobre los colosos.
+  de: Die Drachen des Archipels verbrennen die Nachhut der Legion. Ysoria stürzt sich in Gestalt einer goldenen Drachin auf die Kolosse.
+  ja: 群島の竜が軍団の後方を焼く。金色の竜の姿となったイゾリアが、巨兵めがけて急降下する。
 - fr: Les guerriers Lunecroc chargent sur le flanc, en hurlant à la lune, Kaya en tête.
+  en: The Mooncrest warriors charge the flank, howling at the moon, Kaya in the lead.
+  es: Los guerreros Colmillo de Luna cargan por el flanco, aullando a la luna, con Kaya a la cabeza.
+  de: Die Krieger der Mondzahns stürmen die Flanke, heulen den Mond an, Kaya voran.
+  ja: ルヌクロ族の戦士がカヤを先頭に、月に吠えながら側面へ突撃する。
 - fr: Les soldats de vos domaines tiennent la porte centrale. Des paysans qui ont appris à tenir une lance sur vos terres, et qui ne lâchent rien.
+  en: The soldiers of your domains hold the central gate. Peasants who learned to hold a spear on your lands, and who will not give way.
+  es: Los soldados de vuestros dominios defienden la puerta central. Campesinos que aprendieron a sostener una lanza en vuestras tierras, y que no ceden en nada.
+  de: Die Soldaten eurer Ländereien halten das Mitteltor. Bauern, die auf eurem Land gelernt haben, einen Speer zu führen, und die nicht nachgeben.
+  ja: 領地の兵が中央門を守り抜く。あの土地で槍の持ち方を覚えた農夫たちが、一歩も譲らない。
 - fr: La Maréchale Corvin, blessée au bras, s'appuie sur votre épaule. « Vos gens… Je n'ai jamais vu des miliciens tenir comme ça. » Elle sourit, épuisée. « Vous les avez bien formés. »
+  en: Marshal Corvin, wounded in the arm, leans on your shoulder. “Your people… I've never seen militiamen hold like that.” She smiles, exhausted. “You trained them well.”
+  es: La Mariscala Corvin, herida en el brazo, se apoya en vuestro hombro. «Vuestra gente… Nunca he visto a unos milicianos aguantar así.» Sonríe, agotada. «Los habéis entrenado bien.»
+  de: Marschallin Corvin, am Arm verwundet, stützt sich auf eure Schulter. „Eure Leute … Ich habe noch nie Milizionäre so standhalten sehen.“ Sie lächelt erschöpft. „Ihr habt sie gut ausgebildet.“
+  ja: 腕を負傷したコルヴァン元帥が、肩にもたれかかる。「君たちの兵は……民兵があれほど踏ん張るのを、見たことがない」疲れきった笑み。「よく鍛えたな」
 - fr: La porte centrale cède. La Maréchale Corvin se jette dans l'ouverture avec sa garde, pour donner aux autres le temps de reculer.
+  en: The central gate gives way. Marshal Corvin throws herself into the gap with her guard, to give the others time to fall back.
+  es: La puerta central cede. La Mariscala Corvin se lanza al hueco con su guardia, para dar a los demás tiempo de retroceder.
+  de: Das Mitteltor gibt nach. Marschallin Corvin wirft sich mit ihrer Garde in die Öffnung, um den anderen Zeit für den Rückzug zu verschaffen.
+  ja: 中央門が破られる。皆が退く時間を稼ぐため、コルヴァン元帥が護衛とともにその隙間へ身を投じた。
 - fr: « Tenez la seconde ligne ! » C'est la dernière chose qu'elle dit. Quand vous reprenez la porte, une heure plus tard, vous la trouvez sous ses soldats, l'épée toujours à la main.
+  en: “Hold the second line!” It is the last thing she says. When you retake the gate, an hour later, you find her beneath her soldiers, her sword still in her hand.
+  es: «¡Defended la segunda línea!» Es lo último que dice. Cuando recuperáis la puerta, una hora después, la encontráis bajo sus soldados, con la espada aún en la mano.
+  de: „Haltet die zweite Linie!“ Das ist das Letzte, was sie sagt. Als ihr das Tor eine Stunde später zurückerobert, findet ihr sie unter ihren Soldaten, das Schwert noch in der Hand.
+  ja: 「第二線を守れ！」それが最後の言葉だった。一時間後に門を奪い返すと、部下たちの下に元帥がいた。剣を握ったまま。
 - fr: Vaelor descend de sa tour, l'arc vide, sans une égratignure. « Mes archers vous ont couverts toute la journée. La Reine sera fière. »
+  en: Vaelor comes down from his tower, quiver empty, without a scratch. “My archers covered you all day. The Queen will be proud.”
+  es: Vaelor baja de su torre, con el carcaj vacío y sin un rasguño. «Mis arqueros os han cubierto todo el día. La Reina estará orgullosa.»
+  de: Vaelor steigt von seinem Turm herab, der Köcher leer, ohne einen Kratzer. „Meine Schützen haben euch den ganzen Tag gedeckt. Die Königin wird stolz sein.“
+  ja: ヴァエロルが塔から下りてくる。矢は尽きたが、かすり傷ひとつない。「わが弓兵が一日じゅう援護した。女王陛下も誇りに思われよう」
 - fr: La tour des archers elfes est tombée avec le Mur. Vaelor est resté à son poste jusqu'au bout, pour couvrir la retraite de ses hommes. On retrouve son arc dans les décombres. Pas lui.
+  en: The tower of the elven archers fell with the Wall. Vaelor stayed at his post to the end, to cover his men's retreat. His bow is found in the rubble. He is not.
+  es: La torre de los arqueros elfos cayó con el Muro. Vaelor permaneció en su puesto hasta el final, para cubrir la retirada de sus hombres. Encuentran su arco entre los escombros. A él no.
+  de: Der Turm der Elfenschützen ist mit dem Wall gefallen. Vaelor blieb bis zuletzt auf seinem Posten, um den Rückzug seiner Leute zu decken. Man findet seinen Bogen in den Trümmern. Ihn nicht.
+  ja: エルフの弓兵の塔は、壁とともに落ちた。ヴァエロルは部下の退却を援護し、最後まで持ち場を離れなかった。瓦礫の中から弓が見つかる。だが、彼の姿はなかった。
 - fr: Au soir, la Légion recule au-delà de la plaine. Le Mur a une brèche, mais le royaume tient. Pour combien de temps, personne ne le sait.
+  en: In the evening, the Legion withdraws beyond the plain. The Wall has a breach, but the kingdom holds. For how long, nobody knows.
+  es: Al anochecer, la Legión retrocede más allá de la llanura. El Muro tiene una brecha, pero el reino resiste. Por cuánto tiempo, nadie lo sabe.
+  de: Am Abend zieht sich die Legion hinter die Ebene zurück. Der Wall hat eine Bresche, aber das Königreich hält stand. Für wie lange, weiß niemand.
+  ja: 夕刻、軍団は平原の彼方へ退いた。壁には破口が残ったが、王国は持ちこたえた。いつまでもつかは、誰にも分からない。
 - fr: Elianne soigne les blessés toute la nuit, les mains couvertes de sang jusqu'aux coudes. À l'aube, elle s'endort assise contre un mur, une prière à moitié dite sur les lèvres.
+  en: Elianne tends the wounded all night, her hands bloody to the elbows. At dawn, she falls asleep sitting against a wall, a half-spoken prayer on her lips.
+  es: Elianne cura a los heridos toda la noche, con las manos ensangrentadas hasta los codos. Al alba se duerme sentada contra una pared, con una oración a medio decir en los labios.
+  de: Elianne versorgt die ganze Nacht die Verwundeten, die Arme bis zu den Ellbogen voller Blut. Im Morgengrauen schläft sie an einer Mauer sitzend ein, ein halbes Gebet auf den Lippen.
+  ja: エリアンヌは肘まで血に染めて、一晩じゅう負傷者を癒し続けた。夜明け、壁にもたれたまま眠りに落ちる。唇に、祈りの言葉を半分残して。
 - fr: "Floréal 1025 : le Mur d'Aube tombe. {groupe} et leurs alliés repoussent la Légion Cendrée au prix de lourdes pertes."
+  en: "Floreal 1025: the Dawnwall falls. {groupe} and their allies drive back the Ashen Legion at the cost of heavy losses."
+  es: "Floreal de 1025: el Muro del Alba cae. {groupe} y sus aliados rechazan a la Legión Cenicienta a costa de grandes pérdidas."
+  de: "Blütenmond 1025: Der Morgenwall fällt. {groupe} und ihre Verbündeten schlagen die Aschenlegion unter schweren Verlusten zurück."
+  ja: 1025年花月：暁の壁が落ちる。{groupe}と同盟軍は、大きな犠牲を払って灰の軍団を退ける。
 - fr: L'épreuve du rang S
   en: The Rank S Trial
   es: La prueba de rango S
   de: Die Prüfung für Rang S
   ja: Sランクの試験
 - fr: Germinal 1026. L'Arène de Lysmont est pleine à craquer. Il n'y a pas eu d'épreuve du rang S depuis trente ans. La dernière s'est mal terminée.
+  en: Germinal 1026. The Lysmont Arena is packed to the rafters. There has been no rank S trial for thirty years. The last one ended badly.
+  es: Germinal de 1026. La Arena de Lysmont está a rebosar. Hace treinta años que no hay una prueba del rango S. La última acabó mal.
+  de: Keimmond 1026. Die Arena von Lysmont ist zum Bersten voll. Seit dreißig Jahren gab es keine Prüfung für Rang S. Die letzte ging schlecht aus.
+  ja: 1026年芽吹月。リスモン闘技場は超満員だ。Sランクの試練は三十年ぶり。前回は、ひどい終わり方をした。
 - fr: "Dame Rowena se lève dans la tribune. « Le rang S n'est pas un rang. C'est une promesse : celui qui le porte se battra jusqu'au bout, pour tout le monde. » Elle regarde la foule. « La Guerre a besoin de promesses. »"
+  en: "Lady Rowena rises in the stand. “Rank S is not a rank. It is a promise: whoever bears it will fight to the end, for everyone.” She looks at the crowd. “This war needs promises.”"
+  es: "Dama Rowena se levanta en la tribuna. «El rango S no es un rango. Es una promesa: quien lo lleve luchará hasta el final, por todos.» Mira a la multitud. «La Guerra necesita promesas.»"
+  de: "Dame Rowena erhebt sich auf der Tribüne. „Rang S ist kein Rang. Er ist ein Versprechen: Wer ihn trägt, kämpft bis zum Schluss, für alle.“ Sie blickt in die Menge. „Der Krieg braucht Versprechen.“"
+  ja: ロウェナ夫人が観覧席で立ち上がる。「Sランクは位じゃない。約束だ。担う者は、すべての人のために最後まで戦う」群衆を見渡す。「戦には、約束が要るのさ」
 - fr: Kaya sautille d'un pied sur l'autre. « Ça y est. Ça y est. Mon père aurait… » Elle s'arrête, se mord la lèvre. « Il serait là, dans les tribunes, à hurler plus fort que tout le monde. »
+  en: Kaya hops from one foot to the other. “This is it. This is it. My father would have…” She stops, bites her lip. “He'd be there, in the stands, howling louder than everyone.”
+  es: Kaya salta de un pie al otro. «Ya está. Ya está. Mi padre habría…» Se detiene, se muerde el labio. «Estaría ahí, en las gradas, aullando más fuerte que nadie.»
+  de: Kaya hüpft von einem Fuß auf den anderen. „Es ist so weit. Es ist so weit. Mein Vater hätte …“ Sie hält inne, beißt sich auf die Lippe. „Er wäre da oben auf den Rängen und würde lauter heulen als alle anderen.“
+  ja: カヤが足を踏み替え、跳ねている。「ついに来た。ついに来たよ。父さんがいたら……」言葉を切り、唇をかむ。「きっと客席で、誰よりも大きな声で吠えてたな」
 - fr: Une porte s'ouvre au fond de l'arène. Un guerrier en armure d'argent s'avance, sans blason, le visage caché par un masque lisse. Le Champion. Il salue, une seule fois.
+  en: A door opens at the far end of the arena. A warrior in silver armour steps forward, bearing no crest, face hidden behind a smooth mask. The Champion. A single salute.
+  es: Una puerta se abre al fondo de la arena. Un guerrero con armadura de plata avanza, sin blasón, con el rostro oculto tras una máscara lisa. El Campeón. Saluda, una sola vez.
+  de: Am Ende der Arena öffnet sich eine Tür. Ein Krieger in silberner Rüstung tritt vor, ohne Wappen, das Gesicht hinter einer glatten Maske verborgen. Der Champion. Er grüßt, ein einziges Mal.
+  ja: 闘技場の奥で扉が開く。紋章のない銀の鎧をまとい、のっぺりした仮面で顔を隠した戦士が進み出る。王者だ。ただ一度、礼をする。
 - fr: Saluer le Champion, et entrer dans l'arène.
+  en: Salute the Champion and enter the arena.
+  es: Saludar al Campeón y entrar en la arena.
+  de: Den Champion grüßen und die Arena betreten.
+  ja: 王者に礼を返し、闘技場に入る。
 - fr: Le Champion vous désarme une dernière fois. Puis il tend la main pour vous relever, et retire son masque. C'est un vieil homme, aux yeux très doux.
+  en: The Champion disarms you one last time. Then he holds out his hand to help you up, and takes off his mask. He is an old man with very gentle eyes.
+  es: El Campeón os desarma una última vez. Luego tiende la mano para ayudaros a levantaros, y se quita la máscara. Es un anciano de ojos muy dulces.
+  de: Der Champion entwaffnet euch ein letztes Mal. Dann streckt er die Hand aus, um euch aufzuhelfen, und nimmt seine Maske ab. Er ist ein alter Mann mit sehr sanften Augen.
+  ja: 王者が最後にもう一度、武器をはじき飛ばす。それから手を差し伸べて助け起こし、仮面を外した。とても優しい目をした老人だった。
 - fr: « L'épreuve n'a jamais été de gagner », dit Rowena dans le silence. « C'était de vous relever, encore et encore. Vous vous êtes relevés dix fois. » Elle sourit. « Rang S. »
+  en: “The trial was never about winning,” says Rowena in the silence. “It was about getting back up, again and again. You got back up ten times.” She smiles. “Rank S.”
+  es: «La prueba nunca consistió en ganar», dice Rowena en el silencio. «Consistía en volver a levantarse, una y otra vez. Os habéis levantado diez veces.» Sonríe. «Rango S.»
+  de: „In der Prüfung ging es nie ums Gewinnen“, sagt Rowena in die Stille. „Es ging darum, wieder aufzustehen, immer und immer wieder. Ihr seid zehnmal aufgestanden.“ Sie lächelt. „Rang S.“
+  ja: 「勝つための試練じゃないんだよ」静寂の中、ロウェナが言う。「何度でも立ち上がるかどうかさ。あんたらは十回立ち上がった」微笑む。「Sランクだ」
 - fr: "Le Champion pose un genou à terre. Il retire son masque : c'est un vieil homme aux yeux très doux, qui sourit. « Enfin. Trente ans que j'attendais quelqu'un pour me battre. Je vais pouvoir prendre ma retraite. »"
+  en: "The Champion drops to one knee. He takes off his mask: he is an old man with very gentle eyes, and he is smiling. “At last. Thirty years I've been waiting for someone to beat me. Now I can retire.”"
+  es: "El Campeón hinca una rodilla en tierra. Se quita la máscara: es un anciano de ojos muy dulces, que sonríe. «Por fin. Treinta años esperando a que alguien me venciera. Ya puedo jubilarme.»"
+  de: "Der Champion sinkt auf ein Knie. Er nimmt die Maske ab: Es ist ein alter Mann mit sehr sanften Augen, der lächelt. „Endlich. Dreißig Jahre habe ich darauf gewartet, dass mich jemand besiegt. Jetzt kann ich in Rente gehen.“"
+  ja: 王者が片膝をつき、仮面を外す。とても優しい目をした老人が、微笑んでいた。「やっとだ。三十年、負かしてくれる者を待っていた。これで隠居できる」
 - fr: "Rowena descend dans l'arène et accroche à votre poitrine une broche d'or noir : le rang S. La foule hurle si fort que les oiseaux s'envolent de tout Lysmont."
+  en: "Rowena comes down into the arena and pins a black gold brooch to your chest: rank S. The crowd roars so loudly that birds take flight all over Lysmont."
+  es: "Rowena baja a la arena y os prende en el pecho un broche de oro negro: el rango S. La multitud grita tan fuerte que los pájaros alzan el vuelo en todo Lysmont."
+  de: "Rowena steigt in die Arena hinab und heftet euch eine Brosche aus schwarzem Gold an die Brust: Rang S. Die Menge brüllt so laut, dass in ganz Lysmont die Vögel auffliegen."
+  ja: ロウェナが闘技場に下り、黒金のブローチを胸に留めてくれる。Sランクの証だ。歓声の大きさに、リスモンじゅうの鳥が飛び立った。
 - fr: Kaya reçoit la sienne en tremblant. Elle la regarde, longtemps. Puis elle hurle à la lune, en plein jour, et dix mille personnes hurlent avec elle.
+  en: Kaya receives hers, trembling. She looks at it for a long time. Then she howls at the moon, in broad daylight, and ten thousand people howl with her.
+  es: Kaya recibe el suyo temblando. Lo mira largo rato. Luego aúlla a la luna, en pleno día, y diez mil personas aúllan con ella.
+  de: Kaya nimmt ihre zitternd entgegen. Sie betrachtet sie lange. Dann heult sie den Mond an, am helllichten Tag, und zehntausend Menschen heulen mit ihr.
+  ja: カヤも震えながら受け取った。長いこと見つめ、それから真昼の空の月に吠える。一万人が、一緒に吠えた。
 - fr: "Germinal 1026 : {groupe} passent l'épreuve du rang S à l'Arène de Lysmont."
+  en: "Germinal 1026: {groupe} pass the rank S trial at the Lysmont Arena."
+  es: "Germinal de 1026: {groupe} superan la prueba del rango S en la Arena de Lysmont."
+  de: "Keimmond 1026: {groupe} bestehen die Prüfung für Rang S in der Arena von Lysmont."
+  ja: 1026年芽吹月：{groupe}がリスモン闘技場でSランクの試練に合格する。
 - fr: Le Prince Noir
+  en: The Black Prince
+  es: El Príncipe Negro
+  de: Der Schwarze Prinz
+  ja: 黒の王子
 - fr: "Ardent 1026. Les éclaireurs l'ont vu trois fois : un chevalier en armure noire, cape bleue, qui erre dans les ruines de Valgrane, la nuit. Cette nuit, il vous attend sur la place, au milieu des cendres."
+  en: "Ardent 1026. The scouts have seen him three times: a knight in black armour, blue cape, wandering the ruins of Valgrane at night. Tonight, he is waiting for you in the square, amid the ashes."
+  es: "Ardiente de 1026. Los exploradores lo han visto tres veces: un caballero con armadura negra y capa azul que vaga por las ruinas de Valgrane, de noche. Esta noche os espera en la plaza, en medio de las cenizas."
+  de: "Glutmond 1026. Die Späher haben ihn dreimal gesehen: ein Ritter in schwarzer Rüstung mit blauem Umhang, der nachts durch die Ruinen von Valgrane irrt. Heute Nacht erwartet er euch auf dem Platz, mitten in der Asche."
+  ja: 1026年灼熱月。斥候は三度、その姿を見た。黒い鎧に青いマントの騎士が、夜ごとヴァルグランの廃墟をさまよっている。今夜、灰の積もる広場で待ち受けていた。
 - fr: « Petite sœur. » Sa voix est celle d'un homme, avec un écho, comme si un autre parlait en même temps. « Tu as grandi. » Il lève l'épée des princes d'Aubeclaire, devenue noire. « Le Souverain m'a montré la vérité. L'Ordre. Les Appels. Notre père qui savait tout. »
+  en: “Little sister.” His voice is a man's, with an echo, as if another were speaking at the same time. “You've grown.” He raises the sword of the princes of Aubeclaire, now black. “The Sovereign showed me the truth. The Order. The Callings. Our father, who knew everything.”
+  es: «Hermanita.» Su voz es la de un hombre, con un eco, como si otro hablara al mismo tiempo. «Has crecido.» Alza la espada de los príncipes de Aubeclaire, ahora negra. «El Soberano me mostró la verdad. La Orden. Las Llamadas. Nuestro padre, que lo sabía todo.»
+  de: „Kleine Schwester.“ Seine Stimme ist die eines Mannes, mit einem Echo, als spräche ein anderer zugleich. „Du bist groß geworden.“ Er hebt das schwarz gewordene Schwert der Prinzen von Aubeclaire. „Der Herrscher hat mir die Wahrheit gezeigt. Der Orden. Die Rufe. Unser Vater, der alles wusste.“
+  ja: 「妹よ」男の声に、別の誰かが同時に話しているかのような残響が重なる。「大きくなったな」黒く変わった、オーブクレールの王子の剣を構える。「君主が真実を見せてくださった。教団のこと。召喚のこと。すべて知っていた父上のこと」
 - fr: « Les Appelés. » Sa voix est celle d'un homme, avec un écho, comme si un autre parlait en même temps. Il lève l'épée des princes d'Aubeclaire, devenue noire. « Le Souverain m'a montré la vérité. L'Ordre. Les Appels. Mon père qui savait tout. »
+  en: “The Summoned.” His voice is a man's, with an echo, as if another were speaking at the same time. He raises the sword of the princes of Aubeclaire, now black. “The Sovereign showed me the truth. The Order. The Callings. My father, who knew everything.”
+  es: «Los Llamados.» Su voz es la de un hombre, con un eco, como si otro hablara al mismo tiempo. Alza la espada de los príncipes de Aubeclaire, ahora negra. «El Soberano me mostró la verdad. La Orden. Las Llamadas. Mi padre, que lo sabía todo.»
+  de: „Die Gerufenen.“ Seine Stimme ist die eines Mannes, mit einem Echo, als spräche ein anderer zugleich. Er hebt das schwarz gewordene Schwert der Prinzen von Aubeclaire. „Der Herrscher hat mir die Wahrheit gezeigt. Der Orden. Die Rufe. Mein Vater, der alles wusste.“
+  ja: 「召喚者か」男の声に、別の誰かが同時に話しているかのような残響が重なる。黒く変わった、オーブクレールの王子の剣を構える。「君主が真実を見せてくださった。教団のこと。召喚のこと。すべて知っていた父上のこと」
 - fr: « Le Souverain veut vous voir. Il dit que vous êtes ses enfants. Venez avec moi, et la guerre s'arrêtera ce soir. »
+  en: “The Sovereign wants to see you. He says you are his children. Come with me, and the war will end tonight.”
+  es: «El Soberano quiere veros. Dice que sois sus hijos. Venid conmigo, y la guerra terminará esta noche.»
+  de: „Der Herrscher will euch sehen. Er sagt, ihr seid seine Kinder. Kommt mit mir, und der Krieg endet heute Nacht.“
+  ja: 「君主がお会いになりたいそうだ。お前たちは、あの方の子だと。ともに来い。そうすれば戦は今夜終わる」
 - fr: « Nous viendrons. Mais pas en prisonniers. »
+  en: “We will come. But not as prisoners.”
+  es: «Iremos. Pero no como prisioneros.»
+  de: „Wir werden kommen. Aber nicht als Gefangene.“
+  ja: 「行くさ。だが、捕虜としてではない」
 - fr: « Aldric, souviens-toi de qui tu es ! » (Esprit, difficulté 31)
+  en: “Aldric, remember who you are!” (Spirit, difficulty 31)
+  es: «¡Aldric, recuerda quién eres!» (Espíritu, dificultad 31)
+  de: „Aldric, erinnere dich, wer du bist!“ (Geist, Schwierigkeit 31)
+  ja: 「アルドリック、自分が誰か思い出せ！」（精神、難易度31）
 - fr: Le prince se fige. La lueur violette vacille dans ses yeux. « Je… Séraphine… les pommiers du château… » Puis l'écho reprend le dessus. « TAIS-TOI. »
+  en: The prince freezes. The violet glow wavers in his eyes. “I… Séraphine… the castle apple trees…” Then the echo takes over again. “SILENCE.”
+  es: El príncipe se queda inmóvil. El resplandor violeta vacila en sus ojos. «Yo… Serafina… los manzanos del castillo…» Luego el eco se impone de nuevo. «CÁLLATE.»
+  de: Der Prinz erstarrt. Das violette Leuchten in seinen Augen flackert. „Ich … Séraphine … die Apfelbäume am Schloss …“ Dann gewinnt das Echo wieder die Oberhand. „SCHWEIG.“
+  ja: 王子が凍りつく。瞳の紫の光が揺らぐ。「私は……セラフィーヌ……城の林檎の木……」だが、残響がまた彼を呑み込む。「黙レ」
 - fr: Aldric vous jette dans les cendres. Il lève son épée… et s'arrête, la main tremblante. « Pas… comme ça. » Il disparaît vers le nord, en titubant.
+  en: Aldric throws you into the ashes. He raises his sword… and stops, his hand trembling. “Not… like this.” He vanishes to the north, staggering.
+  es: Aldric os arroja a las cenizas. Alza su espada… y se detiene, con la mano temblorosa. «Así… no.» Desaparece hacia el norte, tambaleándose.
+  de: Aldric schleudert euch in die Asche. Er hebt sein Schwert … und hält inne, mit zitternder Hand. „Nicht … so.“ Taumelnd verschwindet er nach Norden.
+  ja: アルドリックに灰の中へ叩き込まれる。剣が振り上げられ……止まった。手が震えている。「こんな……形では」よろめきながら、北へ消えていった。
 - fr: Séraphine regarde l'endroit où il a disparu. « Il s'est arrêté. Vous avez vu ? Il s'est arrêté. »
+  en: Séraphine stares at the spot where he disappeared. “He stopped. Did you see? He stopped.”
+  es: Serafina mira el lugar por donde ha desaparecido. «Se ha detenido. ¿Lo habéis visto? Se ha detenido.»
+  de: Séraphine starrt auf die Stelle, an der er verschwunden ist. „Er hat innegehalten. Habt ihr das gesehen? Er hat innegehalten.“
+  ja: 兄の消えたあたりを、セラフィーヌが見つめている。「止まったわ。見たでしょう？兄様は、止まったのよ」
 - fr: Aldric tombe à genoux. Son épée noire se brise en deux sur les pavés. La lueur violette s'éteint dans ses yeux, et pendant une seconde, c'est un jeune homme perdu qui vous regarde.
+  en: Aldric falls to his knees. His black sword breaks in two on the cobbles. The violet glow dies in his eyes, and for a second, it is a lost young man who looks at you.
+  es: Aldric cae de rodillas. Su espada negra se parte en dos sobre los adoquines. El resplandor violeta se apaga en sus ojos y, durante un segundo, es un joven perdido quien os mira.
+  de: Aldric fällt auf die Knie. Sein schwarzes Schwert zerbricht auf dem Pflaster. Das violette Leuchten in seinen Augen erlischt, und eine Sekunde lang ist es ein verlorener junger Mann, der euch ansieht.
+  ja: アルドリックが膝をつく。黒い剣が石畳で真っ二つに折れた。瞳から紫の光が消え、ほんの一瞬、途方に暮れた若者がこちらを見ていた。
 - fr: Le ramener à Lysmont, enchaîné, pour que les prêtres tentent de le guérir.
+  en: Take him back to Lysmont, in chains, so that the priests can try to cure him.
+  es: Llevarlo a Lysmont, encadenado, para que los sacerdotes intenten curarlo.
+  de: Ihn in Ketten nach Lysmont bringen, damit die Priester versuchen, ihn zu heilen.
+  ja: 鎖につないでリスモンへ連れ帰り、神官に治療を試みさせる。
 - fr: Le laisser partir. « Retourne vers ton Souverain, et dis-lui que nous arrivons. »
+  en: Let him go. “Go back to your Sovereign, and tell him we're coming.”
+  es: Dejarlo marchar. «Vuelve con tu Soberano, y dile que vamos.»
+  de: Ihn gehen lassen. „Geh zurück zu deinem Herrscher und sag ihm, dass wir kommen.“
+  ja: 行かせる。「君主のもとへ戻って伝えろ。今から行くと」
 - fr: L'achever. Il a choisi les Cendres.
+  en: Finish him. He chose the Ashes.
+  es: Rematarlo. Eligió las Cenizas.
+  de: Ihn töten. Er hat die Asche gewählt.
+  ja: とどめを刺す。彼は灰を選んだのだ。
 - fr: "Pendant le voyage, Aldric parle peu. Une nuit, il vous dit, très bas : « Le Souverain… Orvan… Il était comme vous. Un Appelé. Le premier. Ils l'ont abandonné de l'autre côté du Voile. Il veut… que vous compreniez. »"
+  en: "During the journey, Aldric says little. One night, he tells you, very quietly: “The Sovereign… Orvan… He was like you. A Summoned. The first. They abandoned him on the other side of the Veil. He wants… you to understand.”"
+  es: "Durante el viaje, Aldric habla poco. Una noche os dice, muy bajo: «El Soberano… Orvan… Era como vosotros. Un Llamado. El primero. Lo abandonaron al otro lado del Velo. Quiere… que lo comprendáis.»"
+  de: "Auf der Reise spricht Aldric wenig. Eines Nachts sagt er euch ganz leise: „Der Herrscher … Orvan … Er war wie ihr. Ein Gerufener. Der erste. Sie haben ihn auf der anderen Seite des Schleiers zurückgelassen. Er will … dass ihr versteht.“"
+  ja: 道中、アルドリックはほとんど口をきかなかった。ある夜、ごく低い声で言う。「君主は……オルヴァンは……君たちと同じ、召喚者だった。最初の一人だ。ヴェールの向こうに、置き去りにされた。彼が望んでいるのは……分かってもらうことなんだ」
 - fr: Séraphine dort à côté de sa cellule, toutes les nuits. Elle lui lit les histoires que leur mère leur lisait.
+  en: Séraphine sleeps beside his cell, every night. She reads him the stories their mother used to read them.
+  es: Serafina duerme junto a su celda, todas las noches. Le lee los cuentos que les leía su madre.
+  de: Séraphine schläft jede Nacht neben seiner Zelle. Sie liest ihm die Geschichten vor, die ihre Mutter ihnen vorlas.
+  ja: セラフィーヌは毎晩、兄の独房のそばで眠る。母が読んでくれた物語を、読み聞かせながら。
 - fr: Aldric se relève, ramasse les deux moitiés de son épée. « Il sait déjà que vous arrivez. » Il hésite. « Orvan était un Appelé. Le premier. L'Ordre l'a abandonné de l'autre côté du Voile. Demandez-leur. » Il disparaît dans la nuit.
+  en: Aldric gets up and picks up the two halves of his sword. “He already knows you're coming.” He hesitates. “Orvan was a Summoned. The first. The Order abandoned him on the other side of the Veil. Ask them.” He vanishes into the night.
+  es: Aldric se levanta, recoge las dos mitades de su espada. «Ya sabe que vais.» Duda. «Orvan era un Llamado. El primero. La Orden lo abandonó al otro lado del Velo. Preguntadles.» Desaparece en la noche.
+  de: Aldric steht auf und hebt die beiden Hälften seines Schwertes auf. „Er weiß schon, dass ihr kommt.“ Er zögert. „Orvan war ein Gerufener. Der erste. Der Orden hat ihn auf der anderen Seite des Schleiers zurückgelassen. Fragt sie.“ Er verschwindet in der Nacht.
+  ja: アルドリックは立ち上がり、二つに折れた剣を拾う。「来ることなら、もうご存じだ」ためらう。「オルヴァンは召喚者だった。最初の一人だ。教団が、ヴェールの向こうに置き去りにした。連中に聞いてみろ」夜の中へ消えていった。
 - fr: La lame tombe. Le prince Aldric d'Aubeclaire meurt dans les ruines de Valgrane, là où tout a commencé pour tant de gens.
+  en: The blade falls. Prince Aldric of Aubeclaire dies in the ruins of Valgrane, where it all began for so many people.
+  es: La hoja cae. El príncipe Aldric de Aubeclaire muere en las ruinas de Valgrane, allí donde todo empezó para tanta gente.
+  de: Die Klinge fällt. Prinz Aldric von Aubeclaire stirbt in den Ruinen von Valgrane, dort, wo für so viele Menschen alles begann.
+  ja: 刃が落ちる。オーブクレールの王子アルドリックは、ヴァルグランの廃墟で死んだ。多くの者にとって、すべてが始まった場所で。
 - fr: Séraphine ne crie pas. Elle ne pleure pas. Elle ramasse la cape bleue, la plie avec soin, et s'en va sans un mot.
+  en: Séraphine does not scream. She does not cry. She picks up the blue cape, folds it carefully, and leaves without a word.
+  es: Serafina no grita. No llora. Recoge la capa azul, la dobla con cuidado y se va sin decir palabra.
+  de: Séraphine schreit nicht. Sie weint nicht. Sie hebt den blauen Umhang auf, faltet ihn sorgfältig und geht ohne ein Wort.
+  ja: セラフィーヌは叫ばない。泣きもしない。青いマントを拾い、丁寧にたたみ、何も言わずに去っていった。
 - fr: "Ardent 1026 : à Valgrane, {groupe} affrontent le prince Aldric, corrompu par les Cendres."
+  en: "Ardent 1026: in Valgrane, {groupe} face Prince Aldric, corrupted by the Ashes."
+  es: "Ardiente de 1026: en Valgrane, {groupe} se enfrentan al príncipe Aldric, corrompido por las Cenizas."
+  de: "Glutmond 1026: In Valgrane stellen sich {groupe} dem von der Asche verdorbenen Prinzen Aldric."
+  ja: 1026年灼熱月：ヴァルグランで、{groupe}が灰に堕ちた王子アルドリックと対決する。
 - fr: La contre-offensive
   en: The Counter-offensive
   es: La contraofensiva
   de: Die Gegenoffensive
   ja: 反攻
 - fr: Aurore 1026, la fin de l'hiver. Pour la première fois en six siècles, une armée du royaume franchit le Mur d'Aube vers le nord. Sous vos bottes, la plaine cendrée craque comme de la neige gelée.
+  en: Aurora 1026, the end of winter. For the first time in six centuries, an army of the kingdom crosses the Dawnwall to the north. Beneath your boots, the ashen plain crunches like frozen snow.
+  es: Aurora de 1026, el final del invierno. Por primera vez en seis siglos, un ejército del reino cruza el Muro del Alba hacia el norte. Bajo vuestras botas, la llanura cenicienta cruje como nieve helada.
+  de: Morgenrot 1026, das Ende des Winters. Zum ersten Mal seit sechs Jahrhunderten überschreitet ein Heer des Königreichs den Morgenwall nach Norden. Unter euren Stiefeln knirscht die Aschenebene wie gefrorener Schnee.
+  ja: 1026年曙月、冬の終わり。六世紀ぶりに、王国の軍が暁の壁を越えて北へ進む。軍靴の下で、灰の平原が凍った雪のように鳴る。
 - fr: La Maréchale Corvin, le bras en écharpe, chevauche à côté de vous. « Six cents ans qu'on attend derrière ce Mur. Aujourd'hui, c'est eux qui attendent. »
+  en: Marshal Corvin, her arm in a sling, rides beside you. “Six hundred years we've waited behind this Wall. Today, they're the ones waiting.”
+  es: La Mariscala Corvin, con el brazo en cabestrillo, cabalga a vuestro lado. «Seiscientos años esperando detrás de este Muro. Hoy son ellos los que esperan.»
+  de: Marschallin Corvin reitet neben euch, den Arm in der Schlinge. „Sechshundert Jahre haben wir hinter diesem Wall gewartet. Heute warten sie.“
+  ja: 腕を吊ったコルヴァン元帥が、隣で馬を進める。「六百年、この壁の後ろで待ち続けた。今日待つのは、奴らのほうだ」
 - fr: Bardrek, sur un bélier de guerre, chante une chanson naine de onze couplets, très faux. Personne n'ose l'arrêter.
+  en: Bardrek, on a war ram, is singing a dwarven song of eleven verses, very off-key. Nobody dares stop him.
+  es: Bardrek, montado en un carnero de guerra, canta una canción enana de once estrofas, muy desafinado. Nadie se atreve a hacerlo callar.
+  de: Bardrek singt auf einem Kriegswidder ein Zwergenlied mit elf Strophen, sehr schief. Niemand wagt es, ihn aufzuhalten.
+  ja: 戦羊にまたがったバルドレクが、十一番まであるドワーフの歌をひどい調子外れで歌う。止める勇気のある者はいない。
 - fr: Au milieu de la plaine, un camp de la Légion. Des tentes noires, des cages, et un capitaine qui hurle des ordres.
+  en: In the middle of the plain, a Legion camp. Black tents, cages, and a captain bellowing orders.
+  es: En medio de la llanura, un campamento de la Legión. Tiendas negras, jaulas y un capitán que grita órdenes.
+  de: Mitten in der Ebene ein Lager der Legion. Schwarze Zelte, Käfige und ein Hauptmann, der Befehle brüllt.
+  ja: 平原の真ん中に軍団の野営地。黒い天幕、檻、そして命令を怒鳴る隊長。
 - fr: Charger le camp.
+  en: Charge the camp.
+  es: Cargar contra el campamento.
+  de: Das Lager stürmen.
+  ja: 野営地へ突撃する。
 - fr: Le capitaine vous repousse, mais la charge des alliés balaie le camp derrière vous. Quand la poussière retombe, la Légion a fui.
+  en: The captain drives you back, but the charge of the allies sweeps through the camp behind you. When the dust settles, the Legion has fled.
+  es: El capitán os rechaza, pero la carga de los aliados barre el campamento detrás de vosotros. Cuando el polvo se posa, la Legión ha huido.
+  de: Der Hauptmann schlägt euch zurück, doch der Angriff der Verbündeten fegt hinter euch durch das Lager. Als sich der Staub legt, ist die Legion geflohen.
+  ja: 隊長に押し返されるが、後ろから同盟軍の突撃が野営地をなぎ払った。土埃が収まると、軍団は逃げ去っていた。
 - fr: "Dans les cages, des prisonniers : des soldats du royaume, des elfes, des Ourvalis. Et dans une caisse marquée du sceau de la Concorde, enveloppé de couvertures brûlées, un œuf rouge et or, chaud comme une forge."
+  en: "In the cages, prisoners: soldiers of the kingdom, elves, Ourvalis. And in a crate stamped with the Concord's seal, wrapped in scorched blankets, a red and gold egg, hot as a forge."
+  es: "En las jaulas, prisioneros: soldados del reino, elfos, Ourvalis. Y en una caja con el sello de la Concordia, envuelto en mantas quemadas, un huevo rojo y oro, caliente como una forja."
+  de: "In den Käfigen Gefangene: Soldaten des Königreichs, Elfen, Ourvalis. Und in einer Kiste mit dem Siegel der Konkordia, in versengte Decken gewickelt, ein rot-goldenes Ei, heiß wie eine Schmiede."
+  ja: 檻には捕虜がいた。王国の兵、エルフ、ウルヴァリス。そして協和会の印のある箱の中に、焦げた毛布にくるまれた、赤と金の卵。炉のように熱い。
 - fr: Ysoria tombe à genoux devant la caisse. Elle ne dit rien. Elle pose la joue contre l'œuf, et ferme les yeux. Dans l'œuf, quelque chose cogne doucement. Deux fois.
+  en: Ysoria falls to her knees before the crate. She says nothing. She lays her cheek against the egg and closes her eyes. Inside the egg, something knocks softly. Twice.
+  es: Ysoria cae de rodillas ante la caja. No dice nada. Apoya la mejilla en el huevo y cierra los ojos. Dentro del huevo, algo golpea suavemente. Dos veces.
+  de: Ysoria fällt vor der Kiste auf die Knie. Sie sagt nichts. Sie legt die Wange an das Ei und schließt die Augen. Im Ei klopft etwas, ganz sacht. Zweimal.
+  ja: イゾリアが箱の前に膝をつく。何も言わず、卵に頬を寄せて目を閉じる。卵の中で、何かがそっと叩いた。二度。
 - fr: Nadja, derrière, recopie le sceau de la Concorde dans son Grand Livre rouge, avec un sourire de loup. « Pris la main dans le sac. »
+  en: Behind her, Nadja copies the Concord's seal into her Red Great Ledger with a wolfish smile. “Caught red-handed.”
+  es: Nadja, detrás, copia el sello de la Concordia en su Gran Libro rojo, con una sonrisa de lobo. «Con las manos en la masa.»
+  de: Dahinter überträgt Nadja das Siegel der Konkordia in ihr rotes Großes Buch, mit einem Wolfslächeln. „Auf frischer Tat ertappt.“
+  ja: その後ろで、ナジャが協和会の印を赤い大帳簿に写している。狼のような笑みで。「現場を押さえたわ」
 - fr: Au-delà du camp, au bout de la plaine, se dresse une porte noire, haute comme une montagne, enchaînée à un colosse d'obsidienne. La porte des Terres Cendrées.
+  en: Beyond the camp, at the end of the plain, stands a black gate, high as a mountain, chained to an obsidian colossus. The gate of the Ashlands.
+  es: Más allá del campamento, al final de la llanura, se alza una puerta negra, alta como una montaña, encadenada a un coloso de obsidiana. La puerta de las Tierras Cenicientas.
+  de: Jenseits des Lagers, am Ende der Ebene, erhebt sich ein schwarzes Tor, hoch wie ein Berg, an einen Obsidiankoloss gekettet. Das Tor der Aschelande.
+  ja: 野営地の先、平原の果てに、山のように高い黒い門がそびえる。黒曜石の巨兵に鎖でつながれた、灰の大地の門だ。
 - fr: Attaquer le Gardien de la Brèche.
+  en: Attack the Guardian of the Breach.
+  es: Atacar al Guardián de la Brecha.
+  de: Den Wächter der Bresche angreifen.
+  ja: 破口の守護者を攻撃する。
 - fr: Le Gardien vous écrase… puis s'immobilise. Les dragons ont fait fondre ses chaînes. Il s'écroule de lui-même, et la porte s'entrouvre.
+  en: The Guardian crushes you… then goes still. The dragons have melted its chains. It collapses by itself, and the gate swings ajar.
+  es: El Guardián os aplasta… y luego se queda inmóvil. Los dragones han fundido sus cadenas. Se desploma por sí solo, y la puerta se entreabre.
+  de: Der Wächter zermalmt euch fast … dann erstarrt er. Die Drachen haben seine Ketten geschmolzen. Er stürzt von selbst in sich zusammen, und das Tor öffnet sich einen Spalt.
+  ja: 守護者に押しつぶされそうになる……が、ふいに動きが止まった。竜が鎖を溶かしたのだ。守護者はひとりでに崩れ、門がわずかに開く。
 - fr: "La porte des Terres Cendrées s'ouvre en grinçant. Derrière, un ciel couleur de braise, des montagnes noires, et très loin, une tour plus haute que toutes les autres : la Citadelle d'Obsidienne."
+  en: "The gate of the Ashlands creaks open. Behind it, an ember-coloured sky, black mountains, and far away, a tower higher than all the others: the Obsidian Citadel."
+  es: "La puerta de las Tierras Cenicientas se abre chirriando. Detrás, un cielo color de brasa, montañas negras y, muy lejos, una torre más alta que todas las demás: la Ciudadela de Obsidiana."
+  de: "Knarrend öffnet sich das Tor der Aschelande. Dahinter ein glutfarbener Himmel, schwarze Berge und in weiter Ferne ein Turm, höher als alle anderen: die Obsidianzitadelle."
+  ja: 灰の大地の門が軋みながら開く。その先には熾火色の空と黒い山々。はるか彼方に、ひときわ高い塔。黒曜石の城塞だ。
 - fr: Ilyssë regarde le ciel, les yeux brillants. « Le Voile est presque transparent, ici. Je vois… des choses de l'autre côté. » Elle frissonne. « Orvan nous attend. Et il sait que nous venons. »
+  en: Ilyssë looks at the sky, her eyes shining. “The Veil is almost transparent here. I can see… things on the other side.” She shivers. “Orvan is waiting for us. And he knows we're coming.”
+  es: Ilyssë mira el cielo, con los ojos brillantes. «El Velo es casi transparente aquí. Veo… cosas del otro lado.» Se estremece. «Orvan nos espera. Y sabe que venimos.»
+  de: Ilyssë blickt mit leuchtenden Augen zum Himmel. „Der Schleier ist hier fast durchsichtig. Ich sehe … Dinge auf der anderen Seite.“ Sie erschauert. „Orvan erwartet uns. Und er weiß, dass wir kommen.“
+  ja: イリッセが目を輝かせて空を見る。「ここのヴェールは、ほとんど透明よ。見える……向こう側のものが」身震いする。「オルヴァンは待っている。私たちが来るのも、知っているわ」
 - fr: Morra serre sa faux. « Lyss est dans cette tour. » Elle sourit, féroce. « J'arrive, petite sœur. »
+  en: Morra grips her scythe. “Lyss is in that tower.” She smiles, ferocious. “I'm coming, little sister.”
+  es: Morra aprieta su guadaña. «Lyss está en esa torre.» Sonríe, feroz. «Ya voy, hermanita.»
+  de: Morra umklammert ihre Sense. „Lyss ist in diesem Turm.“ Sie lächelt wild. „Ich komme, kleine Schwester.“
+  ja: モッラが鎌を握りしめる。「リスはあの塔にいる」獰猛に笑う。「今行くぞ、リス」
 - fr: La guerre n'est pas finie. Elle ne fait que changer de côté.
+  en: The war is not over. It is only changing sides.
+  es: La guerra no ha terminado. Solo cambia de lado.
+  de: Der Krieg ist nicht vorbei. Er wechselt nur die Seite.
+  ja: 戦は終わっていない。攻める側が替わっただけだ。
 - fr: "Aurore 1026 : la contre-offensive de {groupe} ouvre la porte des Terres Cendrées."
+  en: "Aurora 1026: the counter-offensive of {groupe} opens the gate of the Ashlands."
+  es: "Aurora de 1026: la contraofensiva de {groupe} abre la puerta de las Tierras Cenicientas."
+  de: "Morgenrot 1026: Die Gegenoffensive von {groupe} öffnet das Tor der Aschelande."
+  ja: 1026年曙月：{groupe}の反攻が、灰の大地の門を開く。
