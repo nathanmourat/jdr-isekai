@@ -9,7 +9,7 @@ INK = hexc('5a3e22'); INK_L = hexc('8a6a42')
 GRASS = hexc('b8c88a'); GRASS_D = hexc('9ab070')
 WATER = hexc('6a9ab8'); WATER_L = hexc('9ac0d0')
 FOREST = hexc('5a7a42'); FOREST_D = hexc('3e5a2e')
-ASH = hexc('6a5a5a'); ASH_D = hexc('4a3a3e'); RED = hexc('a83a2a'); VIOLET = hexc('7a3a8a')
+ASH = hexc('6a5a5a'); ASH_D = hexc('4a3a3e'); ASH_L = hexc('8c7a72'); RED = hexc('a83a2a'); VIOLET = hexc('7a3a8a')
 BLUE = hexc('3a64b8'); WHITE = hexc('f4f0e6'); GOLD = hexc('d8a83a')
 
 
@@ -76,8 +76,13 @@ def build():
     for y in range(0, 34):
         for x in range(MW):
             r = rnd.random()
-            if r < 0.95 - y / 45:
-                p.px(x, y, ASH_D if r < 0.3 else ASH)
+            # grandes nappes de cendre à bords nets (un tirage par pixel donnait un « bruit de télévision »)
+            onde = math.sin(x / 17) * 2.2 + math.sin(x / 41 + 1) * 2.8 + math.sin(x / 7) * 0.7
+            if y < 14 + onde: c = ASH_D
+            elif y < 25 + onde * 0.7: c = ASH
+            else: c = ASH_L
+            if r < 0.012: c = shade(c, 1.18)
+            p.px(x, y, c)
     for k in range(16):
         x = rnd.randint(0, MW); y = rnd.randint(2, 26)
         p.ell(x - 3, y - 1, x + 3, y + 1, (168, 58, 42, 150))

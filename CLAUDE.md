@@ -105,6 +105,14 @@ Si une demande est floue ou contradictoire : poser la question plutôt que devin
 - **Soins au Temple** : scène de 10 s sur le décor du Temple (phases `data-phase` 0 à 6 : lumière qui baisse, approche du prêtre, mains, rayon de la rosace, halo et lueurs, flash et PV, retour au calme), 2 s en mouvement réduit. Test : `tests/e2e/soins.mjs` (`rapports/captures-test-5/`).
 - Tests navigateur : Playwright s'installe hors `package.json` (`npm i --no-save playwright`, `npx playwright install chromium`). Sur la carte, il n'y a plus de bouton « Carte » : attendre un lieu (`[data-lieu]`).
 
+## Corrections web du 24/12 (analyse `rapports/analyse-18-11.md`)
+- **Noms en combat** : l'étiquette (nom + barres) d'un nouveau combattant est posée tout de suite à sa place dans le cadre ; seul le corps entre par le côté.
+- **Notifications** : une seule pile pour les gains et les messages (`src/ui/Notifications.svelte`, règles dans `src/ui/pileNotifs.ts`) : 4 au plus, la plus ancienne part d'abord, les suivantes attendent leur tour ; les messages s'effacent quand on change d'écran.
+- **Phaser chargé à part** (`src/ui/phaser.ts`, `chargerPhaser`) : ne jamais importer `phaser`, `SceneCombat` ou `SceneDonjon` autrement qu'en `import type` dans l'interface, sinon tout revient dans le fichier principal. Le contenu des 6 chapitres reste chargé d'un bloc (le rejeu en a besoin tout de suite).
+- **IA de combat** : un sort nommé que le héros n'a pas est signalé (« Vous n'avez pas « Boule de feu » : je prends « Javelot de flamme ». »).
+- `npm run contenu:verifier` vérifie tout `content/`. **Tous les tests navigateur se lancent avec `npx tsx tests/e2e/<nom>.mjs`** ; un test de combat attend que les étiquettes existent (`__velmarisCombat.etiquettes()`), jamais un délai fixe.
+- Reste une idée du rapport à décider par le groupe : faire réagir Orvan (chapitre 6) et Elianne (chapitre 4) aux drapeaux des quêtes du monde.
+
 ## Interface plein écran (14/11)
 - **L'écran de jeu fait exactement la taille de la fenêtre, et la page ne défile jamais** (`src/ui/ecrans/Jeu.svelte`). La scène (carte, plan, lieu, dialogue, combat, donjon) est un cadre 16:9 agrandi au maximum (`src/ui/Cadre169.svelte`, bandes sombres) ; les zones cliquables se placent en pourcentages de ce cadre. Tout le reste passe **par-dessus** l'image.
 - **Barre du haut** fine et semi-transparente (date, fiche rapide, meneur, 🗺 Carte, ☰ Menu avec pastilles, ⛶ plein écran qui essaie le paysage sur téléphone, ▴ pour la replier en languette). **Tiroirs** à droite pour Histoire, Personnage, Compagnons, Quêtes, Journal, Partie (`src/ui/Tiroir.svelte` : un seul ouvert, ✕, Échap, clic dehors, balayage ; focus piégé et rendu au bouton) ; ils se referment quand une scène, un combat ou un donjon commence. Raccourcis : C, H, P, O, Q, J, Échap.

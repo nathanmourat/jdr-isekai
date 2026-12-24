@@ -159,6 +159,20 @@ function competencesCitees(ctx: ContexteIA, m: string[], ids: string[]): { id: s
   return trier(res, (a, b) => (b.score !== a.score ? b.score - a.score : a.pos - b.pos));
 }
 
+/** « boule de feu », « pluie de glace »… : façons courantes de nommer un sort qui n'est pas forcément dans le jeu. */
+const FORMES_SORT: Record<string, string> = { boule: 'Boule', rayon: 'Rayon', pluie: 'Pluie', tempete: 'Tempête', vague: 'Vague', souffle: 'Souffle', tornade: 'Tornade' };
+const MATIERES_SORT: Record<string, string> = { feu: 'feu', flamme: 'flamme', flammes: 'flammes', glace: 'glace', givre: 'givre', foudre: 'foudre', poison: 'poison', venin: 'venin' };
+/** Nom du sort demandé par le joueur s'il ne l'a pas (compétence d'une autre classe, ou sort qui n'existe pas), sinon ''. */
+function sortNonPossede(ctx: ContexteIA, m: string[], possedees: string[]): string {
+  const autre = valeurs(ctx.contenu.competences).find((k) => !possedees.includes(k.id) && correspondance(k.nom, m) >= 0.75);
+  if (autre) return autre.nom;
+  for (let i = 0; i + 2 < m.length; i++) {
+    const forme = FORMES_SORT[m[i]], matiere = MATIERES_SORT[m[i + 2]];
+    if (vrai(forme) && m[i + 1] === 'de' && vrai(matiere)) return `${forme} de ${matiere}`;
+  }
+  return '';
+}
+
 /** Actions créatives : ramenées à l'action du jeu la plus proche, avec une explication. */
 interface Rapprochement { intention: Intention; partie?: PartieVisee; explication: string }
 function rapprocher(m: string[]): Rapprochement | null {
@@ -529,7 +543,7 @@ function comprendre(ctx: ContexteIA, m: string[], pred: Prediction, excl: Exclus
   if (intention === 'proteger' && !aProtection && (!allie.cible || allie.cible.id === x.id)) intention = 'defendre';
   if (excl.intentions.has(intention) && intention !== 'inconnu') return r('inconnu', null, { raison: 'Vous avez écrit que vous ne vouliez pas faire ça' });
 
-  const rap = creatif && intention === creatif.intention ? `Je l'interprète ainsi : ${creatif.explication}.` : '';
+  let rap = creatif && intention === creatif.intention ? `Je l'interprète ainsi : ${creatif.explication}.` : '';
   const offensive = ['attaquer', 'viser', 'competence', 'fusionner', 'bombe', 'pacifier', 'provoquer'].includes(intention);
 
   // cible ennemie (portée selon l'action)
@@ -621,6 +635,9 @@ function comprendre(ctx: ContexteIA, m: string[], pred: Prediction, excl: Exclus
         return r(intention, null, { raison: "Vous n'avez pas de compétence utilisable pour ça" });
       }
       const comp = competenceDe(ctx, id)!;
+      // le joueur a nommé un sort qu'il n'a pas : on lui dit lequel le remplace
+      const absent = citees.length === 0 ? sortNonPossede(ctx, m, possedees) : '';
+      if (vrai(absent)) rap = `Vous n'avez pas « ${absent} » : je prends « ${comp.nom} ».`;
       if (comp.cible === 'ennemi') {
         const c = ennemi(comp.portee);
         const hp = horsDePortee(c, comp.portee);

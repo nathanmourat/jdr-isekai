@@ -127,6 +127,7 @@ Rangez les images dans **`assets/`**, en respectant les noms et formats de [`doc
 | `npm run ia:entrainer` | Réentraîne l'IA maison après avoir ajouté des phrases dans `src/ia/corpus.ts` (affiche sa précision) |
 | `npm run verifier` | Vérification des types de l'interface |
 | `npm run build` puis `npm run preview` | Construire et tester la version publiée |
+| `npm run contenu:verifier` | Vérifie tous les fichiers de `content/` et liste les erreurs en français |
 | `npm run e2e` | Parcours complet dans un vrai navigateur (après `npm run preview` ; nécessite Playwright) |
 
 ## 7. Organisation du projet

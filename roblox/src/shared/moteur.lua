@@ -16036,44 +16036,44 @@ function libelleAction(ctx, a)
     end
     local x = a.action
     repeat
-        local ____switch99 = x.type
-        local ____cond99 = ____switch99 == "attaque"
-        if ____cond99 then
+        local ____switch105 = x.type
+        local ____cond105 = ____switch105 == "attaque"
+        if ____cond105 then
             return "Attaque sur " .. nomCible(ctx, x.cible)
         end
-        ____cond99 = ____cond99 or ____switch99 == "viser"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "viser"
+        if ____cond105 then
             return (("Viser " .. VISEES[x.partie].nom) .. " de ") .. nomCible(ctx, x.cible)
         end
-        ____cond99 = ____cond99 or ____switch99 == "competence"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "competence"
+        if ____cond105 then
             do
                 local comp = competenceDe(ctx, x.competence)
                 return (comp and comp.nom or x.competence) .. (if vrai(x.cible) then " sur " .. nomCible(ctx, x.cible) else "")
             end
         end
-        ____cond99 = ____cond99 or ____switch99 == "objet"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "objet"
+        if ____cond105 then
             return (if x.objet == "potion" then "Potion de soin" .. (if vrai(x.cible) then " pour " .. nomCible(ctx, x.cible) else "") else "Lancer une bombe")
         end
-        ____cond99 = ____cond99 or ____switch99 == "defendre"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "defendre"
+        if ____cond105 then
             return "Se défendre"
         end
-        ____cond99 = ____cond99 or ____switch99 == "changer_rang"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "changer_rang"
+        if ____cond105 then
             return "Changer de rang"
         end
-        ____cond99 = ____cond99 or ____switch99 == "pacifier"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "pacifier"
+        if ____cond105 then
             return ("Parler à " .. nomCible(ctx, x.cible)) .. " pour le pacifier"
         end
-        ____cond99 = ____cond99 or ____switch99 == "se_cacher"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "se_cacher"
+        if ____cond105 then
             return "Se cacher"
         end
-        ____cond99 = ____cond99 or ____switch99 == "fuir"
-        if ____cond99 then
+        ____cond105 = ____cond105 or ____switch105 == "fuir"
+        if ____cond105 then
             return "Fuir le combat"
         end
     until true
@@ -16234,16 +16234,16 @@ function preference(ctx, p, pref)
     end
     local t = (if a.kind == "combat" then a.action.type else "fusion")
     repeat
-        local ____switch164 = pref.intention
-        local ____cond164 = ____switch164 == "soigner"
-        if ____cond164 then
+        local ____switch170 = pref.intention
+        local ____cond170 = ____switch170 == "soigner"
+        if ____cond170 then
             if p.estimation.soin then
                 b = b + 0.6
             end
             break
         end
-        ____cond164 = ____cond164 or (____switch164 == "proteger" or ____switch164 == "defendre")
-        if ____cond164 then
+        ____cond170 = ____cond170 or (____switch170 == "proteger" or ____switch170 == "defendre")
+        if ____cond170 then
             if t == "defendre" or __TS__ArraySome(
                 p.estimation.effets,
                 function(____, e) return __TS__StringStartsWith(e, "bouclier") end
@@ -16252,22 +16252,22 @@ function preference(ctx, p, pref)
             end
             break
         end
-        ____cond164 = ____cond164 or ____switch164 == "fuir"
-        if ____cond164 then
+        ____cond170 = ____cond170 or ____switch170 == "fuir"
+        if ____cond170 then
             if t == "fuir" or t == "se_cacher" then
                 b = b + 0.4
             end
             break
         end
-        ____cond164 = ____cond164 or (____switch164 == "attaquer" or ____switch164 == "viser" or ____switch164 == "voler")
-        if ____cond164 then
+        ____cond170 = ____cond170 or (____switch170 == "attaquer" or ____switch170 == "viser" or ____switch170 == "voler")
+        if ____cond170 then
             if p.estimation.degats then
                 b = b + 0.2
             end
             break
         end
-        ____cond164 = ____cond164 or ____switch164 == "competence"
-        if ____cond164 then
+        ____cond170 = ____cond170 or ____switch170 == "competence"
+        if ____cond170 then
             if t == "competence" and p.estimation.degats then
                 b = b + 0.25
             end
@@ -16632,6 +16632,48 @@ local function competencesCitees(ctx, m, ids)
         res,
         function(a, b) return (if b.score ~= a.score then b.score - a.score else a.pos - b.pos) end
     )
+end
+--- « boule de feu », « pluie de glace »… : façons courantes de nommer un sort qui n'est pas forcément dans le jeu.
+local FORMES_SORT = {
+    boule = "Boule",
+    rayon = "Rayon",
+    pluie = "Pluie",
+    tempete = "Tempête",
+    vague = "Vague",
+    souffle = "Souffle",
+    tornade = "Tornade"
+}
+local MATIERES_SORT = {
+    feu = "feu",
+    flamme = "flamme",
+    flammes = "flammes",
+    glace = "glace",
+    givre = "givre",
+    foudre = "foudre",
+    poison = "poison",
+    venin = "venin"
+}
+--- Nom du sort demandé par le joueur s'il ne l'a pas (compétence d'une autre classe, ou sort qui n'existe pas), sinon ''.
+local function sortNonPossede(ctx, m, possedees)
+    local autre = __TS__ArrayFind(
+        valeurs(ctx.contenu.competences),
+        function(____, k) return not __TS__ArrayIncludes(possedees, k.id) and correspondance(k.nom, m) >= 0.75 end
+    )
+    if autre then
+        return autre.nom
+    end
+    do
+        local i = 0
+        while i + 2 < #m do
+            local forme = FORMES_SORT[m[i + 1]]
+            local matiere = MATIERES_SORT[m[i + 2 + 1]]
+            if vrai(forme) and m[i + 1 + 1] == "de" and vrai(matiere) then
+                return (forme .. " de ") .. matiere
+            end
+            i = i + 1
+        end
+    end
+    return ""
 end
 local function rapprocher(m)
     local function a(l)
@@ -17390,9 +17432,9 @@ local function comprendre(ctx, m, pred, excl)
         )
     end
     repeat
-        local ____switch236 = intention
-        local ____cond236 = ____switch236 == "fusionner"
-        if ____cond236 then
+        local ____switch242 = intention
+        local ____cond242 = ____switch242 == "fusionner"
+        if ____cond242 then
             do
                 local ____opt_34 = citees[1]
                 local ____opt_36 = citees[2]
@@ -17437,8 +17479,8 @@ local function comprendre(ctx, m, pred, excl)
                 return r(____intention_52, {kind = "fusion", parent = ____p_48, secondaire = ____q_49, cible = (if (base and base.cible) == "ennemi" then ____opt_46 and ____opt_46.id else nil)}, {note = (if (base and base.cible) == "ennemi" then c.note else "")})
             end
         end
-        ____cond236 = ____cond236 or ____switch236 == "soigner"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "soigner"
+        if ____cond242 then
             do
                 local blesse = plusBlesse(__TS__ArrayFilter(
                     allies(combat, x),
@@ -17502,8 +17544,8 @@ local function comprendre(ctx, m, pred, excl)
                 return r(intention, action, {note = note})
             end
         end
-        ____cond236 = ____cond236 or ____switch236 == "proteger"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "proteger"
+        if ____cond242 then
             do
                 local k = __TS__ArrayFind(
                     comps,
@@ -17522,8 +17564,8 @@ local function comprendre(ctx, m, pred, excl)
                 return r(intention, {kind = "combat", action = {type = "competence", acteur = x.id, competence = k.id, cible = cible.id}}, {note = (if allie.cible then "" else "le plus blessé du groupe")})
             end
         end
-        ____cond236 = ____cond236 or (____switch236 == "competence" or ____switch236 == "provoquer" or ____switch236 == "invoquer")
-        if ____cond236 then
+        ____cond242 = ____cond242 or (____switch242 == "competence" or ____switch242 == "provoquer" or ____switch242 == "invoquer")
+        if ____cond242 then
             do
                 local ____opt_55 = citees[1]
                 local id = ____opt_55 and ____opt_55.id
@@ -17611,6 +17653,10 @@ local function comprendre(ctx, m, pred, excl)
                     return r(intention, nil, {raison = "Vous n'avez pas de compétence utilisable pour ça"})
                 end
                 local comp = competenceDe(ctx, id)
+                local absent = (if #citees == 0 then sortNonPossede(ctx, m, possedees) else "")
+                if vrai(absent) then
+                    rap = ((("Vous n'avez pas « " .. absent) .. " » : je prends « ") .. comp.nom) .. " »."
+                end
                 if comp.cible == "ennemi" then
                     local c = ennemi(comp.portee)
                     local hp = horsDePortee(c, comp.portee)
@@ -17643,8 +17689,8 @@ local function comprendre(ctx, m, pred, excl)
                 return r("competence", {kind = "combat", action = {type = "competence", acteur = x.id, competence = id}}, {rapprochement = rap})
             end
         end
-        ____cond236 = ____cond236 or (____switch236 == "attaquer" or ____switch236 == "viser")
-        if ____cond236 then
+        ____cond242 = ____cond242 or (____switch242 == "attaquer" or ____switch242 == "viser")
+        if ____cond242 then
             do
                 local c = ennemi(x.attaque.portee)
                 local hp = horsDePortee(c, x.attaque.portee)
@@ -17667,34 +17713,34 @@ local function comprendre(ctx, m, pred, excl)
                 )
             end
         end
-        ____cond236 = ____cond236 or ____switch236 == "defendre"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "defendre"
+        if ____cond242 then
             return r(intention, {kind = "combat", action = {type = "defendre", acteur = x.id}})
         end
-        ____cond236 = ____cond236 or ____switch236 == "fuir"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "fuir"
+        if ____cond242 then
             return r(intention, {kind = "combat", action = {type = "fuir", acteur = x.id}})
         end
-        ____cond236 = ____cond236 or ____switch236 == "se_cacher"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "se_cacher"
+        if ____cond242 then
             return r(intention, {kind = "combat", action = {type = "se_cacher", acteur = x.id}}, {rapprochement = rap})
         end
-        ____cond236 = ____cond236 or ____switch236 == "bombe"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "bombe"
+        if ____cond242 then
             if dispo.bombes <= 0 then
                 return r(intention, nil, {raison = "Vous n'avez pas de bombe sur vous"})
             end
             return r(intention, {kind = "combat", action = {type = "objet", acteur = x.id, objet = "bombe"}})
         end
-        ____cond236 = ____cond236 or ____switch236 == "voler"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "voler"
+        if ____cond242 then
             do
                 local raison = (if x.race == "sang-dragon" then "Votre sang de dragon vous donne des écailles, pas des ailes : impossible de voler" else "Votre personnage n'a pas d'ailes : impossible de voler")
                 return r(intention, nil, {raison = raison})
             end
         end
-        ____cond236 = ____cond236 or ____switch236 == "pacifier"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "pacifier"
+        if ____cond242 then
             do
                 local ____opt_80 = x.don
                 if (____opt_80 and ____opt_80.id) ~= "langue-universelle" then
@@ -17713,8 +17759,8 @@ local function comprendre(ctx, m, pred, excl)
                 return r(intention, {kind = "combat", action = {type = "pacifier", acteur = x.id, cible = c.cible.id}}, {note = c.note})
             end
         end
-        ____cond236 = ____cond236 or ____switch236 == "changer_rang"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "changer_rang"
+        if ____cond242 then
             do
                 local veutAvant = trouverMots(m, {
                     "avance",
@@ -17736,8 +17782,8 @@ local function comprendre(ctx, m, pred, excl)
                 return r(intention, {kind = "combat", action = {type = "changer_rang", acteur = x.id}})
             end
         end
-        ____cond236 = ____cond236 or ____switch236 == "analyser"
-        if ____cond236 then
+        ____cond242 = ____cond242 or ____switch242 == "analyser"
+        if ____cond242 then
             return r(intention, nil)
         end
         do

@@ -117,9 +117,10 @@ def plus_guilde(p):
         p.fline(a[0], a[1], b[0], b[1], hexc('c9d3e0'), 2)
     for x in (224, 268):
         p.rect(x, 78, x + 4, 84, GOLD)
-    p.poly([(232, 86), (264, 86), (264, 112), (248, 128), (232, 112)], hexc('8a2a2a'))
-    p.poly([(236, 90), (260, 90), (260, 110), (248, 122), (236, 110)], hexc('aa3a3a'))
-    p.rect(246, 92, 250, 118, GOLD); p.rect(238, 100, 258, 104, GOLD)
+    # écu de la Guilde : rose des vents sur fond bleu (l'ancienne croix ressemblait trop à un symbole religieux réel)
+    p.poly([(232, 86), (264, 86), (264, 112), (248, 128), (232, 112)], GOLD)
+    p.poly([(235, 89), (261, 89), (261, 111), (248, 124), (235, 111)], hexc('2e4a8c'))
+    scenes_int.compass(p, 248, 105, 11, hexc('f4f0e8'), GOLD)
     # carte du monde à droite de la bannière
     p.rect(372, 74, 432, 150, hexc('6a4426')); p.rect(375, 77, 429, 147, hexc('e8d8a8'))
     rnd = random.Random(4)

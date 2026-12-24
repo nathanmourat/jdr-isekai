@@ -29,7 +29,7 @@
   import Histoire from '../panneaux/Histoire.svelte';
   import FicheRapide from '../panneaux/FicheRapide.svelte';
   import Notifications from '../Notifications.svelte';
-  import Gains from '../Gains.svelte';
+  import { chargerPhaser } from '../phaser';
   import { santeHeros } from '../sante';
   import PiecesAnimees from '../PiecesAnimees.svelte';
   import Tiroir from '../Tiroir.svelte';
@@ -164,6 +164,8 @@
   }
 
   onMount(() => {
+    // le moteur d'images (combats, donjons) se télécharge pendant que les joueurs lisent la première scène
+    chargerPhaser().catch(() => undefined);
     const maj = () => (pleinEcran = !!document.fullscreenElement);
     document.addEventListener('fullscreenchange', maj);
     // l'écran de jeu fait exactement la taille de la fenêtre : la page ne défile pas
@@ -291,8 +293,8 @@
       <p class="discret">Ce choix est définitif : il ne pourra plus être changé.</p>
     </Fenetre>
   {/if}
-  <!-- notifications empilées en haut à droite (gains de 5 s, puis messages), sans bloquer les clics -->
-  <div class="pile-notifs"><Gains /><Notifications /></div>
+  <!-- gains et messages dans une seule pile en haut à droite (4 au plus), sans bloquer les clics -->
+  <Notifications ecran={`${vue}|${ville ?? ''}|${lieu ?? ''}`} />
   <LancerDe />
   <SoinsTemple />
   <Invitations libre={vue === 'monde'} />
@@ -311,7 +313,6 @@
   .j.pv > span { background: #5fc46d; }
   .j.pv.bas > span { background: var(--rouge); }
   .j.mana > span { background: #4f8dff; }
-  .pile-notifs { position: fixed; right: 0.6rem; top: 3.4rem; z-index: 95; display: grid; gap: 0.4rem; justify-items: end; pointer-events: none; max-width: min(340px, calc(100vw - 1.2rem)); }
   :global(html.jeu-plein-ecran), :global(html.jeu-plein-ecran body) { overflow: hidden; height: 100%; overscroll-behavior: none; }
   .jeu { position: fixed; inset: 0; width: 100vw; height: 100dvh; overflow: hidden; background: #07060a; }
   .scene { position: absolute; inset: 0; }

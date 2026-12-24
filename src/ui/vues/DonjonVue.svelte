@@ -13,7 +13,8 @@
   /** Le meneur guide ; s'il est absent, n'importe quel joueur présent peut guider. */
   const guide = $derived(meneur && jeu.joueursLocaux.includes(meneur) ? meneur : !meneurPresent ? jeu.joueurActif : null);
   const herosMeneur = $derived(meneur && etat.joueurs[meneur]?.herosId ? etat.heros[etat.joueurs[meneur].herosId!] : jeu.monHeros);
-  let scene: SceneDonjon | null = null;
+  // Phaser se charge à part : la scène arrive un peu après l'écran, et son arrivée doit relancer l'affichage
+  let scene = $state.raw<SceneDonjon | null>(null);
   let envoi = false;
 
   async function bouger(dx: number, dy: number) {

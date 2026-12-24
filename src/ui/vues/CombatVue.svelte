@@ -6,7 +6,8 @@
   import { jeu } from '../jeu.svelte';
   import PhaserHote from '../PhaserHote.svelte';
   import ActionsLibres from './ActionsLibres.svelte';
-  import { utiliseMana, type OptionsCombat, type SceneCombat } from '../../rendu/SceneCombat';
+  import type { OptionsCombat, SceneCombat } from '../../rendu/SceneCombat';
+  import { utiliseMana } from '../../rendu/mana';
   import { actionsDisponibles, estimerAction, NOMS_ETATS, raisonCibleRefusee, type ActionCombat, type Combat, type Combattant, type EvenementCombat } from '../../moteur/combat';
   import type { Competence } from '../../contenu/schemas';
   import { etapeContrat } from '../../moteur/partie';
@@ -105,7 +106,8 @@
   const monTour = $derived(!!acteur && !!acteur.joueurId && jeu.joueursLocaux.includes(acteur.joueurId));
   const dispo = $derived(acteur && monTour ? actionsDisponibles(c, combat, acteur.id) : null);
   let selection = $state<{ type: 'attaque' } | { type: 'competence'; comp: Competence } | { type: 'potion' } | { type: 'pacifier' } | { type: 'sac'; item: string; cible: string } | null>(null);
-  let scene: SceneCombat | null = null;
+  // Phaser se charge à part : la scène arrive un peu après l'écran, et son arrivée doit relancer l'affichage
+  let scene = $state.raw<SceneCombat | null>(null);
   /** Panneau d'actions replié, volet du journal ouvert (affichage seulement, propre à cet appareil). */
   let actionsReduites = $state(lirePreference('combat-actions-reduites', false));
   let journalOuvert = $state(lirePreference('combat-journal', false));

@@ -1,5 +1,5 @@
 /**
- * Test de bout en bout (navigateur réel) : `node tests/e2e/parcours.mjs [url] [dossier-captures]`
+ * Test de bout en bout (navigateur réel) : `npx tsx tests/e2e/parcours.mjs [url] [dossier-captures]`
  * Prérequis : `npm run build && npm run preview` (port 4173).
  * Parcours : partie locale → 2 joueurs sur le même appareil → création d'un invoqué et d'un réincarné →
  * prologue → scène de l'Appel → examen de la Guilde (combat) → rechargement de la page → reprise.

@@ -137,6 +137,8 @@ async function verifierDom(page, ou, noms) {
 
 /** Étiquettes du combat (canvas) : texte entier et dans le canvas visible. */
 async function verifierCanvas(page, ou, noms) {
+  // le combat se dessine plus ou moins vite selon la machine : on attend que les étiquettes soient là (et non un délai fixe)
+  await page.waitForFunction(() => (window.__velmarisCombat?.etiquettes() ?? []).length > 0, null, { timeout: 20000 }).catch(() => undefined);
   const etiquettes = await page.evaluate(() => window.__velmarisCombat?.etiquettes() ?? []);
   for (const nom of noms) {
     const e = etiquettes.find((x) => x.texte.replace(/\s+/g, ' ').includes(nom));
@@ -161,7 +163,8 @@ const sauvegardes = lots.map((noms, i) => ({ noms, ...sauvegardeLot(noms, i) }))
 const compagnes = sauvegardeCompagnes();
 
 const navigateur = await chromium.launch();
-for (const [ecran, viewport] of [['360×740', { width: 360, height: 740 }], ['740×360', { width: 740, height: 360 }], ['1280×720', { width: 1280, height: 720 }]]) {
+// les trois écrans en même temps : le test dure trois fois moins longtemps
+await Promise.all([['360×740', { width: 360, height: 740 }], ['740×360', { width: 740, height: 360 }], ['1280×720', { width: 1280, height: 720 }]].map(async ([ecran, viewport]) => {
   const page = await navigateur.newPage({ viewport });
   page.on('pageerror', (e) => erreurs.push(`${ecran} › ${e.message}`));
   for (const [i, s] of sauvegardes.entries()) {
@@ -208,7 +211,7 @@ for (const [ecran, viewport] of [['360×740', { width: 360, height: 740 }], ['74
   }
   console.log(`✔ ${ecran}`);
   await page.close();
-}
+}));
 await navigateur.close();
 if (erreurs.length) { console.log(`✘ Noms coupés (${erreurs.length}) :\n` + erreurs.map((e) => ' - ' + e).join('\n')); process.exit(1); }
 console.log('Aucun nom coupé.');

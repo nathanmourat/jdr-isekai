@@ -63,6 +63,8 @@ for (const [nom, viewport, dpr] of [['ordinateur', { width: 1366, height: 768 },
   await page.locator('section.combat canvas').waitFor({ timeout: 10000 });
   // on attend le tour d'un héros (l'IA joue les ennemis)
   await page.getByRole('button', { name: /Attaque/ }).first().waitFor({ timeout: 30000 });
+  // on attend que le combat soit dessiné (chargement plus ou moins long selon la machine), pas un délai fixe
+  await page.waitForFunction(() => (window.__velmarisCombat?.etiquettes() ?? []).length > 0, null, { timeout: 30000 });
   await page.waitForTimeout(900);
   const canvas = await page.locator('section.combat canvas').boundingBox();
   const positions = await page.evaluate(() => window.__velmarisCombat.positions());

@@ -56,10 +56,14 @@ for (const [ecran, viewport] of [['ordinateur', { width: 1280, height: 720 }], [
   await page.goto(url, { timeout: 90000 });
   await page.locator('input[type="file"]').setInputFiles(fichier);
   await page.locator('section.combat canvas').waitFor({ timeout: 15000 });
+  // on attend que le combat soit dessiné (chargement plus ou moins long selon la machine), pas un délai fixe
+  await page.waitForFunction(() => (window.__velmarisCombat?.etiquettes() ?? []).length > 0, null, { timeout: 30000 });
   await page.waitForTimeout(2000);
   for (const r of rencontres) {
     const combat = demarrerCombat(c, r.id, allies, creerRng(`boss-${r.id}`), `essai-${r.id}`);
     await page.evaluate((x) => window.__velmarisCombat.essai(x), JSON.parse(JSON.stringify(combat)));
+    await page.waitForFunction((noms) => { const t = window.__velmarisCombat.etiquettes().map((e) => e.texte); return noms.every((n) => t.some((x) => x.includes(n))); },
+      combat.combattants.filter((x) => !x.parti).map((x) => x.nom), { timeout: 15000 }).catch(() => undefined);
     await page.waitForTimeout(1200); // entrée des combattants (250 ms) et chargement
     const mesures = await page.evaluate(() => window.__velmarisCombat.etiquettes());
     const boss = combat.combattants.find((x) => x.boss);

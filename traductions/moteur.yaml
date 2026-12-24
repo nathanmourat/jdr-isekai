@@ -2785,6 +2785,41 @@
   es: Héroe no encontrado
   de: Held nicht gefunden
   ja: ヒーローが見つからない
+- fr: Boule
+  en: Ball
+  es: Bola
+  de: Ball
+  ja: 球
+- fr: Rayon
+  en: Ray
+  es: Rayo
+  de: Strahl
+  ja: 光線
+- fr: Pluie
+  en: Rain
+  es: Lluvia
+  de: Regen
+  ja: 雨
+- fr: Tempête
+  en: Storm
+  es: Tormenta
+  de: Sturm
+  ja: 嵐
+- fr: Vague
+  en: Wave
+  es: Ola
+  de: Welle
+  ja: 波
+- fr: Souffle
+  en: Breath
+  es: Aliento
+  de: Atem
+  ja: 息吹
+- fr: Tornade
+  en: Tornado
+  es: Tornado
+  de: Tornado
+  ja: 竜巻
 - fr: "faire diversion revient à vous cacher : on vous perd de vue"
   en: "creating a diversion amounts to hiding: they lose sight of you"
   es: "distraer equivale a esconderte: te pierden de vista"
@@ -3040,6 +3075,11 @@
   es: No tienes ninguna habilidad utilizable para eso
   de: Dafür hast du keine nutzbare Fähigkeit
   ja: それに使えるスキルがない
+- fr: "Vous n'avez pas « {1} » : je prends « {2} »."
+  en: "You do not have “{1}”: I use “{2}” instead."
+  es: "No tienes «{1}»: uso «{2}» en su lugar."
+  de: "Du hast „{1}“ nicht: Ich nehme stattdessen „{2}“."
+  ja: 「{1}」は覚えていないため、代わりに「{2}」を使います。
 - fr: Vous n'avez pas de bombe sur vous
   en: You have no bomb on you
   es: No llevas ninguna bomba

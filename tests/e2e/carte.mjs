@@ -1,6 +1,6 @@
 /**
  * Test navigateur : chaque lieu de la carte et du plan de Lysmont s'ouvre au PREMIER clic,
- * sur ordinateur et sur mobile. `node tests/e2e/carte.mjs [url]`
+ * sur ordinateur et sur mobile. `npx tsx tests/e2e/carte.mjs [url]`
  * Prérequis : `npm run build && npm run preview` (port 4173) et Playwright installé.
  * Le test crée une partie locale, joue la scène de l'Appel (pour ouvrir Lysmont), puis clique une fois
  * au centre de chaque point et vérifie que le bon lieu (ou le plan de la ville) s'ouvre.

@@ -6,6 +6,7 @@ import Phaser from 'phaser';
 import type { Combat, Combattant, EvenementCombat } from '../moteur/combat';
 import type { Contenu } from '../contenu/types';
 import { choisirFond } from './fonds';
+import { utiliseMana } from './mana';
 import { calqueProvisoire, cheminCombat, creerAnimations, echelleCase, LIGNES_ENNEMIS, LIGNES_HEROS, prechargerTout, textureProvisoire } from './sprites';
 
 const L = 960, H = 540;
@@ -154,13 +155,19 @@ export class SceneCombat extends Phaser.Scene {
     const positions = this.positions(combat, opts.echelle);
     for (const c of combat.combattants) {
       if (c.parti && !this.vues.has(c.id)) continue;
+      const nouvelle = !this.vues.has(c.id);
       const vue = this.vues.get(c.id) ?? this.creerVue(c, opts);
       const p = positions.get(c.id);
       if (p) {
+        if (nouvelle) vue.conteneur.y = p.y; // il entre par le côté, déjà à la bonne hauteur (au-dessus de son nom)
         this.tweens.add({ targets: vue.conteneur, x: p.x, y: p.y, duration: 250 });
         // l'étiquette (nom + barres) reste entière dans le cadre visible : avec beaucoup de héros, celui du bout
         // de la rangée était trop près du bord et la première lettre de son nom était rognée (« aya Lunecroc »)
-        this.tweens.add({ targets: vue.etiquette, x: this.xEtiquetteDansCadre(vue, p.x), y: p.y, duration: 250 });
+        // À l'arrivée, le corps entre par le côté mais l'étiquette est posée tout de suite à sa place : elle glissait
+        // depuis l'extérieur du cadre, et le nom restait coupé tant que l'entrée n'était pas finie (appareil lent).
+        const x = this.xEtiquetteDansCadre(vue, p.x);
+        if (nouvelle) vue.etiquette.setPosition(x, p.y);
+        else this.tweens.add({ targets: vue.etiquette, x, y: p.y, duration: 250 });
       }
       const cliquable = opts.ciblesCliquables.includes(c.id);
       vue.parti = !!c.parti;
@@ -560,11 +567,6 @@ export class SceneCombat extends Phaser.Scene {
     }
   }
 }
-/** Vrai si le combattant dépense du mana (héros, compagnons) ; les ennemis ont une réserve illimitée. */
-export function utiliseMana(c: Combattant): boolean {
-  return c.manaMax > 0 && c.manaMax < 999;
-}
-
 /** Le corps d'un combattant et son calque de race : ils bougent toujours ensemble (secousse, esquive, K.O.). */
 function corps(v: { sprite: Phaser.GameObjects.Sprite; calque: Phaser.GameObjects.Sprite | null }): Phaser.GameObjects.Sprite[] {
   return v.calque ? [v.sprite, v.calque] : [v.sprite];
