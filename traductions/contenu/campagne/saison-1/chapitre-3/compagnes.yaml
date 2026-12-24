@@ -1,56 +1,272 @@
 # Textes de content/campagne/saison-1/chapitre-3/compagnes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Elianne — La prière du soir
+  en: Elianne — The Evening Prayer
+  es: Elianne — La oración de la tarde
+  de: Elianne — Das Abendgebet
+  ja: エリアンヌ — 夕べの祈り
 - fr: Elianne est agenouillée sur la plateforme de l'auberge, face au soleil couchant, les mains jointes. Elle ne prie pas. Elle regarde ses mains.
+  en: Elianne is kneeling on the inn's platform, facing the setting sun, her hands joined. She is not praying. She is looking at her hands.
+  es: Elianne está arrodillada en la plataforma de la posada, de cara al sol poniente, con las manos juntas. No reza. Se mira las manos.
+  de: Elianne kniet auf der Plattform des Gasthauses, der untergehenden Sonne zugewandt, die Hände gefaltet. Sie betet nicht. Sie betrachtet ihre Hände.
+  ja: 宿の露台で、エリアンヌが夕日に向かってひざまずき、手を組んでいる。祈ってはいない。自分の手を見つめている。
 - fr: « Avant, les mots venaient tout seuls. Maintenant… » Elle vous fait de la place à côté d'elle. « Tu pries, toi ? Dans ton monde, je veux dire. »
+  en: “The words used to come by themselves. Now…” She makes room for you beside her. “Do you pray? In your world, I mean.”
+  es: «Antes, las palabras venían solas. Ahora…» Te hace sitio a su lado. «¿Tú rezas? En tu mundo, quiero decir.»
+  de: „Früher kamen die Worte von selbst. Jetzt …“ Sie macht dir neben sich Platz. „Betest du? In deiner Welt, meine ich.“
+  ja: 「前は、言葉がひとりでに出てきたのです。今は……」隣を空けてくれる。「あなたは祈りますか？元の世界で、という意味ですけれど」
 - fr: S'agenouiller à côté d'elle, en silence.
+  en: Kneel beside her, in silence.
+  es: Arrodillarte a su lado, en silencio.
+  de: Dich schweigend neben sie knien.
+  ja: 黙って隣にひざまずく。
 - fr: « Pas vraiment. Mais je sais écouter. »
+  en: “Not really. But I know how to listen.”
+  es: «La verdad es que no. Pero sé escuchar.»
+  de: „Nicht wirklich. Aber ich kann zuhören.“
+  ja: 「あまり。でも、話を聞くことならできる」
 - fr: « Prier ne sert à rien. Agir, si. »
+  en: “Praying is useless. Acting isn't.”
+  es: «Rezar no sirve de nada. Actuar, sí.»
+  de: „Beten nützt nichts. Handeln schon.“
+  ja: 「祈っても無駄だ。動かなければ」
 - fr: "Le soleil disparaît. Au bout d'un long moment, elle murmure : « Merci. C'est la première fois depuis des semaines que ce silence ne me fait pas peur. »"
+  en: "The sun disappears. After a long moment, she murmurs: “Thank you. It's the first time in weeks that this silence hasn't frightened me.”"
+  es: "El sol desaparece. Al cabo de un largo rato, murmura: «Gracias. Es la primera vez en semanas que este silencio no me da miedo.»"
+  de: "Die Sonne verschwindet. Nach einer langen Weile murmelt sie: „Danke. Zum ersten Mal seit Wochen macht mir diese Stille keine Angst.“"
+  ja: 日が沈む。長い時が過ぎて、彼女がつぶやいた。「ありがとうございます。この静けさが怖くないのは、何週間ぶりでしょう」
 - fr: "Elle parle longtemps : de l'orphelinat, des chants du Temple, du jour de l'Appel. « J'étais si fière, ce jour-là. » Elle se tait. « Je ne sais plus si je dois l'être. »"
+  en: "She talks for a long time: about the orphanage, the songs of the Temple, the day of the Calling. “I was so proud that day.” She falls silent. “I no longer know whether I should be.”"
+  es: "Habla largo rato: del orfanato, de los cantos del Templo, del día de la Llamada. «Estaba tan orgullosa aquel día.» Calla. «Ya no sé si debo estarlo.»"
+  de: "Sie erzählt lange: vom Waisenhaus, von den Gesängen des Tempels, vom Tag des Rufs. „Ich war so stolz an jenem Tag.“ Sie verstummt. „Ich weiß nicht mehr, ob ich es sein sollte.“"
+  ja: 長いこと話してくれた。孤児院のこと、神殿の歌、召喚の日のこと。「あの日は、とても誇らしかったのです」口をつぐむ。「誇ってよいのか、もう分かりません」
 - fr: « Peut-être. » Elle se relève, épousseta sa robe. « Mais il faut savoir pourquoi on agit. C'est à ça que servent les prières. » Elle s'en va, sans colère.
+  en: “Perhaps.” She gets up and dusts off her robe. “But one must know why one acts. That is what prayers are for.” She walks away, without anger.
+  es: «Quizá.» Se levanta y se sacude la túnica. «Pero hay que saber por qué se actúa. Para eso sirven las oraciones.» Se marcha, sin enfado.
+  de: „Vielleicht.“ Sie steht auf und klopft ihr Gewand ab. „Aber man muss wissen, warum man handelt. Dafür sind Gebete da.“ Sie geht, ohne Zorn.
+  ja: 「そうかもしれません」立ち上がり、衣の埃を払う。「けれど、なぜ動くのかを知らなければ。祈りはそのためにあるのです」怒るでもなく、去っていった。
 - fr: Elianne — Le tribut du Voile
+  en: Elianne — The Tribute of the Veil
+  es: Elianne — El tributo del Velo
+  de: Elianne — Der Tribut des Schleiers
+  ja: エリアンヌ — ヴェールの貢ぎ
 - fr: Elianne sort de son sac un paquet de lettres jaunies, attachées par un ruban gris. « Je les ai trouvées dans les archives du Temple, l'an dernier. Des lettres de Grands Prieurs, sur quatre siècles. »
+  en: Elianne takes a bundle of yellowed letters from her bag, tied with a grey ribbon. “I found them in the Temple archives, last year. Letters from Grand Priors, over four centuries.”
+  es: Elianne saca de su bolsa un paquete de cartas amarillentas, atadas con una cinta gris. «Las encontré en los archivos del Templo, el año pasado. Cartas de Grandes Priores, de cuatro siglos.»
+  de: Elianne holt ein Bündel vergilbter Briefe aus ihrer Tasche, von einem grauen Band zusammengehalten. „Ich habe sie letztes Jahr in den Archiven des Tempels gefunden. Briefe von Großprioren aus vier Jahrhunderten.“
+  ja: エリアンヌが鞄から、灰色の紐で束ねた黄ばんだ手紙を取り出す。「昨年、神殿の文書庫で見つけました。四世紀にわたる、歴代の大修道院長の手紙です」
 - fr: "« Elles parlent toutes du « tribut du Voile ». Chaque Appel a un prix. Personne n'écrit lequel. Mais l'une d'elles dit : « Le Souverain grandit à chaque fois que nous appelons. Qu'importe : nos héros grandissent plus vite. » »"
+  en: "“They all speak of the ‘tribute of the Veil’. Every Calling has a price. Nobody writes what it is. But one of them says: ‘The Sovereign grows each time we call. No matter: our heroes grow faster.’”"
+  es: "«Todas hablan del “tributo del Velo”. Cada Llamada tiene un precio. Nadie escribe cuál. Pero una de ellas dice: “El Soberano crece cada vez que llamamos. Qué más da: nuestros héroes crecen más deprisa.”»"
+  de: "„Sie alle sprechen vom ‚Tribut des Schleiers‘. Jeder Ruf hat seinen Preis. Niemand schreibt, welchen. Aber in einem steht: ‚Der Herrscher wächst jedes Mal, wenn wir rufen. Sei's drum: Unsere Helden wachsen schneller.‘“"
+  ja: 「どの手紙にも『ヴェールの貢ぎ』とあります。召喚には代償があると。それが何かは、誰も書いていません。ですが一通だけ、こう。『召喚のたびに君主は強くなる。構わぬ、我らの英雄のほうが早く育つ』」
 - fr: « Ça veut dire que notre venue a renforcé les Cendres ? »
+  en: “So our coming here made the Ashes stronger?”
+  es: «¿Quieres decir que nuestra venida ha reforzado a las Cenizas?»
+  de: „Heißt das, unsere Ankunft hat die Asche gestärkt?“
+  ja: 「つまり、自分たちが来たせいで灰は強くなった？」
 - fr: Lui prendre la main. « Ce n'est pas ta faute, Elianne. »
+  en: Take her hand. “It isn't your fault, Elianne.”
+  es: Tomarle la mano. «No es culpa tuya, Elianne.»
+  de: Ihre Hand nehmen. „Es ist nicht deine Schuld, Elianne.“
+  ja: 彼女の手を取る。「エリアンヌのせいじゃない」
 - fr: « Je crois, oui. » Elle range les lettres. « Les Grands Prieurs le savaient. Auréliath le sait. Et il a quand même appelé. » Ses mains tremblent. « Il faut une preuve. Une preuve que personne ne pourra brûler. »
+  en: “I believe so, yes.” She puts the letters away. “The Grand Priors knew. Auréliath knows. And he called all the same.” Her hands are shaking. “We need proof. Proof that nobody can burn.”
+  es: «Creo que sí.» Guarda las cartas. «Los Grandes Priores lo sabían. Auréliath lo sabe. Y aun así llamó.» Le tiemblan las manos. «Hace falta una prueba. Una prueba que nadie pueda quemar.»
+  de: „Ich glaube, ja.“ Sie packt die Briefe weg. „Die Großpriore wussten es. Auréliath weiß es. Und er hat trotzdem gerufen.“ Ihre Hände zittern. „Wir brauchen einen Beweis. Einen, den niemand verbrennen kann.“
+  ja: 「そう思います」手紙をしまう。「歴代の大修道院長は知っていました。オレリアス様も。それでも召喚したのです」手が震えている。「証拠が要ります。誰にも燃やせない証拠が」
 - fr: « On dit que les nains de Grisfer gardent les registres de tous les Appels, gravés dans la pierre des Mille Marches. Les nains ne détruisent jamais rien. » Elle relève la tête. « Tu viendras ? »
+  en: “They say the dwarves of the Greyiron keep the registers of every Calling, carved in the stone of the Thousand Steps. Dwarves never destroy anything.” She raises her head. “Will you come?”
+  es: «Dicen que los enanos de Grisfer guardan los registros de todas las Llamadas, grabados en la piedra de los Mil Escalones. Los enanos nunca destruyen nada.» Levanta la cabeza. «¿Vendrás?»
+  de: „Es heißt, die Zwerge des Grauerz bewahren die Register aller Rufe, in den Stein der Tausend Stufen gemeißelt. Zwerge vernichten nie etwas.“ Sie hebt den Kopf. „Kommst du mit?“
+  ja: 「グリフェルのドワーフは、すべての召喚の記録を千の階の石に刻んでいるそうです。ドワーフは決して何も捨てません」顔を上げる。「一緒に来てくださいますか？」
 - fr: Ilyssë — Les étoiles de l'autre monde
+  en: Ilyssë — The Stars of the Other World
+  es: Ilyssë — Las estrellas del otro mundo
+  de: Ilyssë — Die Sterne der anderen Welt
+  ja: イリッセ — 異世界の星
 - fr: Ilyssë vous attend avec un carnet, une plume, et l'air d'un chat devant une souris. « Assieds-toi. Les étoiles de ton monde. Combien ? Quelles couleurs ? Est-ce qu'elles bougent ? Est-ce que vous avez des dragons ? Non ? Quel dommage. »
+  en: Ilyssë is waiting for you with a notebook, a quill and the look of a cat facing a mouse. “Sit down. The stars of your world. How many? What colours? Do they move? Do you have dragons? No? What a pity.”
+  es: Ilyssë te espera con un cuaderno, una pluma y la expresión de un gato ante un ratón. «Siéntate. Las estrellas de tu mundo. ¿Cuántas? ¿De qué colores? ¿Se mueven? ¿Tenéis dragones? ¿No? Qué lástima.»
+  de: Ilyssë erwartet dich mit Heft, Feder und dem Blick einer Katze, die eine Maus sieht. „Setz dich. Die Sterne deiner Welt. Wie viele? Welche Farben? Bewegen sie sich? Habt ihr Drachen? Nein? Wie schade.“
+  ja: イリッセが手帳と羽根ペンを構え、鼠を前にした猫の顔で待っていた。「座って。あなたの世界の星について。数は？色は？動くの？竜はいる？いない？残念ね」
 - fr: Répondre patiemment à toutes ses questions.
+  en: Patiently answer all her questions.
+  es: Responder con paciencia a todas sus preguntas.
+  de: Geduldig alle ihre Fragen beantworten.
+  ja: すべての質問に根気よく答える。
 - fr: « Et toi ? Pose-moi une question qui ne soit pas une étude. »
+  en: “And you? Ask me a question that isn't for a study.”
+  es: «¿Y tú? Hazme una pregunta que no sea un estudio.»
+  de: „Und du? Stell mir eine Frage, die keine Forschung ist.“
+  ja: 「そっちは？研究じゃない質問をしてみて」
 - fr: Elle note trois pages, fébrile. « Des lunes artificielles ? Des voitures sans chevaux ? Tu inventes. » Elle sourit. « Continue d'inventer. »
+  en: She fills three pages, feverishly. “Artificial moons? Carriages without horses? You're making it up.” She smiles. “Keep making it up.”
+  es: Llena tres páginas, febril. «¿Lunas artificiales? ¿Carruajes sin caballos? Te lo inventas.» Sonríe. «Sigue inventando.»
+  de: Fieberhaft füllt sie drei Seiten. „Künstliche Monde? Wagen ohne Pferde? Das erfindest du.“ Sie lächelt. „Erfinde weiter.“
+  ja: 夢中で三ページを埋める。「人工の月？馬のいない車？作り話でしょう」微笑む。「続けて、その作り話」
 - fr: Elle pose sa plume. Long silence. « …Est-ce que tu as peur de mourir ici ? Loin de chez toi ? » Elle détourne les yeux. « Moi, j'ai peur de vivre encore cinq cents ans sans avoir compris. »
+  en: She puts down her quill. A long silence. “…Are you afraid of dying here? Far from home?” She looks away. “I'm afraid of living another five hundred years without having understood.”
+  es: Deja la pluma. Largo silencio. «…¿Tienes miedo de morir aquí? ¿Lejos de casa?» Aparta la mirada. «Yo tengo miedo de vivir otros quinientos años sin haber comprendido.»
+  de: Sie legt die Feder weg. Lange Stille. „… Hast du Angst, hier zu sterben? Weit weg von zu Hause?“ Sie wendet den Blick ab. „Ich habe Angst, noch fünfhundert Jahre zu leben, ohne es verstanden zu haben.“
+  ja: 羽根ペンを置く。長い沈黙。「……ここで死ぬのは怖い？故郷から遠く離れて」目をそらす。「私は怖いわ。何も理解できないまま、あと五百年生きることが」
 - fr: Ilyssë — Les notes confisquées
+  en: Ilyssë — The Confiscated Notes
+  es: Ilyssë — Las notas confiscadas
+  de: Ilyssë — Die beschlagnahmten Notizen
+  ja: イリッセ — 没収された手記
 - fr: « Cinquante ans de travail. » Ilyssë désigne un coffre scellé derrière le trône vide de la Reine. « Confisqués le jour de mon bannissement. La Reine m'a pardonné. Elle ne m'a pas rendu mes notes. »
+  en: “Fifty years of work.” Ilyssë points to a sealed chest behind the Queen's empty throne. “Confiscated on the day I was banished. The Queen has forgiven me. She hasn't given me back my notes.”
+  es: «Cincuenta años de trabajo.» Ilyssë señala un cofre sellado tras el trono vacío de la Reina. «Confiscados el día de mi destierro. La Reina me ha perdonado. No me ha devuelto mis notas.»
+  de: „Fünfzig Jahre Arbeit.“ Ilyssë deutet auf eine versiegelte Truhe hinter dem leeren Thron der Königin. „Beschlagnahmt am Tag meiner Verbannung. Die Königin hat mir verziehen. Meine Notizen hat sie mir nicht zurückgegeben.“
+  ja: 「五十年分の仕事よ」イリッセが、空の玉座の裏にある封印された櫃を示す。「追放の日に没収されたの。女王は私を赦した。でも手記は返してくれない」
 - fr: Demander les notes à la Reine. (Charisme, difficulté 24)
+  en: Ask the Queen for the notes. (Charisma, difficulty 24)
+  es: Pedir las notas a la Reina. (Carisma, dificultad 24)
+  de: Die Königin um die Notizen bitten. (Charisma, Schwierigkeit 24)
+  ja: 女王に手記の返還を願う。（魅力、難易度24）
 - fr: Ouvrir le coffre, discrètement. (Agilité, difficulté 23)
+  en: Open the chest, discreetly. (Agility, difficulty 23)
+  es: Abrir el cofre, con discreción. (Agilidad, dificultad 23)
+  de: Die Truhe unauffällig öffnen. (Geschick, Schwierigkeit 23)
+  ja: こっそり櫃を開ける。（敏捷、難易度23）
 - fr: La Reine écoute, puis ouvre le coffre elle-même. « Les vérités qu'on enferme pourrissent. Tiens, Ilyssë. »
+  en: The Queen listens, then opens the chest herself. “Truths that are locked away rot. Here, Ilyssë.”
+  es: La Reina escucha y abre el cofre ella misma. «Las verdades que se encierran se pudren. Toma, Ilyssë.»
+  de: Die Königin hört zu und öffnet die Truhe dann selbst. „Wahrheiten, die man einsperrt, verfaulen. Hier, Ilyssë.“
+  ja: 女王は耳を傾け、自ら櫃を開けた。「閉じ込めた真実は腐るもの。受け取りなさい、イリッセ」
 - fr: Le coffre s'ouvre sans un bruit. Ilyssë serre ses carnets contre elle comme un enfant.
+  en: The chest opens without a sound. Ilyssë hugs her notebooks to her like a child.
+  es: El cofre se abre sin un ruido. Ilyssë aprieta sus cuadernos contra sí como a un hijo.
+  de: Die Truhe öffnet sich lautlos. Ilyssë drückt ihre Hefte an sich wie ein Kind.
+  ja: 櫃は音もなく開いた。イリッセはわが子のように手帳を抱きしめる。
 - fr: Un garde vous surprend… et détourne les yeux. Le capitaine Vaelor, de loin, hausse les épaules. Les carnets sont à vous.
+  en: A guard catches you… and looks away. From a distance, Captain Vaelor shrugs. The notebooks are yours.
+  es: Un guardia os sorprende… y aparta la mirada. A lo lejos, el capitán Vaelor se encoge de hombros. Los cuadernos son vuestros.
+  de: Eine Wache ertappt euch … und sieht weg. Hauptmann Vaelor zuckt aus der Ferne mit den Schultern. Die Hefte gehören euch.
+  ja: 衛兵に見つかった……が、目をそらしてくれる。遠くでヴァエロル隊長が肩をすくめた。手帳は取り戻した。
 - fr: "Ilyssë feuillette, fébrile, et s'arrête sur un schéma : un cercle, déchiré, et des fils qui le recousent. « Mon idée d'il y a cinquante ans. Recoudre le Voile depuis l'endroit où il est le plus fin. » Elle vous regarde. « Avec quelqu'un qui vient de l'autre côté. »"
+  en: "Ilyssë leafs through them feverishly and stops at a diagram: a torn circle, and threads sewing it back together. “My idea from fifty years ago. To mend the Veil from the place where it's thinnest.” She looks at you. “With someone who comes from the other side.”"
+  es: "Ilyssë hojea, febril, y se detiene en un esquema: un círculo desgarrado y unos hilos que lo recosen. «Mi idea de hace cincuenta años. Recoser el Velo desde el lugar donde es más fino.» Te mira. «Con alguien que viene del otro lado.»"
+  de: "Ilyssë blättert fieberhaft und hält bei einer Skizze inne: ein zerrissener Kreis und Fäden, die ihn zusammennähen. „Meine Idee von vor fünfzig Jahren. Den Schleier dort zusammennähen, wo er am dünnsten ist.“ Sie sieht dich an. „Mit jemandem, der von der anderen Seite kommt.“"
+  ja: イリッセは夢中でめくり、ある図で手を止める。裂けた円と、それを縫い合わせる糸。「五十年前の思いつきよ。ヴェールのいちばん薄い場所から縫い直すの」こちらを見る。「向こう側から来た誰かと一緒に」
 - fr: « Tu… tu crois que ce serait possible ? Avec toi ? » Elle referme le carnet, gênée de son propre espoir.
+  en: “Do you… do you think it could be possible? With you?” She closes the notebook, embarrassed by her own hope.
+  es: «¿Tú… tú crees que sería posible? ¿Contigo?» Cierra el cuaderno, avergonzada de su propia esperanza.
+  de: „Glaubst … glaubst du, das wäre möglich? Mit dir?“ Sie klappt das Heft zu, verlegen über ihre eigene Hoffnung.
+  ja: 「ねえ……できると思う？あなたとなら」自分の抱いた希望に照れて、手帳を閉じる。
 - fr: Kaya — Le rang A
+  en: Kaya — Rank A
+  es: Kaya — El rango A
+  de: Kaya — Rang A
+  ja: カヤ — Aランク
 - fr: Kaya débarque dans votre hamac en brandissant une carte de cuivre. « RANG A ! Rowena m'a écrit ! Rang A ! » Elle vous secoue comme un prunier. « Encore un rang, et je rentre chez moi la tête haute ! »
+  en: Kaya storms into your hammock brandishing a copper card. “RANK A! Rowena wrote to me! Rank A!” She shakes you like a plum tree. “One more rank and I go home with my head held high!”
+  es: Kaya irrumpe en tu hamaca blandiendo una tarjeta de cobre. «¡RANGO A! ¡Rowena me ha escrito! ¡Rango A!» Te sacude como a un ciruelo. «¡Un rango más y vuelvo a casa con la cabeza bien alta!»
+  de: Kaya stürmt in deine Hängematte und schwenkt eine Kupferkarte. „RANG A! Rowena hat mir geschrieben! Rang A!“ Sie schüttelt dich wie einen Pflaumenbaum. „Noch ein Rang, und ich gehe erhobenen Hauptes nach Hause!“
+  ja: 銅の札を振りかざし、カヤがハンモックに飛び込んできた。「Aランク！ロウェナから手紙が来た！Aランクだよ！」がくがく揺さぶられる。「あとひとつ上がれば、胸を張って故郷に帰れる！」
 - fr: La féliciter et fêter ça. Brochettes à volonté.
+  en: Congratulate her and celebrate. Unlimited skewers.
+  es: Felicitarla y celebrarlo. Brochetas a voluntad.
+  de: Ihr gratulieren und feiern. Spieße ohne Ende.
+  ja: 祝福して宴を開く。串焼き食べ放題だ。
 - fr: « Et après le rang S, tu feras quoi ? »
+  en: “And after rank S, what will you do?”
+  es: «Y después del rango S, ¿qué harás?»
+  de: „Und was machst du nach Rang S?“
+  ja: 「Sランクになったら、その後はどうする？」
 - fr: Les elfes n'ont jamais vu personne manger autant. Thaliel, effaré, compte les brochettes sur ses doigts. Kaya hurle à la lune depuis la plus haute branche. Personne ne dort.
+  en: The elves have never seen anyone eat so much. Thaliel, aghast, counts the skewers on his fingers. Kaya howls at the moon from the highest branch. Nobody sleeps.
+  es: Los elfos nunca han visto a nadie comer tanto. Thaliel, atónito, cuenta las brochetas con los dedos. Kaya aúlla a la luna desde la rama más alta. Nadie duerme.
+  de: Die Elfen haben noch nie jemanden so viel essen sehen. Thaliel zählt fassungslos die Spieße an den Fingern ab. Kaya heult vom höchsten Ast den Mond an. Niemand schläft.
+  ja: こんなに食べる者を、エルフは見たことがない。タリエルは呆然と、指で串の数を数えている。カヤはいちばん高い枝から月に吠える。誰も眠れなかった。
 - fr: Elle s'arrête, surprise. « Après ? » Elle réfléchit, les oreilles en arrière. « Je n'y avais jamais pensé. » Elle vous regarde. « Peut-être que je resterai avec toi. Si tu veux. »
+  en: She stops, surprised. “After?” She thinks, ears back. “I'd never thought about it.” She looks at you. “Maybe I'll stay with you. If you want.”
+  es: Se detiene, sorprendida. «¿Después?» Piensa, con las orejas hacia atrás. «Nunca lo había pensado.» Te mira. «A lo mejor me quedo contigo. Si quieres.»
+  de: Sie stutzt überrascht. „Danach?“ Sie überlegt, die Ohren angelegt. „Daran habe ich nie gedacht.“ Sie sieht dich an. „Vielleicht bleibe ich bei dir. Wenn du willst.“
+  ja: 驚いて動きを止める。「その後？」耳を倒して考える。「考えたこともなかったな」こちらを見る。「一緒にいようかな。よければ、だけど」
 - fr: Nadja — Les comptes des elfes
+  en: Nadja — The Elves' Accounts
+  es: Nadja — Las cuentas de los elfos
+  de: Nadja — Die Rechnung der Elfen
+  ja: ナジャ — エルフの勘定
 - fr: Nadja est désespérée. « Ils n'ont pas de monnaie. Ils échangent. Une graine contre une chanson. Un arc contre « un souvenir agréable ». » Elle se tient la tête. « Comment on fait des affaires avec des gens qui n'ont pas de prix ? »
+  en: Nadja is in despair. “They have no currency. They barter. A seed for a song. A bow for ‘a pleasant memory’.” She holds her head. “How do you do business with people who have no price?”
+  es: Nadja está desesperada. «No tienen moneda. Hacen trueque. Una semilla por una canción. Un arco por “un recuerdo agradable”.» Se lleva las manos a la cabeza. «¿Cómo se hacen negocios con gente que no tiene precio?»
+  de: Nadja ist verzweifelt. „Sie haben keine Währung. Sie tauschen. Einen Samen gegen ein Lied. Einen Bogen gegen ‚eine angenehme Erinnerung‘.“ Sie hält sich den Kopf. „Wie macht man Geschäfte mit Leuten, die keinen Preis haben?“
+  ja: ナジャは絶望していた。「お金がないのよ。物々交換なの。種ひとつと歌一曲。弓と『心地よい思い出』」頭を抱える。「値段のない人たちと、どうやって商売しろって言うの？」
 - fr: « Tu échanges un souvenir. Raconte-leur Qarzim. »
+  en: “Trade a memory. Tell them about Qarzim.”
+  es: «Cambia un recuerdo. Háblales de Qarzim.»
+  de: „Tausch eine Erinnerung. Erzähl ihnen von Qarzim.“
+  ja: 「思い出と交換すればいい。カルジムの話をしてあげたら」
 - fr: « Tu respires et tu profites. Pour une fois. »
+  en: “Breathe and enjoy it. For once.”
+  es: «Respira y disfruta. Por una vez.»
+  de: „Atme durch und genieß es. Ausnahmsweise.“
+  ja: 「深呼吸して楽しもう。たまにはね」
 - fr: Elle raconte le Bazar, les épices, la poussière. Les elfes écoutent, fascinés. Elle repart avec trois arcs, un manteau et l'air ahuri de quelqu'un qui vient de faire la meilleure affaire de sa vie sans dépenser une pièce.
+  en: She tells them about the Bazaar, the spices, the dust. The elves listen, fascinated. She leaves with three bows, a cloak and the dazed look of someone who has just made the best deal of her life without spending a coin.
+  es: Les habla del Bazar, de las especias, del polvo. Los elfos escuchan, fascinados. Se va con tres arcos, un manto y la cara de pasmo de quien acaba de hacer el mejor negocio de su vida sin gastar una moneda.
+  de: Sie erzählt vom Basar, von den Gewürzen, vom Staub. Die Elfen lauschen gebannt. Sie geht mit drei Bögen, einem Mantel und dem verdutzten Gesicht einer Frau, die gerade das beste Geschäft ihres Lebens gemacht hat, ohne eine Münze auszugeben.
+  ja: バザールのこと、香辛料のこと、砂埃のことを語る。エルフたちはうっとりと聞き入った。弓三張りと外套を手に、彼女は呆然としている。硬貨一枚も使わず、人生最高の取引をしたのだ。
 - fr: "Elle s'assoit sur une branche, les jambes dans le vide. Au bout d'une heure, elle dit : « C'est la première fois depuis mes seize ans que je ne compte rien. » Elle sourit. « C'est terrifiant. »"
+  en: "She sits down on a branch, legs dangling. After an hour, she says: “It's the first time since I was sixteen that I haven't been counting anything.” She smiles. “It's terrifying.”"
+  es: "Se sienta en una rama, con las piernas en el vacío. Al cabo de una hora dice: «Es la primera vez desde los dieciséis años que no cuento nada.» Sonríe. «Es aterrador.»"
+  de: "Sie setzt sich auf einen Ast und lässt die Beine baumeln. Nach einer Stunde sagt sie: „Zum ersten Mal, seit ich sechzehn war, zähle ich nichts.“ Sie lächelt. „Es ist furchterregend.“"
+  ja: 枝に腰かけ、足をぶらつかせる。一時間ほどして、口を開いた。「何も数えていないなんて、十六のとき以来よ」微笑む。「怖いくらい」
 - fr: Séraphine — Une lettre du Mur d'Aube
+  en: Séraphine — A Letter from the Dawnwall
+  es: Serafina — Una carta del Muro del Alba
+  de: Séraphine — Ein Brief vom Morgenwall
+  ja: セラフィーヌ — 暁の壁からの手紙
 - fr: Séraphine a reçu une lettre d'un officier du Mur d'Aube. Elle la lit pour la dixième fois. « Une patrouille a vu un homme en armure noire, sur les remparts de Valgrane en ruine. Il portait une cape bleue. La cape des princes d'Aubeclaire. »
+  en: Séraphine has received a letter from an officer of the Dawnwall. She is reading it for the tenth time. “A patrol saw a man in black armour, on the ramparts of ruined Valgrane. He was wearing a blue cape. The cape of the princes of Aubeclaire.”
+  es: Serafina ha recibido una carta de un oficial del Muro del Alba. La lee por décima vez. «Una patrulla vio a un hombre con armadura negra, en las murallas de Valgrane en ruinas. Llevaba una capa azul. La capa de los príncipes de Aubeclaire.»
+  de: Séraphine hat einen Brief von einem Offizier des Morgenwalls bekommen. Sie liest ihn zum zehnten Mal. „Eine Patrouille sah einen Mann in schwarzer Rüstung auf den Mauern des zerstörten Valgrane. Er trug einen blauen Umhang. Den Umhang der Prinzen von Aubeclaire.“
+  ja: セラフィーヌに暁の壁の士官から手紙が届いた。もう十度目だ。「巡回隊が、廃墟のヴァルグランの城壁で黒い鎧の男を見たって。青いマントを着けていた。オーブクレールの王子のマントを」
 - fr: « On ira voir. Dès qu'on pourra. Je te le promets. »
+  en: “We'll go and see. As soon as we can. I promise you.”
+  es: «Iremos a ver. En cuanto podamos. Te lo prometo.»
+  de: „Wir sehen nach. Sobald wir können. Ich verspreche es dir.“
+  ja: 「見に行こう。行けるようになったらすぐ。約束する」
 - fr: « Une cape, ça se vole. Prépare-toi au pire. »
+  en: “A cape can be stolen. Prepare yourself for the worst.”
+  es: «Una capa se puede robar. Prepárate para lo peor.»
+  de: „Ein Umhang lässt sich stehlen. Mach dich auf das Schlimmste gefasst.“
+  ja: 「マントは盗める。最悪の事態も覚悟しておいて」
 - fr: « Une armure noire… » Elle replie la lettre. « S'il est vivant, pourquoi ne revient-il pas ? » Personne ne répond.
+  en: “Black armour…” She folds the letter. “If he's alive, why doesn't he come home?” Nobody answers.
+  es: «Una armadura negra…» Dobla la carta. «Si está vivo, ¿por qué no vuelve?» Nadie responde.
+  de: „Eine schwarze Rüstung …“ Sie faltet den Brief zusammen. „Wenn er lebt, warum kommt er dann nicht zurück?“ Niemand antwortet.
+  ja: 「黒い鎧……」手紙をたたむ。「生きているなら、どうして帰ってこないの？」誰も答えない。
 - fr: Aveline — Le manoir
+  en: Aveline — The Manor
+  es: Aveline — La casa solariega
+  de: Aveline — Das Herrenhaus
+  ja: アヴリーヌ — 館
 - fr: Aveline a passé la journée à apprendre à vos miliciens à tenir une lance. Elle a de la paille dans les cheveux et l'air heureux. « Castelroc, le domaine de mon père, ressemblait à ça. Avant. »
+  en: Aveline has spent the day teaching your militia how to hold a spear. She has straw in her hair and looks happy. “Castelroc, my father's domain, looked like this. Before.”
+  es: Aveline ha pasado el día enseñando a tus milicianos a sostener una lanza. Tiene paja en el pelo y cara de felicidad. «Castelroc, el dominio de mi padre, se parecía a esto. Antes.»
+  de: Aveline hat den ganzen Tag deinen Milizionären beigebracht, wie man einen Speer hält. Sie hat Stroh im Haar und sieht glücklich aus. „Castelroc, das Land meines Vaters, sah so aus. Früher.“
+  ja: アヴリーヌは一日じゅう、民兵に槍の構えを教えていた。髪に藁をつけ、幸せそうだ。「父の領地カステルロックも、こんなふうだった。昔はな」
 - fr: « Alors aide-moi à en faire un endroit dont ton père aurait été fier. »
+  en: “Then help me make it a place your father would have been proud of.”
+  es: «Entonces ayúdame a hacer de esto un lugar del que tu padre habría estado orgulloso.»
+  de: „Dann hilf mir, daraus einen Ort zu machen, auf den dein Vater stolz gewesen wäre.“
+  ja: 「なら、お父さんが誇れるような場所にするのを手伝ってほしい」
 - fr: « Tu pourrais rester ici. Être la capitaine de ma garde. »
+  en: “You could stay here. Be the captain of my guard.”
+  es: «Podrías quedarte aquí. Ser la capitana de mi guardia.»
+  de: „Du könntest hierbleiben. Als Hauptmann meiner Wache.“
+  ja: 「ここに残ればいい。護衛隊の隊長として」
 - fr: Elle rougit jusqu'aux oreilles. « Je sers la Couronne. » Un temps. « …Mais la Couronne ne m'a jamais offert un manoir avec des pommiers. » Elle détourne la tête pour cacher son sourire.
+  en: She blushes to the ears. “I serve the Crown.” A pause. “…But the Crown never offered me a manor with apple trees.” She turns her head to hide her smile.
+  es: Se sonroja hasta las orejas. «Sirvo a la Corona.» Una pausa. «…Pero la Corona nunca me ha ofrecido una casa con manzanos.» Vuelve la cabeza para ocultar su sonrisa.
+  de: Sie wird rot bis über die Ohren. „Ich diene der Krone.“ Eine Pause. „… Aber die Krone hat mir nie ein Herrenhaus mit Apfelbäumen angeboten.“ Sie wendet den Kopf ab, um ihr Lächeln zu verbergen.
+  ja: 耳まで赤くなる。「私は王家に仕える身だ」間。「……だが王家は、林檎の木のある館をくれたことは一度もないな」顔を背け、笑みを隠した。
 - fr: Le soir, elle reste assise sur les marches du manoir à regarder vos gens rentrer des champs. « Je comprends pourquoi on se bat, maintenant. Pas pour un roi. Pour ça. »
+  en: In the evening, she stays sitting on the manor steps, watching your people come in from the fields. “I understand why we fight now. Not for a king. For this.”
+  es: Por la noche se queda sentada en los escalones de la casa, mirando a tu gente volver de los campos. «Ahora entiendo por qué se lucha. No por un rey. Por esto.»
+  de: Am Abend sitzt sie auf den Stufen des Herrenhauses und sieht deinen Leuten zu, wie sie von den Feldern heimkehren. „Jetzt verstehe ich, wofür man kämpft. Nicht für einen König. Für das hier.“
+  ja: 夕方、館の階段に座り、畑から戻る民を眺めている。「なぜ戦うのか、今なら分かる。王のためではない。これのためだ」

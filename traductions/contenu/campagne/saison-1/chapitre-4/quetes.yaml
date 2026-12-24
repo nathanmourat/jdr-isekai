@@ -1,46 +1,202 @@
 # Textes de content/campagne/saison-1/chapitre-4/quetes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chapitre 4 — Feu et Écailles
+  en: Chapter 4 — Fire and Scales
+  es: Capítulo 4 — Fuego y Escamas
+  de: Kapitel 4 — Feuer und Schuppen
+  ja: 第4章 — 炎と鱗
 - fr: La guerre approche. Il faut l'alliance des nains de Grisfer et des dragons de l'Archipel. Et Elianne cherche toujours ses preuves.
+  en: War is coming. The dwarves of the Greyiron and the dragons of the Archipelago must be won over as allies. And Elianne is still looking for her proof.
+  es: La guerra se acerca. Hace falta la alianza de los enanos de Grisfer y de los dragones del Archipiélago. Y Elianne sigue buscando sus pruebas.
+  de: Der Krieg naht. Es braucht das Bündnis mit den Zwergen des Grauerz und den Drachen des Archipels. Und Elianne sucht noch immer nach ihren Beweisen.
+  ja: 戦が近い。グリフェルのドワーフと群島の竜を味方につけねばならない。そしてエリアンヌは、今も証拠を探している。
 - fr: Se présenter au château de Lysmont (Germinal 1021).
+  en: Report to Lysmont Castle (Germinal 1021).
+  es: Presentarse en el castillo de Lysmont (Germinal de 1021).
+  de: Im Schloss von Lysmont vorsprechen (Keimmond 1021).
+  ja: リスモン城へ出向く（1021年芽吹月）。
 - fr: Être reçus par le Haut-Forgeron, à Ardenclume.
+  en: Be received by the High Smith in Ardenclume.
+  es: Ser recibidos por el Alto Herrero, en Ardenclume.
+  de: Sich vom Hohen Schmied in Ardenclume empfangen lassen.
+  ja: アルダンクリュームで大鍛冶王に謁見する。
 - fr: Descendre les Mille Marches (Floréal 1022).
+  en: Go down the Thousand Steps (Floreal 1022).
+  es: Bajar los Mil Escalones (Floreal de 1022).
+  de: Die Tausend Stufen hinabsteigen (Blütenmond 1022).
+  ja: 千の階を下りる（1022年花月）。
 - fr: Trouver un navire pour le Nid des Wyrms, à Port-Vérane.
+  en: Find a ship to the Wyrms' Nest, in Port-Vérane.
+  es: Encontrar un barco hacia el Nido de los Wyrms, en Port-Vérane.
+  de: In Port-Vérane ein Schiff zum Nest der Wyrms finden.
+  ja: ポール＝ヴェラーヌでワームの巣へ渡る船を見つける。
 - fr: Aborder au Nid des Wyrms (Solaire 1023).
+  en: Land at the Wyrms' Nest (Solar 1023).
+  es: Desembarcar en el Nido de los Wyrms (Solar de 1023).
+  de: Am Nest der Wyrms anlegen (Sonnenmond 1023).
+  ja: ワームの巣に上陸する（1023年陽月）。
 - fr: Quelqu'un vous attend à la Porte d'Ardenclume (Brumaire 1023).
+  en: Someone is waiting for you at the Gate of Ardenclume (Brumaire 1023).
+  es: Alguien os espera en la Puerta de Ardenclume (Brumario de 1023).
+  de: Jemand erwartet euch am Tor von Ardenclume (Nebelmond 1023).
+  ja: アルダンクリュームの門で誰かが待っている（1023年霧月）。
 - fr: Affronter le Grand Prieur au Temple du Seuil (Aurore 1023).
+  en: Confront the Grand Prior at the Temple of the Threshold (Aurora 1023).
+  es: Enfrentarse al Gran Prior en el Templo del Umbral (Aurora de 1023).
+  de: Den Großprior im Tempel der Schwelle zur Rede stellen (Morgenrot 1023).
+  ja: 境界の神殿で大修道院長と対決する（1023年曙月）。
 - fr: Chapitre terminé.
   en: Chapter complete.
   es: Capítulo terminado.
   de: Kapitel abgeschlossen.
   ja: 章クリア。
 - fr: La forge qui s'éteint
+  en: The Dying Forge
+  es: La forja que se apaga
+  de: Die erlöschende Schmiede
+  ja: 消えゆく炉
 - fr: Le feu de la Grande Forge brûle depuis mille ans. Il est en train de mourir.
+  en: The fire of the Great Forge has been burning for a thousand years. It is dying.
+  es: El fuego de la Gran Forja arde desde hace mil años. Se está muriendo.
+  de: Das Feuer der Großen Schmiede brennt seit tausend Jahren. Jetzt stirbt es.
+  ja: 千年燃え続けた大鍛冶場の火が、消えかけている。
 - fr: Écouter Maîtresse Durna, à la Grande Forge.
+  en: Listen to Mistress Durna at the Great Forge.
+  es: Escuchar a la maestra Durna, en la Gran Forja.
+  de: Meisterin Durna in der Großen Schmiede anhören.
+  ja: 大鍛冶場でドゥルナ親方の話を聞く。
 - fr: Trouver la Braise-mère à la Coulée de lave.
+  en: Find the Mother Ember at the Lava Flow.
+  es: Encontrar la Brasa madre en la Colada de lava.
+  de: Die Mutterglut am Lavastrom finden.
+  ja: 溶岩流で母なる熾火を見つける。
 - fr: Rapporter la Braise-mère à Durna.
+  en: Bring the Mother Ember back to Durna.
+  es: Llevar la Brasa madre a Durna.
+  de: Durna die Mutterglut bringen.
+  ja: 母なる熾火をドゥルナに届ける。
 - fr: La cave de Grumli
+  en: Grumli's Cellar
+  es: La bodega de Grumli
+  de: Grumlis Keller
+  ja: グルムリの酒蔵
 - fr: Quelqu'un vide les tonneaux de la Chope Ardente par en dessous. Grumli en pleure dans sa barbe.
+  en: Someone is emptying the barrels of the Blazing Tankard from below. Grumli is weeping into his beard.
+  es: Alguien vacía los toneles de la Jarra Ardiente desde abajo. Grumli llora en su barba.
+  de: Jemand leert die Fässer des Glühenden Humpens von unten. Grumli weint in seinen Bart.
+  ja: 誰かが燃えるジョッキ亭の樽を下から空にしている。グルムリは髭を濡らして泣いている。
 - fr: Écouter Grumli, à la Chope Ardente.
+  en: Listen to Grumli at the Blazing Tankard.
+  es: Escuchar a Grumli, en la Jarra Ardiente.
+  de: Grumli im Glühenden Humpen anhören.
+  ja: 燃えるジョッキ亭でグルムリの話を聞く。
 - fr: Suivre le tunnel jusqu'aux Mines profondes.
+  en: Follow the tunnel to the Deep Mines.
+  es: Seguir el túnel hasta las Minas profundas.
+  de: Dem Tunnel bis in die Tiefen Minen folgen.
+  ja: 坑道を深き鉱山までたどる。
 - fr: Revenir à la Chope Ardente.
+  en: Return to the Blazing Tankard.
+  es: Volver a la Jarra Ardiente.
+  de: Zum Glühenden Humpen zurückkehren.
+  ja: 燃えるジョッキ亭に戻る。
 - fr: La lumière du Phare noyé
+  en: The Light of the Drowned Lighthouse
+  es: La luz del Faro ahogado
+  de: Das Licht des Ertrunkenen Leuchtturms
+  ja: 沈んだ灯台の光
 - fr: Le Phare noyé s'allume certaines nuits. Le fils du vieux Brann est parti voir qui l'allume. Il n'est pas revenu.
+  en: Some nights, the Drowned Lighthouse lights up. Old Brann's son went to see who lights it. He has not come back.
+  es: El Faro ahogado se enciende algunas noches. El hijo del viejo Brann fue a ver quién lo enciende. No ha vuelto.
+  de: In manchen Nächten leuchtet der Ertrunkene Leuchtturm. Der Sohn des alten Brann wollte sehen, wer ihn entzündet. Er ist nicht zurückgekommen.
+  ja: 沈んだ灯台に、夜ごと灯がともることがある。誰がともすのか見に行ったブラン爺さんの息子は、戻ってこない。
 - fr: Écouter le vieux Brann, au Requin Ivre.
+  en: Listen to old Brann at the Drunken Shark.
+  es: Escuchar al viejo Brann, en el Tiburón Borracho.
+  de: Den alten Brann im Betrunkenen Hai anhören.
+  ja: 酔いどれ鮫亭でブラン爺さんの話を聞く。
 - fr: Monter au Phare noyé.
+  en: Climb the Drowned Lighthouse.
+  es: Subir al Faro ahogado.
+  de: Auf den Ertrunkenen Leuchtturm steigen.
+  ja: 沈んだ灯台に登る。
 - fr: Revenir au Requin Ivre.
+  en: Return to the Drunken Shark.
+  es: Volver al Tiburón Borracho.
+  de: Zum Betrunkenen Hai zurückkehren.
+  ja: 酔いどれ鮫亭に戻る。
 - fr: Le chant de Néréa
+  en: Néréa's Song
+  es: El canto de Néréa
+  de: Néréas Gesang
+  ja: ネレアの歌
 - fr: Une sirène chante au Récif, et les marins sautent à l'eau. Corail dit qu'elle ne chante pas pour noyer, mais pour appeler à l'aide.
+  en: A siren is singing at the Reef, and sailors are jumping into the water. Corail says she does not sing to drown, but to call for help.
+  es: Una sirena canta en el Arrecife, y los marineros saltan al agua. Corail dice que no canta para ahogar, sino para pedir ayuda.
+  de: Eine Sirene singt am Riff, und die Seeleute springen ins Wasser. Corail sagt, sie singe nicht, um zu ertränken, sondern um Hilfe zu rufen.
+  ja: 礁で人魚が歌い、船乗りが海へ飛び込む。溺れさせるためではなく、助けを呼ぶ歌だとコライユは言う。
 - fr: Écouter Corail, au Marché aux épaves.
+  en: Listen to Corail at the Wreck Market.
+  es: Escuchar a Corail, en el Mercado de los pecios.
+  de: Corail auf dem Wrackmarkt anhören.
+  ja: 難破船市場でコライユの話を聞く。
 - fr: Aller au Récif des sirènes.
+  en: Go to the Siren Reef.
+  es: Ir al Arrecife de las sirenas.
+  de: Zum Sirenenriff fahren.
+  ja: 人魚の礁へ行く。
 - fr: Revenir voir Corail.
+  en: Go back to see Corail.
+  es: Volver a ver a Corail.
+  de: Zu Corail zurückkehren.
+  ja: コライユのもとへ戻る。
 - fr: L'Œuf de braise
+  en: The Ember Egg
+  es: El Huevo de brasa
+  de: Das Glutei
+  ja: 熾火の卵
 - fr: Pendant qu'Ysoria dormait, quelqu'un a volé son œuf. Le dernier œuf de dragon du monde.
+  en: While Ysoria slept, someone stole her egg. The last dragon egg in the world.
+  es: Mientras Ysoria dormía, alguien robó su huevo. El último huevo de dragón del mundo.
+  de: Während Ysoria schlief, hat jemand ihr Ei gestohlen. Das letzte Drachenei der Welt.
+  ja: イゾリアが眠る間に、卵が盗まれた。この世で最後の竜の卵だ。
 - fr: Retrouver la trace de l'œuf d'Ysoria (palier « Proche »).
+  en: Pick up the trail of Ysoria's egg (“Close” tier).
+  es: Encontrar el rastro del huevo de Ysoria (nivel «Cercana»).
+  de: Die Spur von Ysorias Ei aufnehmen (Stufe „Vertraute“).
+  ja: イゾリアの卵の行方を追う（「親しい仲」段階）。
 - fr: Reprendre l'œuf à ses voleurs (chapitre 5).
+  en: Take the egg back from its thieves (chapter 5).
+  es: Recuperar el huevo de manos de sus ladrones (capítulo 5).
+  de: Den Dieben das Ei wieder abnehmen (Kapitel 5).
+  ja: 盗人から卵を取り返す（第5章）。
 - fr: Décider avec Ysoria si les dragons reviennent dans le monde (chapitre 5).
+  en: Decide with Ysoria whether dragons will return to the world (chapter 5).
+  es: Decidir con Ysoria si los dragones vuelven al mundo (capítulo 5).
+  de: Mit Ysoria entscheiden, ob die Drachen in die Welt zurückkehren (Kapitel 5).
+  ja: 竜を再びこの世に戻すか、イゾリアとともに決める（第5章）。
 - fr: Les Chaînes d'Obsidienne
+  en: The Obsidian Chains
+  es: Las Cadenas de Obsidiana
+  de: Die Obsidianketten
+  ja: 黒曜石の鎖
 - fr: Lyss, la petite sœur de Morra, est enchaînée dans la Citadelle d'Obsidienne. Les chaînes ne cèdent à aucune lame connue.
+  en: Lyss, Morra's little sister, is chained up in the Obsidian Citadel. The chains yield to no known blade.
+  es: Lyss, la hermana pequeña de Morra, está encadenada en la Ciudadela de Obsidiana. Las cadenas no ceden ante ninguna hoja conocida.
+  de: Lyss, Morras kleine Schwester, liegt in der Obsidianzitadelle in Ketten. Keine bekannte Klinge kann sie sprengen.
+  ja: モッラの妹リスは黒曜石の城塞に鎖でつながれている。その鎖は、どんな刃でも断てない。
 - fr: Trouver un moyen de briser les chaînes d'obsidienne (palier « Proche »).
+  en: Find a way to break the obsidian chains (“Close” tier).
+  es: Encontrar un modo de romper las cadenas de obsidiana (nivel «Cercana»).
+  de: Einen Weg finden, die Obsidianketten zu sprengen (Stufe „Vertraute“).
+  ja: 黒曜石の鎖を断つ方法を見つける（「親しい仲」段階）。
 - fr: Forger la Clé de braise (chapitre 5).
+  en: Forge the Ember Key (chapter 5).
+  es: Forjar la Llave de brasa (capítulo 5).
+  de: Den Glutschlüssel schmieden (Kapitel 5).
+  ja: 熾火の鍵を鍛える（第5章）。
 - fr: Libérer Lyss dans la Citadelle d'Obsidienne (chapitre 6).
+  en: Free Lyss in the Obsidian Citadel (chapter 6).
+  es: Liberar a Lyss en la Ciudadela de Obsidiana (capítulo 6).
+  de: Lyss in der Obsidianzitadelle befreien (Kapitel 6).
+  ja: 黒曜石の城塞でリスを解放する（第6章）。

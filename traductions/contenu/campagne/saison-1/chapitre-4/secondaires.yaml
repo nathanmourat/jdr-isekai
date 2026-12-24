@@ -1,60 +1,292 @@
 # Textes de content/campagne/saison-1/chapitre-4/secondaires.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: La forge qui s'éteint
+  en: The Dying Forge
+  es: La forja que se apaga
+  de: Die erlöschende Schmiede
+  ja: 消えゆく炉
 - fr: Maîtresse Durna frappe un lingot, le regarde, et le jette dans un seau avec dégoût. « Tiède. TIÈDE ! Le feu de la Grande Forge brûle depuis mille ans, et le voilà qui tousse comme un vieux nain. »
+  en: Mistress Durna strikes an ingot, looks at it, and throws it into a bucket in disgust. “Lukewarm. LUKEWARM! The fire of the Great Forge has been burning for a thousand years, and now it's coughing like an old dwarf.”
+  es: La maestra Durna golpea un lingote, lo mira y lo tira a un cubo con asco. «Tibio. ¡TIBIO! El fuego de la Gran Forja arde desde hace mil años, y ahora tose como un enano viejo.»
+  de: Meisterin Durna schlägt auf einen Barren, betrachtet ihn und wirft ihn angewidert in einen Eimer. „Lauwarm. LAUWARM! Das Feuer der Großen Schmiede brennt seit tausend Jahren, und jetzt hustet es wie ein alter Zwerg.“
+  ja: ドゥルナ親方が地金を打ち、眺め、うんざりした顔で桶に放り込む。「ぬるい。ぬるい！大鍛冶場の火は千年燃えてきたんだよ。それが今じゃ、年寄りドワーフみたいに咳き込んでる」
 - fr: « La Braise-mère. Le cœur du feu. Elle vient de la Coulée de lave, là-haut. Et les salamandres l'ont volée, j'en mettrais ma barbe au feu. Enfin, si j'avais une barbe. »
+  en: “The Mother Ember. The heart of the fire. It comes from the Lava Flow, up there. And the salamanders stole it, I'd stake my beard on it. Well, if I had a beard.”
+  es: «La Brasa madre. El corazón del fuego. Viene de la Colada de lava, ahí arriba. Y la han robado las salamandras, me juego la barba. Bueno, si tuviera barba.»
+  de: „Die Mutterglut. Das Herz des Feuers. Sie stammt vom Lavastrom, da oben. Und die Salamander haben sie gestohlen, darauf verwette ich meinen Bart. Na ja, wenn ich einen hätte.“
+  ja: 「母なる熾火さ。火の心臓だ。上の溶岩流から来たもんでね。サラマンダーどもが盗んだに決まってる、髭を賭けてもいい。まあ、髭があればの話だけど」
 - fr: « Nous irons chercher votre Braise-mère. »
+  en: “We'll go and get your Mother Ember.”
+  es: «Iremos a buscar vuestra Brasa madre.»
+  de: „Wir holen Eure Mutterglut zurück.“
+  ja: 「母なる熾火を取り戻してきます」
 - fr: « Rapportez-la dans ça. » Elle vous tend une lanterne de bronze aux parois épaisses comme un pouce. « Et ne la touchez pas avec les doigts. Vous n'en aurez plus. »
+  en: “Bring it back in this.” She hands you a bronze lantern with walls as thick as a thumb. “And don't touch it with your fingers. You won't have any left.”
+  es: «Traedla en esto.» Os tiende un farol de bronce de paredes gruesas como un pulgar. «Y no la toquéis con los dedos. Os quedaríais sin ellos.»
+  de: „Bringt sie hierin zurück.“ Sie reicht euch eine Bronzelaterne mit daumendicken Wänden. „Und fasst sie nicht mit den Fingern an. Sonst habt ihr keine mehr.“
+  ja: 「これに入れて持ってきな」親指ほども厚い青銅のランタンを渡される。「指で触るんじゃないよ。なくなるからね、指が」
 - fr: La Coulée de lave
+  en: The Lava Flow
+  es: La Colada de lava
+  de: Der Lavastrom
+  ja: 溶岩流
 - fr: La lave descend en grosses vagues lentes. Au milieu, sur un rocher noir, une braise grosse comme un poing pulse comme un cœur. Autour d'elle, des salamandres dorment, enroulées.
+  en: The lava rolls down in big slow waves. In the middle, on a black rock, an ember the size of a fist beats like a heart. Around it, salamanders sleep, curled up.
+  es: La lava baja en grandes olas lentas. En medio, sobre una roca negra, una brasa grande como un puño late como un corazón. A su alrededor duermen salamandras, enroscadas.
+  de: Die Lava wälzt sich in großen, trägen Wellen herab. In der Mitte, auf einem schwarzen Felsen, pulsiert eine faustgroße Glut wie ein Herz. Um sie herum schlafen zusammengerollte Salamander.
+  ja: 溶岩が大きな波となってゆっくり下ってくる。その真ん中の黒い岩で、拳ほどの熾火が心臓のように脈打つ。まわりではサラマンダーが丸くなって眠っている。
 - fr: Se glisser jusqu'à la braise sans les réveiller. (Agilité, difficulté 26)
+  en: Slip up to the ember without waking them. (Agility, difficulty 26)
+  es: Deslizarse hasta la brasa sin despertarlas. (Agilidad, dificultad 26)
+  de: Sich zur Glut schleichen, ohne sie zu wecken. (Geschick, Schwierigkeit 26)
+  ja: 起こさずに熾火まで忍び寄る。（敏捷、難易度26）
 - fr: Attaquer les salamandres.
+  en: Attack the salamanders.
+  es: Atacar a las salamandras.
+  de: Die Salamander angreifen.
+  ja: サラマンダーを攻撃する。
 - fr: Les salamandres vous chassent de la coulée, les vêtements fumants. Mais dans la bousculade, la braise a roulé jusqu'à vos pieds. Vous l'attrapez avec la lanterne.
+  en: The salamanders chase you off the flow, your clothes smoking. But in the scramble, the ember rolled to your feet. You catch it in the lantern.
+  es: Las salamandras os echan de la colada, con la ropa humeante. Pero en el alboroto, la brasa ha rodado hasta vuestros pies. La atrapáis con el farol.
+  de: Die Salamander jagen euch mit qualmenden Kleidern vom Strom. Doch im Gedränge ist euch die Glut vor die Füße gerollt. Ihr fangt sie mit der Laterne ein.
+  ja: 服から煙を上げながら、サラマンダーに溶岩流から追い払われる。だがもみ合ううちに熾火が足元へ転がってきた。ランタンですくい取る。
 - fr: La Braise-mère entre dans la lanterne avec un soupir de contentement. Le bronze devient rouge, puis se calme.
+  en: The Mother Ember enters the lantern with a sigh of contentment. The bronze turns red, then settles.
+  es: La Brasa madre entra en el farol con un suspiro de satisfacción. El bronce se pone rojo y luego se calma.
+  de: Die Mutterglut schlüpft mit einem zufriedenen Seufzer in die Laterne. Die Bronze wird rot und beruhigt sich dann.
+  ja: 母なる熾火は、満足げなため息とともにランタンへ収まった。青銅が赤く染まり、やがて落ち着く。
 - fr: Le feu de mille ans
+  en: The Thousand-Year Fire
+  es: El fuego de mil años
+  de: Das tausendjährige Feuer
+  ja: 千年の火
 - fr: Durna verse la Braise-mère dans le foyer. Le feu rugit si fort que toute la forge recule d'un pas. Puis tous les forgerons d'Ardenclume se mettent à frapper en même temps, comme un tambour de victoire.
+  en: Durna pours the Mother Ember into the hearth. The fire roars so loudly that the whole forge takes a step back. Then all the smiths of Ardenclume start striking at once, like a victory drum.
+  es: Durna vierte la Brasa madre en el hogar. El fuego ruge tan fuerte que toda la forja retrocede un paso. Luego todos los herreros de Ardenclume se ponen a golpear a la vez, como un tambor de victoria.
+  de: Durna schüttet die Mutterglut in die Esse. Das Feuer brüllt so laut auf, dass die ganze Schmiede einen Schritt zurückweicht. Dann beginnen alle Schmiede von Ardenclume gleichzeitig zu hämmern, wie eine Siegestrommel.
+  ja: ドゥルナが母なる熾火を炉に注ぐ。火が吠え、鍛冶場じゅうの者が一歩あとずさる。やがてアルダンクリュームの鍛冶師が一斉に槌を打ちはじめた。勝利の太鼓のように。
 - fr: « Les armes de cette guerre sortiront d'ici, et elles seront chaudes. » Elle vous tend un petit paquet. « Et ça, c'est pour vous. Un nain ne doit jamais rien à personne. »
+  en: “The weapons of this war will come out of here, and they'll be hot.” She hands you a small package. “And this is for you. A dwarf never owes anybody anything.”
+  es: «Las armas de esta guerra saldrán de aquí, y estarán calientes.» Os tiende un paquetito. «Y esto es para vosotros. Un enano nunca le debe nada a nadie.»
+  de: „Die Waffen dieses Krieges kommen von hier, und sie werden heiß sein.“ Sie reicht euch ein kleines Päckchen. „Und das ist für euch. Ein Zwerg bleibt nie jemandem etwas schuldig.“
+  ja: 「この戦の武器はここから出ていく。熱々のやつがね」小さな包みを渡される。「で、これはあんたらに。ドワーフは誰にも借りを作らないのさ」
 - fr: La cave de Grumli
+  en: Grumli's Cellar
+  es: La bodega de Grumli
+  de: Grumlis Keller
+  ja: グルムリの酒蔵
 - fr: Grumli pleure dans sa barbe, et ce n'est pas une image. « Trois tonneaux ! Trois ! Vidés par en dessous, avec un petit trou rond. Et des traces de pattes. Des PETITES pattes ! »
+  en: Grumli is weeping into his beard, and that is not a figure of speech. “Three barrels! Three! Emptied from below, through a little round hole. And footprints. SMALL ones!”
+  es: Grumli llora en su barba, y no es una forma de hablar. «¡Tres toneles! ¡Tres! Vaciados por debajo, con un agujerito redondo. Y huellas de patas. ¡De patas PEQUEÑAS!»
+  de: Grumli weint in seinen Bart, und das ist keine Redensart. „Drei Fässer! Drei! Von unten geleert, durch ein kleines rundes Loch. Und Pfotenspuren. KLEINE Pfoten!“
+  ja: グルムリが髭に顔をうずめて泣いている。たとえではなく本当に。「三樽だ！三樽も！下から小さな丸い穴を開けて、空っぽにされた。足跡もある。ちっちゃい足跡が！」
 - fr: « Il y a un vieux tunnel sous la cave. Il descend jusqu'aux Mines profondes. Je n'ose pas y aller. Les mines, c'est plein de kobolds. Et moi, je suis tavernier, pas guerrier. »
+  en: “There's an old tunnel under the cellar. It goes down to the Deep Mines. I don't dare go there. The mines are full of kobolds. And I'm an innkeeper, not a warrior.”
+  es: «Hay un viejo túnel debajo de la bodega. Baja hasta las Minas profundas. No me atrevo a ir. Las minas están llenas de kobolds. Y yo soy tabernero, no guerrero.»
+  de: „Unter dem Keller gibt es einen alten Tunnel. Er führt bis in die Tiefen Minen. Ich trau mich nicht hin. Die Minen sind voller Kobolde. Und ich bin Wirt, kein Krieger.“
+  ja: 「酒蔵の下に古い坑道があってな。深き鉱山まで続いてる。わしにゃ行く度胸がねえ。鉱山はコボルドだらけだし、わしは酒場の親父で、戦士じゃねえんだ」
 - fr: « Nous allons retrouver vos voleurs de bière. »
+  en: “We'll find your beer thieves.”
+  es: «Encontraremos a tus ladrones de cerveza.»
+  de: „Wir finden deine Bierdiebe.“
+  ja: 「ビール泥棒を見つけてきます」
 - fr: « Et s'ils ont tout bu, ramenez-moi au moins les tonneaux ! Ce sont des tonneaux de famille ! »
+  en: “And if they've drunk it all, at least bring me back the barrels! Those are family barrels!”
+  es: «Y si se lo han bebido todo, ¡traedme al menos los toneles! ¡Son toneles de familia!»
+  de: „Und wenn sie alles ausgetrunken haben, bringt mir wenigstens die Fässer zurück! Das sind Familienfässer!“
+  ja: 「全部飲まれちまってたら、せめて樽だけでも持ち帰ってくれ！先祖代々の樽なんだ！」
 - fr: Les voleurs de bière
+  en: The Beer Thieves
+  es: Los ladrones de cerveza
+  de: Die Bierdiebe
+  ja: ビール泥棒
 - fr: Au bout du tunnel, une galerie. Des dizaines de kobolds (petits, écailleux, avec de grandes oreilles) sont assis autour des trois tonneaux de Grumli. Ils ont l'air… très joyeux.
+  en: At the end of the tunnel, a gallery. Dozens of kobolds (small, scaly, big-eared) are sitting around Grumli's three barrels. They look… very merry.
+  es: Al final del túnel, una galería. Decenas de kobolds (pequeños, escamosos, de grandes orejas) están sentados alrededor de los tres toneles de Grumli. Parecen… muy alegres.
+  de: Am Ende des Tunnels ein Stollen. Dutzende Kobolde (klein, schuppig, mit großen Ohren) sitzen um Grumlis drei Fässer herum. Sie wirken … sehr fröhlich.
+  ja: 坑道の先は広い坑内。何十匹ものコボルド（小柄で鱗があり、耳が大きい）が、グルムリの三つの樽を囲んで座っている。なんだか……とても陽気だ。
 - fr: "Plus loin dans la galerie, une lueur rouge : des gelées de magma qui avancent lentement. Les kobolds n'ont pas volé la bière pour s'amuser. Ils fuient leurs mines, envahies."
+  en: "Further down the gallery, a red glow: magma jellies, slowly advancing. The kobolds did not steal the beer for fun. They are fleeing their mines, which have been overrun."
+  es: "Más allá, en la galería, un resplandor rojo: gelatinas de magma que avanzan despacio. Los kobolds no robaron la cerveza por diversión. Huyen de sus minas, invadidas."
+  de: "Weiter hinten im Stollen ein rotes Glimmen: Magmaglibber, die langsam vorrücken. Die Kobolde haben das Bier nicht aus Spaß gestohlen. Sie fliehen aus ihren überrannten Minen."
+  ja: 坑内の奥に赤い光。溶岩ゼリーがじわじわ迫っている。コボルドは面白半分にビールを盗んだのではない。占領された坑道から逃げてきたのだ。
 - fr: Chasser les gelées de magma pour rendre leurs mines aux kobolds.
+  en: Drive out the magma jellies to give the kobolds their mines back.
+  es: Expulsar a las gelatinas de magma para devolver sus minas a los kobolds.
+  de: Die Magmaglibber vertreiben, um den Kobolden ihre Minen zurückzugeben.
+  ja: 溶岩ゼリーを追い払い、コボルドに坑道を返してやる。
 - fr: Attaquer les kobolds et reprendre les tonneaux.
+  en: Attack the kobolds and take back the barrels.
+  es: Atacar a los kobolds y recuperar los toneles.
+  de: Die Kobolde angreifen und die Fässer zurückholen.
+  ja: コボルドを攻撃して樽を取り返す。
 - fr: Les gelées vous repoussent… mais les kobolds se jettent dans la mêlée avec des pioches et des seaux d'eau. À vous tous, vous en venez à bout.
+  en: The jellies drive you back… but the kobolds throw themselves into the fray with picks and buckets of water. Between you all, you get the better of them.
+  es: Las gelatinas os hacen retroceder… pero los kobolds se lanzan a la refriega con picos y cubos de agua. Entre todos, acabáis con ellas.
+  de: Die Glibber drängen euch zurück … doch die Kobolde stürzen sich mit Spitzhacken und Wassereimern ins Getümmel. Gemeinsam werdet ihr mit ihnen fertig.
+  ja: ゼリーに押し返される……が、コボルドたちがつるはしと水桶を手に飛び込んできた。力を合わせ、ついに退治する。
 - fr: Les kobolds rentrent chez eux en chantant (très faux). Le plus vieux vous rend les tonneaux vides, avec une pépite d'or dans chacun, en guise d'excuse.
+  en: The kobolds go home singing (very off-key). The oldest gives you back the empty barrels, with a gold nugget in each, by way of apology.
+  es: Los kobolds vuelven a casa cantando (muy desafinado). El más viejo os devuelve los toneles vacíos, con una pepita de oro en cada uno, a modo de disculpa.
+  de: Die Kobolde ziehen singend nach Hause (sehr schief). Der Älteste gibt euch die leeren Fässer zurück, in jedem ein Goldklumpen als Entschuldigung.
+  ja: コボルドたちは歌いながら（ひどい調子外れで）帰っていく。いちばんの年寄りが空の樽を返してくれた。お詫びに、金の粒をひとつずつ入れて。
 - fr: Les kobolds s'enfuient dans les galeries… vers les gelées de magma. Vous entendez leurs cris longtemps. Vous récupérez les tonneaux.
+  en: The kobolds flee into the galleries… towards the magma jellies. You hear their cries for a long time. You recover the barrels.
+  es: Los kobolds huyen por las galerías… hacia las gelatinas de magma. Oís sus gritos durante mucho rato. Recuperáis los toneles.
+  de: Die Kobolde fliehen in die Stollen … den Magmaglibbern entgegen. Ihr hört ihre Schreie noch lange. Ihr holt die Fässer zurück.
+  ja: コボルドたちは坑道の奥へ逃げていく……溶岩ゼリーのいるほうへ。悲鳴が長いこと聞こえていた。樽は取り戻した。
 - fr: Une tournée pour la maison
+  en: A Round on the House
+  es: Una ronda a cuenta de la casa
+  de: Eine Runde aufs Haus
+  ja: 店のおごり
 - fr: Grumli serre ses tonneaux dans ses bras comme des enfants retrouvés. « Mes tonneaux ! »
+  en: Grumli hugs his barrels like long-lost children. “My barrels!”
+  es: Grumli abraza sus toneles como a hijos recuperados. «¡Mis toneles!»
+  de: Grumli schließt seine Fässer in die Arme wie wiedergefundene Kinder. „Meine Fässer!“
+  ja: グルムリが、生き別れの子に会えたかのように樽を抱きしめる。「わしの樽！」
 - fr: Il écoute l'histoire des kobolds, et se gratte la tête. « Des voisins qui aiment la bière… Bon. Je leur laisserai un tonneau par mois. Au fond du tunnel. C'est bon pour les affaires, les voisins. »
+  en: He listens to the kobolds' story and scratches his head. “Neighbours who like beer… Right. I'll leave them a barrel a month. At the end of the tunnel. Neighbours are good for business.”
+  es: Escucha la historia de los kobolds y se rasca la cabeza. «Unos vecinos a los que les gusta la cerveza… Bueno. Les dejaré un tonel al mes. Al fondo del túnel. Los vecinos son buenos para el negocio.»
+  de: Er hört sich die Geschichte der Kobolde an und kratzt sich am Kopf. „Nachbarn, die Bier mögen … Na gut. Ich stelle ihnen jeden Monat ein Fass hin. Ans Ende vom Tunnel. Nachbarn sind gut fürs Geschäft.“
+  ja: コボルドの話を聞いて、頭をかく。「ビール好きのお隣さんか……よし。月に一樽、坑道の奥に置いといてやろう。ご近所づきあいは商売の基本だ」
 - fr: « Tournée générale ! Pour les héros ! » Personne, dans toute la taverne, ne refuse.
+  en: “Drinks all round! For the heroes!” Nobody in the whole tavern refuses.
+  es: «¡Ronda para todos! ¡Por los héroes!» Nadie en toda la taberna se niega.
+  de: „Eine Runde für alle! Auf die Helden!“ Niemand in der ganzen Schenke lehnt ab.
+  ja: 「みんなに一杯！英雄たちに乾杯だ！」酒場じゅう、断る者は一人もいない。
 - fr: La lumière du Phare noyé
+  en: The Light of the Drowned Lighthouse
+  es: La luz del Faro ahogado
+  de: Das Licht des Ertrunkenen Leuchtturms
+  ja: 沈んだ灯台の光
 - fr: Le vieux Brann essuie le même verre depuis une heure. « Mon fils Tobby. Seize ans, la tête pleine de vent. Le Phare noyé s'est allumé, il y a trois nuits. Il a pris une barque pour aller voir qui l'allume. »
+  en: Old Brann has been wiping the same glass for an hour. “My son Tobby. Sixteen, head full of wind. The Drowned Lighthouse lit up three nights ago. He took a boat to go and see who's lighting it.”
+  es: El viejo Brann lleva una hora secando el mismo vaso. «Mi hijo Tobby. Dieciséis años, la cabeza llena de viento. El Faro ahogado se encendió hace tres noches. Cogió una barca para ir a ver quién lo enciende.»
+  de: Der alte Brann wischt seit einer Stunde dasselbe Glas ab. „Mein Sohn Tobby. Sechzehn, nur Flausen im Kopf. Vor drei Nächten hat der Ertrunkene Leuchtturm geleuchtet. Er hat ein Boot genommen, um nachzusehen, wer ihn anzündet.“
+  ja: ブラン爺さんは一時間も同じグラスを拭いている。「息子のトビーだ。十六でな、頭ん中は風だらけよ。三日前の晩、沈んだ灯台に灯がともった。誰がともしてるのか見てくるって、小舟で出ちまった」
 - fr: « Personne ne revient du Phare. On dit que l'équipage du Vent-Noir y monte la garde, depuis qu'il a coulé. Cinquante ans sous l'eau, et ils montent encore la garde. »
+  en: “Nobody comes back from the Lighthouse. They say the crew of the Black Wind has been standing guard there since she went down. Fifty years underwater, and they're still standing guard.”
+  es: «Nadie vuelve del Faro. Dicen que la tripulación del Viento Negro monta guardia allí desde que se hundió. Cincuenta años bajo el agua, y todavía montan guardia.»
+  de: „Vom Leuchtturm kommt keiner zurück. Es heißt, die Mannschaft der Schwarzwind hält dort Wache, seit sie gesunken ist. Fünfzig Jahre unter Wasser, und sie halten immer noch Wache.“
+  ja: 「灯台から帰ったやつはいねえ。沈んだ『黒風号』の乗組員が、ずっと見張りに立ってるって話だ。海の底で五十年、まだ見張ってやがるのさ」
 - fr: « Nous ramènerons Tobby. »
+  en: “We'll bring Tobby back.”
+  es: «Traeremos a Tobby.»
+  de: „Wir bringen Tobby zurück.“
+  ja: 「トビーを連れて帰ります」
 - fr: Le Phare noyé
+  en: The Drowned Lighthouse
+  es: El Faro ahogado
+  de: Der Ertrunkene Leuchtturm
+  ja: 沈んだ灯台
 - fr: La mer arrive au deuxième étage du phare. Vous montez par l'escalier en colimaçon, couvert d'algues. En haut, la lanterne brille d'une lumière verte, froide, qui ne chauffe rien.
+  en: The sea comes up to the second floor of the lighthouse. You climb the spiral staircase, covered in seaweed. At the top, the lantern shines with a cold green light that warms nothing.
+  es: El mar llega al segundo piso del faro. Subís por la escalera de caracol, cubierta de algas. Arriba, la linterna brilla con una luz verde, fría, que no calienta nada.
+  de: Das Meer reicht bis zum zweiten Stock des Leuchtturms. Ihr steigt die algenbedeckte Wendeltreppe hinauf. Oben leuchtet die Laterne in einem kalten grünen Licht, das nichts wärmt.
+  ja: 海は灯台の二階まで達している。海藻だらけの螺旋階段を上る。頂では灯火が、何も温めない冷たい緑の光を放っていた。
 - fr: "Un garçon est assis contre la lanterne, terrifié mais vivant : Tobby. Entre vous et lui, des marins ruisselants se lèvent, les yeux vides. L'équipage du Vent-Noir."
+  en: "A boy is sitting against the lantern, terrified but alive: Tobby. Between you and him, dripping sailors rise, empty-eyed. The crew of the Black Wind."
+  es: "Un chico está sentado contra la linterna, aterrorizado pero vivo: Tobby. Entre vosotros y él se levantan unos marineros chorreantes, de ojos vacíos. La tripulación del Viento Negro."
+  de: "Ein Junge sitzt an der Laterne, verängstigt, aber lebendig: Tobby. Zwischen euch und ihm erheben sich triefende Seeleute mit leeren Augen. Die Mannschaft der Schwarzwind."
+  ja: 灯火にもたれて少年が座っている。おびえているが、生きている。トビーだ。その手前で、うつろな目をした、ずぶ濡れの船乗りたちが立ち上がる。黒風号の乗組員だ。
 - fr: Se battre pour passer.
+  en: Fight your way through.
+  es: Luchar para pasar.
+  de: Sich den Weg freikämpfen.
+  ja: 戦って切り抜ける。
 - fr: « Votre navire a coulé il y a cinquante ans. Vous pouvez vous reposer. » (Esprit, difficulté 26)
+  en: “Your ship sank fifty years ago. You can rest.” (Spirit, difficulty 26)
+  es: «Vuestro barco se hundió hace cincuenta años. Podéis descansar.» (Espíritu, dificultad 26)
+  de: „Euer Schiff ist vor fünfzig Jahren gesunken. Ihr dürft ruhen.“ (Geist, Schwierigkeit 26)
+  ja: 「船は五十年前に沈みました。もう休んでいいのです」（精神、難易度26）
 - fr: Les noyés vous repoussent vers l'escalier… mais le soleil se lève, et ils s'effondrent en flaques d'eau de mer. Tobby se jette dans vos bras.
+  en: The drowned drive you back towards the stairs… but the sun rises, and they collapse into puddles of seawater. Tobby throws himself into your arms.
+  es: Los ahogados os empujan hacia la escalera… pero sale el sol, y se deshacen en charcos de agua de mar. Tobby se arroja a vuestros brazos.
+  de: Die Ertrunkenen drängen euch zur Treppe zurück … doch die Sonne geht auf, und sie zerfallen zu Pfützen aus Meerwasser. Tobby wirft sich euch in die Arme.
+  ja: 水死者たちに階段へ押し戻される……が、日が昇り、彼らは海水の水たまりとなって崩れた。トビーが腕に飛び込んでくる。
 - fr: Le capitaine noyé vous regarde longtemps. Puis il retire son chapeau. « Cinquante ans… » La lanterne s'éteint. Quand vous rouvrez les yeux, il n'y a plus que de l'eau sur les marches.
+  en: The drowned captain looks at you for a long time. Then he takes off his hat. “Fifty years…” The lantern goes out. When you open your eyes again, there is nothing left but water on the steps.
+  es: El capitán ahogado os mira largo rato. Luego se quita el sombrero. «Cincuenta años…» La linterna se apaga. Cuando volvéis a abrir los ojos, no queda más que agua en los escalones.
+  de: Der ertrunkene Kapitän sieht euch lange an. Dann nimmt er den Hut ab. „Fünfzig Jahre …“ Die Laterne erlischt. Als ihr die Augen wieder öffnet, ist da nur noch Wasser auf den Stufen.
+  ja: 水死した船長が長いことこちらを見つめ、やがて帽子を取った。「五十年か……」灯火が消える。目を開けると、階段には水だけが残っていた。
 - fr: Tobby claque des dents. « Ils… ils voulaient juste que quelqu'un allume la lumière pour eux. Pour retrouver le port. »
+  en: Tobby's teeth are chattering. “They… they just wanted someone to light the lamp for them. To find the harbour again.”
+  es: A Tobby le castañetean los dientes. «Ellos… ellos solo querían que alguien les encendiera la luz. Para encontrar el puerto.»
+  de: Tobby klappern die Zähne. „Die … die wollten nur, dass jemand das Licht für sie anmacht. Damit sie den Hafen wiederfinden.“
+  ja: トビーは歯を鳴らしている。「あ、あの人たち……誰かに灯をともしてほしかっただけなんだ。港に帰れるように」
 - fr: Le retour de Tobby
+  en: Tobby's Return
+  es: El regreso de Tobby
+  de: Tobbys Rückkehr
+  ja: トビーの帰還
 - fr: Le vieux Brann lâche son verre, qui se brise. Il serre Tobby si fort que le garçon proteste. Puis il lui donne une claque derrière la tête, et le serre encore.
+  en: Old Brann drops his glass, which shatters. He hugs Tobby so hard that the boy protests. Then he cuffs him on the back of the head, and hugs him again.
+  es: El viejo Brann suelta el vaso, que se hace añicos. Abraza a Tobby tan fuerte que el chico protesta. Luego le da una colleja y lo abraza otra vez.
+  de: Der alte Brann lässt sein Glas fallen, es zerspringt. Er drückt Tobby so fest, dass der Junge protestiert. Dann gibt er ihm einen Klaps auf den Hinterkopf und drückt ihn noch einmal.
+  ja: ブラン爺さんの手からグラスが落ちて砕ける。トビーが文句を言うほど強く抱きしめ、それから後頭部をぴしゃりとやって、また抱きしめた。
 - fr: « Au Requin Ivre, vous ne paierez plus jamais une chope. Jamais. Et prenez ça. » Il vous tend une vieille bourse, lourde de doublons.
+  en: “At the Drunken Shark, you'll never pay for a tankard again. Never. And take this.” He hands you an old purse, heavy with doubloons.
+  es: «En el Tiburón Borracho, no volveréis a pagar una jarra. Nunca. Y tomad esto.» Os tiende una vieja bolsa, cargada de doblones.
+  de: „Im Betrunkenen Hai zahlt ihr nie wieder für einen Humpen. Nie. Und nehmt das hier.“ Er reicht euch einen alten Beutel, schwer von Dublonen.
+  ja: 「酔いどれ鮫亭じゃ、もう一杯だって金は取らねえ。一生だ。それと、こいつを持ってけ」ダブロン金貨でずっしり重い、古い財布を渡された。
 - fr: Le chant de Néréa
+  en: Néréa's Song
+  es: El canto de Néréa
+  de: Néréas Gesang
+  ja: ネレアの歌
 - fr: Corail polit une perle sans vous regarder. « Les marins disent que la sirène du Récif chante pour les noyer. Les marins sont idiots. »
+  en: Corail polishes a pearl without looking at you. “Sailors say the siren of the Reef sings to drown them. Sailors are idiots.”
+  es: Corail pule una perla sin miraros. «Los marineros dicen que la sirena del Arrecife canta para ahogarlos. Los marineros son idiotas.»
+  de: Corail poliert eine Perle, ohne euch anzusehen. „Die Seeleute sagen, die Sirene vom Riff singe, um sie zu ertränken. Seeleute sind Dummköpfe.“
+  ja: コライユはこちらを見もせず真珠を磨いている。「礁の人魚は船乗りを溺れさせるために歌う、だって。船乗りって馬鹿よね」
 - fr: "« Néréa chante depuis un mois. Toujours le même chant : un appel au secours, en langue des sirènes. Je suis la seule ici à la comprendre. » Elle lève enfin les yeux. « Et moi, je ne sais pas me battre. »"
+  en: "“Néréa has been singing for a month. Always the same song: a cry for help, in the language of the sirens. I'm the only one here who understands it.” She looks up at last. “And I can't fight.”"
+  es: "«Néréa lleva un mes cantando. Siempre el mismo canto: una llamada de socorro, en la lengua de las sirenas. Soy la única aquí que la entiende.» Por fin levanta la vista. «Y yo no sé pelear.»"
+  de: "„Néréa singt seit einem Monat. Immer dasselbe Lied: einen Hilferuf in der Sprache der Sirenen. Ich bin die Einzige hier, die ihn versteht.“ Endlich blickt sie auf. „Und ich kann nicht kämpfen.“"
+  ja: 「ネレアはひと月前から歌ってる。いつも同じ歌。人魚の言葉で、助けてって。分かるのは、ここでは私だけ」ようやく目を上げる。「でも私、戦えないの」
 - fr: « Nous irons au Récif. »
+  en: “We'll go to the Reef.”
+  es: «Iremos al Arrecife.»
+  de: „Wir fahren zum Riff.“
+  ja: 「礁へ行きます」
 - fr: Le Récif des sirènes
+  en: The Siren Reef
+  es: El Arrecife de las sirenas
+  de: Das Sirenenriff
+  ja: 人魚の礁
 - fr: Le soir tombe sur le Récif. Une voix s'élève, belle à en avoir mal. Sur un rocher, une sirène aux cheveux d'algue chante, les yeux fermés. Sa queue est prise dans un filet de fer.
+  en: Evening falls on the Reef. A voice rises, so beautiful it hurts. On a rock, a siren with seaweed hair is singing, eyes closed. Her tail is caught in an iron net.
+  es: Cae la tarde sobre el Arrecife. Se alza una voz, tan hermosa que duele. En una roca, una sirena de cabellos de alga canta con los ojos cerrados. Tiene la cola atrapada en una red de hierro.
+  de: Der Abend senkt sich über das Riff. Eine Stimme erhebt sich, so schön, dass es wehtut. Auf einem Felsen singt eine Sirene mit Haaren aus Seetang, die Augen geschlossen. Ihr Schwanz hängt in einem Eisennetz fest.
+  ja: 礁に夕闇が下りる。胸が痛むほど美しい声が響く。岩の上で、海藻の髪の人魚が目を閉じて歌っている。尾は鉄の網に捕らわれていた。
 - fr: Elle ouvre les yeux. « Enfin, des gens qui ne sautent pas à l'eau. » Sa voix parlée est rauque. « Les crabes du récif gardent le filet. Ils m'apportent à manger pour que je reste grasse. Pour la Concorde, qui paie cher les écailles de sirène. »
+  en: She opens her eyes. “At last, people who don't jump into the water.” Her speaking voice is hoarse. “The crabs of the reef guard the net. They bring me food so that I stay fat. For the Concord, which pays dearly for siren scales.”
+  es: Abre los ojos. «Por fin, gente que no salta al agua.» Su voz, al hablar, es ronca. «Los cangrejos del arrecife vigilan la red. Me traen comida para que siga gorda. Para la Concordia, que paga caras las escamas de sirena.»
+  de: Sie öffnet die Augen. „Endlich Leute, die nicht ins Wasser springen.“ Beim Sprechen klingt ihre Stimme rau. „Die Krabben vom Riff bewachen das Netz. Sie bringen mir Futter, damit ich schön fett bleibe. Für die Konkordia, die Sirenenschuppen teuer bezahlt.“
+  ja: 目を開ける。「やっと、海に飛び込まない人が来た」話す声はかすれている。「礁の蟹が網を見張ってるの。太らせておこうと餌を運んでくる。人魚の鱗を高く買う、協和会のためにね」
 - fr: Attaquer les crabes qui gardent le filet.
+  en: Attack the crabs guarding the net.
+  es: Atacar a los cangrejos que vigilan la red.
+  de: Die Krabben angreifen, die das Netz bewachen.
+  ja: 網を見張る蟹を攻撃する。
 - fr: Les crabes vous repoussent dans l'eau. Mais pendant qu'ils s'occupent de vous, Néréa a rongé le filet. Elle plonge, libre, en riant.
+  en: The crabs drive you back into the water. But while they were busy with you, Néréa gnawed through the net. She dives, free, laughing.
+  es: Los cangrejos os echan al agua. Pero mientras se ocupaban de vosotros, Néréa ha roído la red. Se zambulle, libre, riendo.
+  de: Die Krabben drängen euch ins Wasser zurück. Doch während sie mit euch beschäftigt waren, hat Néréa das Netz durchgenagt. Lachend taucht sie ab, frei.
+  ja: 蟹に海へ押し戻される。だが、その隙にネレアは網をかみ切っていた。自由になり、笑いながら潜っていく。
 - fr: Néréa vous offre un coquillage nacré. « Quand tu voudras une chanson, souffle dedans. Je viendrai. » Elle hésite. « Et si un jour un barde vient au Récif… je lui apprendrai le dernier couplet. »
+  en: Néréa gives you a pearly seashell. “When you want a song, blow into it. I'll come.” She hesitates. “And if one day a bard comes to the Reef… I'll teach them the last verse.”
+  es: Néréa os regala una concha nacarada. «Cuando queráis una canción, soplad dentro. Vendré.» Duda. «Y si un día viene un bardo al Arrecife… le enseñaré la última estrofa.»
+  de: Néréa schenkt euch eine perlmuttfarbene Muschel. „Wenn ihr ein Lied wollt, blast hinein. Ich komme.“ Sie zögert. „Und falls eines Tages ein Barde zum Riff kommt … bringe ich ihm die letzte Strophe bei.“
+  ja: ネレアが真珠色の貝殻をくれる。「歌が聴きたくなったら、これを吹いて。会いに来るから」少しためらう。「それと、いつか吟遊詩人が礁に来たら……最後の一節を教えてあげる」
 - fr: Une dette de sirène
+  en: A Siren's Debt
+  es: Una deuda de sirena
+  de: Die Schuld einer Sirene
+  ja: 人魚の借り
 - fr: Corail écoute, et pour la première fois, elle sourit franchement. « Néréa est ma cousine. Très éloignée. » Elle vous tend une écaille dorée, polie comme un miroir. « Ne la vendez jamais. »
+  en: Corail listens and, for the first time, smiles openly. “Néréa is my cousin. Very distant.” She hands you a golden scale, polished like a mirror. “Never sell it.”
+  es: Corail escucha y, por primera vez, sonríe sin reservas. «Néréa es mi prima. Muy lejana.» Os tiende una escama dorada, pulida como un espejo. «No la vendáis nunca.»
+  de: Corail hört zu und lächelt zum ersten Mal offen. „Néréa ist meine Cousine. Sehr weit entfernt.“ Sie reicht euch eine goldene Schuppe, blank wie ein Spiegel. „Verkauft sie niemals.“
+  ja: コライユは話を聞き、初めて心から笑った。「ネレアは従妹なの。すごく遠いけど」鏡のように磨かれた金の鱗を差し出す。「絶対に売らないでね」

@@ -1,81 +1,397 @@
 # Textes de content/campagne/saison-1/chapitre-4/classes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Lame runique — La forge des runes
+  en: Runeblade — The Forge of Runes
+  es: Hoja rúnica — La forja de las runas
+  de: Runenklinge — Die Schmiede der Runen
+  ja: ルーンブレイド — ルーンの鍛造
 - fr: Maîtresse Durna examine la rune gravée sur votre lame. Elle siffle. « Le cercle fendu aux sept traits. La rune du Premier Sceau. Les tout premiers Appelés l'ont apportée ici, en l'an 430. »
+  en: Mistress Durna examines the rune engraved on your blade. She whistles. “The split circle with seven strokes. The rune of the First Seal. The very first Summoned brought it here, in the year 430.”
+  es: La maestra Durna examina la runa grabada en tu hoja. Silba. «El círculo partido de siete trazos. La runa del Primer Sello. Los primerísimos Llamados la trajeron aquí, en el año 430.»
+  de: Meisterin Durna untersucht die Rune auf deiner Klinge. Sie pfeift. „Der gespaltene Kreis mit den sieben Strichen. Die Rune des Ersten Siegels. Die allerersten Gerufenen haben sie hierhergebracht, im Jahr 430.“
+  ja: ドゥルナ親方が刃に刻まれたルーンを調べ、口笛を吹く。「七本の線に割れた円。第一の封印のルーンだ。430年に、いちばん最初の召喚者たちがここへ持ち込んだものさ」
 - fr: « Gravée, elle tient. Forgée dans l'acier, elle devient une partie de l'arme. Mais il faut frapper au bon moment, quand le métal chante. Et le tenir pendant qu'il chante. »
+  en: “Engraved, it holds. Forged into the steel, it becomes part of the weapon. But you have to strike at the right moment, when the metal sings. And hold it while it sings.”
+  es: «Grabada, aguanta. Forjada en el acero, se vuelve parte del arma. Pero hay que golpear en el momento justo, cuando el metal canta. Y sujetarlo mientras canta.»
+  de: „Graviert hält sie. In den Stahl geschmiedet wird sie ein Teil der Waffe. Aber man muss im richtigen Moment zuschlagen, wenn das Metall singt. Und es festhalten, während es singt.“
+  ja: 「刻めば、もつ。鋼に鍛え込めば、武器の一部になる。ただし、金属が歌う瞬間に打たなきゃならない。歌ってる間、押さえてなきゃならない」
 - fr: Tenir la lame dans le feu pendant que Durna frappe. (Vitalité, difficulté 28)
+  en: Hold the blade in the fire while Durna strikes. (Vitality, difficulty 28)
+  es: Sostener la hoja en el fuego mientras Durna golpea. (Vitalidad, dificultad 28)
+  de: Die Klinge ins Feuer halten, während Durna schlägt. (Vitalität, Schwierigkeit 28)
+  ja: ドゥルナが打つ間、火の中で刃を支える。（体力、難易度28）
 - fr: Frapper vous-même, au rythme de Durna. (Force, difficulté 28)
+  en: Strike yourself, to Durna's rhythm. (Strength, difficulty 28)
+  es: Golpear tú, al ritmo de Durna. (Fuerza, dificultad 28)
+  de: Selbst zuschlagen, in Durnas Rhythmus. (Stärke, Schwierigkeit 28)
+  ja: ドゥルナの拍子に合わせ、自分で打つ。（筋力、難易度28）
 - fr: La lame chante. La rune s'enfonce dans l'acier, puis disparaît… et se rallume, de l'intérieur, comme un cœur qui bat. Durna essuie une larme de suie. « Mille ans que je n'avais pas entendu ça. »
+  en: The blade sings. The rune sinks into the steel, then disappears… and lights up again, from within, like a beating heart. Durna wipes away a sooty tear. “A thousand years since anyone heard that here.”
+  es: La hoja canta. La runa se hunde en el acero, luego desaparece… y vuelve a encenderse, desde dentro, como un corazón que late. Durna se seca una lágrima de hollín. «Hacía mil años que no oía eso.»
+  de: Die Klinge singt. Die Rune sinkt in den Stahl, verschwindet … und leuchtet wieder auf, von innen, wie ein schlagendes Herz. Durna wischt sich eine rußige Träne ab. „Das habe ich seit tausend Jahren nicht gehört.“
+  ja: 刃が歌う。ルーンが鋼に沈み、消え……そして内側からまた灯った。鼓動する心臓のように。ドゥルナが煤まじりの涙をぬぐう。「この音、千年ぶりだよ」
 - fr: « Il reste une dernière rune, celle des Mille Sceaux. Personne ne sait la graver. On dit qu'elle n'apparaît que sur un champ de bataille. »
+  en: “There's one last rune left, that of the Thousand Seals. Nobody knows how to engrave it. They say it only appears on a battlefield.”
+  es: «Queda una última runa, la de los Mil Sellos. Nadie sabe grabarla. Dicen que solo aparece en un campo de batalla.»
+  de: „Eine letzte Rune fehlt noch, die der Tausend Siegel. Niemand weiß, wie man sie graviert. Es heißt, sie erscheine nur auf einem Schlachtfeld.“
+  ja: 「残るは最後のルーン、千の封印だけ。刻み方は誰も知らない。戦場にしか現れないって話だよ」
 - fr: La lame se tord, se fend… puis se ressoude d'elle-même, la rune au cœur de l'acier, de travers. Durna fronce les sourcils. « Elle t'a choisi quand même. Têtue, comme son porteur. »
+  en: The blade twists, splits… then knits itself back together, the rune in the heart of the steel, crooked. Durna frowns. “It chose you anyway. Stubborn, like whoever carries it.”
+  es: La hoja se tuerce, se agrieta… y luego se suelda sola, con la runa en el corazón del acero, torcida. Durna frunce el ceño. «Te ha elegido igualmente. Es terca, como quien la lleva.»
+  de: Die Klinge verzieht sich, bekommt einen Riss … und fügt sich dann von selbst wieder zusammen, die Rune schief im Herzen des Stahls. Durna runzelt die Stirn. „Sie hat dich trotzdem erwählt. Stur, genau wie du.“
+  ja: 刃がゆがみ、ひび割れ……やがてひとりでにくっついた。ルーンは鋼の芯に、斜めに収まっている。ドゥルナが眉をひそめる。「それでもあんたを選んだか。頑固だね、持ち主そっくりだ」
 - fr: Arcaniste — Le feu de la montagne
+  en: Arcanist — The Fire of the Mountain
+  es: Arcanista — El fuego de la montaña
+  de: Arkanist — Das Feuer des Berges
+  ja: アルカニスト — 山の火
 - fr: "La Coulée de lave descend lentement. La chaleur vous brûle les cils. Quelque part en vous, la foudre du désert et le givre de vos débuts s'agitent : ils reconnaissent leur cousin."
+  en: "The Lava Flow moves slowly downhill. The heat singes your eyelashes. Somewhere inside you, the lightning of the desert and the frost of your early days are stirring: they recognise their cousin."
+  es: "La Colada de lava baja despacio. El calor te quema las pestañas. En algún lugar dentro de ti, el rayo del desierto y la escarcha de tus comienzos se agitan: reconocen a su primo."
+  de: "Der Lavastrom wälzt sich langsam herab. Die Hitze versengt dir die Wimpern. Irgendwo in dir regen sich der Blitz der Wüste und der Frost deiner Anfänge: Sie erkennen ihren Vetter."
+  ja: 溶岩流がゆっくりと下っていく。熱でまつげが焦げる。体の奥で、砂漠の雷と、駆け出しの頃の霜がざわめく。同族だと気づいたのだ。
 - fr: Le feu de la terre ne se capture pas comme un éclair. Il est lent, lourd, patient. Il faut le laisser venir.
+  en: The fire of the earth cannot be caught like a bolt of lightning. It is slow, heavy, patient. You have to let it come.
+  es: El fuego de la tierra no se captura como un rayo. Es lento, pesado, paciente. Hay que dejarlo venir.
+  de: Das Feuer der Erde fängt man nicht wie einen Blitz. Es ist langsam, schwer, geduldig. Man muss es kommen lassen.
+  ja: 大地の火は、稲妻のようにはつかめない。遅く、重く、気が長い。向こうから来るのを待つしかない。
 - fr: Plonger les mains dans la lave et l'appeler. (Intelligence, difficulté 28)
+  en: Plunge your hands into the lava and call it. (Intelligence, difficulty 28)
+  es: Hundir las manos en la lava y llamarlo. (Inteligencia, dificultad 28)
+  de: Die Hände in die Lava tauchen und es rufen. (Intelligenz, Schwierigkeit 28)
+  ja: 溶岩に両手を差し入れ、火を呼ぶ。（知力、難易度28）
 - fr: Méditer au bord de la coulée jusqu'à ce que le feu vienne. (Esprit, difficulté 28)
+  en: Meditate beside the flow until the fire comes. (Spirit, difficulty 28)
+  es: Meditar al borde de la colada hasta que venga el fuego. (Espíritu, dificultad 28)
+  de: Am Rand des Stroms meditieren, bis das Feuer kommt. (Geist, Schwierigkeit 28)
+  ja: 溶岩流のほとりで、火が来るまで瞑想する。（精神、難易度28）
 - fr: "La lave monte le long de vos bras sans les brûler, puis rentre en vous, comme une rivière qui trouve son lit. Le feu, la foudre, le givre : trois éléments tournent maintenant en vous."
+  en: "The lava climbs along your arms without burning them, then flows into you, like a river finding its bed. Fire, lightning, frost: three elements now turn within you."
+  es: "La lava sube por tus brazos sin quemarlos y luego entra en ti, como un río que encuentra su cauce. El fuego, el rayo, la escarcha: tres elementos giran ahora dentro de ti."
+  de: "Die Lava steigt an deinen Armen empor, ohne sie zu verbrennen, und strömt dann in dich hinein wie ein Fluss, der sein Bett findet. Feuer, Blitz, Frost: Drei Elemente kreisen jetzt in dir."
+  ja: 溶岩が腕を伝う。焼けはしない。やがて川が川床を見つけるように、体の中へ流れ込んだ。火、雷、霜。三つの元素が、今、内側で巡っている。
 - fr: Il en manque un. Le quatrième, l'ombre ou la lumière ? Vous le saurez quand vous le verrez. Sur un champ de bataille, peut-être.
+  en: One is missing. The fourth, shadow or light? You will know it when you see it. On a battlefield, perhaps.
+  es: Falta uno. El cuarto, ¿la sombra o la luz? Lo sabrás cuando lo veas. En un campo de batalla, quizá.
+  de: Eines fehlt. Das vierte, Schatten oder Licht? Du wirst es wissen, wenn du es siehst. Auf einem Schlachtfeld vielleicht.
+  ja: あとひとつ足りない。四つ目は影か、光か。見れば分かるだろう。おそらくは、戦場で。
 - fr: La lave vous rejette, et vous voilà assis dans la cendre, les mains rouges. Mais une braise est restée au creux de votre paume, et elle ne s'éteint pas.
+  en: The lava rejects you, and you end up sitting in the ash, hands red. But an ember has stayed in the hollow of your palm, and it does not go out.
+  es: La lava te rechaza, y acabas en el suelo, entre la ceniza, con las manos rojas. Pero una brasa se ha quedado en el hueco de tu palma, y no se apaga.
+  de: Die Lava stößt dich zurück, und du sitzt mit roten Händen in der Asche. Aber eine Glut ist in deiner Handfläche geblieben, und sie erlischt nicht.
+  ja: 溶岩にはじかれ、手を真っ赤にして灰の中に座り込む。だが手のひらのくぼみに、熾火がひとつ残っていた。消える気配はない。
 - fr: Invocateur — L'esprit-dragon
+  en: Summoner — The Dragon Spirit
+  es: Invocador — El espíritu dragón
+  de: Beschwörer — Der Drachengeist
+  ja: 召喚士 — 竜の霊
 - fr: "Dans un nid vide, au sommet de l'île, l'air tremble. Une forme translucide se dresse : un dragon fait de fumée et de lumière, mort depuis des siècles. Un esprit-dragon."
+  en: "In an empty nest, at the top of the island, the air trembles. A translucent shape rises: a dragon of smoke and light, dead for centuries. A dragon spirit."
+  es: "En un nido vacío, en la cima de la isla, el aire tiembla. Se yergue una forma translúcida: un dragón hecho de humo y de luz, muerto hace siglos. Un espíritu dragón."
+  de: "In einem leeren Nest auf dem Gipfel der Insel zittert die Luft. Eine durchscheinende Gestalt erhebt sich: ein Drache aus Rauch und Licht, seit Jahrhunderten tot. Ein Drachengeist."
+  ja: 島の頂の空の巣で、空気が震える。透きとおった姿が立ち上がった。煙と光でできた、何百年も前に死んだ竜。竜の霊だ。
 - fr: Vos créatures se cachent derrière vous. Le fennec du désert, lui, s'assoit à vos pieds et regarde l'esprit sans peur. « Demande », semble-t-il dire.
+  en: Your creatures hide behind you. The desert fennec, however, sits down at your feet and looks at the spirit without fear. “Ask,” it seems to say.
+  es: Tus criaturas se esconden detrás de ti. El fénec del desierto, en cambio, se sienta a tus pies y mira al espíritu sin miedo. «Pide», parece decir.
+  de: Deine Kreaturen verstecken sich hinter dir. Der Wüstenfennek aber setzt sich zu deinen Füßen und sieht den Geist furchtlos an. „Bitte ihn“, scheint er zu sagen.
+  ja: 召喚獣たちは背中に隠れる。だが砂漠のフェネックだけは足元に座り、恐れもせず霊を見つめていた。「頼んでごらん」と言うように。
 - fr: Demander, au lieu d'ordonner. (Charisme, difficulté 28)
+  en: Ask, instead of commanding. (Charisma, difficulty 28)
+  es: Pedir, en vez de ordenar. (Carisma, dificultad 28)
+  de: Bitten, statt zu befehlen. (Charisma, Schwierigkeit 28)
+  ja: 命じるのではなく、頼む。（魅力、難易度28）
 - fr: Lui offrir un peu de votre propre énergie. (Esprit, difficulté 28)
+  en: Offer it a little of your own energy. (Spirit, difficulty 28)
+  es: Ofrecerle un poco de tu propia energía. (Espíritu, dificultad 28)
+  de: Ihm ein wenig deiner eigenen Kraft schenken. (Geist, Schwierigkeit 28)
+  ja: 自分の力を少し分け与える。（精神、難易度28）
 - fr: L'esprit-dragon baisse la tête jusqu'à vous. Il souffle, et votre grimoire se couvre d'une écriture que vous ne connaissiez pas. Un nom. Le sien. Il viendra, si vous l'appelez.
+  en: The dragon spirit lowers its head to you. It breathes, and your grimoire fills with writing you did not know. A name. Its own. It will come, if you call it.
+  es: El espíritu dragón baja la cabeza hasta ti. Sopla, y tu grimorio se cubre de una escritura que no conocías. Un nombre. El suyo. Vendrá, si lo llamas.
+  de: Der Drachengeist senkt den Kopf zu dir herab. Er haucht, und dein Zauberbuch bedeckt sich mit einer Schrift, die du nicht kanntest. Ein Name. Seiner. Er wird kommen, wenn du ihn rufst.
+  ja: 竜の霊が頭を垂れてくる。息を吹きかけると、魔導書が見知らぬ文字で埋まった。名前だ。霊自身の名。呼べば、来てくれる。
 - fr: "Au loin, quelque chose s'ouvre : une porte que vous sentez sans la voir. La Porte du Bestiaire, que seuls les grands invocateurs franchissent."
+  en: "In the distance, something opens: a gate you feel without seeing it. The Gate of the Bestiary, which only great summoners pass through."
+  es: "A lo lejos, algo se abre: una puerta que sientes sin verla. La Puerta del Bestiario, que solo cruzan los grandes invocadores."
+  de: "In der Ferne öffnet sich etwas: ein Tor, das du spürst, ohne es zu sehen. Das Tor des Bestiariums, das nur große Beschwörer durchschreiten."
+  ja: 遠くで何かが開く。見えないが、感じる。偉大な召喚士だけがくぐれるという、獣界の門だ。
 - fr: L'esprit-dragon vous ignore et s'envole. Mais il tourne trois fois au-dessus du nid avant de disparaître. Ce n'est pas un non. C'est encore un « pas encore ».
+  en: The dragon spirit ignores you and flies away. But it circles three times above the nest before disappearing. It is not a no. It is another “not yet”.
+  es: El espíritu dragón te ignora y alza el vuelo. Pero da tres vueltas sobre el nido antes de desaparecer. No es un no. Es otro «todavía no».
+  de: Der Drachengeist beachtet dich nicht und fliegt davon. Doch er kreist dreimal über dem Nest, bevor er verschwindet. Es ist kein Nein. Es ist wieder ein „Noch nicht“.
+  ja: 竜の霊は見向きもせず飛び去った。だが消える前に、巣の上を三度回った。拒まれたのではない。また「まだだ」と言われたのだ。
 - fr: Ombre — Le maître de Kezir
+  en: Shadow — Kezir's Master
+  es: Sombra — El maestro de Kezir
+  de: Schatten — Kezirs Meister
+  ja: シャドウ — ケジルの師
 - fr: "Au fond du Requin Ivre, un vieillard aveugle joue aux osselets tout seul. Il gagne à chaque fois. Quand vous approchez, il dit, sans lever la tête : « Tu marches comme Kezir. En plus discret. »"
+  en: "At the back of the Drunken Shark, a blind old man is playing knucklebones by himself. He wins every time. As you approach, he says without raising his head: “You walk like Kezir. Only quieter.”"
+  es: "Al fondo del Tiburón Borracho, un anciano ciego juega solo a las tabas. Gana todas las veces. Cuando te acercas, dice sin levantar la cabeza: «Caminas como Kezir. Pero con más discreción.»"
+  de: "Hinten im Betrunkenen Hai spielt ein blinder Greis allein Knöchelspiel. Er gewinnt jedes Mal. Als du näher kommst, sagt er, ohne den Kopf zu heben: „Du gehst wie Kezir. Nur leiser.“"
+  ja: 酔いどれ鮫亭の奥で、盲目の老人が一人、骨投げ遊びをしている。毎回、自分が勝つ。近づくと、顔も上げずに言った。「ケジルの歩き方だな。あいつより静かだが」
 - fr: « J'ai formé Kezir. Il était doué. Il est devenu cruel. » Il lance les osselets. « Je ne forme plus personne. Sauf ceux qui arrivent à me voler ma bourse. »
+  en: “I trained Kezir. He was gifted. He became cruel.” He throws the knucklebones. “I don't train anyone any more. Except those who manage to steal my purse.”
+  es: «Yo formé a Kezir. Tenía talento. Se volvió cruel.» Lanza las tabas. «Ya no formo a nadie. Salvo a quienes consiguen robarme la bolsa.»
+  de: „Ich habe Kezir ausgebildet. Er war begabt. Er wurde grausam.“ Er wirft die Knöchel. „Ich bilde niemanden mehr aus. Außer denen, die es schaffen, mir den Geldbeutel zu stehlen.“
+  ja: 「ケジルを仕込んだのは、このわしだ。才はあった。だが、むごい男になった」骨を投げる。「もう弟子は取らん。わしの財布を盗めた者は、別だがな」
 - fr: Lui voler sa bourse. (Agilité, difficulté 28)
+  en: Steal his purse. (Agility, difficulty 28)
+  es: Robarle la bolsa. (Agilidad, dificultad 28)
+  de: Ihm den Geldbeutel stehlen. (Geschick, Schwierigkeit 28)
+  ja: 財布を盗む。（敏捷、難易度28）
 - fr: Lui dire qu'on ne veut pas voler sa bourse. (Esprit, difficulté 28)
+  en: Tell him you don't want to steal his purse. (Spirit, difficulty 28)
+  es: Decirle que no quieres robarle la bolsa. (Espíritu, dificultad 28)
+  de: Ihm sagen, dass du seinen Geldbeutel nicht stehlen willst. (Geist, Schwierigkeit 28)
+  ja: 財布を盗む気はないと告げる。（精神、難易度28）
 - fr: "Le vieillard sourit, et vous tend la main. Sa bourse est dedans. Ou alors c'est la vôtre ? « Bien. Je vais t'apprendre la seule chose que je n'ai jamais apprise à Kezir : quand ne pas frapper. »"
+  en: "The old man smiles and holds out his hand to you. His purse is in it. Or is it yours? “Good. I'm going to teach you the one thing I never taught Kezir: when not to strike.”"
+  es: "El anciano sonríe y te tiende la mano. Su bolsa está en ella. ¿O es la tuya? «Bien. Te voy a enseñar lo único que nunca le enseñé a Kezir: cuándo no golpear.»"
+  de: "Der Alte lächelt und streckt dir die Hand hin. Darin liegt sein Geldbeutel. Oder ist es deiner? „Gut. Ich bringe dir das Einzige bei, was ich Kezir nie beigebracht habe: wann man nicht zuschlägt.“"
+  ja: 老人が微笑み、手を差し出す。その上に老人の財布がある。いや、こちらの財布か？「よし。ケジルに教えなかった、ただひとつのことを教えよう。斬らぬ時を知る、ということだ」
 - fr: Il vous parle des Mille Coupures, la technique ultime des Ombres. « On ne l'apprend pas. On la trouve, au milieu d'une bataille, quand on a tout perdu. »
+  en: He tells you about the Thousand Cuts, the ultimate technique of the Shadows. “You don't learn it. You find it, in the middle of a battle, when you've lost everything.”
+  es: Te habla de los Mil Cortes, la técnica definitiva de las Sombras. «No se aprende. Se encuentra, en medio de una batalla, cuando se ha perdido todo.»
+  de: Er erzählt dir von den Tausend Schnitten, der höchsten Technik der Schatten. „Man lernt sie nicht. Man findet sie, mitten in einer Schlacht, wenn man alles verloren hat.“
+  ja: シャドウの奥義、千の斬撃について語ってくれる。「習って覚えるものではない。すべてを失った戦のただ中で、見つけるものだ」
 - fr: Le vieillard vous attrape le poignet avant même que vous ayez bougé. Il rit. « Trop d'envie. » Puis il vous lâche. « Reviens quand tu auras moins envie. Mais tu as du talent. Je t'apprendrai quand même. »
+  en: The old man grabs your wrist before you have even moved. He laughs. “Too eager.” Then he lets you go. “Come back when you want it less. But you have talent. I'll teach you all the same.”
+  es: El anciano te agarra la muñeca antes de que te hayas movido siquiera. Ríe. «Demasiadas ganas.» Luego te suelta. «Vuelve cuando tengas menos ganas. Pero tienes talento. Te enseñaré de todos modos.»
+  de: Der Alte packt dein Handgelenk, bevor du dich überhaupt gerührt hast. Er lacht. „Zu viel Gier.“ Dann lässt er dich los. „Komm wieder, wenn du es weniger willst. Aber du hast Talent. Ich bringe es dir trotzdem bei.“
+  ja: 動くより先に、老人に手首をつかまれた。笑っている。「欲が出すぎだ」手を放す。「欲が抜けた頃にまた来い。だが、才はある。まあ、教えてやろう」
 - fr: Gardien — La passe des Marches
+  en: Guardian — The Pass of the Steps
+  es: Guardián — El paso de los Escalones
+  de: Hüter — Der Pass der Stufen
+  ja: ガーディアン — 階の隘路
 - fr: Le vieux paladin de Qarzim vous attendait devant la Porte d'Ardenclume. Il a fait tout le chemin à pied. « Les nains m'ont laissé passer. Ils disent que tu es descendu au fond. Bien. Maintenant, tiens la passe. »
+  en: The old paladin from Qarzim was waiting for you before the Gate of Ardenclume. He came all the way on foot. “The dwarves let me through. They say you went down to the bottom. Good. Now, hold the pass.”
+  es: El viejo paladín de Qarzim te esperaba ante la Puerta de Ardenclume. Ha hecho todo el camino a pie. «Los enanos me han dejado pasar. Dicen que bajaste hasta el fondo. Bien. Ahora, defiende el paso.»
+  de: Der alte Paladin aus Qarzim hat vor dem Tor von Ardenclume auf dich gewartet. Er ist den ganzen Weg zu Fuß gekommen. „Die Zwerge haben mich durchgelassen. Sie sagen, du warst ganz unten. Gut. Jetzt halte den Pass.“
+  ja: カルジムの老いた聖騎士が、アルダンクリュームの門の前で待っていた。ここまで歩いてきたという。「ドワーフが通してくれた。底まで下りたそうだな。よし。次は、隘路を守ってみせろ」
 - fr: Il vous mène au premier palier des Mille Marches, là où l'escalier est si étroit qu'un seul homme peut le défendre. Des statues de rois nains, de chaque côté. « Prête le serment ici. Face à l'ennemi. »
+  en: He leads you to the first landing of the Thousand Steps, where the staircase is so narrow that a single person can defend it. Statues of dwarven kings on either side. “Swear the oath here. Facing the enemy.”
+  es: Te lleva al primer rellano de los Mil Escalones, donde la escalera es tan estrecha que una sola persona puede defenderla. Estatuas de reyes enanos a cada lado. «Presta aquí el juramento. Frente al enemigo.»
+  de: Er führt dich zum ersten Absatz der Tausend Stufen, wo die Treppe so schmal ist, dass ein Einzelner sie verteidigen kann. Zu beiden Seiten Statuen von Zwergenkönigen. „Leiste den Eid hier. Dem Feind zugewandt.“
+  ja: 千の階の最初の踊り場へ連れて行かれる。一人で守れるほど狭い階段だ。両脇にはドワーフ王の像。「ここで誓え。敵に向かってな」
 - fr: Tenir la passe toute la nuit, bouclier levé, sans reculer d'un pas. (Vitalité, difficulté 28)
+  en: Hold the pass all night, shield raised, without giving a step. (Vitality, difficulty 28)
+  es: Defender el paso toda la noche, con el escudo en alto, sin retroceder un paso. (Vitalidad, dificultad 28)
+  de: Den Pass die ganze Nacht halten, den Schild erhoben, ohne einen Schritt zu weichen. (Vitalität, Schwierigkeit 28)
+  ja: 盾を構え、一歩も退かず夜通し隘路を守る。（体力、難易度28）
 - fr: Prononcer le serment du bouclier devant les rois de pierre. (Charisme, difficulté 28)
+  en: Speak the oath of the shield before the kings of stone. (Charisma, difficulty 28)
+  es: Pronunciar el juramento del escudo ante los reyes de piedra. (Carisma, dificultad 28)
+  de: Den Eid des Schildes vor den steinernen Königen sprechen. (Charisma, Schwierigkeit 28)
+  ja: 石の王たちの前で盾の誓いを唱える。（魅力、難易度28）
 - fr: À l'aube, le vieux paladin pose la main sur votre bouclier. Une lueur passe de sa main au métal. « Le serment est pris. Il en reste un, le dernier. Celui du Bastion éternel. On le prête une seule fois, et on ne s'en relève pas tout à fait. »
+  en: At dawn, the old paladin lays his hand on your shield. A glow passes from his hand into the metal. “The oath is taken. One remains, the last. That of the Eternal Bastion. You swear it only once, and you never quite get up from it.”
+  es: Al alba, el viejo paladín pone la mano en tu escudo. Un resplandor pasa de su mano al metal. «El juramento está hecho. Queda uno, el último. El del Bastión eterno. Se presta una sola vez, y uno nunca se levanta del todo.»
+  de: Im Morgengrauen legt der alte Paladin die Hand auf deinen Schild. Ein Leuchten geht von seiner Hand in das Metall über. „Der Eid ist geleistet. Einer bleibt noch, der letzte. Der der Ewigen Bastion. Man leistet ihn nur einmal, und ganz steht man danach nie wieder auf.“
+  ja: 夜明け、老聖騎士が盾に手を置く。その手から金属へ、ほのかな光が移った。「誓いは立った。残るは最後のひとつ。永遠の砦の誓いだ。立てられるのは一度きり。そして、完全に立ち直れる者はいない」
 - fr: "Au milieu de la nuit, vous reculez d'un pas. Un seul. Le vieux paladin ne dit rien. À l'aube, il dit seulement : « Un pas. C'est moins que moi, la première fois. » Et il vous apprend le serment quand même."
+  en: "In the middle of the night, you give one step. Just one. The old paladin says nothing. At dawn, he only says: “One step. That's fewer than me, the first time.” And he teaches you the oath all the same."
+  es: "En mitad de la noche, retrocedes un paso. Uno solo. El viejo paladín no dice nada. Al alba solo dice: «Un paso. Son menos que los míos, la primera vez.» Y te enseña el juramento de todos modos."
+  de: "Mitten in der Nacht weichst du einen Schritt zurück. Nur einen. Der alte Paladin sagt nichts. Im Morgengrauen sagt er nur: „Ein Schritt. Das ist weniger als bei mir, beim ersten Mal.“ Und er lehrt dich den Eid trotzdem."
+  ja: 真夜中、一歩だけ退いてしまう。たった一歩。老聖騎士は何も言わない。夜明けに、ひと言だけ。「一歩か。わしの初めての時より少ない」そして、誓いを教えてくれた。
 - fr: Alchimiste — Le cœur de forge
+  en: Alchemist — The Forge Heart
+  es: Alquimista — El corazón de forja
+  de: Alchemist — Das Schmiedeherz
+  ja: 錬金術師 — 炉の心臓
 - fr: Vous étalez les plans du golem d'airain sur l'établi de Durna. La forgeronne regarde le cercle vide marqué « cœur de forge ». Elle éclate de rire. « Un cœur de forge ! Pour un jouet de vulpin ! »
+  en: You spread the plans of the brass golem on Durna's workbench. The smith looks at the empty circle marked “forge heart”. She bursts out laughing. “A forge heart! For a Vulpin's toy!”
+  es: Extiendes los planos del gólem de bronce en el banco de Durna. La herrera mira el círculo vacío que dice «corazón de forja». Se echa a reír. «¡Un corazón de forja! ¡Para un juguete de vulpin!»
+  de: Du breitest die Pläne des Messinggolems auf Durnas Werkbank aus. Die Schmiedin sieht den leeren Kreis mit der Aufschrift „Schmiedeherz“. Sie lacht laut auf. „Ein Schmiedeherz! Für das Spielzeug eines Vulpin!“
+  ja: 真鍮のゴーレムの設計図をドゥルナの作業台に広げる。「炉の心臓」と記された空の円を見て、鍛冶師は大笑いした。「炉の心臓だって！ヴュルパンのおもちゃに！」
 - fr: « Un cœur de forge, c'est une braise de la Grande Forge, enfermée dans une sphère de bronze. On n'en donne pas. On en gagne. »
+  en: “A forge heart is an ember of the Great Forge, enclosed in a bronze sphere. We don't give them away. You earn them.”
+  es: «Un corazón de forja es una brasa de la Gran Forja, encerrada en una esfera de bronce. No se regalan. Se ganan.»
+  de: „Ein Schmiedeherz ist eine Glut aus der Großen Schmiede, eingeschlossen in einer Bronzekugel. Die verschenkt man nicht. Die verdient man sich.“
+  ja: 「炉の心臓ってのはね、大鍛冶場の熾火を青銅の球に封じたものさ。くれてやるもんじゃない。勝ち取るもんだよ」
 - fr: Fabriquer devant elle une potion qui résiste au feu de la forge. (Intelligence, difficulté 28)
+  en: Brew before her eyes a potion that resists the fire of the forge. (Intelligence, difficulty 28)
+  es: Preparar ante ella una poción que resista al fuego de la forja. (Inteligencia, dificultad 28)
+  de: Vor ihren Augen einen Trank brauen, der dem Schmiedefeuer widersteht. (Intelligenz, Schwierigkeit 28)
+  ja: 炉の火に耐える薬を、目の前で調合してみせる。（知力、難易度28）
 - fr: Lui proposer d'échanger vos meilleures recettes. (Charisme, difficulté 28)
+  en: Offer to trade your best recipes. (Charisma, difficulty 28)
+  es: Proponerle cambiar tus mejores recetas. (Carisma, dificultad 28)
+  de: Ihr deine besten Rezepte zum Tausch anbieten. (Charisma, Schwierigkeit 28)
+  ja: とっておきの調合法との交換を持ちかける。（魅力、難易度28）
 - fr: Durna regarde votre fiole résister au feu. Elle se tait longtemps. Puis elle va chercher, au fond de la forge, une sphère de bronze qui bat comme un cœur. « Ne le gaspille pas. »
+  en: Durna watches your vial resist the fire. She is silent for a long time. Then she goes to the back of the forge and fetches a bronze sphere that beats like a heart. “Don't waste it.”
+  es: Durna mira cómo tu frasco resiste al fuego. Calla largo rato. Luego va a buscar, al fondo de la forja, una esfera de bronce que late como un corazón. «No lo malgastes.»
+  de: Durna sieht zu, wie dein Fläschchen dem Feuer widersteht. Sie schweigt lange. Dann holt sie aus dem hinteren Teil der Schmiede eine Bronzekugel, die wie ein Herz schlägt. „Verschwende es nicht.“
+  ja: 小瓶が火に耐えるのを見て、ドゥルナは長いこと黙っていた。やがて鍛冶場の奥から、心臓のように脈打つ青銅の球を持ってくる。「無駄にするんじゃないよ」
 - fr: Le golem d'airain a maintenant un cœur. Il ne lui manque que la vie. Et ça, aucun plan ne dit comment la donner.
+  en: The brass golem now has a heart. All it lacks is life. And no plan says how to give it that.
+  es: El gólem de bronce tiene ahora un corazón. Solo le falta la vida. Y ningún plano dice cómo dársela.
+  de: Der Messinggolem hat jetzt ein Herz. Ihm fehlt nur noch das Leben. Und wie man ihm das gibt, steht in keinem Plan.
+  ja: 真鍮のゴーレムは心臓を得た。足りないのは命だけ。それを与える方法は、どの設計図にも書かれていない。
 - fr: La fiole éclate. Durna hausse les épaules, puis vous tend quand même un cœur de forge, plus petit. « Pour avoir essayé. Les nains respectent ceux qui ratent bruyamment. »
+  en: The vial shatters. Durna shrugs, then hands you a forge heart all the same, a smaller one. “For trying. Dwarves respect those who fail loudly.”
+  es: El frasco estalla. Durna se encoge de hombros y aun así te tiende un corazón de forja, más pequeño. «Por haberlo intentado. Los enanos respetan a quienes fracasan con estruendo.»
+  de: Das Fläschchen zerspringt. Durna zuckt mit den Schultern und reicht dir trotzdem ein Schmiedeherz, ein kleineres. „Für den Versuch. Zwerge respektieren alle, die lautstark scheitern.“
+  ja: 小瓶が砕け散る。ドゥルナは肩をすくめ、それでも小ぶりの炉の心臓をくれた。「挑んだ分さ。派手にしくじるやつを、ドワーフは敬うんだよ」
 - fr: Archer — La cible des vents
+  en: Archer — The Target of the Winds
+  es: Arquero — La diana de los vientos
+  de: Schütze — Das Ziel der Winde
+  ja: 射手 — 風の的
 - fr: Au sommet du Phare noyé, les vents de l'Archipel se croisent. Sur un rocher, au loin, une cible de bois peinte, que les marins appellent « la cible des vents ». Le vent la fait trembler sans cesse.
+  en: At the top of the Drowned Lighthouse, the winds of the Archipelago cross. On a distant rock stands a painted wooden target, which the sailors call “the target of the winds”. The wind shakes it constantly.
+  es: En lo alto del Faro ahogado se cruzan los vientos del Archipiélago. En una roca, a lo lejos, hay una diana de madera pintada que los marineros llaman «la diana de los vientos». El viento la hace temblar sin cesar.
+  de: Oben auf dem Ertrunkenen Leuchtturm kreuzen sich die Winde des Archipels. Auf einem fernen Felsen steht eine bemalte Holzscheibe, die die Seeleute „das Ziel der Winde“ nennen. Der Wind lässt sie unablässig zittern.
+  ja: 沈んだ灯台の頂では、群島の風が行き交う。遠くの岩に、色を塗った木の的。船乗りはそれを「風の的」と呼ぶ。風が絶えず揺らしている。
 - fr: La plume blanche de l'Ancienne Sorha frémit sur votre arc. « Ferme les yeux », disait-elle.
+  en: Elder Sorha's white feather quivers on your bow. “Close your eyes,” she used to say.
+  es: La pluma blanca de la Anciana Sorha se estremece en tu arco. «Cierra los ojos», decía ella.
+  de: Die weiße Feder der Ältesten Sorha bebt an deinem Bogen. „Schließ die Augen“, sagte sie.
+  ja: 弓につけた長老ソラの白い羽根が震える。「目を閉じよ」と、あの人は言っていた。
 - fr: Fermer les yeux et tirer. (Agilité, difficulté 28)
+  en: Close your eyes and shoot. (Agility, difficulty 28)
+  es: Cerrar los ojos y disparar. (Agilidad, dificultad 28)
+  de: Die Augen schließen und schießen. (Geschick, Schwierigkeit 28)
+  ja: 目を閉じて射る。（敏捷、難易度28）
 - fr: Attendre que le vent se taise, une seconde, et tirer. (Esprit, difficulté 28)
+  en: Wait for the wind to fall silent, for one second, and shoot. (Spirit, difficulty 28)
+  es: Esperar a que el viento calle, un segundo, y disparar. (Espíritu, dificultad 28)
+  de: Warten, bis der Wind für eine Sekunde schweigt, und schießen. (Geist, Schwierigkeit 28)
+  ja: 風が黙る一瞬を待って射る。（精神、難易度28）
 - fr: "La flèche part. Le vent la porte, la tourne, la ramène… et elle se plante au centre exact. Pendant une seconde, vous entendez des voix : des archers morts depuis mille ans, qui rient. Les ancêtres."
+  en: "The arrow flies. The wind carries it, turns it, brings it back… and it lands dead centre. For a second, you hear voices: archers dead for a thousand years, laughing. The ancestors."
+  es: "La flecha sale. El viento la lleva, la hace girar, la trae de vuelta… y se clava en el centro exacto. Durante un segundo oyes voces: arqueros muertos hace mil años, que ríen. Los antepasados."
+  de: "Der Pfeil fliegt. Der Wind trägt ihn, dreht ihn, bringt ihn zurück … und er bohrt sich genau in die Mitte. Eine Sekunde lang hörst du Stimmen: Schützen, seit tausend Jahren tot, die lachen. Die Ahnen."
+  ja: 矢が飛ぶ。風がそれを運び、巡らせ、引き戻し……ど真ん中に突き立った。一瞬、声が聞こえる。千年前に死んだ射手たちの笑い声。祖霊だ。
 - fr: « Un jour, dit une des voix, tu nous appelleras tous. Et nous tirerons avec toi. »
+  en: “One day,” says one of the voices, “you will call us all. And we will shoot with you.”
+  es: «Algún día», dice una de las voces, «nos llamarás a todos. Y dispararemos contigo.»
+  de: „Eines Tages“, sagt eine der Stimmen, „wirst du uns alle rufen. Und wir werden mit dir schießen.“
+  ja: 「いつの日か」と声のひとつが言う。「我ら皆を呼ぶがよい。ともに射よう」
 - fr: "La flèche se perd dans la brume. Mais le vent vous la rapporte, et la pose à vos pieds. Une voix, très loin : « Pas encore. Mais nous t'avons entendu. »"
+  en: "The arrow is lost in the mist. But the wind brings it back and lays it at your feet. A voice, very far away: “Not yet. But we heard you.”"
+  es: "La flecha se pierde en la bruma. Pero el viento te la trae y la deja a tus pies. Una voz, muy lejos: «Todavía no. Pero te hemos oído.»"
+  de: "Der Pfeil verliert sich im Nebel. Doch der Wind bringt ihn dir zurück und legt ihn dir vor die Füße. Eine Stimme, ganz fern: „Noch nicht. Aber wir haben dich gehört.“"
+  ja: 矢は霧に消えた。だが風が運び戻し、足元に置いてくれる。はるか遠くから声がした。「まだだ。だが、しかと聞いた」
 - fr: Guérisseur — La source sacrée
+  en: Healer — The Sacred Spring
+  es: Sanador — El manantial sagrado
+  de: Heiler — Die heilige Quelle
+  ja: ヒーラー — 聖なる泉
 - fr: Néréa vous attend sur son rocher. « Une source de lumière, sous la mer ? » Elle rit. « Bien sûr qu'elle existe. Nous y soignons nos blessés. Mais un humain s'y noie avant d'y arriver. »
+  en: Néréa is waiting for you on her rock. “A spring of light, under the sea?” She laughs. “Of course it exists. We heal our wounded there. But a human drowns before reaching it.”
+  es: Néréa te espera en su roca. «¿Un manantial de luz, bajo el mar?» Ríe. «Claro que existe. Allí curamos a nuestros heridos. Pero un humano se ahoga antes de llegar.»
+  de: Néréa erwartet dich auf ihrem Felsen. „Eine Quelle aus Licht, unter dem Meer?“ Sie lacht. „Natürlich gibt es die. Dort heilen wir unsere Verwundeten. Aber ein Mensch ertrinkt, bevor er dort ankommt.“
+  ja: ネレアが岩の上で待っていた。「海の底の、光の泉？」笑う。「もちろんあるわよ。けがした仲間をそこで癒すの。でも人間だと、着く前に溺れちゃう」
 - fr: Elle plonge, et ressort avec une bulle d'air enfermée dans un coquillage. « Respire là-dedans. Et suis-moi. Ne lâche pas ma main. »
+  en: She dives and resurfaces with a bubble of air trapped in a shell. “Breathe in there. And follow me. Don't let go of my hand.”
+  es: Se zambulle y vuelve a salir con una burbuja de aire encerrada en una concha. «Respira ahí dentro. Y sígueme. No me sueltes la mano.»
+  de: Sie taucht ab und kommt mit einer Luftblase in einer Muschel wieder hoch. „Atme da hinein. Und folge mir. Lass meine Hand nicht los.“
+  ja: 潜っていき、空気の泡を閉じ込めた貝殻を手に戻ってくる。「これで息をして。ついて来てね。手を離しちゃだめよ」
 - fr: Plonger avec elle jusqu'à la source. (Vitalité, difficulté 28)
+  en: Dive with her down to the spring. (Vitality, difficulty 28)
+  es: Bucear con ella hasta el manantial. (Vitalidad, dificultad 28)
+  de: Mit ihr zur Quelle hinabtauchen. (Vitalität, Schwierigkeit 28)
+  ja: 一緒に泉まで潜る。（体力、難易度28）
 - fr: Lui demander de vous apporter l'eau de la source. (Charisme, difficulté 28)
+  en: Ask her to bring you water from the spring. (Charisma, difficulty 28)
+  es: Pedirle que te traiga agua del manantial. (Carisma, dificultad 28)
+  de: Sie bitten, dir das Wasser der Quelle zu bringen. (Charisma, Schwierigkeit 28)
+  ja: 泉の水を持ってきてほしいと頼む。（魅力、難易度28）
 - fr: Au fond, une source de lumière jaillit du sable, chaude comme un soleil. Vous y plongez les mains, et votre propre lumière change de couleur. Elle a un deuxième souffle, maintenant.
+  en: At the bottom, a spring of light gushes from the sand, warm as a sun. You plunge your hands into it, and your own light changes colour. It has a second wind now.
+  es: En el fondo, un manantial de luz brota de la arena, cálido como un sol. Hundes las manos en él, y tu propia luz cambia de color. Ahora tiene un segundo aliento.
+  de: Auf dem Grund sprudelt eine Quelle aus Licht aus dem Sand, warm wie eine Sonne. Du tauchst die Hände hinein, und dein eigenes Licht ändert seine Farbe. Es hat jetzt einen zweiten Atem.
+  ja: 海の底で、太陽のように温かい光の泉が砂から湧いている。両手を浸すと、自分の光の色が変わった。今、その光にはもうひとつの息吹が宿っている。
 - fr: "Néréa, dans l'eau : « Les sirènes disent que celui qui a bu à la source peut ramener quelqu'un une fois. Une seule fois. Choisis bien. »"
+  en: "Néréa, in the water: “The sirens say that whoever has drunk from the spring can bring someone back once. Only once. Choose well.”"
+  es: "Néréa, en el agua: «Las sirenas dicen que quien ha bebido del manantial puede traer a alguien de vuelta una vez. Una sola vez. Elige bien.»"
+  de: "Néréa im Wasser: „Die Sirenen sagen, wer aus der Quelle getrunken hat, kann einmal jemanden zurückholen. Nur ein einziges Mal. Wähle gut.“"
+  ja: 水の中でネレアが言う。「泉の水を飲んだ人は、誰かを一度だけ呼び戻せるんですって。本当に一度だけ。よく選んでね」
 - fr: L'eau vous chasse, et Néréa vous ramène à la surface, toussant. Mais dans vos mains, il reste un peu de lumière liquide. Elle n'a pas fini de vous parler.
+  en: The water drives you out, and Néréa brings you back to the surface, coughing. But in your hands, a little liquid light remains. It has not finished speaking to you.
+  es: El agua te expulsa, y Néréa te devuelve a la superficie, entre toses. Pero en tus manos queda un poco de luz líquida. No ha terminado de hablarte.
+  de: Das Wasser stößt dich fort, und Néréa bringt dich hustend an die Oberfläche zurück. Doch in deinen Händen bleibt ein wenig flüssiges Licht. Es hat dir noch mehr zu sagen.
+  ja: 水に押し返され、むせながらネレアに海面へ引き上げられた。だが手の中には、液体の光が少しだけ残っている。まだ、語りかけてくる。
 - fr: Berserker — La chanson du sang
+  en: Berserker — The Song of Blood
+  es: Berserker — La canción de la sangre
+  de: Berserker — Das Lied des Blutes
+  ja: バーサーカー — 血の歌
 - fr: Les jeunes wyrms du Nid vous entourent, en sifflant. Ils ne vous attaquent pas. Ils vous reniflent. Votre sang bat plus fort à chaque souffle.
+  en: The young wyrms of the Nest surround you, hissing. They do not attack. They sniff at you. Your blood beats harder with each breath.
+  es: Los wyrms jóvenes del Nido te rodean, siseando. No te atacan. Te olfatean. Tu sangre late más fuerte con cada soplo.
+  de: Die jungen Wyrms des Nests umringen dich zischend. Sie greifen nicht an. Sie beschnuppern dich. Dein Blut pocht mit jedem Atemzug stärker.
+  ja: 巣の若いワームたちが、しゅうしゅうと音を立てて取り囲む。襲ってはこない。匂いをかいでいる。息がかかるたび、血が強く脈打つ。
 - fr: Au milieu d'eux, un vieux wyrm aux écailles grises ouvre un œil. Il ne parle pas. Il gronde, et le grondement monte dans votre poitrine comme une chanson.
+  en: Among them, an old wyrm with grey scales opens an eye. It does not speak. It growls, and the growl rises in your chest like a song.
+  es: En medio de ellos, un viejo wyrm de escamas grises abre un ojo. No habla. Gruñe, y el gruñido sube en tu pecho como una canción.
+  de: In ihrer Mitte öffnet ein alter Wyrm mit grauen Schuppen ein Auge. Er spricht nicht. Er grollt, und das Grollen steigt in deiner Brust auf wie ein Lied.
+  ja: その真ん中で、灰色の鱗の老ワームが片目を開けた。言葉はない。うなり声が、歌のように胸の奥へせり上がってくる。
 - fr: Gronder avec lui, de toutes vos forces. (Force, difficulté 28)
+  en: Growl with it, with all your might. (Strength, difficulty 28)
+  es: Gruñir con él, con todas tus fuerzas. (Fuerza, dificultad 28)
+  de: Mit ihm grollen, mit aller Kraft. (Stärke, Schwierigkeit 28)
+  ja: 力の限り、一緒にうなる。（筋力、難易度28）
 - fr: Le laisser chanter, et écouter. (Esprit, difficulté 28)
+  en: Let it sing, and listen. (Spirit, difficulty 28)
+  es: Dejarlo cantar, y escuchar. (Espíritu, dificultad 28)
+  de: Ihn singen lassen und zuhören. (Geist, Schwierigkeit 28)
+  ja: 歌うにまかせ、耳を澄ます。（精神、難易度28）
 - fr: Votre voix se mêle à la sienne. Les wyrms reprennent tous ensemble. Vos yeux brûlent, et cette fois, vous voyez vraiment vos ailes, dans votre ombre, sur la roche.
+  en: Your voice blends with its own. The wyrms all join in together. Your eyes burn, and this time you truly see your wings, in your shadow, on the rock.
+  es: Tu voz se mezcla con la suya. Los wyrms se unen todos a la vez. Te arden los ojos, y esta vez ves de verdad tus alas, en tu sombra, sobre la roca.
+  de: Deine Stimme verschmilzt mit seiner. Die Wyrms stimmen alle ein. Deine Augen brennen, und diesmal siehst du deine Flügel wirklich, in deinem Schatten auf dem Fels.
+  ja: 声が老ワームの声と溶け合い、ワームたちが一斉に続く。目が燃える。そして今度こそはっきり見えた。岩に落ちた自分の影に、翼がある。
 - fr: Le vieux wyrm se rendort. Mais vous savez maintenant que la chanson a une fin. La Forme du Wyrm. Elle viendra quand le sang chantera sa dernière note.
+  en: The old wyrm goes back to sleep. But you now know that the song has an ending. The Wyrm Form. It will come when the blood sings its last note.
+  es: El viejo wyrm vuelve a dormirse. Pero ahora sabes que la canción tiene un final. La Forma de Sierpe. Vendrá cuando la sangre cante su última nota.
+  de: Der alte Wyrm schläft wieder ein. Doch du weißt jetzt, dass das Lied ein Ende hat. Die Wyrmgestalt. Sie wird kommen, wenn das Blut seine letzte Note singt.
+  ja: 老ワームは再び眠りにつく。だが、もう分かった。この歌には終わりがある。ワーム化。血が最後の一音を歌うとき、それは訪れる。
 - fr: Votre voix se casse. Les wyrms s'éloignent, déçus. Mais le vieux wyrm, avant de fermer l'œil, souffle une petite flamme sur votre main. Une promesse.
+  en: Your voice cracks. The wyrms move away, disappointed. But before closing its eye, the old wyrm breathes a small flame onto your hand. A promise.
+  es: Se te quiebra la voz. Los wyrms se alejan, decepcionados. Pero el viejo wyrm, antes de cerrar el ojo, sopla una pequeña llama en tu mano. Una promesa.
+  de: Deine Stimme bricht. Die Wyrms ziehen enttäuscht ab. Doch bevor der alte Wyrm sein Auge schließt, haucht er eine kleine Flamme auf deine Hand. Ein Versprechen.
+  ja: 声が裏返る。ワームたちはがっかりして離れていった。だが老ワームは目を閉じる前に、手のひらへ小さな炎を吹きかけた。約束のしるしだ。
 - fr: Barde — Le dernier couplet
+  en: Bard — The Last Verse
+  es: Bardo — La última estrofa
+  de: Barde — Die letzte Strophe
+  ja: 吟遊詩人 — 最後の一節
 - fr: Le soir tombe sur le Récif. Vous jouez les trois couplets des Dunes chantantes. Une à une, des têtes sortent de l'eau. Des sirènes. Elles écoutent, les yeux brillants.
+  en: Evening falls on the Reef. You play the three verses of the Singing Dunes. One by one, heads emerge from the water. Sirens. They listen, eyes shining.
+  es: Cae la tarde sobre el Arrecife. Tocas las tres estrofas de las Dunas cantarinas. Una a una, unas cabezas salen del agua. Sirenas. Escuchan, con los ojos brillantes.
+  de: Der Abend senkt sich über das Riff. Du spielst die drei Strophen der Singenden Dünen. Nacheinander tauchen Köpfe aus dem Wasser auf. Sirenen. Sie lauschen mit leuchtenden Augen.
+  ja: 礁に夕闇が下りる。歌う砂丘の三節を奏でると、ひとつ、またひとつ、水から頭が現れた。人魚たちだ。目を輝かせて聴いている。
 - fr: Néréa nage jusqu'à vous. « Ce chant-là… Les dunes l'ont volé à nos grands-mères. » Elle sourit. « Le dernier couplet ne se joue pas. Il se chante. À deux voix. »
+  en: Néréa swims up to you. “That song… The dunes stole it from our grandmothers.” She smiles. “The last verse isn't played. It's sung. In two voices.”
+  es: Néréa nada hasta ti. «Ese canto… Las dunas se lo robaron a nuestras abuelas.» Sonríe. «La última estrofa no se toca. Se canta. A dos voces.»
+  de: Néréa schwimmt zu dir. „Dieses Lied … Die Dünen haben es unseren Großmüttern gestohlen.“ Sie lächelt. „Die letzte Strophe spielt man nicht. Man singt sie. Zweistimmig.“
+  ja: ネレアが泳いでくる。「その歌……砂丘が、私たちのおばあさまから盗んだものよ」微笑む。「最後の一節は弾くものじゃないの。歌うもの。二人の声でね」
 - fr: Chanter le dernier couplet avec elle. (Charisme, difficulté 28)
+  en: Sing the last verse with her. (Charisma, difficulty 28)
+  es: Cantar la última estrofa con ella. (Carisma, dificultad 28)
+  de: Die letzte Strophe mit ihr singen. (Charisma, Schwierigkeit 28)
+  ja: 最後の一節を一緒に歌う。（魅力、難易度28）
 - fr: Écouter jusqu'à l'avoir dans la tête, puis le jouer. (Intelligence, difficulté 28)
+  en: Listen until you have it in your head, then play it. (Intelligence, difficulty 28)
+  es: Escuchar hasta tenerla en la cabeza, y luego tocarla. (Inteligencia, dificultad 28)
+  de: Zuhören, bis du sie im Kopf hast, und sie dann spielen. (Intelligenz, Schwierigkeit 28)
+  ja: 覚えるまで聴き、それから奏でる。（知力、難易度28）
 - fr: Vos deux voix s'élèvent ensemble. La mer se calme. Au loin, les dunes du désert, à des centaines de lieues, se mettent à chanter, elles aussi. Vous le sentez.
+  en: Your two voices rise together. The sea grows calm. Far away, the desert dunes, hundreds of leagues from here, begin to sing too. You can feel it.
+  es: Vuestras dos voces se elevan juntas. El mar se calma. A lo lejos, las dunas del desierto, a cientos de leguas, se ponen a cantar también. Lo sientes.
+  de: Eure beiden Stimmen erheben sich gemeinsam. Das Meer wird ruhig. In der Ferne, Hunderte Meilen entfernt, beginnen auch die Dünen der Wüste zu singen. Du spürst es.
+  ja: 二つの声が重なって昇っていく。海が凪ぐ。何百里も彼方、砂漠の砂丘も歌いはじめた。それが、感じられる。
 - fr: "Quatre couplets. Une chanson complète. Néréa vous chuchote : « Il existe une symphonie. Une seule. On la joue à la fin des guerres. Tu la trouveras. »"
+  en: "Four verses. A complete song. Néréa whispers to you: “There is a symphony. Only one. It is played at the end of wars. You will find it.”"
+  es: "Cuatro estrofas. Una canción completa. Néréa te susurra: «Existe una sinfonía. Una sola. Se toca al final de las guerras. La encontrarás.»"
+  de: "Vier Strophen. Ein vollständiges Lied. Néréa flüstert dir zu: „Es gibt eine Sinfonie. Eine einzige. Man spielt sie am Ende der Kriege. Du wirst sie finden.“"
+  ja: 四つの節。歌が完成した。ネレアがささやく。「交響曲がひとつだけあるの。戦の終わりに奏でられる曲よ。きっと見つけられるわ」
 - fr: Votre voix déraille, et les sirènes éclatent de rire. Néréa aussi. Puis elle vous chante le couplet, doucement, trois fois. Vous l'avez. Mal, mais vous l'avez.
+  en: Your voice goes off the rails, and the sirens burst out laughing. Néréa too. Then she sings you the verse, softly, three times. You have it. Badly, but you have it.
+  es: Te sale un gallo, y las sirenas estallan en carcajadas. Néréa también. Luego te canta la estrofa, bajito, tres veces. Ya la tienes. Mal, pero la tienes.
+  de: Deine Stimme entgleist, und die Sirenen brechen in Gelächter aus. Néréa auch. Dann singt sie dir die Strophe vor, leise, dreimal. Du hast sie. Schlecht, aber du hast sie.
+  ja: 声がひっくり返り、人魚たちが大笑いする。ネレアまで。それから彼女は、その節を静かに三度歌ってくれた。覚えた。下手だが、覚えた。

@@ -1,45 +1,197 @@
 # Textes de content/campagne/saison-1/chapitre-3/quetes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chapitre 3 — La Forêt qui se souvient
+  en: Chapter 3 — The Forest That Remembers
+  es: Capítulo 3 — El Bosque que Recuerda
+  de: Kapitel 3 — Der Wald, der sich erinnert
+  ja: 第3章 — 記憶する森
 - fr: Les elfes de Sylvenoire détiennent la vérité sur la Déchirure. Mais Ithrael ne s'ouvre pas aux humains, et la Légion Cendrée rôde déjà sous les arbres.
+  en: The elves of Sylvenoire hold the truth about the Rending. But Ithrael does not open to humans, and the Ashen Legion is already prowling beneath the trees.
+  es: Los elfos de Sylvenoire guardan la verdad sobre el Desgarro. Pero Ithrael no se abre a los humanos, y la Legión Cenicienta ya ronda bajo los árboles.
+  de: Die Elfen von Sylvenoire kennen die Wahrheit über den Riss. Doch Ithrael öffnet sich den Menschen nicht, und die Aschenlegion streift schon unter den Bäumen umher.
+  ja: シルヴェノワールのエルフは裂け目の真実を知っている。だがイスレールは人間に門を開かず、木々の下ではすでに灰の軍団がうろついている。
 - fr: "Se présenter au château de Lysmont : la Couronne a des nouvelles (Germinal 1018)."
+  en: "Report to Lysmont Castle: the Crown has news (Germinal 1018)."
+  es: "Presentarse en el castillo de Lysmont: la Corona tiene noticias (Germinal de 1018)."
+  de: "Im Schloss von Lysmont vorsprechen: Die Krone hat Neuigkeiten (Keimmond 1018)."
+  ja: リスモン城へ出向く。王家から知らせがある（1018年芽吹月）。
 - fr: Entrer en Sylvenoire par la lisière.
+  en: Enter Sylvenoire by the forest's edge.
+  es: Entrar en Sylvenoire por la linde.
+  de: Sylvenoire vom Waldrand aus betreten.
+  ja: 森の際からシルヴェノワールに入る。
 - fr: Être reçus par la Reine-Sève, à Ithrael (Floréal 1019).
+  en: Be received by the Sap Queen in Ithrael (Floreal 1019).
+  es: Ser recibidos por la Reina Savia, en Ithrael (Floreal de 1019).
+  de: Sich von der Saftkönigin in Ithrael empfangen lassen (Blütenmond 1019).
+  ja: イスレールで樹液の女王に謁見する（1019年花月）。
 - fr: Descendre dans la Bibliothèque des Racines (Solaire 1020).
+  en: Go down into the Library of Roots (Solar 1020).
+  es: Bajar a la Biblioteca de las Raíces (Solar de 1020).
+  de: In die Bibliothek der Wurzeln hinabsteigen (Sonnenmond 1020).
+  ja: 根の図書館へ下りる（1020年陽月）。
 - fr: Défendre la Clairière de la Déchirure pendant la Nuitlongue (30 Nuitlongue 1020).
+  en: Defend the Glade of the Rending during Longnight (30 Longnight 1020).
+  es: Defender el Claro del Desgarro durante la Nochelarga (30 de Nochelarga de 1020).
+  de: Die Lichtung des Risses während der Langnacht verteidigen (30. Langnacht 1020).
+  ja: 長夜に裂け目の広場を守る（1020年長夜月30日）。
 - fr: Retourner à la Cour de la Reine-Sève.
+  en: Return to the Court of the Sap Queen.
+  es: Volver a la Corte de la Reina Savia.
+  de: Zum Hof der Saftkönigin zurückkehren.
+  ja: 樹液の女王の宮廷に戻る。
 - fr: Chapitre terminé.
   en: Chapter complete.
   es: Capítulo terminado.
   de: Kapitel abgeschlossen.
   ja: 章クリア。
 - fr: Les lumières du bois
+  en: The Lights in the Wood
+  es: Las luces del bosque
+  de: Die Lichter im Wald
+  ja: 森の灯り
 - fr: Un enfant d'Ithrael a suivi les feux follets. Personne n'ose aller le chercher.
+  en: A child of Ithrael has followed the will-o'-the-wisps. Nobody dares go after them.
+  es: Una criatura de Ithrael ha seguido a los fuegos fatuos. Nadie se atreve a ir a buscarla.
+  de: Ein Kind aus Ithrael ist den Irrlichtern gefolgt. Niemand wagt es, nach ihm zu suchen.
+  ja: イスレールの子どもが鬼火について行ってしまった。誰も捜しに行く勇気がない。
 - fr: Écouter Thaliel, à la Feuille d'Argent.
+  en: Listen to Thaliel at the Silver Leaf.
+  es: Escuchar a Thaliel, en la Hoja de Plata.
+  de: Thaliel im Silberblatt anhören.
+  ja: 銀の葉亭でタリエルの話を聞く。
 - fr: Chercher l'enfant dans le Bois des Feux follets.
+  en: Search for the child in Will-o'-the-Wisp Wood.
+  es: Buscar a la criatura en el Bosque de los Fuegos fatuos.
+  de: Das Kind im Irrlichterwald suchen.
+  ja: 鬼火の森で子どもを捜す。
 - fr: Ramener l'enfant à la Feuille d'Argent.
+  en: Bring the child back to the Silver Leaf.
+  es: Llevar a la criatura de vuelta a la Hoja de Plata.
+  de: Das Kind ins Silberblatt zurückbringen.
+  ja: 子どもを銀の葉亭へ連れ帰る。
 - fr: Le Vieux-Chêne malade
+  en: The Sick Old Oak
+  es: El Viejo Roble enfermo
+  de: Die kranke Alte Eiche
+  ja: 病んだ老い樫
 - fr: La sève du Vieux-Chêne est devenue violette, et les sylvains autour de lui deviennent fous.
+  en: The Old Oak's sap has turned violet, and the treants around it are going mad.
+  es: La savia del Viejo Roble se ha vuelto violeta, y los silvanos que lo rodean están enloqueciendo.
+  de: Der Saft der Alten Eiche ist violett geworden, und die Baumgeister ringsum verfallen dem Wahnsinn.
+  ja: 老いた樫の樹液が紫に変わり、まわりの樹人たちが狂いはじめている。
 - fr: Écouter Mirwen, au Marché des Graines.
+  en: Listen to Mirwen at the Seed Market.
+  es: Escuchar a Mirwen, en el Mercado de las Semillas.
+  de: Mirwen auf dem Samenmarkt anhören.
+  ja: 種の市場でミルウェンの話を聞く。
 - fr: Examiner le Vieux-Chêne.
+  en: Examine the Old Oak.
+  es: Examinar el Viejo Roble.
+  de: Die Alte Eiche untersuchen.
+  ja: 老いた樫を調べる。
 - fr: Rapporter le remède à Mirwen.
+  en: Bring the remedy back to Mirwen.
+  es: Llevar el remedio a Mirwen.
+  de: Mirwen das Heilmittel bringen.
+  ja: 治療薬をミルウェンに届ける。
 - fr: La graine volée
+  en: The Stolen Seed
+  es: La semilla robada
+  de: Der gestohlene Samen
+  ja: 盗まれた種
 - fr: Une graine sacrée a disparu du Cercle des dryades. Les dryades accusent les elfes ; les elfes accusent les humains.
+  en: A sacred seed has vanished from the Circle of the Dryads. The dryads accuse the elves; the elves accuse the humans.
+  es: Una semilla sagrada ha desaparecido del Círculo de las dríades. Las dríades acusan a los elfos; los elfos acusan a los humanos.
+  de: Aus dem Kreis der Dryaden ist ein heiliger Samen verschwunden. Die Dryaden beschuldigen die Elfen; die Elfen beschuldigen die Menschen.
+  ja: ドライアドの輪から聖なる種が消えた。ドライアドはエルフを疑い、エルフは人間を疑っている。
 - fr: Parler au capitaine Vaelor, à la Porte des Racines.
+  en: Speak to Captain Vaelor at the Gate of Roots.
+  es: Hablar con el capitán Vaelor, en la Puerta de las Raíces.
+  de: Mit Hauptmann Vaelor am Tor der Wurzeln sprechen.
+  ja: 根の門でヴァエロル隊長と話す。
 - fr: Interroger les dryades au Cercle.
+  en: Question the dryads at the Circle.
+  es: Interrogar a las dríades en el Círculo.
+  de: Die Dryaden im Kreis befragen.
+  ja: 輪でドライアドに話を聞く。
 - fr: Retrouver le voleur dans le Marais de brume.
+  en: Find the thief in the Misty Marsh.
+  es: Encontrar al ladrón en la Marisma de bruma.
+  de: Den Dieb im Nebelsumpf finden.
+  ja: 霧の沼で盗人を見つける。
 - fr: Les gens du domaine
+  en: The People of the Domain
+  es: La gente del dominio
+  de: Die Leute der Ländereien
+  ja: 領地の人々
 - fr: "Votre nouveau domaine a besoin d'un seigneur : des fermes pillées, un manoir en ruine, et des gens qui attendent de voir ce que vous valez."
+  en: "Your new domain needs a lord: plundered farms, a ruined manor, and people waiting to see what you are worth."
+  es: "Vuestro nuevo dominio necesita un señor: granjas saqueadas, una casa solariega en ruinas y gente que espera a ver lo que valéis."
+  de: "Eure neuen Ländereien brauchen eine Herrschaft: geplünderte Höfe, ein verfallenes Herrenhaus und Leute, die abwarten, was ihr wert seid."
+  ja: 新しい領地には領主が必要だ。荒らされた農場、崩れた館、そしてお手並み拝見と待つ人々。
 - fr: Découvrir votre domaine.
+  en: Discover your domain.
+  es: Descubrir vuestro dominio.
+  de: Eure Ländereien kennenlernen.
+  ja: 自分たちの領地を見に行く。
 - fr: Chasser ceux qui pillent vos fermes, au camp avancé de la Légion.
+  en: Drive out those who plunder your farms, at the Legion's forward camp.
+  es: Expulsar a quienes saquean vuestras granjas, en el campamento avanzado de la Legión.
+  de: Die Plünderer eurer Höfe aus dem vorgeschobenen Lager der Legion vertreiben.
+  ja: 軍団の前哨陣地で、農場を荒らす者どもを追い払う。
 - fr: Organiser la défense du domaine avec Maître Aubin.
+  en: Organise the defence of the domain with Master Aubin.
+  es: Organizar la defensa del dominio con el Maestro Aubin.
+  de: Mit Meister Aubin die Verteidigung der Ländereien organisieren.
+  ja: オーバン先生と領地の守りを固める。
 - fr: Ce que la Lumière cache
+  en: What the Light Hides
+  es: Lo que la Luz oculta
+  de: Was das Licht verbirgt
+  ja: 光が隠すもの
 - fr: Elianne a trouvé, dans les archives du Temple, des lettres qui parlent d'un « tribut du Voile ». Elle n'arrive plus à prier.
+  en: In the Temple archives, Elianne has found letters that speak of a “tribute of the Veil”. She can no longer pray.
+  es: Elianne ha encontrado, en los archivos del Templo, unas cartas que hablan de un «tributo del Velo». Ya no consigue rezar.
+  de: Elianne hat in den Archiven des Tempels Briefe gefunden, die von einem „Tribut des Schleiers“ sprechen. Sie kann nicht mehr beten.
+  ja: エリアンヌは神殿の文書庫で「ヴェールの貢ぎ」に触れた手紙を見つけた。それ以来、祈ることができない。
 - fr: Écouter les doutes d'Elianne (palier « Proche »).
+  en: Listen to Elianne's doubts (“Close” tier).
+  es: Escuchar las dudas de Elianne (nivel «Cercana»).
+  de: Eliannes Zweifel anhören (Stufe „Vertraute“).
+  ja: エリアンヌの迷いに耳を傾ける（「親しい仲」段階）。
 - fr: Découvrir ce que l'Ordre cache sur les invocations (chapitre 4).
+  en: Discover what the Order is hiding about the summonings (chapter 4).
+  es: Descubrir lo que la Orden oculta sobre las invocaciones (capítulo 4).
+  de: Herausfinden, was der Orden über die Beschwörungen verbirgt (Kapitel 4).
+  ja: 召喚について教団が隠していることを暴く（第4章）。
 - fr: Aider Elianne à choisir entre sa foi et la vérité (chapitre 5).
+  en: Help Elianne choose between her faith and the truth (chapter 5).
+  es: Ayudar a Elianne a elegir entre su fe y la verdad (capítulo 5).
+  de: Elianne helfen, zwischen ihrem Glauben und der Wahrheit zu wählen (Kapitel 5).
+  ja: 信仰と真実のどちらを選ぶか、エリアンヌを支える（第5章）。
 - fr: La Bibliothèque des Racines
+  en: "The Library of Roots"
+  es: "La Biblioteca de las Raíces"
+  de: "Die Bibliothek der Wurzeln"
+  ja: 根の図書館
 - fr: Ilyssë a été bannie pour avoir étudié la Déchirure. Elle veut retrouver ses propres notes, confisquées et cachées par la Reine.
+  en: Ilyssë was banished for studying the Rending. She wants to recover her own notes, confiscated and hidden by the Queen.
+  es: Ilyssë fue desterrada por estudiar el Desgarro. Quiere recuperar sus propias notas, confiscadas y ocultas por la Reina.
+  de: Ilyssë wurde verbannt, weil sie den Riss erforscht hat. Sie will ihre eigenen Notizen zurück, die die Königin beschlagnahmt und versteckt hat.
+  ja: 裂け目を研究した罪で追放されたイリッセ。女王に没収され、隠された自分の手記を取り戻したがっている。
 - fr: Aider Ilyssë à reprendre ses notes confisquées (palier « Proche »).
+  en: Help Ilyssë take back her confiscated notes (“Close” tier).
+  es: Ayudar a Ilyssë a recuperar sus notas confiscadas (nivel «Cercana»).
+  de: Ilyssë helfen, ihre beschlagnahmten Notizen zurückzuholen (Stufe „Vertraute“).
+  ja: 没収された手記を取り戻すイリッセを手伝う（「親しい仲」段階）。
 - fr: Étudier le Voile là où il est le plus fin (chapitre 4).
+  en: Study the Veil where it is thinnest (chapter 4).
+  es: Estudiar el Velo donde es más fino (capítulo 4).
+  de: Den Schleier dort untersuchen, wo er am dünnsten ist (Kapitel 4).
+  ja: ヴェールの最も薄い場所を調べる（第4章）。
 - fr: Trouver comment recoudre le Voile (chapitre 5).
+  en: Find out how to mend the Veil (chapter 5).
+  es: Averiguar cómo recoser el Velo (capítulo 5).
+  de: Herausfinden, wie sich der Schleier wieder zusammennähen lässt (Kapitel 5).
+  ja: ヴェールを縫い直す方法を見つける（第5章）。

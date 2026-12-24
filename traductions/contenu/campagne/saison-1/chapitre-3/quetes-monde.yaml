@@ -1,27 +1,127 @@
 # Textes de content/campagne/saison-1/chapitre-3/quetes-monde.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: L'Arbre des Noms
+  en: The Tree of Names
+  es: El Árbol de los Nombres
+  de: Der Baum der Namen
+  ja: 名の樹
 - fr: Des éclaireurs de la Légion coupent les feuilles d'un arbre blanc, près de la Clairière de la Déchirure. Les elfes disent qu'une feuille y pousse pour chaque âme venue de l'autre côté du Voile.
+  en: Legion scouts are cutting the leaves of a white tree, near the Glade of the Rending. The elves say a leaf grows there for every soul that has come from the other side of the Veil.
+  es: Unos exploradores de la Legión cortan las hojas de un árbol blanco, cerca del Claro del Desgarro. Los elfos dicen que en él brota una hoja por cada alma llegada del otro lado del Velo.
+  de: Späher der Legion schneiden bei der Lichtung des Risses die Blätter eines weißen Baums ab. Die Elfen sagen, für jede Seele von der anderen Seite des Schleiers wachse dort ein Blatt.
+  ja: 裂け目の広場の近くで、軍団の斥候が白い木の葉を刈っている。ヴェールの向こうから魂が来るたび、その木には葉が一枚生えるとエルフは言う。
 - fr: Écouter Orsa, au Relais de la Guilde d'Ithrael.
+  en: Listen to Orsa at the Guild Relay in Ithrael.
+  es: Escuchar a Orsa, en el Puesto del Gremio de Ithrael.
+  de: Orsa im Gildenposten von Ithrael anhören.
+  ja: イスレールのギルド連絡所でオルサの話を聞く。
 - fr: Protéger l'Arbre des Noms, à la Clairière de la Déchirure.
+  en: Protect the Tree of Names, in the Glade of the Rending.
+  es: Proteger el Árbol de los Nombres, en el Claro del Desgarro.
+  de: Den Baum der Namen auf der Lichtung des Risses beschützen.
+  ja: 裂け目の広場で名の樹を守る。
 - fr: Faire votre rapport à Orsa.
+  en: Report to Orsa.
+  es: Informar a Orsa.
+  de: Orsa Bericht erstatten.
+  ja: オルサに報告する。
 - fr: "L'Arbre des Noms : le contrat"
+  en: "The Tree of Names: The Contract"
+  es: "El Árbol de los Nombres: el contrato"
+  de: "Der Baum der Namen: Der Auftrag"
+  ja: 名の樹：依頼
 - fr: Orsa tape du plat de sa hache sur le comptoir. « Contrat bizarre, payé par les elfes, donc bien payé. Des éclaireurs de la Légion rôdent près de la Clairière de la Déchirure. Ils ne tuent personne. Ils coupent des feuilles. »
+  en: Orsa slaps the flat of her axe on the counter. “Odd contract, paid for by the elves, so well paid. Legion scouts are prowling near the Glade of the Rending. They aren't killing anyone. They're cutting leaves.”
+  es: Orsa golpea el mostrador con la hoja plana de su hacha. «Contrato raro, pagado por los elfos, o sea, bien pagado. Unos exploradores de la Legión rondan cerca del Claro del Desgarro. No matan a nadie. Cortan hojas.»
+  de: Orsa schlägt mit der flachen Axt auf die Theke. „Seltsamer Auftrag, von den Elfen bezahlt, also gut bezahlt. Späher der Legion schleichen bei der Lichtung des Risses herum. Sie töten niemanden. Sie schneiden Blätter.“
+  ja: オルサが斧の腹で台を叩く。「妙な依頼だよ。払いはエルフだから、報酬はいい。裂け目の広場のあたりを軍団の斥候がうろついてる。殺しはしない。葉っぱを刈ってるんだとさ」
 - fr: "« Un arbre blanc, l'Arbre des Noms. Les elfes jurent qu'une feuille y pousse chaque fois qu'une âme traverse le Voile. Moi, je suis naine : un arbre, c'est du bois de chauffage. Mais quand la Légion s'intéresse à quelque chose, je m'y intéresse aussi. »"
+  en: "“A white tree, the Tree of Names. The elves swear a leaf grows there every time a soul crosses the Veil. Me, I'm a dwarf: a tree is firewood. But when the Legion takes an interest in something, so do I.”"
+  es: "«Un árbol blanco, el Árbol de los Nombres. Los elfos juran que en él brota una hoja cada vez que un alma cruza el Velo. Yo soy enana: un árbol es leña. Pero cuando a la Legión le interesa algo, a mí también.»"
+  de: "„Ein weißer Baum, der Baum der Namen. Die Elfen schwören, dass dort ein Blatt wächst, wann immer eine Seele den Schleier durchquert. Ich bin Zwergin: Ein Baum ist Brennholz. Aber wenn sich die Legion für etwas interessiert, tue ich das auch.“"
+  ja: 「名の樹っていう白い木さ。魂がヴェールを越えるたびに葉が一枚生えるって、エルフどもは言い張る。あたしはドワーフだからね、木なんて薪だ。だが軍団が興味を持つものには、あたしも興味がある」
 - fr: « On prend le contrat. »
+  en: “We'll take the contract.”
+  es: «Cogemos el contrato.»
+  de: „Wir nehmen den Auftrag.“
+  ja: 「その依頼、受けます」
 - fr: « Rapportez-moi une de ces feuilles, si elles sont si spéciales. Pour voir. »
+  en: “Bring me back one of those leaves, if they're so special. Just to see.”
+  es: «Traedme una de esas hojas, si tan especiales son. Para ver.»
+  de: „Bringt mir eins von diesen Blättern mit, wenn sie so besonders sind. Mal sehen.“
+  ja: 「そんなに特別な葉っぱなら、一枚持ってきな。見てやろうじゃないか」
 - fr: "L'Arbre des Noms : la clairière"
+  en: "The Tree of Names: The Glade"
+  es: "El Árbol de los Nombres: el claro"
+  de: "Der Baum der Namen: Die Lichtung"
+  ja: 名の樹：広場
 - fr: Au bord de la clairière, un arbre au tronc blanc comme de l'os, couvert de milliers de petites feuilles argentées. Trois éclaireurs cendrés coupent les branches basses et rangent les feuilles dans des sacs, une par une, avec soin.
+  en: At the edge of the glade, a tree with a trunk as white as bone, covered in thousands of tiny silver leaves. Three ashen scouts are cutting the lower branches and placing the leaves in sacks, one by one, with care.
+  es: Al borde del claro, un árbol de tronco blanco como el hueso, cubierto de miles de hojitas plateadas. Tres exploradores cenicientos cortan las ramas bajas y guardan las hojas en sacos, una a una, con cuidado.
+  de: Am Rand der Lichtung ein Baum mit knochenweißem Stamm, bedeckt von Tausenden silbernen Blättchen. Drei Aschenspäher schneiden die unteren Zweige ab und legen die Blätter in Säcke, eines nach dem anderen, sorgfältig.
+  ja: 広場の端に、骨のように白い幹の木。何千もの小さな銀の葉に覆われている。灰の斥候が三人、低い枝を切り、葉を一枚ずつ丁寧に袋へしまっている。
 - fr: « Les feuilles des nouveaux Appelés, souffle l'un d'eux. Le Souverain les veut toutes. » Ils se retournent.
+  en: “The leaves of the new Summoned,” one of them breathes. “The Sovereign wants them all.” They turn round.
+  es: «Las hojas de los nuevos Llamados», susurra uno de ellos. «El Soberano las quiere todas.» Se dan la vuelta.
+  de: „Die Blätter der neuen Gerufenen“, haucht einer von ihnen. „Der Herrscher will sie alle.“ Sie drehen sich um.
+  ja: 「新しい召喚者どもの葉だ」一人がささやく。「君主は残らずお望みだ」そして振り向いた。
 - fr: Les éclaireurs s'enfuient avec un sac, mais en laissent tomber deux autres. Les feuilles s'éparpillent dans l'herbe, et l'arbre est à vous.
+  en: The scouts flee with one sack, but drop two others. The leaves scatter in the grass, and the tree is yours.
+  es: Los exploradores huyen con un saco, pero dejan caer otros dos. Las hojas se esparcen por la hierba, y el árbol es vuestro.
+  de: Die Späher fliehen mit einem Sack, lassen aber zwei andere fallen. Die Blätter verstreuen sich im Gras, und der Baum gehört euch.
+  ja: 斥候は袋をひとつ抱えて逃げ、二つを落としていった。葉が草の上に散らばる。木は守られた。
 - fr: "Sur chaque feuille, une écriture fine, comme gravée par la sève : un nom et une date. Des centaines d'Appelés, sur quatre siècles. Et, sur les branches les plus jeunes, des noms que vous connaissez très bien : les vôtres."
+  en: "On each leaf, fine writing, as if engraved by the sap: a name and a date. Hundreds of Summoned, over four centuries. And, on the youngest branches, names you know very well: your own."
+  es: "En cada hoja, una escritura fina, como grabada por la savia: un nombre y una fecha. Cientos de Llamados, a lo largo de cuatro siglos. Y, en las ramas más jóvenes, unos nombres que conocéis muy bien: los vuestros."
+  de: "Auf jedem Blatt eine feine Schrift, wie vom Saft eingraviert: ein Name und ein Datum. Hunderte Gerufene aus vier Jahrhunderten. Und an den jüngsten Zweigen Namen, die ihr sehr gut kennt: eure eigenen."
+  ja: どの葉にも、樹液が刻んだような細い文字。名前と日付だ。四世紀にわたる何百人もの召喚者。そしていちばん若い枝には、よく知っている名前。自分たちの名だ。
 - fr: Ilyssë effleure une feuille du bout des doigts. « L'arbre se souvient de chaque passage. Le Voile, lui, se souvient de chaque déchirure. »
+  en: Ilyssë brushes a leaf with her fingertips. “The tree remembers every passage. The Veil remembers every tear.”
+  es: Ilyssë roza una hoja con la punta de los dedos. «El árbol recuerda cada paso. El Velo, cada desgarro.»
+  de: Ilyssë streift ein Blatt mit den Fingerspitzen. „Der Baum erinnert sich an jeden Durchgang. Der Schleier an jeden Riss.“
+  ja: イリッセが指先で葉に触れる。「この木は、越えてきた者をすべて覚えている。ヴェールは、裂け目をすべて覚えている」
 - fr: Chercher la plus ancienne feuille de l'arbre. (Intelligence, difficulté 22)
+  en: Look for the oldest leaf on the tree. (Intelligence, difficulty 22)
+  es: Buscar la hoja más antigua del árbol. (Inteligencia, dificultad 22)
+  de: Das älteste Blatt des Baums suchen. (Intelligenz, Schwierigkeit 22)
+  ja: 木でいちばん古い葉を探す。（知力、難易度22）
 - fr: Ramasser les feuilles tombées et repartir.
+  en: Pick up the fallen leaves and leave.
+  es: Recoger las hojas caídas y marcharse.
+  de: Die heruntergefallenen Blätter aufsammeln und gehen.
+  ja: 落ちた葉を拾って引き上げる。
 - fr: "Tout au cœur de l'arbre, sur une branche noueuse, une seule feuille porte la date 430 et un nom : Orvan. Le Premier Appelé, « mort en héros » il y a six siècles, d'après tous les livres."
+  en: "At the very heart of the tree, on a gnarled branch, a single leaf bears the date 430 and a name: Orvan. The First Summoned, who “died a hero” six centuries ago, according to every book."
+  es: "En lo más hondo del árbol, en una rama nudosa, una sola hoja lleva la fecha 430 y un nombre: Orvan. El Primer Llamado, «muerto como un héroe» hace seis siglos, según todos los libros."
+  de: "Ganz im Herzen des Baums, an einem knorrigen Ast, trägt ein einziges Blatt das Datum 430 und einen Namen: Orvan. Der Erste Gerufene, laut allen Büchern vor sechs Jahrhunderten „als Held gestorben“."
+  ja: 木の奥深く、節くれだった枝に、一枚だけ430年の日付の葉がある。名はオルヴァン。どの本にも、六世紀前に「英雄として死んだ」とある、最初の召喚者。
 - fr: Autour de lui, toutes les feuilles des Appelés morts sont devenues grises et sèches. La sienne est toujours verte.
+  en: Around it, all the leaves of the dead Summoned have turned grey and dry. His is still green.
+  es: A su alrededor, todas las hojas de los Llamados muertos se han vuelto grises y secas. La suya sigue verde.
+  de: Ringsum sind alle Blätter der toten Gerufenen grau und trocken geworden. Seines ist noch immer grün.
+  ja: まわりの、死んだ召喚者の葉はどれも灰色に枯れている。彼の葉だけが、今も緑のままだ。
 - fr: Sur l'Arbre des Noms, la feuille d'Orvan, le Premier Appelé, est toujours verte.
+  en: On the Tree of Names, the leaf of Orvan, the First Summoned, is still green.
+  es: En el Árbol de los Nombres, la hoja de Orvan, el Primer Llamado, sigue verde.
+  de: Am Baum der Namen ist das Blatt von Orvan, dem Ersten Gerufenen, noch immer grün.
+  ja: 名の樹で、最初の召喚者オルヴァンの葉は今も緑だった。
 - fr: Vous ramassez les feuilles tombées. Elles sont tièdes, comme une main.
+  en: You pick up the fallen leaves. They are warm, like a hand.
+  es: Recogéis las hojas caídas. Están tibias, como una mano.
+  de: Ihr sammelt die heruntergefallenen Blätter auf. Sie sind warm wie eine Hand.
+  ja: 落ちた葉を拾い集める。人の手のように、ほのかに温かい。
 - fr: "L'Arbre des Noms : le rapport"
+  en: "The Tree of Names: The Report"
+  es: "El Árbol de los Nombres: el informe"
+  de: "Der Baum der Namen: Der Bericht"
+  ja: 名の樹：報告
 - fr: Orsa retourne une feuille entre ses gros doigts. « Tiède. » Elle la pose très doucement sur le comptoir, ce qui, pour une naine, est un immense compliment. « Bon. Ce n'est peut-être pas du bois de chauffage. »
+  en: Orsa turns a leaf over in her thick fingers. “Warm.” She lays it very gently on the counter, which, from a dwarf, is an immense compliment. “Right. Maybe it isn't firewood.”
+  es: Orsa da vueltas a una hoja entre sus gruesos dedos. «Tibia.» La deja con mucha suavidad en el mostrador, lo que, en una enana, es un cumplido inmenso. «Bueno. A lo mejor no es leña.»
+  de: Orsa dreht ein Blatt zwischen ihren dicken Fingern. „Warm.“ Sie legt es ganz sanft auf die Theke, was bei einer Zwergin ein riesiges Kompliment ist. „Na gut. Vielleicht ist es doch kein Brennholz.“
+  ja: オルサが太い指で葉を裏返す。「あったかい」そして、そっと台に置いた。ドワーフにしては最大級の賛辞だ。「ふん。薪じゃないのかもしれないね」
 - fr: "Puis, plus bas : « Une feuille verte pour un mort de six cents ans ? Si j'étais vous, je ne le raconterais pas au Temple. Pas encore. »"
+  en: "Then, more quietly: “A green leaf for a man six hundred years dead? If I were you, I wouldn't tell the Temple about it. Not yet.”"
+  es: "Luego, más bajo: «¿Una hoja verde para un muerto de hace seiscientos años? Yo que vosotros, no lo contaría en el Templo. Todavía no.»"
+  de: "Dann, leiser: „Ein grünes Blatt für einen, der seit sechshundert Jahren tot ist? An eurer Stelle würde ich das nicht im Tempel erzählen. Noch nicht.“"
+  ja: それから声を低める。「六百年前に死んだ男の葉が緑だって？あたしなら神殿には黙っておくね。今はまだ」

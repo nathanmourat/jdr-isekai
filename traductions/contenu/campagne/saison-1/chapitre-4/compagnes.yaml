@@ -1,70 +1,342 @@
 # Textes de content/campagne/saison-1/chapitre-4/compagnes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Ysoria — Les coutumes humaines
+  en: Ysoria — Human Customs
+  es: Ysoria — Las costumbres humanas
+  de: Ysoria — Menschliche Sitten
+  ja: イゾリア — 人間の習わし
 - fr: Ysoria a commandé « tout ». Le vieux Brann a pris ça au pied de la lettre. Elle mange avec les mains, sur une table couverte de plats, sous les regards horrifiés des pirates.
+  en: Ysoria ordered “everything”. Old Brann took it literally. She is eating with her hands, at a table covered in dishes, before the horrified eyes of the pirates.
+  es: Ysoria ha pedido «todo». El viejo Brann se lo tomó al pie de la letra. Come con las manos, en una mesa cubierta de platos, ante las miradas horrorizadas de los piratas.
+  de: Ysoria hat „alles“ bestellt. Der alte Brann hat das wörtlich genommen. Sie isst mit den Händen, an einem Tisch voller Speisen, unter den entsetzten Blicken der Piraten.
+  ja: イゾリアは「全部」と注文した。ブラン爺さんはそれを真に受けた。皿で埋まった食卓で、彼女は手づかみで食べている。海賊たちがぞっとした目で見つめる中を。
 - fr: « Pourquoi les humains mettent-ils leur nourriture dans des petites assiettes ? C'est inefficace. » Elle vous tend une cuisse de poulet entière. « Mange. Tu es trop petit. »
+  en: “Why do humans put their food on small plates? It's inefficient.” She hands you a whole chicken leg. “Eat. You're too small.”
+  es: «¿Por qué los humanos ponen su comida en platitos? Es ineficaz.» Te tiende un muslo de pollo entero. «Come. Te falta tamaño.»
+  de: „Warum legen Menschen ihr Essen auf kleine Teller? Das ist ineffizient.“ Sie reicht dir eine ganze Hähnchenkeule. „Iss. Du bist zu klein.“
+  ja: 「人間はなぜ食べ物を小さな皿に載せる？効率が悪い」鶏の腿肉を丸ごと差し出す。「食え。お前は小さすぎる」
 - fr: Manger avec les mains, comme elle.
+  en: Eat with your hands, like her.
+  es: Comer con las manos, como ella.
+  de: Mit den Händen essen, wie sie.
+  ja: 彼女のように手づかみで食べる。
 - fr: Lui expliquer patiemment à quoi sert une fourchette.
+  en: Patiently explain to her what a fork is for.
+  es: Explicarle con paciencia para qué sirve un tenedor.
+  de: Ihr geduldig erklären, wozu eine Gabel gut ist.
+  ja: フォークの使い方を根気よく教える。
 - fr: Elle examine la fourchette longtemps, très sérieuse. Puis elle la plie en forme de bague et la met à son doigt. « C'est joli. Ça brille. Merci. »
+  en: She examines the fork for a long time, very serious. Then she bends it into a ring and puts it on her finger. “It's pretty. It shines. Thank you.”
+  es: Examina el tenedor largo rato, muy seria. Luego lo dobla en forma de anillo y se lo pone en el dedo. «Es bonito. Brilla. Gracias.»
+  de: Sie untersucht die Gabel lange und sehr ernst. Dann biegt sie sie zu einem Ring und steckt ihn sich an den Finger. „Das ist hübsch. Es glänzt. Danke.“
+  ja: 大まじめな顔でフォークを長いこと調べ、指輪の形に曲げて指にはめた。「きれいだ。光る。礼を言う」
 - fr: Le soir, elle dort sur le comptoir, au milieu des pièces d'or de la caisse, roulée en boule. Brann n'ose pas la réveiller pour récupérer sa recette.
+  en: That night, she sleeps on the counter, curled up among the gold coins from the till. Brann does not dare wake her to get his takings back.
+  es: Por la noche duerme sobre el mostrador, entre las monedas de oro de la caja, hecha un ovillo. Brann no se atreve a despertarla para recuperar su recaudación.
+  de: Nachts schläft sie auf der Theke, zusammengerollt zwischen den Goldmünzen aus der Kasse. Brann traut sich nicht, sie zu wecken, um an seine Einnahmen zu kommen.
+  ja: 夜、彼女は帳場の上で、売上の金貨に囲まれ丸くなって眠っている。ブランには、起こして売上を取り返す勇気がない。
 - fr: Ysoria — La piste de l'œuf
+  en: Ysoria — The Trail of the Egg
+  es: Ysoria — La pista del huevo
+  de: Ysoria — Die Spur des Eis
+  ja: イゾリア — 卵の手がかり
 - fr: Ysoria entre au Marché aux épaves et toutes les conversations s'arrêtent. Elle va droit à Corail. « Tu vends tout ce que la mer rapporte. As-tu vendu un œuf ? Rouge et or, gros comme ça, chaud comme une forge ? »
+  en: Ysoria walks into the Wreck Market and every conversation stops. She goes straight up to Corail. “You sell everything the sea brings in. Have you sold an egg? Red and gold, this big, hot as a forge?”
+  es: Ysoria entra en el Mercado de los pecios y todas las conversaciones se detienen. Va derecha a Corail. «Vendes todo lo que trae el mar. ¿Has vendido un huevo? Rojo y oro, así de grande, caliente como una forja.»
+  de: Ysoria betritt den Wrackmarkt, und alle Gespräche verstummen. Sie geht geradewegs zu Corail. „Du verkaufst alles, was das Meer bringt. Hast du ein Ei verkauft? Rot und golden, so groß, heiß wie eine Schmiede?“
+  ja: イゾリアが難破船市場に入ると、すべての話し声が止んだ。まっすぐコライユのもとへ行く。「海が運ぶものなら何でも売るそうだな。卵を売ったか？赤と金、このくらいの大きさで、炉のように熱い」
 - fr: Corail pâlit, ce qui est difficile pour une sang-dragon. « Je… Je ne l'ai pas vendu. Je l'ai vu passer. Il y a trois ans. Sur un navire de la Concorde, vers le nord. Vers le Mur d'Aube. »
+  en: Corail turns pale, which is hard to do for a dragonblood. “I… I didn't sell it. I saw it go by. Three years ago. On a Concord ship, heading north. To the Dawnwall.”
+  es: Corail palidece, lo cual es difícil para una sangre de dragón. «Yo… no lo vendí. Lo vi pasar. Hace tres años. En un barco de la Concordia, hacia el norte. Hacia el Muro del Alba.»
+  de: Corail erbleicht, was für eine Drachenblütige schwierig ist. „Ich … Ich habe es nicht verkauft. Ich habe es vorbeikommen sehen. Vor drei Jahren. Auf einem Schiff der Konkordia, nach Norden. Zum Morgenwall.“
+  ja: コライユが青ざめる。竜の血族には難しいことだ。「わ、私は売ってない。通るのを見ただけ。三年前、協和会の船で北へ。暁の壁のほうへ」
 - fr: « Le capitaine disait qu'un acheteur l'attendait de l'autre côté du Mur. Un acheteur qui paie en obsidienne. »
+  en: “The captain said a buyer was waiting for him on the other side of the Wall. A buyer who pays in obsidian.”
+  es: «El capitán decía que un comprador lo esperaba al otro lado del Muro. Un comprador que paga en obsidiana.»
+  de: „Der Kapitän sagte, auf der anderen Seite des Walls warte ein Käufer auf ihn. Ein Käufer, der in Obsidian zahlt.“
+  ja: 「船長が言ってた。壁の向こうで買い手が待ってるって。黒曜石で払う買い手が」
 - fr: Poser la main sur l'épaule d'Ysoria. « Nous le retrouverons. »
+  en: Lay a hand on Ysoria's shoulder. “We'll find it.”
+  es: Poner la mano en el hombro de Ysoria. «Lo encontraremos.»
+  de: Ysoria die Hand auf die Schulter legen. „Wir finden es.“
+  ja: イゾリアの肩に手を置く。「必ず見つけよう」
 - fr: « De l'autre côté du Mur… La Légion a ton œuf. »
+  en: “On the other side of the Wall… The Legion has your egg.”
+  es: «Al otro lado del Muro… La Legión tiene tu huevo.»
+  de: „Auf der anderen Seite des Walls … Die Legion hat dein Ei.“
+  ja: 「壁の向こう……卵は軍団の手の中だ」
 - fr: La température monte dans tout le marché. Les bougies fondent. Puis Ysoria ferme les yeux, et l'air redevient frais. « Le Souverain a mon œuf. » Sa voix est très calme. « Alors j'irai le chercher dans sa Citadelle, et je brûlerai tout ce qui sera entre lui et moi. »
+  en: The temperature rises throughout the market. The candles melt. Then Ysoria closes her eyes, and the air turns cool again. “The Sovereign has my egg.” Her voice is very calm. “Then I will go and fetch it from his Citadel, and I will burn everything that stands between him and me.”
+  es: La temperatura sube en todo el mercado. Las velas se derriten. Luego Ysoria cierra los ojos, y el aire vuelve a ser fresco. «El Soberano tiene mi huevo.» Su voz es muy tranquila. «Entonces iré a buscarlo a su Ciudadela, y quemaré todo lo que haya entre él y yo.»
+  de: Auf dem ganzen Markt wird es heißer. Die Kerzen schmelzen. Dann schließt Ysoria die Augen, und die Luft wird wieder kühl. „Der Herrscher hat mein Ei.“ Ihre Stimme ist ganz ruhig. „Dann hole ich es mir aus seiner Zitadelle, und ich verbrenne alles, was zwischen ihm und mir steht.“
+  ja: 市場じゅうの温度が上がり、蝋燭が溶けていく。やがてイゾリアが目を閉じると、空気は涼しさを取り戻した。「私の卵は、君主の手にあるのだな」とても静かな声。「ならば城塞へ取りに行く。やつと私の間にあるものは、すべて焼き払う」
 - fr: Morra — Le pain chaud
+  en: Morra — Warm Bread
+  es: Morra — El pan caliente
+  de: Morra — Das warme Brot
+  ja: モッラ — 焼きたてのパン
 - fr: Morra est assise sur les marches de la Porte, un pain entier dans les mains. Elle le regarde comme on regarde un trésor. « Dans les Cendres, on mange de la cendre. Littéralement. Ça, c'est… » Elle mord dedans. Elle ferme les yeux.
+  en: Morra is sitting on the steps of the Gate, a whole loaf in her hands. She is looking at it the way one looks at a treasure. “In the Ashes, we eat ash. Literally. This is…” She bites into it. She closes her eyes.
+  es: Morra está sentada en los escalones de la Puerta, con un pan entero en las manos. Lo mira como se mira un tesoro. «En las Cenizas se come ceniza. Literalmente. Esto es…» Le da un mordisco. Cierra los ojos.
+  de: Morra sitzt auf den Stufen des Tors, einen ganzen Laib Brot in den Händen. Sie betrachtet ihn wie einen Schatz. „In der Asche isst man Asche. Wörtlich. Das hier ist …“ Sie beißt hinein. Sie schließt die Augen.
+  ja: 門の階段に座るモッラの手に、丸ごとのパン。宝物を見るような目で見つめている。「灰の地では灰を食べる。文字どおりにな。だが、これは……」かじりつき、目を閉じた。
 - fr: « Ne me regarde pas comme ça. Une démone a le droit d'aimer le pain. »
+  en: “Don't look at me like that. A demoness is allowed to like bread.”
+  es: «No me mires así. Una demonia tiene derecho a que le guste el pan.»
+  de: „Schau mich nicht so an. Eine Dämonin darf Brot mögen.“
+  ja: 「そんな目で見るな。魔族がパンを好きで何が悪い」
 - fr: S'asseoir à côté d'elle et partager le pain.
+  en: Sit down next to her and share the bread.
+  es: Sentarte a su lado y compartir el pan.
+  de: Dich neben sie setzen und das Brot teilen.
+  ja: 隣に座ってパンを分け合う。
 - fr: « Tu sais qu'il y a aussi des gâteaux, à Lysmont ? »
+  en: “You know there are cakes too, in Lysmont?”
+  es: «¿Sabes que en Lysmont también hay pasteles?»
+  de: „Weißt du, dass es in Lysmont auch Kuchen gibt?“
+  ja: 「リスモンにはケーキもあるって知ってる？」
 - fr: Elle se fige. « Des gâteaux. » Un silence. « Appelé, si tu me mens, je te coupe en deux. » Un autre silence. « … Quel genre de gâteaux ? »
+  en: She freezes. “Cakes.” A silence. “Summoned, if you're lying to me, I'll cut you in half.” Another silence. “…What kind of cakes?”
+  es: Se queda inmóvil. «Pasteles.» Un silencio. «Llamado, si me mientes, te parto en dos.» Otro silencio. «…¿Qué clase de pasteles?»
+  de: Sie erstarrt. „Kuchen.“ Stille. „Gerufener, wenn du mich anlügst, schneide ich dich entzwei.“ Wieder Stille. „… Was für Kuchen?“
+  ja: 動きが止まる。「ケーキ」沈黙。「召喚者、嘘だったら真っ二つにするぞ」また沈黙。「……どんなケーキだ？」
 - fr: Les gardes nains la regardent de travers. Elle leur fait un grand sourire plein de dents pointues. Ils regardent ailleurs. Elle rit.
+  en: The dwarven guards give her dirty looks. She gives them a big smile full of pointed teeth. They look away. She laughs.
+  es: Los guardias enanos la miran con recelo. Ella les dedica una gran sonrisa llena de dientes puntiagudos. Ellos miran hacia otro lado. Ella ríe.
+  de: Die Zwergenwachen sehen sie schief an. Sie schenkt ihnen ein breites Lächeln voller spitzer Zähne. Sie schauen weg. Sie lacht.
+  ja: ドワーフの門番がうさんくさそうに見る。モッラが尖った歯をむき出しにして笑いかけると、みな目をそらした。彼女は声を上げて笑う。
 - fr: Morra — Les chaînes d'obsidienne
+  en: Morra — The Obsidian Chains
+  es: Morra — Las cadenas de obsidiana
+  de: Morra — Die Obsidianketten
+  ja: モッラ — 黒曜石の鎖
 - fr: Morra pose un maillon de chaîne noire sur l'enclume de Durna. « Arraché à la chaîne de Lyss, le jour où je suis partie. Obsidienne des Cendres. Aucune lame ne la coupe. »
+  en: Morra lays a link of black chain on Durna's anvil. “Torn from Lyss's chain, the day I left. Obsidian from the Ashes. No blade can cut it.”
+  es: Morra deja un eslabón de cadena negra en el yunque de Durna. «Arrancado de la cadena de Lyss, el día que me fui. Obsidiana de las Cenizas. Ninguna hoja la corta.»
+  de: Morra legt ein schwarzes Kettenglied auf Durnas Amboss. „Aus Lyss' Kette gerissen, an dem Tag, als ich ging. Obsidian aus der Asche. Keine Klinge schneidet ihn.“
+  ja: モッラが黒い鎖の輪をひとつ、ドゥルナの金床に置く。「去る日に、リスの鎖から引きちぎった。灰の黒曜石だ。どんな刃でも切れない」
 - fr: Maîtresse Durna frappe le maillon. Son marteau rebondit. Elle frappe encore, plus fort. Rien. Elle siffle d'admiration. « Une matière qui résiste au feu de mille ans… Il faudrait une clé, pas une lame. Une clé de braise, forgée dans un feu plus vieux que les Cendres. »
+  en: Mistress Durna strikes the link. Her hammer bounces off. She strikes again, harder. Nothing. She whistles in admiration. “A material that resists a thousand-year fire… You'd need a key, not a blade. An ember key, forged in a fire older than the Ashes.”
+  es: La maestra Durna golpea el eslabón. Su martillo rebota. Golpea otra vez, más fuerte. Nada. Silba de admiración. «Un material que resiste al fuego de mil años… Haría falta una llave, no una hoja. Una llave de brasa, forjada en un fuego más viejo que las Cenizas.»
+  de: Meisterin Durna schlägt auf das Glied. Ihr Hammer prallt ab. Sie schlägt noch einmal, fester. Nichts. Sie pfeift anerkennend. „Ein Stoff, der dem tausendjährigen Feuer widersteht … Dafür braucht es einen Schlüssel, keine Klinge. Einen Glutschlüssel, geschmiedet in einem Feuer, das älter ist als die Asche.“
+  ja: ドゥルナ親方が輪を打つ。槌が跳ね返る。もう一度、もっと強く。びくともしない。感心して口笛を吹く。「千年の火に耐える素材とはね……要るのは刃じゃない、鍵だ。灰よりも古い火で鍛えた、熾火の鍵さ」
 - fr: « Le feu d'un dragon, par exemple. » Elle se gratte le menton. « Si votre dragonne veut bien souffler dans ma forge… »
+  en: “A dragon's fire, for example.” She scratches her chin. “If your dragoness would be so kind as to breathe into my forge…”
+  es: «El fuego de un dragón, por ejemplo.» Se rasca la barbilla. «Si vuestra dragona tuviera a bien soplar en mi forja…»
+  de: „Drachenfeuer zum Beispiel.“ Sie kratzt sich am Kinn. „Wenn eure Drachin so gut wäre, in meine Esse zu blasen …“
+  ja: 「たとえば、竜の火とかね」顎をかく。「あんたらの竜の姐さんが、うちの炉に息を吹いてくれりゃあ……」
 - fr: « Nous trouverons ce feu. Je te le promets, Morra. »
+  en: “We'll find that fire. I promise you, Morra.”
+  es: «Encontraremos ese fuego. Te lo prometo, Morra.»
+  de: „Wir finden dieses Feuer. Ich verspreche es dir, Morra.“
+  ja: 「その火を見つけよう。約束する、モッラ」
 - fr: Prendre la main de Morra, sans rien dire.
+  en: Take Morra's hand, without a word.
+  es: Tomar la mano de Morra, sin decir nada.
+  de: Wortlos Morras Hand nehmen.
+  ja: 黙ってモッラの手を取る。
 - fr: Morra reprend le maillon et le serre dans son poing. « Trois siècles que je sers le Souverain pour qu'elle vive. » Elle vous regarde. « C'est la première fois que quelqu'un me dit « nous ». »
+  en: Morra takes back the link and closes her fist around it. “Three centuries I've served the Sovereign so that she could live.” She looks at you. “It's the first time anyone has said ‘we’ to me.”
+  es: Morra recoge el eslabón y lo aprieta en el puño. «Llevo tres siglos sirviendo al Soberano para que ella viva.» Te mira. «Es la primera vez que alguien me habla de “nosotros”.»
+  de: Morra nimmt das Glied wieder an sich und schließt die Faust darum. „Seit drei Jahrhunderten diene ich dem Herrscher, damit sie lebt.“ Sie sieht dich an. „Zum ersten Mal sagt jemand ‚wir‘ zu mir.“
+  ja: モッラは輪を取り、拳に握りしめる。「あの子を生かすため、三百年、君主に仕えてきた」こちらを見る。「『一緒に』なんて言われたのは、初めてだ」
 - fr: Aveline — Le nom de mon père
+  en: Aveline — My Father's Name
+  es: Aveline — El nombre de mi padre
+  de: Aveline — Der Name meines Vaters
+  ja: アヴリーヌ — 父の名
 - fr: Aveline n'a pas touché à sa chope. Elle a l'estampage du Registre étalé devant elle, et la lettre de Valgrane qu'elle garde depuis Qarzim. « Les dates correspondent. Le jour de l'Appel secret, mon père tenait la porte nord de Valgrane. »
+  en: Aveline has not touched her tankard. The rubbing of the Register is spread out before her, next to the letter from Valgrane she has kept since Qarzim. “The dates match. On the day of the secret Calling, my father was holding the north gate of Valgrane.”
+  es: Aveline no ha tocado su jarra. Tiene ante ella el calco del Registro, desplegado, y la carta de Valgrane que guarda desde Qarzim. «Las fechas coinciden. El día de la Llamada secreta, mi padre defendía la puerta norte de Valgrane.»
+  de: Aveline hat ihren Humpen nicht angerührt. Vor ihr liegt der Abrieb des Registers ausgebreitet, daneben der Brief aus Valgrane, den sie seit Qarzim aufbewahrt. „Die Daten stimmen überein. Am Tag des geheimen Rufs hielt mein Vater das Nordtor von Valgrane.“
+  ja: アヴリーヌはジョッキに手もつけていない。目の前には記録の拓本と、カルジム以来持ち歩いているヴァルグランの手紙。「日付が一致する。秘密の召喚の日、父はヴァルグランの北門を守っていた」
 - fr: « Il a vu le cercle s'ouvrir. Il a vu les Cendres sortir. Il a fait évacuer la ville. Trois mille personnes. » Sa voix se brise. « Et l'Ordre l'a fait exécuter pour trahison, pour que personne ne sache ce qu'il avait vu. »
+  en: “He saw the circle open. He saw the Ashes come out. He had the city evacuated. Three thousand people.” Her voice breaks. “And the Order had him executed for treason, so that nobody would know what he had seen.”
+  es: «Vio abrirse el círculo. Vio salir a las Cenizas. Hizo evacuar la ciudad. Tres mil personas.» Se le quiebra la voz. «Y la Orden lo hizo ejecutar por traición, para que nadie supiera lo que había visto.»
+  de: „Er sah, wie sich der Kreis öffnete. Er sah die Asche herauskommen. Er ließ die Stadt räumen. Dreitausend Menschen.“ Ihre Stimme bricht. „Und der Orden ließ ihn wegen Verrats hinrichten, damit niemand erfährt, was er gesehen hat.“
+  ja: 「円が開くのを見たのだ。灰があふれ出すのも。そして街の者を逃がした。三千人を」声が震える。「教団は父を反逆者として処刑した。見たものを、誰にも知られぬように」
 - fr: « Ton père était un héros, Aveline. Nous le ferons savoir à tout le royaume. »
+  en: “Your father was a hero, Aveline. We'll make sure the whole kingdom knows.”
+  es: «Tu padre fue un héroe, Aveline. Haremos que lo sepa todo el reino.»
+  de: „Dein Vater war ein Held, Aveline. Wir sorgen dafür, dass das ganze Königreich es erfährt.“
+  ja: 「お父さんは英雄だ、アヴリーヌ。王国じゅうに知らせよう」
 - fr: La laisser pleurer contre votre épaule, sans rien dire.
+  en: Let her cry on your shoulder, without a word.
+  es: Dejarla llorar en tu hombro, sin decir nada.
+  de: Sie wortlos an deiner Schulter weinen lassen.
+  ja: 何も言わず、肩で泣かせてやる。
 - fr: Elle s'essuie les yeux, se redresse, redevient la capitaine. « Gauvain de Castelroc. Je veux entendre ce nom crié sur la place de Lysmont. Pas murmuré. » Elle serre votre main. « Merci de m'avoir suivie jusqu'ici. »
+  en: She wipes her eyes, straightens up, becomes the captain again. “Gauvain de Castelroc. I want to hear that name shouted in the square of Lysmont. Not whispered.” She squeezes your hand. “Thank you for following me this far.”
+  es: Se seca los ojos, se yergue, vuelve a ser la capitana. «Gauvain de Castelroc. Quiero oír ese nombre gritado en la plaza de Lysmont. No susurrado.» Te aprieta la mano. «Gracias por haberme seguido hasta aquí.»
+  de: Sie wischt sich die Augen, richtet sich auf und wird wieder zur Hauptfrau. „Gauvain de Castelroc. Diesen Namen will ich auf dem Platz von Lysmont gerufen hören. Nicht geflüstert.“ Sie drückt deine Hand. „Danke, dass du mir bis hierher gefolgt bist.“
+  ja: 涙をぬぐって背筋を伸ばし、隊長の顔に戻る。「ゴーヴァン・ド・カステルロック。リスモンの広場で、この名が叫ばれるのを聞きたい。ささやきではなく」手を強く握られる。「ここまでついて来てくれて、感謝する」
 - fr: Elianne — Ce que la Lumière cache
+  en: Elianne — What the Light Hides
+  es: Elianne — Lo que la Luz oculta
+  de: Elianne — Was das Licht verbirgt
+  ja: エリアンヌ — 光が隠すもの
 - fr: Elianne est restée seule dans la salle du trône, devant le feu de lave. Elle a posé son voile de l'Ordre sur ses genoux. « J'ai prié toute la nuit. Pour la première fois de ma vie, personne n'a répondu. »
+  en: Elianne has stayed alone in the throne room, before the lava fire. Her veil of the Order lies on her knees. “I prayed all night. For the first time in my life, nobody answered.”
+  es: Elianne se ha quedado sola en la sala del trono, ante el fuego de lava. Tiene el velo de la Orden sobre las rodillas. «He rezado toda la noche. Por primera vez en mi vida, nadie ha respondido.»
+  de: Elianne ist allein im Thronsaal geblieben, vor dem Lavafeuer. Ihr Ordensschleier liegt auf ihren Knien. „Ich habe die ganze Nacht gebetet. Zum ersten Mal in meinem Leben hat niemand geantwortet.“
+  ja: エリアンヌは玉座の間に一人残り、溶岩の火の前にいた。膝の上に教団の被り布。「一晩じゅう祈りました。生まれて初めて、誰も答えてくれませんでした」
 - fr: « J'ai été élevée par l'Ordre. J'ai vu votre Appel. J'ai chanté pendant qu'on vous arrachait à votre monde. » Elle lève les yeux vers vous. « Comment peux-tu encore me regarder ? »
+  en: “I was raised by the Order. I saw your Calling. I sang while you were being torn from your world.” She raises her eyes to you. “How can you still look at me?”
+  es: «Me crio la Orden. Vi vuestra Llamada. Canté mientras os arrancaban de vuestro mundo.» Levanta los ojos hacia ti. «¿Cómo puedes seguir mirándome?»
+  de: „Ich bin im Orden aufgewachsen. Ich habe euren Ruf gesehen. Ich habe gesungen, während man euch aus eurer Welt riss.“ Sie hebt die Augen zu dir. „Wie kannst du mich noch ansehen?“
+  ja: 「私は教団に育てられました。皆さまの召喚も見ていました。元の世界から引き離されるその間、歌っていたのです」目を上げる。「どうして、まだ私を見てくださるのですか？」
 - fr: « Tu ne savais pas. Et maintenant que tu sais, tu te bats pour la vérité. C'est ça qui compte. »
+  en: “You didn't know. And now that you do, you're fighting for the truth. That's what counts.”
+  es: «No lo sabías. Y ahora que lo sabes, luchas por la verdad. Eso es lo que cuenta.»
+  de: „Du wusstest es nicht. Und jetzt, da du es weißt, kämpfst du für die Wahrheit. Das zählt.“
+  ja: 「知らなかったんだ。そして知った今、真実のために戦っている。大事なのはそこだ」
 - fr: « La Lumière n'est pas l'Ordre, Elianne. Ta foi t'appartient. »
+  en: “The Light isn't the Order, Elianne. Your faith belongs to you.”
+  es: «La Luz no es la Orden, Elianne. Tu fe te pertenece.»
+  de: „Das Licht ist nicht der Orden, Elianne. Dein Glaube gehört dir.“
+  ja: 「光は教団のものじゃない、エリアンヌ。信仰は、自分だけのものだ」
 - fr: Elle vous regarde longtemps. Puis elle remet son voile, lentement, avec soin. « Tu as raison. Ce ne sont pas eux qui m'ont appris à soigner. C'est la Lumière. Ils n'ont pas le droit de me la prendre. »
+  en: She looks at you for a long time. Then she puts her veil back on, slowly, with care. “You are right. They are not the ones who taught me to heal. It was the Light. They have no right to take it from me.”
+  es: Te mira largo rato. Luego se vuelve a poner el velo, despacio, con cuidado. «Tienes razón. No fueron ellos quienes me enseñaron a curar. Fue la Luz. No tienen derecho a quitármela.»
+  de: Sie sieht dich lange an. Dann legt sie ihren Schleier wieder an, langsam und sorgfältig. „Du hast recht. Nicht sie haben mich das Heilen gelehrt. Es war das Licht. Sie haben kein Recht, es mir zu nehmen.“
+  ja: 長いことこちらを見つめ、それからゆっくりと丁寧に、被り布を着け直した。「そのとおりです。癒しを教えてくれたのは、あの人たちではありません。光です。それを奪う権利など、あの人たちにはない」
 - fr: « Il faudra choisir, bientôt. Dire la vérité, ou la garder. » Elle se lève. « Quand le moment viendra… je serai à côté de toi. Quoi que tu décides. Ou presque. »
+  en: “We will have to choose, soon. Tell the truth, or keep it.” She stands up. “When the time comes… I will be beside you. Whatever you decide. Or almost.”
+  es: «Pronto habrá que elegir. Decir la verdad, o guardarla.» Se levanta. «Cuando llegue el momento… estaré a tu lado. Decidas lo que decidas. O casi.»
+  de: „Bald müssen wir uns entscheiden. Die Wahrheit sagen oder sie für uns behalten.“ Sie steht auf. „Wenn es so weit ist … bin ich an deiner Seite. Was auch immer du beschließt. Oder fast.“
+  ja: 「もうすぐ選ばなければなりません。真実を語るか、胸にしまうか」立ち上がる。「その時が来たら……あなたの隣にいます。どんな決断でも。いえ、たいていの決断なら」
 - fr: Ilyssë — Là où le Voile est fin
+  en: Ilyssë — Where the Veil Is Thin
+  es: Ilyssë — Allí donde el Velo es fino
+  de: Ilyssë — Wo der Schleier dünn ist
+  ja: イリッセ — ヴェールの薄いところ
 - fr: "Ilyssë a installé ses instruments au sommet du Phare noyé : des lentilles, des fils d'argent, un astrolabe elfique. « La lumière verte, ici, ne vient pas de notre monde. Le Voile est si fin qu'on voit à travers. »"
+  en: "Ilyssë has set up her instruments at the top of the Drowned Lighthouse: lenses, silver threads, an elven astrolabe. “The green light here doesn't come from our world. The Veil is so thin that you can see through it.”"
+  es: "Ilyssë ha instalado sus instrumentos en lo alto del Faro ahogado: lentes, hilos de plata, un astrolabio élfico. «La luz verde, aquí, no viene de nuestro mundo. El Velo es tan fino que se ve a través.»"
+  de: "Ilyssë hat ihre Instrumente oben im Ertrunkenen Leuchtturm aufgebaut: Linsen, Silberfäden, ein elfisches Astrolabium. „Das grüne Licht hier kommt nicht aus unserer Welt. Der Schleier ist so dünn, dass man hindurchsieht.“"
+  ja: イリッセは沈んだ灯台の頂に観測道具を並べていた。レンズ、銀の糸、エルフの天球儀。「ここの緑の光は、この世界のものじゃない。ヴェールがあまりに薄くて、向こうが透けて見えるの」
 - fr: "Elle vous tend une lentille. De l'autre côté, flou, comme sous l'eau : des lumières jaunes alignées, des toits plats, un ciel orange. Une ville. Une ville de VOTRE monde."
+  en: "She hands you a lens. On the other side, blurred, as if underwater: rows of yellow lights, flat roofs, an orange sky. A city. A city from YOUR world."
+  es: "Te tiende una lente. Al otro lado, borroso, como bajo el agua: luces amarillas alineadas, tejados planos, un cielo naranja. Una ciudad. Una ciudad de TU mundo."
+  de: "Sie reicht dir eine Linse. Auf der anderen Seite, verschwommen wie unter Wasser: aufgereihte gelbe Lichter, flache Dächer, ein orangefarbener Himmel. Eine Stadt. Eine Stadt aus DEINER Welt."
+  ja: レンズを渡される。向こう側に、水の中のようにぼやけて、並んだ黄色い灯り、平らな屋根、橙色の空。街だ。元いた世界の、街だ。
 - fr: Regarder longtemps, sans un mot.
+  en: Look for a long time, without a word.
+  es: Mirar largo rato, sin una palabra.
+  de: Lange hinsehen, ohne ein Wort.
+  ja: 何も言わず、じっと見つめる。
 - fr: « On pourrait… rentrer, par là ? »
+  en: “Could we… go home, through there?”
+  es: «¿Se podría… volver, por ahí?»
+  de: „Könnte man … dort hindurch nach Hause?“
+  ja: 「ここから……帰れる？」
 - fr: Ilyssë ne répond pas tout de suite. « Peut-être. Un jour. Si on comprend comment le Voile se recoud… on comprendra aussi comment il s'ouvre proprement. » Elle détourne les yeux. « Tu voudrais partir ? »
+  en: Ilyssë does not answer at once. “Perhaps. One day. If we understand how the Veil is mended… we'll also understand how it opens cleanly.” She looks away. “Would you want to leave?”
+  es: Ilyssë no responde enseguida. «Quizá. Algún día. Si comprendemos cómo se recose el Velo… comprenderemos también cómo se abre limpiamente.» Aparta la mirada. «¿Querrías irte?»
+  de: Ilyssë antwortet nicht sofort. „Vielleicht. Eines Tages. Wenn wir verstehen, wie man den Schleier wieder zusammennäht … verstehen wir auch, wie man ihn sauber öffnet.“ Sie wendet den Blick ab. „Würdest du gehen wollen?“
+  ja: イリッセはすぐには答えない。「いつかは、ね。ヴェールの縫い方が分かれば……きれいに開く方法も分かるはず」目をそらす。「帰りたい？」
 - fr: Elle note tout dans son carnet, très vite, l'écriture qui penche. « Le Voile n'est pas déchiré au hasard. Il est déchiré le long des Appels, comme un tissu qu'on a trop percé au même endroit. » Elle relève la tête. « Ça veut dire qu'on peut le recoudre. Je ne sais pas encore comment. Mais on peut. »
+  en: She writes everything down in her notebook, very fast, her handwriting slanting. “The Veil isn't torn at random. It's torn along the Callings, like cloth pierced too often in the same place.” She raises her head. “That means it can be mended. I don't know how yet. But it can.”
+  es: Lo anota todo en su cuaderno, muy deprisa, con la letra inclinada. «El Velo no está desgarrado al azar. Está desgarrado a lo largo de las Llamadas, como una tela que se ha perforado demasiado en el mismo sitio.» Levanta la cabeza. «Eso quiere decir que se puede recoser. Aún no sé cómo. Pero se puede.»
+  de: Sie schreibt alles in ihr Heft, sehr schnell, mit schräger Schrift. „Der Schleier ist nicht zufällig gerissen. Er ist entlang der Rufe gerissen, wie ein Stoff, den man zu oft an derselben Stelle durchstochen hat.“ Sie hebt den Kopf. „Das heißt, man kann ihn wieder zusammennähen. Ich weiß noch nicht, wie. Aber man kann.“
+  ja: 傾いた字で、すべてを手帳に書きつけていく。「ヴェールはでたらめに裂けたわけじゃない。召喚に沿って裂けているの。同じ場所を何度も刺された布みたいに」顔を上げる。「つまり、縫い直せるってことよ。方法はまだ分からない。でも、できる」
 - fr: Kaya — Les terres des ancêtres
+  en: Kaya — The Lands of the Ancestors
+  es: Kaya — Las tierras de los antepasados
+  de: Kaya — Das Land der Ahnen
+  ja: カヤ — 祖先の地
 - fr: L'Ancienne Sorha déroule une peau tannée où sont dessinées les terres des Lunecroc, avant la Concorde. « Le Prévôt veut rouvrir les mines du canyon. Nos tombes sont dans ce canyon. »
+  en: Elder Sorha unrolls a tanned hide on which the Mooncrest lands are drawn, as they were before the Concord. “The Provost wants to reopen the canyon mines. Our graves are in that canyon.”
+  es: La Anciana Sorha desenrolla una piel curtida donde están dibujadas las tierras de los Colmillo de Luna, antes de la Concordia. «El Preboste quiere reabrir las minas del cañón. Nuestras tumbas están en ese cañón.»
+  de: Die Älteste Sorha entrollt eine gegerbte Haut, auf der das Land der Mondzahns gezeichnet ist, wie es vor der Konkordia war. „Der Vogt will die Minen in der Schlucht wieder öffnen. In dieser Schlucht liegen unsere Gräber.“
+  ja: 長老ソラが、なめし革を広げる。協和会が来る前の、ルヌクロ族の土地が描かれている。「長官が峡谷の鉱山をまた開くと言うておる。あの峡谷には、わしらの墓があるのじゃ」
 - fr: Kaya montre les crocs. « Ils ne toucheront pas aux tombes. » Elle se tourne vers vous. « J'ai écrit au Prévôt. Avec ton nom à côté du mien. Un héros d'Aubeclaire, ça compte, à Qarzim. »
+  en: Kaya bares her fangs. “They won't touch the graves.” She turns to you. “I wrote to the Provost. With your name next to mine. A hero of Aubeclaire counts for something, in Qarzim.”
+  es: Kaya enseña los colmillos. «No tocarán las tumbas.» Se vuelve hacia ti. «Le he escrito al Preboste. Con tu nombre junto al mío. Un héroe de Aubeclaire cuenta, en Qarzim.»
+  de: Kaya fletscht die Zähne. „Die Gräber rühren sie nicht an.“ Sie dreht sich zu dir um. „Ich habe dem Vogt geschrieben. Mit deinem Namen neben meinem. Ein Held aus Aubeclaire zählt etwas in Qarzim.“
+  ja: カヤが牙をむく。「墓には指一本触れさせない」こちらを向く。「長官に手紙を書いたんだ。あたしの名前の隣に、君の名前も添えて。カルジムじゃ、オーブクレールの英雄は重みがあるからね」
 - fr: « Mon nom est à toi. Utilise-le. »
+  en: “My name is yours. Use it.”
+  es: «Mi nombre es tuyo. Úsalo.»
+  de: „Mein Name gehört dir. Benutz ihn.“
+  ja: 「この名前、好きに使っていい」
 - fr: « Allons voir le Prévôt ensemble. Il comprendra mieux en face. »
+  en: “Let's go and see the Provost together. He'll understand better face to face.”
+  es: «Vamos a ver al Preboste los dos. Lo entenderá mejor cara a cara.»
+  de: „Gehen wir zusammen zum Vogt. Von Angesicht zu Angesicht versteht er es besser.“
+  ja: 「一緒に長官に会いに行こう。顔を合わせたほうが話が早い」
 - fr: "Une semaine plus tard, une lettre de Qarzim : le canyon des tombes est rendu aux Lunecroc. Kaya hurle à la lune toute la nuit, et toute la tribu avec elle."
+  en: "A week later, a letter from Qarzim: the canyon of the graves is returned to the Mooncrest. Kaya howls at the moon all night, and the whole tribe with her."
+  es: "Una semana después, una carta de Qarzim: el cañón de las tumbas se devuelve a los Colmillo de Luna. Kaya aúlla a la luna toda la noche, y toda la tribu con ella."
+  de: "Eine Woche später ein Brief aus Qarzim: Die Schlucht der Gräber geht an die Mondzahns zurück. Kaya heult die ganze Nacht den Mond an und der ganze Stamm mit ihr."
+  ja: 一週間後、カルジムから手紙が届く。墓の峡谷は、ルヌクロ族に返された。カヤは一晩じゅう月に吠え、部族みんなが声を合わせた。
 - fr: "Sorha vous pose une plume blanche dans les cheveux. « Les ancêtres connaissent ton nom, maintenant. » Kaya, à côté : « Plus qu'un rang. Le rang S. Et ils chanteront nos noms pour toujours. »"
+  en: "Sorha places a white feather in your hair. “The ancestors know your name now.” Kaya, beside her: “Just one more rank. Rank S. And they'll sing our names for ever.”"
+  es: "Sorha te pone una pluma blanca en el pelo. «Los antepasados conocen ahora tu nombre.» Kaya, al lado: «Solo un rango más. El rango S. Y cantarán nuestros nombres para siempre.»"
+  de: "Sorha steckt dir eine weiße Feder ins Haar. „Die Ahnen kennen jetzt deinen Namen.“ Kaya daneben: „Nur noch ein Rang. Rang S. Dann singen sie unsere Namen für immer.“"
+  ja: ソラが髪に白い羽根を挿してくれる。「祖霊も、もうおぬしの名を知っておる」隣でカヤが言う。「あとひとつ。Sランクになれば、祖霊があたしたちの名前をずっと歌ってくれる」
 - fr: Nadja — Les acheteurs de cristaux
+  en: Nadja — The Crystal Buyers
+  es: Nadja — Los compradores de cristales
+  de: Nadja — Die Kristallkäufer
+  ja: ナジャ — 結晶の買い手
 - fr: "Nadja vous entraîne derrière une pile de caisses, sur les quais. « Regarde les marques. » Des caisses de cristaux d'éther, tamponnées du sceau de la Concorde. Destination : « Mur d'Aube, poste 7 »."
+  en: "Nadja pulls you behind a stack of crates on the quays. “Look at the marks.” Crates of ether crystals, stamped with the seal of the Concord. Destination: “Dawnwall, post 7”."
+  es: "Nadja te arrastra detrás de una pila de cajas, en los muelles. «Mira las marcas.» Cajas de cristales de éter, con el sello de la Concordia. Destino: «Muro del Alba, puesto 7»."
+  de: "Nadja zieht dich am Kai hinter einen Kistenstapel. „Sieh dir die Zeichen an.“ Kisten mit Ätherkristallen, gestempelt mit dem Siegel der Konkordia. Ziel: „Morgenwall, Posten 7“."
+  ja: ナジャに引っぱられ、波止場の積み荷の陰へ。「この印を見て」協和会の印が押された、エーテルの結晶の箱。行き先は「暁の壁、第7哨所」。
 - fr: « Il n'y a pas de poste 7 sur le Mur. J'ai vérifié. » Elle sort son Grand Livre rouge. « Les cristaux passent le Mur. La Concorde vend des morceaux du Voile à la Légion. Et ça fait trente ans que ça dure. »
+  en: “There is no post 7 on the Wall. I checked.” She takes out her Red Great Ledger. “The crystals go through the Wall. The Concord is selling pieces of the Veil to the Legion. And it's been going on for thirty years.”
+  es: «No hay ningún puesto 7 en el Muro. Lo he comprobado.» Saca su Gran Libro rojo. «Los cristales cruzan el Muro. La Concordia vende trozos del Velo a la Legión. Y lleva así treinta años.»
+  de: „Es gibt keinen Posten 7 auf dem Wall. Ich habe es nachgeprüft.“ Sie holt ihr rotes Großes Buch hervor. „Die Kristalle gehen durch den Wall. Die Konkordia verkauft der Legion Stücke des Schleiers. Und das seit dreißig Jahren.“
+  ja: 「壁に第7哨所なんてないの。調べたわ」赤い大帳簿を取り出す。「結晶は壁を越えている。協和会はヴェールのかけらを軍団に売っているのよ。三十年も前からね」
 - fr: « Avec ça, tu peux faire tomber la Concorde, Nadja. »
+  en: “With that, you can bring down the Concord, Nadja.”
+  es: «Con esto puedes hacer caer a la Concordia, Nadja.»
+  de: „Damit kannst du die Konkordia zu Fall bringen, Nadja.“
+  ja: 「これがあれば協和会を倒せる、ナジャ」
 - fr: « Avec ça, tu peux racheter ta dette. Et la leur faire payer au centuple. »
+  en: “With that, you can buy back your debt. And make them pay for it a hundred times over.”
+  es: «Con esto puedes saldar tu deuda. Y hacérsela pagar cien veces.»
+  de: „Damit kannst du deine Schuld freikaufen. Und sie hundertfach dafür zahlen lassen.“
+  ja: 「これがあれば借金を帳消しにできる。百倍にして払わせることも」
 - fr: "Nadja sourit, du sourire qu'elle a quand elle négocie. « Je préfère ta version. » Puis, plus bas : « Mais je veux aussi qu'ils tombent. Ma famille, ils l'ont ruinée en souriant. »"
+  en: "Nadja smiles the smile she wears when she is negotiating. “I prefer your version.” Then, more quietly: “But I want them to fall too. They ruined my family with a smile.”"
+  es: "Nadja sonríe, con la sonrisa que tiene cuando negocia. «Prefiero tu versión.» Luego, más bajo: «Pero también quiero que caigan. A mi familia la arruinaron sonriendo.»"
+  de: "Nadja lächelt das Lächeln, das sie beim Verhandeln aufsetzt. „Deine Version gefällt mir besser.“ Dann, leiser: „Aber ich will auch, dass sie fallen. Meine Familie haben sie lächelnd ruiniert.“"
+  ja: ナジャが商談のときの笑みを浮かべる。「その案、気に入ったわ」それから声を落とす。「でも、潰れてもほしいの。あの人たち、笑いながら私の家族を破滅させたのよ」
 - fr: "Elle referme le Grand Livre rouge. « Il me faut une dernière preuve : un acheteur, côté Légion, pris la main dans le sac. Quand la guerre commencera, il y en aura. » Elle vous tapote la joue. « Associé. »"
+  en: "She closes the Red Great Ledger. “I need one last piece of evidence: a buyer, on the Legion's side, caught red-handed. When the war starts, there'll be some.” She pats your cheek. “Partner.”"
+  es: "Cierra el Gran Libro rojo. «Me falta una última prueba: un comprador, del lado de la Legión, con las manos en la masa. Cuando empiece la guerra, los habrá.» Te da una palmadita en la mejilla. «Socio.»"
+  de: "Sie klappt das rote Große Buch zu. „Ich brauche noch einen letzten Beweis: einen Käufer auf Seiten der Legion, auf frischer Tat ertappt. Wenn der Krieg beginnt, wird es welche geben.“ Sie tätschelt dir die Wange. „Partner.“"
+  ja: 赤い大帳簿を閉じる。「最後の証拠が要るの。軍団側の買い手を、現場で押さえること。戦が始まれば、きっと出てくるわ」頬を軽く叩かれる。「頼りにしてるわよ、相棒」
 - fr: Séraphine — L'homme à la cape bleue
+  en: Séraphine — The Man in the Blue Cape
+  es: Serafina — El hombre de la capa azul
+  de: Séraphine — Der Mann im blauen Umhang
+  ja: セラフィーヌ — 青いマントの男
 - fr: Séraphine a passé trois jours à faire boire tous les capitaines de Port-Vérane. Elle tient mieux le rhum qu'eux, ce qui l'étonne elle-même. « J'ai trouvé. L'anneau d'Aldric a été vendu ici, il y a quatre ans, par un démon qui payait en obsidienne. »
+  en: Séraphine has spent three days getting every captain in Port-Vérane drunk. She holds her rum better than they do, which surprises even her. “I've found it. Aldric's ring was sold here, four years ago, by a demon who paid in obsidian.”
+  es: Serafina lleva tres días haciendo beber a todos los capitanes de Port-Vérane. Aguanta el ron mejor que ellos, lo que la sorprende a ella misma. «Lo he encontrado. El anillo de Aldric se vendió aquí, hace cuatro años, y lo vendió un demonio que pagaba en obsidiana.»
+  de: Séraphine hat drei Tage lang alle Kapitäne von Port-Vérane abgefüllt. Sie verträgt den Rum besser als sie, was sie selbst erstaunt. „Ich hab's gefunden. Aldrics Ring wurde hier verkauft, vor vier Jahren, von einem Dämon, der mit Obsidian zahlte.“
+  ja: セラフィーヌは三日がかりで、ポール＝ヴェラーヌじゅうの船長に酒を飲ませてきた。誰よりもラムに強くて、自分でも驚いている。「見つけたわ。アルドリックの指輪は四年前、ここで売られていた。売ったのは、黒曜石で支払う魔族よ」
 - fr: "« Le démon a dit au marchand : « Mon maître n'en a plus besoin. Il a une nouvelle famille. » » Elle serre les poings. « Une nouvelle famille. Aldric est de l'autre côté du Mur. Avec eux. »"
+  en: "“The demon told the merchant: ‘My master no longer needs it. He has a new family.’” She clenches her fists. “A new family. Aldric is on the other side of the Wall. With them.”"
+  es: "«El demonio le dijo al mercader: “Mi amo ya no lo necesita. Tiene una nueva familia.”» Aprieta los puños. «Una nueva familia. Aldric está al otro lado del Muro. Con ellos.»"
+  de: "„Der Dämon sagte zum Händler: ‚Mein Herr braucht ihn nicht mehr. Er hat eine neue Familie.‘“ Sie ballt die Fäuste. „Eine neue Familie. Aldric ist auf der anderen Seite des Walls. Bei ihnen.“"
+  ja: 「その魔族は商人にこう言ったの。『主にはもう要らぬ。新しい家族ができた』って」拳を握りしめる。「新しい家族。アルドリックは壁の向こうにいる。あの連中と一緒に」
 - fr: « Prisonnier, peut-être. Pas forcément traître. »
+  en: “A prisoner, perhaps. Not necessarily a traitor.”
+  es: «Prisionero, quizá. No necesariamente traidor.»
+  de: „Vielleicht als Gefangener. Nicht unbedingt als Verräter.“
+  ja: 「捕虜かもしれない。裏切ったとは限らない」
 - fr: « Quoi qu'il soit devenu, tu n'es pas seule pour l'affronter. »
+  en: “Whatever he's become, you won't face him alone.”
+  es: «Sea lo que sea en lo que se haya convertido, no tendrás que enfrentarte a él sola.»
+  de: „Was auch immer aus ihm geworden ist, du musst ihm nicht allein gegenübertreten.“
+  ja: 「どうなっていたとしても、一人で向き合わせはしない」
 - fr: « L'armure noire. La cape bleue. » Elle ferme les yeux. « Quand la guerre commencera, je le chercherai sur le champ de bataille. Et s'il me lève une épée… » Elle ne finit pas. Elle n'a pas besoin.
+  en: “The black armour. The blue cape.” She closes her eyes. “When the war starts, I'll look for him on the battlefield. And if he raises a sword against me…” She does not finish. She does not need to.
+  es: «La armadura negra. La capa azul.» Cierra los ojos. «Cuando empiece la guerra, lo buscaré en el campo de batalla. Y si alza una espada contra mí…» No termina. No hace falta.
+  de: „Die schwarze Rüstung. Der blaue Umhang.“ Sie schließt die Augen. „Wenn der Krieg beginnt, suche ich ihn auf dem Schlachtfeld. Und wenn er das Schwert gegen mich erhebt …“ Sie spricht nicht zu Ende. Das muss sie nicht.
+  ja: 「黒い鎧。青いマント」目を閉じる。「戦が始まったら、戦場で兄を捜すわ。もし私に剣を向けてきたら……」その先は言わない。言うまでもなかった。

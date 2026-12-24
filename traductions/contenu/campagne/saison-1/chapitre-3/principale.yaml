@@ -1,104 +1,492 @@
 # Textes de content/campagne/saison-1/chapitre-3/principale.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Les domaines
+  en: The Domains
+  es: Los dominios
+  de: Die Ländereien
+  ja: 領地
 - fr: Germinal 1018. Six ans depuis l'Appel. À Lysmont, on vous salue dans la rue ; certains enfants jouent aux Appelés avec des épées de bois.
+  en: Germinal 1018. Six years since the Calling. In Lysmont, people greet you in the street; some children play at being Summoned with wooden swords.
+  es: Germinal de 1018. Seis años desde la Llamada. En Lysmont os saludan por la calle; algunos niños juegan a ser Llamados con espadas de madera.
+  de: Keimmond 1018. Sechs Jahre seit dem Ruf. In Lysmont grüßt man euch auf der Straße; manche Kinder spielen mit Holzschwertern Gerufene.
+  ja: 1018年芽吹月。召喚から六年。リスモンでは道で挨拶され、木の剣で召喚者ごっこをする子どももいる。
 - fr: Le roi Edmund vous reçoit debout, ce qui ne lui arrive jamais. « Qarzim. Le traité. Ma fille vivante. » Il hoche la tête. « La Couronne paie ses dettes. »
+  en: King Edmund receives you standing, which he never does. “Qarzim. The treaty. My daughter alive.” He nods. “The Crown pays its debts.”
+  es: El rey Edmundo os recibe de pie, cosa que nunca hace. «Qarzim. El tratado. Mi hija viva.» Asiente. «La Corona paga sus deudas.»
+  de: König Edmund empfängt euch stehend, was sonst nie vorkommt. „Qarzim. Der Vertrag. Meine Tochter am Leben.“ Er nickt. „Die Krone bezahlt ihre Schulden.“
+  ja: エドマンド王が立って迎えた。めったにないことだ。「カルジム。条約。そして、生きて戻った娘」うなずく。「王家は借りを返す」
 - fr: "« Chevaliers d'Aubeclaire : je vous donne des terres à la lisière de Sylvenoire. Un manoir, des fermes, des gens. Gardez-les bien : la frontière est fragile. »"
+  en: "“Knights of Aubeclaire: I give you lands on the edge of Sylvenoire. A manor, farms, people. Guard them well: the border is fragile.”"
+  es: "«Caballeros de Aubeclaire: os doy tierras en la linde de Sylvenoire. Una casa solariega, granjas, gente. Guardadlas bien: la frontera es frágil.»"
+  de: "„Ritter von Aubeclaire: Ich gebe euch Land am Rand von Sylvenoire. Ein Herrenhaus, Höfe, Menschen. Hütet sie gut: Die Grenze ist brüchig.“"
+  ja: 「オーブクレールの騎士たちよ。シルヴェノワールの際に土地を与える。館と、農場と、民だ。しかと守れ。国境はもろい」
 - fr: C'est Dame Rowena qui vous attend dans la salle du trône, un rouleau de parchemin à la main. « Le roi n'aime pas les héros libres. Mais il aime encore moins devoir quelque chose à la Guilde. »
+  en: It is Lady Rowena who awaits you in the throne room, a parchment scroll in her hand. “The king doesn't like free heroes. But he likes owing the Guild even less.”
+  es: Es Dama Rowena quien os espera en la sala del trono, con un rollo de pergamino en la mano. «Al rey no le gustan los héroes libres. Pero aún le gusta menos deberle algo al Gremio.»
+  de: Im Thronsaal erwartet euch Dame Rowena, eine Pergamentrolle in der Hand. „Der König mag keine freien Helden. Aber noch weniger mag er es, der Gilde etwas zu schulden.“
+  ja: 玉座の間で待っていたのは、羊皮紙の巻物を手にしたロウェナ夫人だった。「王は自由な英雄が嫌いでね。だが、ギルドに借りを作るのはもっと嫌いなのさ」
 - fr: « Alors la Guilde vous offre des terres qu'elle a reçues en paiement il y a cent ans, à la lisière de Sylvenoire. Un manoir en ruine. Des fermes. Des gens qui ont besoin d'être protégés. Considérez ça comme une prime. »
+  en: “So the Guild offers you lands it received in payment a hundred years ago, on the edge of Sylvenoire. A ruined manor. Farms. People who need protecting. Think of it as a bonus.”
+  es: «Así que el Gremio os ofrece unas tierras que recibió en pago hace cien años, en la linde de Sylvenoire. Una casa solariega en ruinas. Granjas. Gente que necesita protección. Consideradlo una prima.»
+  de: „Also schenkt euch die Gilde Land, das sie vor hundert Jahren als Bezahlung bekam, am Rand von Sylvenoire. Ein verfallenes Herrenhaus. Höfe. Leute, die Schutz brauchen. Betrachtet es als Prämie.“
+  ja: 「だからギルドが土地をやる。百年前に支払い代わりに受け取った、シルヴェノワールの際の土地さ。崩れた館。農場。守りの要る人々。まあ、報奨金だと思いな」
 - fr: Sœur Elianne s'avance, un voyage dans les yeux et un sac sur l'épaule. « L'Ordre m'envoie avec vous. Officiellement, pour lire la tablette des Ruines avec les elfes. »
+  en: Sister Elianne steps forward, a journey in her eyes and a bag on her shoulder. “The Order is sending me with you. Officially, to read the tablet from the Ruins with the elves.”
+  es: Sor Elianne se adelanta, con un viaje en los ojos y una bolsa al hombro. «La Orden me envía con vosotros. Oficialmente, para leer la tablilla de las Ruinas con los elfos.»
+  de: Schwester Elianne tritt vor, eine Reise in den Augen und eine Tasche über der Schulter. „Der Orden schickt mich mit euch. Offiziell, um mit den Elfen die Tafel aus den Ruinen zu lesen.“
+  ja: シスター・エリアンヌが進み出る。瞳には旅の決意、肩には鞄。「教団の命で同行いたします。表向きは、エルフの方々と遺跡の粘土板を読むために」
 - fr: "Plus bas, quand le roi s'éloigne : « Officieusement… j'ai trouvé des choses, dans les archives du Temple. Des choses qui m'empêchent de dormir. J'ai besoin de savoir. »"
+  en: "More quietly, once the king has moved away: “Unofficially… I have found things in the Temple archives. Things that keep me awake at night. I need to know.”"
+  es: "Más bajo, cuando el rey se aleja: «Extraoficialmente… he encontrado cosas en los archivos del Templo. Cosas que no me dejan dormir. Necesito saber.»"
+  de: "Leiser, als der König sich entfernt: „Inoffiziell … habe ich in den Archiven des Tempels Dinge gefunden. Dinge, die mich nicht schlafen lassen. Ich muss es wissen.“"
+  ja: 王が離れると、声を落とす。「本当は……神殿の文書庫で、見つけてしまったのです。眠れなくなるようなものを。どうしても、知りたいのです」
 - fr: « Bienvenue, Sœur Elianne. Nous chercherons la vérité ensemble. »
+  en: “Welcome, Sister Elianne. We'll look for the truth together.”
+  es: «Bienvenida, Sor Elianne. Buscaremos la verdad juntos.»
+  de: „Willkommen, Schwester Elianne. Wir suchen die Wahrheit gemeinsam.“
+  ja: 「ようこそ、シスター・エリアンヌ。一緒に真実を探しましょう」
 - fr: « L'Ordre nous espionne, maintenant ? »
+  en: “So the Order is spying on us now?”
+  es: «¿Ahora la Orden nos espía?»
+  de: „Spioniert uns der Orden jetzt aus?“
+  ja: 「教団は、今度はこちらを見張る気ですか？」
 - fr: Elle ne s'offense pas. « L'Ordre croit que je l'espionne pour lui. Moi, je crois que je l'espionne pour vous. » Un sourire triste. « Nous verrons bien qui a raison. »
+  en: She takes no offence. “The Order believes I am spying on you for them. I believe I am spying on them for you.” A sad smile. “We shall see who is right.”
+  es: No se ofende. «La Orden cree que os espío para ella. Yo creo que la espío a ella para vosotros.» Una sonrisa triste. «Ya veremos quién tiene razón.»
+  de: Sie ist nicht gekränkt. „Der Orden glaubt, ich spioniere euch für ihn aus. Ich glaube, ich spioniere ihn für euch aus.“ Ein trauriges Lächeln. „Wir werden sehen, wer recht hat.“
+  ja: 彼女は気を悪くしない。「教団は、私が皆さまを見張っているつもりでいます。私は、皆さまのために教団を見張っているつもりです」寂しげな微笑み。「どちらが正しいか、いずれ分かるでしょう」
 - fr: "Le sceau de vos terres est de cire verte, frappé d'une feuille et d'une épée. Sur la carte, votre domaine touche la lisière de Sylvenoire : la forêt des elfes, où personne n'entre sans invitation."
+  en: "The seal of your lands is of green wax, stamped with a leaf and a sword. On the map, your domain touches the edge of Sylvenoire: the forest of the elves, where nobody enters without an invitation."
+  es: "El sello de vuestras tierras es de cera verde, con una hoja y una espada. En el mapa, vuestro dominio toca la linde de Sylvenoire: el bosque de los elfos, donde nadie entra sin invitación."
+  de: "Das Siegel eures Landes ist aus grünem Wachs und zeigt ein Blatt und ein Schwert. Auf der Karte grenzt es an den Rand von Sylvenoire: den Wald der Elfen, den niemand ohne Einladung betritt."
+  ja: 領地の印は、葉と剣を押した緑の封蝋。地図では、シルヴェノワールの際に接している。招かれざる者は入れない、エルフの森だ。
 - fr: Séraphine pose un doigt sur la carte. « La tablette des Ruines, la fresque… tout mène à Sylvenoire. Et votre domaine en est la porte. » Elle sourit. « Le hasard fait bien les choses. Ou mon père. »
+  en: Séraphine puts a finger on the map. “The tablet from the Ruins, the fresco… everything leads to Sylvenoire. And your domain is the gateway to it.” She smiles. “Chance does things well. Or my father does.”
+  es: Serafina pone un dedo en el mapa. «La tablilla de las Ruinas, el fresco… todo lleva a Sylvenoire. Y vuestro dominio es la puerta.» Sonríe. «El azar hace bien las cosas. O mi padre.»
+  de: Séraphine legt einen Finger auf die Karte. „Die Tafel aus den Ruinen, das Fresko … alles führt nach Sylvenoire. Und euer Land ist das Tor dorthin.“ Sie lächelt. „Der Zufall meint es gut. Oder mein Vater.“
+  ja: セラフィーヌが地図に指を置く。「遺跡の粘土板、壁画……すべてがシルヴェノワールへ続いている。そして、あなたたちの領地がその入り口」微笑む。「偶然って、うまくできてるわね。それとも、父上がかしら」
 - fr: "Germinal 1018 : {groupe} reçoivent un domaine à la lisière de Sylvenoire. Sœur Elianne les accompagne."
+  en: "Germinal 1018: {groupe} receive a domain on the edge of Sylvenoire. Sister Elianne accompanies them."
+  es: "Germinal de 1018: {groupe} reciben un dominio en la linde de Sylvenoire. Sor Elianne va con el grupo."
+  de: "Keimmond 1018: {groupe} erhalten Ländereien am Rand von Sylvenoire. Schwester Elianne begleitet sie."
+  ja: 1018年芽吹月：{groupe}がシルヴェノワールの際に領地を授かる。シスター・エリアンヌが同行。
 - fr: La lisière de Sylvenoire
+  en: The Edge of Sylvenoire
+  es: La linde de Sylvenoire
+  de: Der Rand von Sylvenoire
+  ja: シルヴェノワールの際
 - fr: Les champs s'arrêtent net, comme coupés au couteau. Au-delà, des troncs larges comme des tours, une brume bleue, et un silence qui écoute.
+  en: The fields stop dead, as if cut with a knife. Beyond them, trunks as wide as towers, a blue mist, and a silence that listens.
+  es: Los campos se cortan en seco, como a cuchillo. Más allá, troncos anchos como torres, una bruma azul y un silencio que escucha.
+  de: Die Felder enden abrupt, wie mit dem Messer abgeschnitten. Dahinter Stämme, breit wie Türme, ein blauer Nebel und eine Stille, die lauscht.
+  ja: 畑は刃物で断ったようにぷつりと終わる。その先は、塔のように太い幹と、青い霧、そして耳を澄ます静寂。
 - fr: Une flèche se plante à vos pieds. Puis dix archers apparaissent dans les branches, comme sortis de l'écorce. « Humains. Faites demi-tour. Sylvenoire n'est pas à vous. »
+  en: An arrow lands at your feet. Then ten archers appear in the branches, as if they had stepped out of the bark. “Humans. Turn back. Sylvenoire is not yours.”
+  es: Una flecha se clava a vuestros pies. Luego aparecen diez arqueros en las ramas, como salidos de la corteza. «Humanos. Dad media vuelta. Sylvenoire no es vuestro.»
+  de: Ein Pfeil bohrt sich vor euren Füßen in den Boden. Dann erscheinen zehn Bogenschützen in den Ästen, als kämen sie aus der Rinde. „Menschen. Kehrt um. Sylvenoire gehört euch nicht.“
+  ja: 足元に矢が突き立つ。続いて、樹皮から抜け出たかのように、枝の上に十人の弓兵が現れた。「人間よ。引き返せ。シルヴェノワールはお前たちのものではない」
 - fr: Montrer la tablette (ou la copie de la fresque) des Ruines de Sel.
+  en: Show the tablet (or the copy of the fresco) from the Salt Ruins.
+  es: Mostrar la tablilla (o la copia del fresco) de las Ruinas de Sal.
+  de: Die Tafel (oder die Abschrift des Freskos) aus den Salzruinen zeigen.
+  ja: 塩の遺跡の粘土板（または壁画の写し）を見せる。
 - fr: "« Nous sommes les voisins : notre domaine touche votre forêt. » (Charisme, difficulté 23)"
+  en: "“We are your neighbours: our domain borders your forest.” (Charisma, difficulty 23)"
+  es: "«Somos los vecinos: nuestro dominio linda con vuestro bosque.» (Carisma, dificultad 23)"
+  de: "„Wir sind die Nachbarn: Unser Land grenzt an euren Wald.“ (Charisma, Schwierigkeit 23)"
+  ja: 「私たちは隣人です。領地がこの森に接しているのです」（魅力、難易度23）
 - fr: Attendre sans bouger, les mains ouvertes.
+  en: Wait without moving, hands open.
+  es: Esperar sin moverse, con las manos abiertas.
+  de: Reglos warten, mit offenen Händen.
+  ja: 手を開いて見せ、じっと待つ。
 - fr: Le capitaine descend d'une branche, lentement. Il regarde l'écriture elfique et pâlit. « Où avez-vous trouvé ça ? Ces mots… ce sont ceux des Anciens. »
+  en: The captain climbs down from a branch, slowly. He looks at the elven writing and turns pale. “Where did you find this? These words… they are those of the Ancients.”
+  es: El capitán baja de una rama, despacio. Mira la escritura élfica y palidece. «¿Dónde habéis encontrado esto? Estas palabras… son las de los Antiguos.»
+  de: Der Hauptmann steigt langsam von einem Ast herab. Er betrachtet die elfische Schrift und erbleicht. „Wo habt ihr das gefunden? Diese Worte … das sind die der Alten.“
+  ja: 隊長が枝からゆっくりと下りてくる。エルフの文字を見て、青ざめた。「どこでこれを？この言葉は……古の者たちのものだ」
 - fr: « Les voisins. » L'elfe pèse le mot. « Il y a cent ans, le seigneur de vos terres brûlait nos arbres pour se chauffer. » Il baisse son arc. « Prouvez que vous êtes différents. »
+  en: “Neighbours.” The elf weighs the word. “A hundred years ago, the lord of your lands burned our trees to keep warm.” He lowers his bow. “Prove that you are different.”
+  es: «Los vecinos.» El elfo sopesa la palabra. «Hace cien años, el señor de vuestras tierras quemaba nuestros árboles para calentarse.» Baja el arco. «Demostrad que sois diferentes.»
+  de: „Nachbarn.“ Der Elf wägt das Wort ab. „Vor hundert Jahren verbrannte der Herr eures Landes unsere Bäume, um sich zu wärmen.“ Er senkt den Bogen. „Beweist, dass ihr anders seid.“
+  ja: 「隣人、か」エルフがその言葉を吟味する。「百年前、その土地の領主は、暖を取るために我らの木を燃やした」弓を下ろす。「違うと証明してみせろ」
 - fr: "La brume s'épaissit d'un coup. Les archers se figent. Des yeux blancs s'allument entre les troncs : des loups translucides, qui ne font aucun bruit en marchant."
+  en: "The mist thickens all at once. The archers freeze. White eyes light up between the trunks: translucent wolves that make no sound as they walk."
+  es: "La bruma se espesa de golpe. Los arqueros se quedan inmóviles. Unos ojos blancos se encienden entre los troncos: lobos translúcidos que no hacen ruido al andar."
+  de: "Der Nebel verdichtet sich schlagartig. Die Schützen erstarren. Zwischen den Stämmen leuchten weiße Augen auf: durchscheinende Wölfe, die lautlos gehen."
+  ja: 突然、霧が濃くなった。弓兵たちが凍りつく。幹の間に白い目が灯る。足音ひとつ立てない、透きとおった狼だ。
 - fr: « Les loups de brume ! Ils ne sortent jamais à la lisière… » Il n'a pas le temps de finir.
+  en: “The mist wolves! They never come out to the edge…” He does not have time to finish.
+  es: «¡Los lobos de bruma! Nunca salen a la linde…» No le da tiempo a terminar.
+  de: „Die Nebelwölfe! Sie kommen nie an den Rand …“ Er kommt nicht dazu, den Satz zu beenden.
+  ja: 「霧の狼だ！森の際には決して出ないはずが……」言い終える暇はなかった。
 - fr: Les loups vous renversent. Puis une lumière violette explose au milieu de la meute, et les loups se dissipent comme de la fumée.
+  en: The wolves knock you down. Then a violet light explodes in the middle of the pack, and the wolves dissolve like smoke.
+  es: Los lobos os derriban. Entonces una luz violeta estalla en medio de la manada, y los lobos se disipan como el humo.
+  de: Die Wölfe werfen euch um. Dann explodiert mitten im Rudel ein violettes Licht, und die Wölfe lösen sich auf wie Rauch.
+  ja: 狼に押し倒される。そのとき群れの真ん中で紫の光がはじけ、狼たちは煙のように散った。
 - fr: Une elfe en robe de voyage couverte de taches d'encre sort de la brume, un livre ouvert dans une main, une baguette dans l'autre. « Les loups de brume gardent la forêt contre ce qui ne vient pas de ce monde. Ils vous ont pris pour des intrus. » Elle vous détaille. « Ils n'avaient pas tout à fait tort. »
+  en: An elf in ink-stained travelling robes steps out of the mist, an open book in one hand, a wand in the other. “The mist wolves guard the forest against what does not come from this world. They took you for intruders.” She looks you over. “They weren't entirely wrong.”
+  es: Una elfa con ropa de viaje llena de manchas de tinta sale de la bruma, un libro abierto en una mano, una varita en la otra. «Los lobos de bruma guardan el bosque de lo que no viene de este mundo. Os han tomado por intrusos.» Os examina. «No andaban del todo equivocados.»
+  de: Eine Elfe in einem Reisegewand voller Tintenflecke tritt aus dem Nebel, ein offenes Buch in der einen Hand, einen Zauberstab in der anderen. „Die Nebelwölfe bewachen den Wald vor dem, was nicht aus dieser Welt kommt. Sie hielten euch für Eindringlinge.“ Sie mustert euch. „Ganz unrecht hatten sie nicht.“
+  ja: インクの染みだらけの旅装のエルフが霧から現れる。片手に開いた本、片手に杖。「霧の狼は、この世界のものでない存在から森を守る。侵入者だと思われたのよ」じろじろと眺める。「まあ、まったくの間違いでもないけれど」
 - fr: « Ilyssë Vaëlnor. Tu es bannie. Tu n'as rien à faire ici. »
+  en: “Ilyssë Vaëlnor. You are banished. You have no business here.”
+  es: «Ilyssë Vaëlnor. Estás desterrada. No tienes nada que hacer aquí.»
+  de: „Ilyssë Vaëlnor. Du bist verbannt. Du hast hier nichts zu suchen.“
+  ja: 「イリッセ・ヴァエルノール。追放の身で、ここに何の用だ」
 - fr: « Je suis à la lisière, Vaelor. La lisière, c'est encore à personne. » Elle se tourne vers vous, les yeux brillants. « Des Appelés. Des vrais. Avec une tablette des Anciens. J'ai attendu ce jour pendant cinquante ans. »
+  en: “I'm at the edge, Vaelor. The edge still belongs to nobody.” She turns to you, eyes shining. “Summoned. Real ones. With a tablet of the Ancients. I have waited for this day for fifty years.”
+  es: «Estoy en la linde, Vaelor. La linde todavía no es de nadie.» Se vuelve hacia vosotros, con los ojos brillantes. «Llamados. De verdad. Con una tablilla de los Antiguos. Llevo cincuenta años esperando este día.»
+  de: „Ich stehe am Rand, Vaelor. Der Rand gehört noch immer niemandem.“ Sie wendet sich euch zu, mit leuchtenden Augen. „Gerufene. Echte. Mit einer Tafel der Alten. Auf diesen Tag warte ich seit fünfzig Jahren.“
+  ja: 「ここは森の際よ、ヴァエロル。際はまだ誰のものでもない」目を輝かせてこちらを向く。「召喚者。本物の。しかも古の者の粘土板を持って。この日を五十年待ったわ」
 - fr: « Vous pouvez la lire ? Venez avec nous. »
+  en: “Can you read it? Come with us.”
+  es: «¿Puedes leerla? Ven con nosotros.»
+  de: „Kannst du sie lesen? Komm mit uns.“
+  ja: 「読めるんですか？一緒に来てください」
 - fr: « Pourquoi vous a-t-on bannie ? »
+  en: “Why were you banished?”
+  es: «¿Por qué te desterraron?»
+  de: „Warum hat man dich verbannt?“
+  ja: 「なぜ追放されたんですか？」
 - fr: "« Pour avoir posé la seule question qui compte : pourquoi le ciel s'est-il déchiré ? » Elle referme son livre d'un coup sec. « La Reine préfère l'oubli. Moi, je préfère savoir. »"
+  en: "“For asking the only question that matters: why was the sky torn?” She snaps her book shut. “The Queen prefers to forget. I prefer to know.”"
+  es: "«Por hacer la única pregunta que importa: ¿por qué se desgarró el cielo?» Cierra el libro de golpe. «La Reina prefiere el olvido. Yo prefiero saber.»"
+  de: "„Weil ich die einzige Frage gestellt habe, die zählt: Warum ist der Himmel zerrissen?“ Sie klappt ihr Buch zu. „Die Königin zieht das Vergessen vor. Ich will es wissen.“"
+  ja: 「たったひとつの大事な問いを口にしたからよ。空はなぜ裂けたのか」本をぱたんと閉じる。「女王は忘れるほうを選ぶ。私は知るほうを選ぶ」
 - fr: Le capitaine soupire longuement. « La Reine voudra voir la tablette. Et vous. » Il désigne Ilyssë du menton. « Elle, elle reste dehors. »
+  en: The captain heaves a long sigh. “The Queen will want to see the tablet. And you.” He jerks his chin at Ilyssë. “She stays outside.”
+  es: El capitán suelta un largo suspiro. «La Reina querrá ver la tablilla. Y a vosotros.» Señala a Ilyssë con la barbilla. «Ella se queda fuera.»
+  de: Der Hauptmann seufzt lange. „Die Königin wird die Tafel sehen wollen. Und euch.“ Er deutet mit dem Kinn auf Ilyssë. „Die da bleibt draußen.“
+  ja: 隊長が長いため息をつく。「女王陛下は粘土板をご覧になりたいだろう。お前たちのこともな」顎でイリッセを示す。「この女は外だ」
 - fr: « Bien sûr. » Ilyssë sourit d'un air qui promet exactement le contraire.
+  en: “Of course.” Ilyssë smiles in a way that promises exactly the opposite.
+  es: «Por supuesto.» Ilyssë sonríe de un modo que promete exactamente lo contrario.
+  de: „Selbstverständlich.“ Ilyssës Lächeln verspricht genau das Gegenteil.
+  ja: 「もちろんよ」イリッセの微笑みは、まるきり逆を約束していた。
 - fr: "{groupe} entrent en Sylvenoire. Ilyssë Vaëlnor, mage elfe bannie, se joint à eux."
+  en: "{groupe} enter Sylvenoire. Ilyssë Vaëlnor, a banished elven mage, joins them."
+  es: "{groupe} entran en Sylvenoire. Se les une Ilyssë Vaëlnor, maga elfa desterrada."
+  de: "{groupe} betreten Sylvenoire. Ilyssë Vaëlnor, eine verbannte Elfenmagierin, schließt sich ihnen an."
+  ja: "{groupe}がシルヴェノワールに入る。追放されたエルフの魔術師、イリッセ・ヴァエルノールが加わる。"
 - fr: La Reine-Sève
   en: The Sap Queen
   es: La Reina Savia
   de: Die Saftkönigin
   ja: 樹液の女王
 - fr: Floréal 1019. Il a fallu près d'un an pour que la Reine accepte de vous recevoir. Les elfes ne sont jamais pressés.
+  en: Floreal 1019. It took nearly a year for the Queen to agree to receive you. Elves are never in a hurry.
+  es: Floreal de 1019. La Reina ha tardado casi un año en aceptar recibiros. Los elfos nunca tienen prisa.
+  de: Blütenmond 1019. Fast ein Jahr hat es gedauert, bis die Königin euch empfangen wollte. Elfen haben es nie eilig.
+  ja: 1019年花月。女王が謁見を許すまでに一年近くかかった。エルフは決して急がない。
 - fr: "La Cour est une salle vivante : des branches tressées pour murs, de la mousse pour tapis, et au fond, une femme si immobile qu'on la prendrait pour une statue."
+  en: "The Court is a living hall: woven branches for walls, moss for a carpet, and at the far end, a woman so still you would take her for a statue."
+  es: "La Corte es una sala viva: ramas trenzadas por paredes, musgo por alfombra y, al fondo, una mujer tan inmóvil que se la tomaría por una estatua."
+  de: "Der Hof ist ein lebendiger Saal: geflochtene Äste als Wände, Moos als Teppich und ganz hinten eine Frau, so reglos, dass man sie für eine Statue halten könnte."
+  ja: 宮廷は生きた広間だった。編まれた枝の壁、苔の絨毯。その奥に、彫像と見まがうほど動かない女性がいる。
 - fr: « Des Appelés. Dans ma Cour. » Sa voix est douce comme le vent dans les feuilles. « La dernière fois que j'ai vu un Appelé, il s'appelait Orvan, et il était venu me demander pardon pour ce que l'Ordre allait faire. C'était il y a six cents ans. »
+  en: “Summoned. In my Court.” Her voice is as soft as the wind in the leaves. “The last time I saw a Summoned, his name was Orvan, and he had come to ask my forgiveness for what the Order was going to do. That was six hundred years ago.”
+  es: «Llamados. En mi Corte.» Su voz es suave como el viento en las hojas. «La última vez que vi a un Llamado, se llamaba Orvan, y había venido a pedirme perdón por lo que la Orden iba a hacer. Fue hace seiscientos años.»
+  de: „Gerufene. An meinem Hof.“ Ihre Stimme ist sanft wie der Wind in den Blättern. „Der letzte Gerufene, den ich sah, hieß Orvan, und er war gekommen, um mich um Vergebung zu bitten für das, was der Orden tun würde. Das ist sechshundert Jahre her.“
+  ja: 「召喚者が、わが宮廷に」葉を渡る風のように柔らかな声。「最後に会った召喚者の名はオルヴァン。教団がこれからすることの許しを請いに来たのです。六百年前のことでした」
 - fr: Ilyssë, qui n'était évidemment pas restée dehors, s'étrangle derrière un pilier.
+  en: Ilyssë, who had obviously not stayed outside, chokes behind a pillar.
+  es: Ilyssë, que evidentemente no se había quedado fuera, se atraganta detrás de un pilar.
+  de: Ilyssë, die natürlich nicht draußen geblieben ist, verschluckt sich hinter einer Säule.
+  ja: 当然ながら外で待ってなどいなかったイリッセが、柱の陰でむせた。
 - fr: "La Reine tourne ses yeux couleur de mousse vers {nom}. « Toi, {pseudo}. Tu as du sang de la forêt. Dis-moi : faut-il réveiller ce qui dort ? »"
+  en: "The Queen turns her moss-coloured eyes to {nom}. “You, {pseudo}. You have the blood of the forest. Tell me: should we wake what sleeps?”"
+  es: "La Reina vuelve sus ojos color musgo hacia {nom}. «Tú, {pseudo}. Tienes sangre del bosque. Dime: ¿hay que despertar lo que duerme?»"
+  de: "Die Königin richtet ihre moosfarbenen Augen auf {nom}. „Du, {pseudo}. In dir fließt das Blut des Waldes. Sag mir: Soll man wecken, was schläft?“"
+  ja: 女王が苔色の瞳を{nom}に向ける。「そなた、{pseudo}。森の血を引く者よ。答えなさい。眠れるものを、起こすべきでしょうか」
 - fr: « Je suis elfe, ma Reine. Et je sais que l'oubli n'a jamais guéri personne. »
+  en: “I am an elf, my Queen. And I know that forgetting has never healed anyone.”
+  es: «Soy de sangre elfa, mi Reina. Y sé que el olvido nunca ha curado a nadie.»
+  de: „Ich bin vom Volk der Elfen, meine Königin. Und ich weiß, dass Vergessen noch niemanden geheilt hat.“
+  ja: 「私はエルフです、女王陛下。そして、忘れることで癒えた者などいないと知っています」
 - fr: « À moitié elfe, à moitié humaine. Je sais ce que c'est, de vivre entre deux mondes qui se taisent. »
+  en: “Half elf, half human. I know what it is to live between two worlds that keep silent.”
+  es: «Mi sangre es mitad elfa, mitad humana. Sé lo que es vivir entre dos mundos que callan.»
+  de: „Halb Elf, halb Mensch. Ich weiß, wie es ist, zwischen zwei Welten zu leben, die schweigen.“
+  ja: 「半分はエルフ、半分は人間。黙り込む二つの世界の間で生きることが、どういうものか知っています」
 - fr: « Ce qui dort est en train de se réveiller tout seul, au nord. Mieux vaut savoir pourquoi. »
+  en: “What sleeps is waking up on its own, in the north. Better to know why.”
+  es: «Lo que duerme se está despertando solo, en el norte. Más vale saber por qué.»
+  de: „Was schläft, wacht im Norden gerade von selbst auf. Besser, wir wissen, warum.“
+  ja: 「眠れるものは、北で勝手に目覚めかけています。理由を知っておくべきです」
 - fr: « Nous ne voulons pas réveiller. Nous voulons comprendre. »
+  en: “We don't want to wake it. We want to understand.”
+  es: «No queremos despertar nada. Queremos comprender.»
+  de: „Wir wollen nicht wecken. Wir wollen verstehen.“
+  ja: 「起こしたいのではありません。理解したいのです」
 - fr: « Avec tout le respect que je vous dois… on n'a pas le temps de dormir. »
+  en: “With all due respect… we don't have time to sleep.”
+  es: «Con todo el respeto que os debo… no tenemos tiempo para dormir.»
+  de: „Bei allem Respekt … zum Schlafen haben wir keine Zeit.“
+  ja: 「恐れながら……眠っている時間はありません」
 - fr: Un long silence. Les branches des murs bougent, comme si la salle respirait.
+  en: A long silence. The branches of the walls stir, as if the hall were breathing.
+  es: Un largo silencio. Las ramas de las paredes se mueven, como si la sala respirara.
+  de: Eine lange Stille. Die Äste der Wände bewegen sich, als würde der Saal atmen.
+  ja: 長い沈黙。広間が呼吸するように、壁の枝が揺れる。
 - fr: « Il y a mille ans, les dragons-rois régnaient. Mon peuple a voulu les vaincre. Nous avons ouvert le Voile pour y puiser une force qui n'était pas la nôtre. Le ciel s'est déchiré. Les dragons sont tombés… et le nord est devenu cendres. »
+  en: “A thousand years ago, the dragon kings reigned. My people wanted to defeat them. We opened the Veil to draw from it a power that was not ours. The sky was torn. The dragons fell… and the north turned to ashes.”
+  es: «Hace mil años reinaban los reyes dragón. Mi pueblo quiso vencerlos. Abrimos el Velo para extraer una fuerza que no era nuestra. El cielo se desgarró. Los dragones cayeron… y el norte se volvió cenizas.»
+  de: „Vor tausend Jahren herrschten die Drachenkönige. Mein Volk wollte sie besiegen. Wir öffneten den Schleier, um daraus eine Kraft zu schöpfen, die nicht unsere war. Der Himmel zerriss. Die Drachen fielen … und der Norden wurde zu Asche.“
+  ja: 「千年前、竜王たちが世を治めていました。わが民は彼らを倒そうとした。ヴェールを開き、己のものならぬ力を汲み上げたのです。空は裂け、竜は落ち……北は灰となりました」
 - fr: « Tout le reste est écrit dans la Bibliothèque des Racines. Fermée depuis mille ans. » Elle vous fixe. « Pourquoi devrais-je vous l'ouvrir ? »
+  en: “All the rest is written in the Library of Roots. Closed for a thousand years.” She stares at you. “Why should I open it to you?”
+  es: «Todo lo demás está escrito en la Biblioteca de las Raíces. Cerrada desde hace mil años.» Os mira fijamente. «¿Por qué debería abrírosla?»
+  de: „Alles andere steht in der Bibliothek der Wurzeln geschrieben. Seit tausend Jahren verschlossen.“ Sie sieht euch fest an. „Warum sollte ich sie euch öffnen?“
+  ja: 「残りはすべて、根の図書館に記されています。千年、閉ざされたままの」じっと見据える。「なぜ、そなたたちに開かねばならぬのです？」
 - fr: « Parce que la Légion arrive, et que vous ne la vaincrez pas en fermant les yeux. » (Charisme, difficulté 24)
+  en: “Because the Legion is coming, and you won't defeat it by closing your eyes.” (Charisma, difficulty 24)
+  es: «Porque la Legión se acerca, y no la venceréis cerrando los ojos.» (Carisma, dificultad 24)
+  de: „Weil die Legion kommt und Ihr sie nicht mit geschlossenen Augen besiegt.“ (Charisma, Schwierigkeit 24)
+  ja: 「軍団が来るからです。目を閉じていては勝てません」（魅力、難易度24）
 - fr: « Parce qu'Ilyssë a raison depuis cinquante ans. »
+  en: “Because Ilyssë has been right for fifty years.”
+  es: «Porque Ilyssë lleva cincuenta años teniendo razón.»
+  de: „Weil Ilyssë seit fünfzig Jahren recht hat.“
+  ja: 「イリッセは五十年前から正しかったからです」
 - fr: « Nous protégerons la forêt en échange. Notre domaine sera votre rempart. »
+  en: “We will protect the forest in return. Our domain will be your rampart.”
+  es: «A cambio protegeremos el bosque. Nuestro dominio será vuestra muralla.»
+  de: „Dafür beschützen wir den Wald. Unser Land wird Euer Schutzwall sein.“
+  ja: 「代わりに森を守ります。私たちの領地が盾になります」
 - fr: « Alors prouvez-le. » La Reine se lève, et ses cheveux-racines glissent sur le sol. « La Bibliothèque s'ouvre à l'été prochain, quand la sève monte. Si son Gardien vous laisse passer, c'est que la forêt vous accepte. »
+  en: “Then prove it.” The Queen rises, and her root-like hair slides across the floor. “The Library opens next summer, when the sap rises. If its Guardian lets you pass, then the forest accepts you.”
+  es: «Entonces demostradlo.» La Reina se levanta, y sus cabellos de raíz se deslizan por el suelo. «La Biblioteca se abre el próximo verano, cuando sube la savia. Si su Guardián os deja pasar, es que el bosque os acepta.»
+  de: „Dann beweist es.“ Die Königin erhebt sich, und ihr Wurzelhaar gleitet über den Boden. „Die Bibliothek öffnet sich im nächsten Sommer, wenn der Saft steigt. Lässt ihr Wächter euch durch, dann nimmt der Wald euch an.“
+  ja: 「ならば、証してみせなさい」女王が立ち上がり、根のような髪が床を滑る。「図書館は来年の夏、樹液の昇るころに開きます。守護者が通すなら、森がそなたたちを受け入れたということ」
 - fr: Pour la première fois, quelque chose qui ressemble à un sourire. « Soit. La Bibliothèque s'ouvre à l'été prochain, quand la sève monte. Son Gardien décidera du reste. »
+  en: For the first time, something resembling a smile. “So be it. The Library opens next summer, when the sap rises. Its Guardian will decide the rest.”
+  es: Por primera vez, algo que se parece a una sonrisa. «Sea. La Biblioteca se abre el próximo verano, cuando sube la savia. Su Guardián decidirá lo demás.»
+  de: Zum ersten Mal etwas, das einem Lächeln gleicht. „So sei es. Die Bibliothek öffnet sich im nächsten Sommer, wenn der Saft steigt. Über den Rest entscheidet ihr Wächter.“
+  ja: 初めて、微笑みに似たものが浮かぶ。「よろしい。図書館は来年の夏、樹液の昇るころに開きます。あとは守護者が決めるでしょう」
 - fr: Elle se tourne vers le pilier. « Et toi, Ilyssë Vaëlnor, tu peux sortir de derrière ce pilier. Tu les accompagneras. Ta peine est… suspendue. »
+  en: She turns to the pillar. “And you, Ilyssë Vaëlnor, may come out from behind that pillar. You will go with them. Your sentence is… suspended.”
+  es: Se vuelve hacia el pilar. «Y tú, Ilyssë Vaëlnor, puedes salir de detrás de ese pilar. Los acompañarás. Tu pena queda… suspendida.»
+  de: Sie wendet sich der Säule zu. „Und du, Ilyssë Vaëlnor, kannst hinter dieser Säule hervorkommen. Du wirst sie begleiten. Deine Strafe ist … ausgesetzt.“
+  ja: 女王が柱のほうを向く。「イリッセ・ヴァエルノール、その柱から出ておいでなさい。この者たちに同行するのです。そなたの刑は……猶予とします」
 - fr: En sortant, Elianne vous retient par la manche. « Elle a dit qu'Orvan était venu lui demander pardon pour ce que l'Ordre « allait faire ». Pas ce qu'il avait fait. Ce que l'Ordre allait faire. » Elle est pâle. « Le Premier Appelé… savait. »
+  en: On the way out, Elianne holds you back by the sleeve. “She said that Orvan had come to ask her forgiveness for what the Order ‘was going to do’. Not what it had done. What it was going to do.” She is pale. “The First Summoned… knew.”
+  es: Al salir, Elianne os retiene de la manga. «Ha dicho que Orvan vino a pedirle perdón por lo que la Orden “iba a hacer”. No por lo que había hecho. Por lo que iba a hacer.» Está pálida. «El Primer Llamado… lo sabía.»
+  de: Beim Hinausgehen hält Elianne euch am Ärmel zurück. „Sie sagte, Orvan habe sie um Vergebung gebeten für das, was der Orden ‚tun würde‘. Nicht für das, was er getan hatte. Für das, was er tun würde.“ Sie ist blass. „Der Erste Gerufene … wusste es.“
+  ja: 帰り際、エリアンヌに袖を引かれた。「オルヴァンは、教団が『これからすること』の許しを請いに来たと。したことではなく、これからすることの」顔が青い。「最初の召喚者は……知っていたのです」
 - fr: "Floréal 1019 : la Reine-Sève raconte la Déchirure et accepte d'ouvrir la Bibliothèque des Racines."
+  en: "Floreal 1019: the Sap Queen recounts the Rending and agrees to open the Library of Roots."
+  es: "Floreal de 1019: la Reina Savia relata el Desgarro y acepta abrir la Biblioteca de las Raíces."
+  de: "Blütenmond 1019: Die Saftkönigin erzählt vom Riss und willigt ein, die Bibliothek der Wurzeln zu öffnen."
+  ja: 1019年花月：樹液の女王が裂け目を語り、根の図書館を開くことを約束。
 - fr: La Bibliothèque des Racines
+  en: The Library of Roots
+  es: La Biblioteca de las Raíces
+  de: Die Bibliothek der Wurzeln
+  ja: 根の図書館
 - fr: Solaire 1020. La sève monte. Sous le plus vieil arbre du monde, une porte de racines s'ouvre pour la première fois depuis mille ans.
+  en: Solar 1020. The sap is rising. Beneath the oldest tree in the world, a door of roots opens for the first time in a thousand years.
+  es: Solar de 1020. La savia sube. Bajo el árbol más viejo del mundo, una puerta de raíces se abre por primera vez en mil años.
+  de: Sonnenmond 1020. Der Saft steigt. Unter dem ältesten Baum der Welt öffnet sich zum ersten Mal seit tausend Jahren ein Tor aus Wurzeln.
+  ja: 1020年陽月。樹液が昇る。世界で最も古い木の下で、根の扉が千年ぶりに開いた。
 - fr: Ilyssë a les mains qui tremblent. « Mille ans de savoir. Ne touchez à rien. Ne respirez pas trop fort. Et si vous devez vous battre… faites-le loin des étagères. »
+  en: Ilyssë's hands are shaking. “A thousand years of knowledge. Touch nothing. Don't breathe too hard. And if you must fight… do it away from the shelves.”
+  es: A Ilyssë le tiemblan las manos. «Mil años de saber. No toquéis nada. No respiréis muy fuerte. Y si tenéis que pelear… hacedlo lejos de los estantes.»
+  de: Ilyssës Hände zittern. „Tausend Jahre Wissen. Fasst nichts an. Atmet nicht zu heftig. Und wenn ihr kämpfen müsst … dann weit weg von den Regalen.“
+  ja: イリッセの手が震えている。「千年分の知識よ。何も触らないで。息も荒くしないで。どうしても戦うなら……本棚から離れてやって」
 - fr: Descendre dans la Bibliothèque.
+  en: Go down into the Library.
+  es: Bajar a la Biblioteca.
+  de: In die Bibliothek hinabsteigen.
+  ja: 図書館へ下りる。
 - fr: Le Gardien vous repousse une dernière fois vers l'escalier. Mais dans votre fuite, Ilyssë a eu le temps de recopier une page entière d'un livre tombé à terre.
+  en: The Guardian drives you back to the stairs one last time. But as you fled, Ilyssë had time to copy an entire page from a book that had fallen to the floor.
+  es: El Guardián os empuja una última vez hacia la escalera. Pero en vuestra huida, Ilyssë ha tenido tiempo de copiar una página entera de un libro caído al suelo.
+  de: Der Wächter drängt euch ein letztes Mal zur Treppe zurück. Doch auf der Flucht hatte Ilyssë Zeit, eine ganze Seite aus einem heruntergefallenen Buch abzuschreiben.
+  ja: 守護者はついに階段まで押し戻してきた。だが逃げる間に、イリッセは床に落ちた本から丸一ページを書き写していた。
 - fr: "Le Gardien des Racines s'est rendormi. Au fond de la salle, sur un pupitre de bois vivant, un livre énorme : le Codex de la Déchirure."
+  en: "The Guardian of Roots has gone back to sleep. At the end of the room, on a lectern of living wood, an enormous book: the Codex of the Rending."
+  es: "El Guardián de las Raíces ha vuelto a dormirse. Al fondo de la sala, en un atril de madera viva, un libro enorme: el Códice del Desgarro."
+  de: "Der Wächter der Wurzeln ist wieder eingeschlafen. Am Ende des Saals liegt auf einem Pult aus lebendem Holz ein gewaltiges Buch: der Kodex des Risses."
+  ja: 根の守護者は再び眠りについた。部屋の奥、生きた木の書見台に、巨大な本。裂け目の写本だ。
 - fr: "Ilyssë lit à voix haute, et sa voix se brise par moments. « « Nous avons ouvert le Voile pour vaincre les dragons. Le Voile n'est pas une porte : c'est une peau. Chaque passage la déchire un peu. Chaque déchirure laisse passer des Cendres. » »"
+  en: "Ilyssë reads aloud, and her voice breaks at times. “‘We opened the Veil to defeat the dragons. The Veil is not a door: it is a skin. Each passage tears it a little. Each tear lets Ashes through.’”"
+  es: "Ilyssë lee en voz alta, y a ratos se le quiebra la voz. «“Abrimos el Velo para vencer a los dragones. El Velo no es una puerta: es una piel. Cada paso la desgarra un poco. Cada desgarro deja pasar Cenizas.”»"
+  de: "Ilyssë liest laut vor, und manchmal bricht ihre Stimme. „‚Wir öffneten den Schleier, um die Drachen zu besiegen. Der Schleier ist keine Tür: Er ist eine Haut. Jeder Durchgang reißt sie ein wenig ein. Jeder Riss lässt Asche hindurch.‘“"
+  ja: イリッセが声に出して読む。時おり声が詰まる。「『我らは竜を倒すためヴェールを開いた。ヴェールは扉ではない。皮膚である。誰かが通るたび、わずかに裂ける。裂けるたび、灰が入り込む』」
 - fr: « « En l'an 430, des prêtres humains sont venus copier nos rituels. Nous les avons chassés. Trop tard. » » Elle lève les yeux. « L'Ordre. L'Appel vient de nous. C'est notre rituel, recopié par des voleurs. »
+  en: “‘In the year 430, human priests came to copy our rituals. We drove them out. Too late.’” She looks up. “The Order. The Calling comes from us. It is our ritual, copied by thieves.”
+  es: «“En el año 430, unos sacerdotes humanos vinieron a copiar nuestros rituales. Los expulsamos. Demasiado tarde.”» Levanta la vista. «La Orden. La Llamada viene de nosotros. Es nuestro ritual, copiado por ladrones.»
+  de: „‚Im Jahr 430 kamen Menschenpriester, um unsere Rituale abzuschreiben. Wir vertrieben sie. Zu spät.‘“ Sie blickt auf. „Der Orden. Der Ruf stammt von uns. Es ist unser Ritual, von Dieben abgeschrieben.“
+  ja: 「『430年、人間の神官が我らの儀式を写しに来た。追い払ったが、遅すぎた』」顔を上げる。「教団よ。召喚は私たちのもの。盗人が書き写した、エルフの儀式なの」
 - fr: Elianne s'assoit sur une marche, sans un mot. Elle serre son chapelet si fort que les perles craquent.
+  en: Elianne sits down on a step without a word. She grips her prayer beads so tightly that they crack.
+  es: Elianne se sienta en un escalón, sin decir palabra. Aprieta su rosario con tanta fuerza que las cuentas crujen.
+  de: Elianne setzt sich wortlos auf eine Stufe. Sie umklammert ihre Gebetskette so fest, dass die Perlen knacken.
+  ja: エリアンヌは無言で階段に座り込む。握りしめた数珠の玉が、きしんで音を立てた。
 - fr: « Il y a une dernière phrase, à moitié effacée. « Seul celui qui vient de l'autre côté peut recoudre ce qui a été déchiré. » » Elle vous regarde, tous, longuement. « Celui qui vient de l'autre côté. Vous. »
+  en: “There is one last sentence, half erased. ‘Only one who comes from the other side can mend what has been torn.’” She looks at you all, for a long time. “One who comes from the other side. You.”
+  es: «Hay una última frase, medio borrada. “Solo quien viene del otro lado puede recoser lo que fue desgarrado.”» Os mira a todos, largo rato. «Quien viene del otro lado. Vosotros.»
+  de: „Da ist noch ein letzter Satz, halb verwischt. ‚Nur wer von der anderen Seite kommt, kann wieder zusammennähen, was zerrissen wurde.‘“ Sie sieht euch alle lange an. „Wer von der anderen Seite kommt. Ihr.“
+  ja: 「最後に一文、半分消えているわ。『裂かれたものを縫い直せるのは、向こう側から来た者のみ』」一人ひとりを、長いこと見つめる。「向こう側から来た者。あなたたちよ」
 - fr: "Solaire 1020 : dans la Bibliothèque des Racines, {groupe} apprennent que l'Appel est un rituel elfe volé par l'Ordre, et que chaque passage déchire le Voile."
+  en: "Solar 1020: in the Library of Roots, {groupe} learn that the Calling is an elven ritual stolen by the Order, and that each passage tears the Veil."
+  es: "Solar de 1020: en la Biblioteca de las Raíces, {groupe} descubren que la Llamada es un ritual élfico robado por la Orden, y que cada paso desgarra el Velo."
+  de: "Sonnenmond 1020: In der Bibliothek der Wurzeln erfahren {groupe}, dass der Ruf ein vom Orden gestohlenes Elfenritual ist und dass jeder Durchgang den Schleier zerreißt."
+  ja: 1020年陽月：根の図書館で、{groupe}は召喚が教団に盗まれたエルフの儀式であり、誰かが通るたびヴェールが裂けると知る。
 - fr: La Nuitlongue
+  en: Longnight
+  es: La Nochelarga
+  de: Die Langnacht
+  ja: 長夜
 - fr: 30 Nuitlongue 1020. La nuit la plus longue de l'année. Dans la Clairière de la Déchirure, l'air tremble plus fort que jamais.
+  en: 30 Longnight 1020. The longest night of the year. In the Glade of the Rending, the air trembles harder than ever.
+  es: 30 de Nochelarga de 1020. La noche más larga del año. En el Claro del Desgarro, el aire tiembla con más fuerza que nunca.
+  de: 30. Langnacht 1020. Die längste Nacht des Jahres. Auf der Lichtung des Risses zittert die Luft stärker denn je.
+  ja: 1020年長夜月30日。一年で最も長い夜。裂け目の広場では、かつてないほど空気が震えている。
 - fr: « Ils arrivent par le nord ! » Le capitaine Vaelor court entre les arbres. « La Légion Cendrée. Des centaines. Ils veulent la Clairière. »
+  en: “They're coming from the north!” Captain Vaelor runs between the trees. “The Ashen Legion. Hundreds of them. They want the Glade.”
+  es: «¡Vienen por el norte!» El capitán Vaelor corre entre los árboles. «La Legión Cenicienta. Cientos de ellos. Quieren el Claro.»
+  de: „Sie kommen von Norden!“ Hauptmann Vaelor rennt zwischen den Bäumen heran. „Die Aschenlegion. Hunderte. Sie wollen die Lichtung.“
+  ja: 「北から来るぞ！」ヴァエロル隊長が木々の間を駆けてくる。「灰の軍団だ。数百はいる。狙いはこの広場だ」
 - fr: « Bien sûr qu'ils la veulent. » Ilyssë est livide. « C'est l'endroit où le Voile est le plus fin. Avec assez de cristaux d'éther, ils pourraient le déchirer… de l'intérieur. »
+  en: “Of course they want it.” Ilyssë is ashen. “It's the place where the Veil is thinnest. With enough ether crystals, they could tear it… from the inside.”
+  es: «Claro que lo quieren.» Ilyssë está lívida. «Es el lugar donde el Velo es más fino. Con suficientes cristales de éter, podrían desgarrarlo… desde dentro.»
+  de: „Natürlich wollen sie sie.“ Ilyssë ist kreidebleich. „Hier ist der Schleier am dünnsten. Mit genug Ätherkristallen könnten sie ihn zerreißen … von innen.“
+  ja: 「狙って当然よ」イリッセは蒼白だ。「ここはヴェールがいちばん薄い場所。エーテルの結晶が十分にあれば、裂くことができる……内側から」
 - fr: "Les soldats de la Légion reculent. Un passage s'ouvre dans leurs rangs. Une femme s'avance : cornes noires, cheveux couleur de braise, une épée-faux plus haute qu'elle."
+  en: "The Legion's soldiers fall back. A path opens in their ranks. A woman steps forward: black horns, ember-coloured hair, a scythe-sword taller than she is."
+  es: "Los soldados de la Legión retroceden. Se abre un pasillo en sus filas. Una mujer avanza: cuernos negros, cabello color de brasa, una espada-guadaña más alta que ella."
+  de: "Die Soldaten der Legion weichen zurück. In ihren Reihen öffnet sich eine Gasse. Eine Frau tritt vor: schwarze Hörner, glutrotes Haar, ein Sensenschwert, größer als sie selbst."
+  ja: 軍団の兵が下がり、隊列の間に道が開く。進み出たのは一人の女。黒い角、熾火色の髪、背丈より長い鎌剣。
 - fr: « Morwenna. Commandante de la Première Légion. Mais on m'appelle Morra. » Elle fait tourner sa faux. « Les Appelés. Le Souverain dit que vous êtes ses enfants. Moi, je dis que vous êtes ses chiens. Voyons qui a raison. »
+  en: “Morwenna. Commander of the First Legion. But people call me Morra.” She spins her scythe. “The Summoned. The Sovereign says you are his children. I say you are his dogs. Let's see who's right.”
+  es: «Morwenna. Comandante de la Primera Legión. Pero me llaman Morra.» Hace girar su guadaña. «Los Llamados. El Soberano dice que sois sus hijos. Yo digo que sois sus perros. A ver quién tiene razón.»
+  de: „Morwenna. Kommandantin der Ersten Legion. Aber man nennt mich Morra.“ Sie lässt ihre Sense kreisen. „Die Gerufenen. Der Herrscher sagt, ihr seid seine Kinder. Ich sage, ihr seid seine Hunde. Mal sehen, wer recht hat.“
+  ja: 「モルウェンナ。第一軍団の司令官。モッラでいい」鎌を回す。「召喚者か。君主はお前たちをわが子と呼ぶ。私に言わせれば、君主の犬だ。どちらが正しいか、試してみよう」
 - fr: Morra vous domine. Sa faux s'arrête sur votre gorge… puis elle la relève.
+  en: Morra has the better of you. Her scythe stops at your throat… then she lifts it away.
+  es: Morra os supera. Su guadaña se detiene en vuestra garganta… y luego la aparta.
+  de: Morra ist euch überlegen. Ihre Sense hält an eurer Kehle inne … dann hebt sie sie wieder.
+  ja: モッラの力が勝った。鎌が喉元で止まり……そして、離れた。
 - fr: « Pas cette nuit. » Elle siffle ; la Légion se retire. « Le Souverain veut que vous viviez. Je ne sais pas pourquoi. Ça m'agace. »
+  en: “Not tonight.” She whistles; the Legion withdraws. “The Sovereign wants you alive. I don't know why. It annoys me.”
+  es: «Esta noche no.» Silba; la Legión se retira. «El Soberano quiere que viváis. No sé por qué. Me fastidia.»
+  de: „Nicht heute Nacht.“ Sie pfeift; die Legion zieht ab. „Der Herrscher will, dass ihr lebt. Ich weiß nicht, warum. Es ärgert mich.“
+  ja: 「今夜はやめておく」口笛を吹くと、軍団が引いていく。「君主はお前たちを生かしておきたいらしい。理由は知らない。腹が立つ」
 - fr: Morra tombe à genoux. Une de ses cornes est brisée. Elle lève les yeux vers vous, et dans ces yeux, il n'y a pas de haine. Il y a… de la fatigue.
+  en: Morra falls to her knees. One of her horns is broken. She looks up at you, and in those eyes there is no hatred. There is… weariness.
+  es: Morra cae de rodillas. Uno de sus cuernos está roto. Levanta la vista hacia vosotros, y en esos ojos no hay odio. Hay… cansancio.
+  de: Morra fällt auf die Knie. Eines ihrer Hörner ist gebrochen. Sie blickt zu euch auf, und in diesen Augen liegt kein Hass. Da ist … Müdigkeit.
+  ja: モッラが膝をつく。角が一本折れている。見上げる目に憎しみはない。あるのは……疲れだった。
 - fr: « Allez-y. » Elle laisse tomber sa faux. « Finissez. Il me tuera de toute façon, pour avoir perdu. »
+  en: “Go on.” She drops her scythe. “Finish it. He'll kill me anyway, for losing.”
+  es: «Adelante.» Deja caer la guadaña. «Acabad. De todos modos me matará, por haber perdido.»
+  de: „Na los.“ Sie lässt ihre Sense fallen. „Bringt es zu Ende. Er tötet mich sowieso, weil ich verloren habe.“
+  ja: 「やれ」鎌を落とす。「終わりにしろ。どうせ負けた以上、あいつに殺される」
 - fr: L'achever. C'est une commandante de la Légion.
+  en: Finish her. She is a commander of the Legion.
+  es: Rematarla. Es una comandante de la Legión.
+  de: Sie töten. Sie ist eine Kommandantin der Legion.
+  ja: とどめを刺す。軍団の司令官だ。
 - fr: L'épargner. « Va-t'en. Et ne reviens pas. »
+  en: Spare her. “Go away. And don't come back.”
+  es: Perdonarle la vida. «Vete. Y no vuelvas.»
+  de: Sie verschonen. „Geh. Und komm nicht wieder.“
+  ja: 見逃す。「行け。二度と来るな」
 - fr: « Pourquoi te tuerait-il ? » (Esprit, difficulté 24)
+  en: “Why would he kill you?” (Spirit, difficulty 24)
+  es: «¿Por qué te mataría?» (Espíritu, dificultad 24)
+  de: „Warum sollte er dich töten?“ (Geist, Schwierigkeit 24)
+  ja: 「なぜ殺される？」（精神、難易度24）
 - fr: "Elle vous fixe longtemps. Puis, très bas : « Parce qu'il a ma sœur. Lyss. Elle a seize ans, enfin… l'équivalent. Il la garde dans la Citadelle. Tant que j'obéis, elle vit. »"
+  en: "She stares at you for a long time. Then, very quietly: “Because he has my sister. Lyss. She's sixteen, well… the equivalent. He keeps her in the Citadel. As long as I obey, she lives.”"
+  es: "Os mira largo rato. Luego, muy bajo: «Porque tiene a mi hermana. Lyss. Tiene dieciséis años, bueno… el equivalente. La retiene en la Ciudadela. Mientras yo obedezca, ella vive.»"
+  de: "Sie sieht euch lange an. Dann, ganz leise: „Weil er meine Schwester hat. Lyss. Sie ist sechzehn, na ja … umgerechnet. Er hält sie in der Zitadelle fest. Solange ich gehorche, lebt sie.“"
+  ja: 長いことこちらを見つめ、やがて、ごく小さな声で。「妹を握られている。リスだ。十六……まあ、人間で言えば。城塞に閉じ込められている。私が従う限り、あの子は生きていられる」
 - fr: « Si je rentre vaincue, il la punira. Si je ne rentre pas… » Elle rit, un rire cassé. « Je ne sais pas ce qu'il fera. »
+  en: “If I go back defeated, he'll punish her. If I don't go back…” She laughs, a broken laugh. “I don't know what he'll do.”
+  es: «Si vuelvo vencida, la castigará. Si no vuelvo…» Ríe, una risa rota. «No sé qué hará.»
+  de: „Kehre ich besiegt zurück, bestraft er sie. Kehre ich nicht zurück …“ Sie lacht, ein gebrochenes Lachen. „Ich weiß nicht, was er dann tut.“
+  ja: 「負けて帰れば、あの子が罰を受ける。帰らなければ……」壊れたような笑い。「何をされるか、見当もつかない」
 - fr: Elle détourne les yeux. « Ça ne te regarde pas, Appelé. »
+  en: She looks away. “That's none of your business, Summoned.”
+  es: Aparta la mirada. «Eso no te incumbe, Llamado.»
+  de: Sie wendet den Blick ab. „Das geht dich nichts an, Gerufener.“
+  ja: 目をそらす。「召喚者には関係ない」
 - fr: Morra se relève, ramasse sa faux. Elle hésite, comme si elle allait dire quelque chose. Puis elle disparaît dans la nuit, sans se retourner.
+  en: Morra gets to her feet and picks up her scythe. She hesitates, as if she were about to say something. Then she vanishes into the night without looking back.
+  es: Morra se levanta y recoge su guadaña. Duda, como si fuera a decir algo. Luego desaparece en la noche, sin volverse.
+  de: Morra steht auf und hebt ihre Sense auf. Sie zögert, als wollte sie etwas sagen. Dann verschwindet sie in der Nacht, ohne sich umzudrehen.
+  ja: モッラは立ち上がり、鎌を拾う。何か言いかけるようにためらい、やがて振り返らずに夜へ消えた。
 - fr: Elianne la regarde partir. « Elle n'avait pas les yeux d'un monstre. » Elle frissonne. « C'est presque pire. »
+  en: Elianne watches her go. “Those weren't a monster's eyes.” She shivers. “That's almost worse.”
+  es: Elianne la mira marcharse. «No tenía ojos de monstruo.» Se estremece. «Casi es peor.»
+  de: Elianne sieht ihr nach. „Das waren nicht die Augen eines Monsters.“ Sie erschauert. „Das ist fast noch schlimmer.“
+  ja: エリアンヌが後ろ姿を見送る。「怪物の目ではありませんでした」身震いする。「そのほうが、ずっとつらい」
 - fr: La lame tombe. La commandante de la Première Légion ne se relèvera plus. Autour de vous, les derniers soldats cendrés s'enfuient vers le nord.
+  en: The blade falls. The commander of the First Legion will not rise again. Around you, the last ashen soldiers flee to the north.
+  es: La hoja cae. La comandante de la Primera Legión no volverá a levantarse. A vuestro alrededor, los últimos soldados cenicientos huyen hacia el norte.
+  de: Die Klinge fällt. Die Kommandantin der Ersten Legion wird nicht mehr aufstehen. Um euch herum fliehen die letzten Aschensoldaten nach Norden.
+  ja: 刃が落ちる。第一軍団の司令官が立ち上がることは、もうない。まわりでは、灰の兵の生き残りが北へ逃げていく。
 - fr: Ilyssë ramasse la corne brisée, pensive. « Une démone qui n'a pas supplié. On en apprend tous les jours. »
+  en: Ilyssë picks up the broken horn, thoughtful. “A demoness who did not beg. You learn something new every day.”
+  es: Ilyssë recoge el cuerno roto, pensativa. «Una demonia que no suplicó. Todos los días se aprende algo.»
+  de: Ilyssë hebt nachdenklich das zerbrochene Horn auf. „Eine Dämonin, die nicht gefleht hat. Man lernt jeden Tag etwas dazu.“
+  ja: イリッセが折れた角を拾い、考え込む。「命乞いをしない魔族。毎日が発見ね」
 - fr: À l'aube, la Clairière est intacte. Le Voile tremble encore, mais il tient. Les elfes sortent des arbres, un par un, et vous regardent comme on regarde des gens qu'on ne connaissait pas.
+  en: At dawn, the Glade is intact. The Veil still trembles, but it holds. The elves come out of the trees, one by one, and look at you as one looks at people one did not know.
+  es: Al alba, el Claro está intacto. El Velo tiembla todavía, pero resiste. Los elfos salen de los árboles, uno a uno, y os miran como se mira a gente que no se conocía.
+  de: Im Morgengrauen ist die Lichtung unversehrt. Der Schleier zittert noch, aber er hält. Einer nach dem anderen treten die Elfen aus den Bäumen und sehen euch an wie Menschen, die sie bisher nicht kannten.
+  ja: 夜明け、広場は無事だった。ヴェールはまだ震えているが、持ちこたえている。エルフが一人、また一人と木々から現れ、初めて会う者を見るような目を向けてくる。
 - fr: "30 Nuitlongue 1020 : {groupe} défendent la Clairière de la Déchirure contre la Légion Cendrée et sa commandante, Morra."
+  en: "30 Longnight 1020: {groupe} defend the Glade of the Rending against the Ashen Legion and its commander, Morra."
+  es: "30 de Nochelarga de 1020: {groupe} defienden el Claro del Desgarro contra la Legión Cenicienta y su comandante, Morra."
+  de: "30. Langnacht 1020: {groupe} verteidigen die Lichtung des Risses gegen die Aschenlegion und ihre Kommandantin Morra."
+  ja: 1020年長夜月30日：{groupe}が灰の軍団と司令官モッラから裂け目の広場を守り抜く。
 - fr: Le verdict de la Reine
+  en: The Queen's Verdict
+  es: El veredicto de la Reina
+  de: Das Urteil der Königin
+  ja: 女王の裁定
 - fr: La Reine-Sève vous attend debout, ce qui, chez elle, vaut une ovation. « Vous avez défendu la Clairière. Mon peuple s'en souviendra pendant mille ans. C'est long, mille ans, pour un souvenir. »
+  en: The Sap Queen awaits you standing, which, from her, amounts to an ovation. “You defended the Glade. My people will remember it for a thousand years. A thousand years is a long time, for a memory.”
+  es: La Reina Savia os espera de pie, lo que en ella equivale a una ovación. «Habéis defendido el Claro. Mi pueblo lo recordará durante mil años. Mil años son muchos, para un recuerdo.»
+  de: Die Saftkönigin erwartet euch stehend, was bei ihr einer Ovation gleichkommt. „Ihr habt die Lichtung verteidigt. Mein Volk wird sich tausend Jahre daran erinnern. Tausend Jahre sind lang für eine Erinnerung.“
+  ja: 樹液の女王が立って待っていた。この方にとっては拍手喝采に等しい。「そなたたちは広場を守りました。わが民は千年、これを忘れぬでしょう。千年は長いものです、ひとつの記憶には」
 - fr: « Les elfes de Sylvenoire seront vos alliés quand viendra la guerre. Nos archers. Nos guérisseurs. Notre mémoire. »
+  en: “The elves of Sylvenoire will be your allies when war comes. Our archers. Our healers. Our memory.”
+  es: «Los elfos de Sylvenoire serán vuestros aliados cuando llegue la guerra. Nuestros arqueros. Nuestros sanadores. Nuestra memoria.»
+  de: „Die Elfen von Sylvenoire werden eure Verbündeten sein, wenn der Krieg kommt. Unsere Schützen. Unsere Heiler. Unser Gedächtnis.“
+  ja: 「戦が来れば、シルヴェノワールのエルフは味方となりましょう。弓兵も、癒し手も、そしてわれらの記憶も」
 - fr: « Ilyssë Vaëlnor. Ta peine est levée. Tu avais raison, et j'avais peur. Les reines aussi ont le droit d'avoir peur. »
+  en: “Ilyssë Vaëlnor. Your sentence is lifted. You were right, and I was afraid. Queens, too, have the right to be afraid.”
+  es: «Ilyssë Vaëlnor. Tu pena queda levantada. Tenías razón, y yo tenía miedo. Las reinas también tienen derecho a tener miedo.»
+  de: „Ilyssë Vaëlnor. Deine Strafe ist aufgehoben. Du hattest recht, und ich hatte Angst. Auch Königinnen dürfen Angst haben.“
+  ja: 「イリッセ・ヴァエルノール。そなたの刑を解きます。そなたは正しく、わたくしは恐れていた。女王とて、恐れることは許されましょう」
 - fr: Ilyssë ne dit rien. Pour une fois, elle n'a pas de réplique. Elle s'incline, très bas, et ses épaules tremblent.
+  en: Ilyssë says nothing. For once, she has no reply. She bows, very low, and her shoulders tremble.
+  es: Ilyssë no dice nada. Por una vez, no tiene réplica. Se inclina, muy bajo, y le tiemblan los hombros.
+  de: Ilyssë sagt nichts. Ausnahmsweise fehlt ihr die Antwort. Sie verneigt sich tief, und ihre Schultern beben.
+  ja: イリッセは何も言わない。珍しく、返す言葉がないのだ。深く頭を下げたその肩が、震えている。
 - fr: « Merci, ma Reine. Nous reviendrons. »
+  en: “Thank you, my Queen. We will return.”
+  es: «Gracias, mi Reina. Volveremos.»
+  de: „Danke, meine Königin. Wir kommen wieder.“
+  ja: 「感謝します、女王陛下。また戻ってきます」
 - fr: Ce soir-là, sur la plus haute branche d'Ithrael, Elianne regarde vers l'est, vers les Monts Grisfer, et plus loin, la mer. « Si chaque Appel déchire le Voile… alors les invocations doivent cesser. Il faut que quelqu'un le dise. » Elle se tourne vers vous. « Il faut des preuves. »
+  en: That evening, on the highest branch of Ithrael, Elianne looks east, towards the Greyiron Mountains and, further still, the sea. “If each Calling tears the Veil… then the summonings must stop. Somebody has to say so.” She turns to you. “We need proof.”
+  es: Esa noche, en la rama más alta de Ithrael, Elianne mira hacia el este, hacia los Montes Grisfer y, más lejos, el mar. «Si cada Llamada desgarra el Velo… entonces las invocaciones deben cesar. Alguien tiene que decirlo.» Se vuelve hacia vosotros. «Hacen falta pruebas.»
+  de: An diesem Abend blickt Elianne auf dem höchsten Ast von Ithrael nach Osten, zu den Grauerz-Bergen und weiter zum Meer. „Wenn jeder Ruf den Schleier zerreißt … dann müssen die Beschwörungen aufhören. Jemand muss es aussprechen.“ Sie wendet sich euch zu. „Wir brauchen Beweise.“
+  ja: その晩、イスレールのいちばん高い枝で、エリアンヌは東を見つめる。グリフェル山脈と、その先の海を。「召喚のたびにヴェールが裂けるのなら……もうやめなければなりません。誰かがそう言わなくては」こちらを向く。「証拠が要ります」
 - fr: Séraphine déplie une lettre qui vient d'arriver. « Les nains de Grisfer refusent toute alliance avec la Couronne. Et les dragons de l'Archipel… » Elle hésite. « On dit qu'une dragonne s'est réveillée. »
+  en: Séraphine unfolds a letter that has just arrived. “The dwarves of the Greyiron refuse any alliance with the Crown. And the dragons of the Archipelago…” She hesitates. “They say a dragoness has awakened.”
+  es: Serafina despliega una carta recién llegada. «Los enanos de Grisfer rechazan toda alianza con la Corona. Y los dragones del Archipiélago…» Duda. «Dicen que una dragona ha despertado.»
+  de: Séraphine faltet einen eben eingetroffenen Brief auf. „Die Zwerge des Grauerz lehnen jedes Bündnis mit der Krone ab. Und die Drachen des Archipels …“ Sie zögert. „Es heißt, eine Drachin sei erwacht.“
+  ja: 届いたばかりの手紙をセラフィーヌが広げる。「グリフェルのドワーフは、王家とのどんな同盟も拒むそうよ。それに群島の竜は……」言いよどむ。「雌竜が一頭、目を覚ましたって」
 - fr: La forêt se souvient. Désormais, vous aussi. Et la guerre approche à grands pas.
+  en: The forest remembers. Now, so do you. And war is approaching fast.
+  es: El bosque recuerda. Desde ahora, vosotros también. Y la guerra se acerca a grandes pasos.
+  de: Der Wald erinnert sich. Von nun an ihr auch. Und der Krieg rückt mit großen Schritten näher.
+  ja: 森は覚えている。今では、自分たちも。そして戦が、足早に近づいている。

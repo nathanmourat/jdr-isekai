@@ -1,48 +1,232 @@
 # Textes de content/campagne/saison-1/chapitre-3/secondaires.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: "Les lumières du bois : l'enfant perdue"
+  en: "The Lights in the Wood: The Lost Child"
+  es: "Las luces del bosque: la niña perdida"
+  de: "Die Lichter im Wald: Das verlorene Kind"
+  ja: 森の灯り：迷子
 - fr: Thaliel n'a plus de sourire. « Ma petite sœur, Lirëa. Elle a suivi les feux follets hier soir, vers le bois. Les gardes disent qu'on ne revient pas du Bois des Feux follets. »
+  en: Thaliel's smile is gone. “My little sister, Lirëa. She followed the will-o'-the-wisps last night, towards the wood. The guards say nobody comes back from Will-o'-the-Wisp Wood.”
+  es: Thaliel ya no sonríe. «Mi hermana pequeña, Lirëa. Anoche siguió a los fuegos fatuos hacia el bosque. Los guardias dicen que no se vuelve del Bosque de los Fuegos fatuos.»
+  de: Thaliel lächelt nicht mehr. „Meine kleine Schwester, Lirëa. Sie ist gestern Abend den Irrlichtern in den Wald gefolgt. Die Wachen sagen, aus dem Irrlichterwald kommt niemand zurück.“
+  ja: タリエルの顔から笑みが消えている。「妹のリレアが、昨日の晩、鬼火を追って森へ行ってしまったんです。鬼火の森から帰った者はいないと、衛兵は言います」
 - fr: « Nous la ramènerons. »
+  en: “We'll bring her back.”
+  es: «La traeremos de vuelta.»
+  de: „Wir bringen sie zurück.“
+  ja: 「連れて帰ります」
 - fr: "Les lumières du bois : dans le bois"
+  en: "The Lights in the Wood: Into the Wood"
+  es: "Las luces del bosque: en el bosque"
+  de: "Die Lichter im Wald: Im Wald"
+  ja: 森の灯り：森の中
 - fr: Des lumières bleues dansent entre les troncs. Elles vous appellent, doucement. Au loin, une petite voix chante.
+  en: Blue lights dance between the trunks. They call to you, softly. In the distance, a small voice is singing.
+  es: Unas luces azules bailan entre los troncos. Os llaman, dulcemente. A lo lejos canta una vocecita.
+  de: Blaue Lichter tanzen zwischen den Stämmen. Sie rufen euch, ganz sanft. In der Ferne singt ein Stimmchen.
+  ja: 青い灯りが幹の間で踊り、そっと手招きする。遠くで小さな歌声。
 - fr: Ignorer les lumières et suivre la voix. (Esprit, difficulté 24)
+  en: Ignore the lights and follow the voice. (Spirit, difficulty 24)
+  es: Ignorar las luces y seguir la voz. (Espíritu, dificultad 24)
+  de: Die Lichter ignorieren und der Stimme folgen. (Geist, Schwierigkeit 24)
+  ja: 灯りを無視して声を追う。（精神、難易度24）
 - fr: Disperser les feux follets.
+  en: Scatter the will-o'-the-wisps.
+  es: Dispersar los fuegos fatuos.
+  de: Die Irrlichter zerstreuen.
+  ja: 鬼火を散らす。
 - fr: Les lumières vous font tourner en rond. Puis elles s'impatientent… et attaquent.
+  en: The lights make you go round in circles. Then they grow impatient… and attack.
+  es: Las luces os hacen dar vueltas en redondo. Luego se impacientan… y atacan.
+  de: Die Lichter führen euch im Kreis herum. Dann werden sie ungeduldig … und greifen an.
+  ja: 灯りに惑わされ、同じ場所を回り続ける。やがて灯りはしびれを切らし……襲いかかってきた。
 - fr: Au pied d'un arbre, une petite elfe chante aux lumières, ravie. « Elles sont jolies ! Elles m'ont montré plein de choses ! » Elle n'a aucune idée du danger.
+  en: At the foot of a tree, a little elf girl is singing to the lights, delighted. “They're pretty! They showed me lots of things!” She has no idea of the danger.
+  es: Al pie de un árbol, una pequeña elfa canta a las luces, encantada. «¡Son bonitas! ¡Me han enseñado un montón de cosas!» No tiene ni idea del peligro.
+  de: Am Fuß eines Baums singt ein kleines Elfenmädchen begeistert den Lichtern vor. „Die sind so hübsch! Die haben mir ganz viel gezeigt!“ Von der Gefahr ahnt sie nichts.
+  ja: 木の根元で、小さなエルフの女の子が楽しそうに灯りへ歌いかけている。「きれいでしょ！いろんなものを見せてくれたの！」危険などまるで分かっていない。
 - fr: "Les lumières du bois : le retour"
+  en: "The Lights in the Wood: The Return"
+  es: "Las luces del bosque: el regreso"
+  de: "Die Lichter im Wald: Die Rückkehr"
+  ja: 森の灯り：帰還
 - fr: Thaliel serre sa sœur à l'étouffer. « Merci. Merci ! Vos hamacs sont gratuits, pour toujours. Et je vais vous chanter une chanson. Une longue. »
+  en: Thaliel hugs his sister hard enough to smother her. “Thank you. Thank you! Your hammocks are free, for ever. And I'm going to sing you a song. A long one.”
+  es: Thaliel abraza a su hermana hasta casi ahogarla. «Gracias. ¡Gracias! Vuestras hamacas son gratis, para siempre. Y os voy a cantar una canción. Una larga.»
+  de: Thaliel drückt seine Schwester, dass sie kaum Luft bekommt. „Danke. Danke! Eure Hängematten sind umsonst, für immer. Und ich singe euch ein Lied. Ein langes.“
+  ja: タリエルが妹を息もできないほど抱きしめる。「ありがとう。ありがとう！ハンモックは一生無料です。それから歌を贈らせてください。長いやつを」
 - fr: "Le Vieux-Chêne malade : la sève violette"
+  en: "The Sick Old Oak: The Violet Sap"
+  es: "El Viejo Roble enfermo: la savia violeta"
+  de: "Die kranke Alte Eiche: Der violette Saft"
+  ja: 病んだ老い樫：紫の樹液
 - fr: Mirwen montre un flacon de sève violette. « Le Vieux-Chêne. Il a trois mille ans. Sa sève devient comme ça depuis que des marchands humains ont enterré des caisses à ses pieds. Et les sylvains autour de lui deviennent fous. »
+  en: Mirwen shows you a flask of violet sap. “The Old Oak. It is three thousand years old. Its sap has been like this ever since human merchants buried crates at its feet. And the treants around it are going mad.”
+  es: Mirwen muestra un frasco de savia violeta. «El Viejo Roble. Tiene tres mil años. Su savia se pone así desde que unos mercaderes humanos enterraron cajas a sus pies. Y los silvanos que lo rodean se vuelven locos.»
+  de: Mirwen zeigt ein Fläschchen mit violettem Saft. „Die Alte Eiche. Sie ist dreitausend Jahre alt. Ihr Saft ist so, seit Menschenhändler zu ihren Füßen Kisten vergraben haben. Und die Baumgeister ringsum verlieren den Verstand.“
+  ja: ミルウェンが紫の樹液の小瓶を見せる。「老いた樫よ。樹齢三千年。人間の商人が根元に箱を埋めてから、樹液がこうなったの。まわりの樹人たちも、おかしくなってきている」
 - fr: « Des caisses… de cristaux d'éther ? Nous allons voir. »
+  en: “Crates… of ether crystals? We'll go and see.”
+  es: «¿Cajas… de cristales de éter? Vamos a ver.»
+  de: „Kisten … mit Ätherkristallen? Wir sehen nach.“
+  ja: 「箱……エーテルの結晶の？見てきます」
 - fr: "Le Vieux-Chêne malade : les racines"
+  en: "The Sick Old Oak: The Roots"
+  es: "El Viejo Roble enfermo: las raíces"
+  de: "Die kranke Alte Eiche: Die Wurzeln"
+  ja: 病んだ老い樫：根元
 - fr: Au pied du Vieux-Chêne, la terre est retournée. Des caisses marquées d'une rune violette dépassent du sol. Les cristaux qu'elles contiennent pulsent comme des cœurs malades.
+  en: At the foot of the Old Oak, the earth has been turned over. Crates marked with a violet rune stick out of the ground. The crystals inside them pulse like sick hearts.
+  es: Al pie del Viejo Roble, la tierra está removida. Unas cajas marcadas con una runa violeta asoman del suelo. Los cristales que contienen laten como corazones enfermos.
+  de: Am Fuß der Alten Eiche ist die Erde aufgewühlt. Kisten mit einer violetten Rune ragen aus dem Boden. Die Kristalle darin pulsieren wie kranke Herzen.
+  ja: 老いた樫の根元の土が掘り返されている。紫のルーンの印がついた箱が地面から突き出し、中の結晶が病んだ心臓のように脈打つ。
 - fr: Les sylvains corrompus se dressent autour de l'arbre. Ils ne vous laisseront pas approcher.
+  en: The corrupted treants rise up around the tree. They will not let you come near.
+  es: Los silvanos corruptos se alzan en torno al árbol. No os dejarán acercaros.
+  de: Die verderbten Baumgeister erheben sich rings um den Baum. Sie werden euch nicht heranlassen.
+  ja: 堕ちた樹人たちが木を囲んで立ち上がる。近づかせる気はないらしい。
 - fr: Vous arrachez les caisses une à une. La sève du Vieux-Chêne pâlit lentement, du violet au vert.
+  en: You pull the crates out one by one. The Old Oak's sap slowly pales, from violet to green.
+  es: Arrancáis las cajas una a una. La savia del Viejo Roble palidece despacio, del violeta al verde.
+  de: Ihr reißt die Kisten eine nach der anderen heraus. Der Saft der Alten Eiche verblasst langsam von Violett zu Grün.
+  ja: 箱をひとつずつ引き抜く。老いた樫の樹液が、紫から緑へとゆっくり澄んでいく。
 - fr: Détruire les cristaux sur place.
+  en: Destroy the crystals on the spot.
+  es: Destruir los cristales allí mismo.
+  de: Die Kristalle an Ort und Stelle zerstören.
+  ja: その場で結晶を壊す。
 - fr: Garder les cristaux comme preuve du trafic de la Concorde.
+  en: Keep the crystals as proof of the Concord's trafficking.
+  es: Guardar los cristales como prueba del tráfico de la Concordia.
+  de: Die Kristalle als Beweis für den Schmuggel der Konkordia behalten.
+  ja: 協和会の密売の証拠として結晶を取っておく。
 - fr: "Le Vieux-Chêne malade : le remède"
+  en: "The Sick Old Oak: The Remedy"
+  es: "El Viejo Roble enfermo: el remedio"
+  de: "Die kranke Alte Eiche: Das Heilmittel"
+  ja: 病んだ老い樫：治療薬
 - fr: Mirwen goûte une goutte de sève, ferme les yeux, et sourit. « Il guérira. Dans cent ans, il ne s'en souviendra plus. Nous, si. » Elle vous donne une petite graine dorée. « Plantez-la sur vos terres. »
+  en: Mirwen tastes a drop of sap, closes her eyes and smiles. “It will heal. In a hundred years, it will no longer remember. We will.” She gives you a small golden seed. “Plant it on your lands.”
+  es: Mirwen prueba una gota de savia, cierra los ojos y sonríe. «Sanará. Dentro de cien años ya no se acordará. Nosotros sí.» Os da una pequeña semilla dorada. «Plantadla en vuestras tierras.»
+  de: Mirwen kostet einen Tropfen Saft, schließt die Augen und lächelt. „Sie wird genesen. In hundert Jahren erinnert sie sich nicht mehr. Wir schon.“ Sie gibt euch einen kleinen goldenen Samen. „Pflanzt ihn auf eurem Land.“
+  ja: ミルウェンが樹液を一滴なめ、目を閉じて微笑む。「治るわ。百年もすれば、あの木は忘れてしまう。私たちは忘れないけれど」小さな金色の種をくれた。「あなたたちの土地に植えて」
 - fr: "La graine volée : les accusations"
+  en: "The Stolen Seed: Accusations"
+  es: "La semilla robada: las acusaciones"
+  de: "Der gestohlene Samen: Die Anschuldigungen"
+  ja: 盗まれた種：疑い
 - fr: Le capitaine Vaelor est de mauvaise humeur, ce qui ne change pas de d'habitude. « Les dryades disent qu'un elfe a volé leur graine sacrée. Les elfes disent que c'est un humain. Vous êtes des humains. Vous êtes donc suspects. Ou utiles. Choisissez. »
+  en: Captain Vaelor is in a bad mood, which makes a change from nothing. “The dryads say an elf stole their sacred seed. The elves say it was a human. You are humans. So you are suspects. Or useful. Choose.”
+  es: El capitán Vaelor está de mal humor, lo cual no es ninguna novedad. «Las dríades dicen que un elfo robó su semilla sagrada. Los elfos dicen que fue un humano. Vosotros sois humanos. Sois, pues, sospechosos. O útiles. Elegid.»
+  de: Hauptmann Vaelor hat schlechte Laune, also alles wie immer. „Die Dryaden sagen, ein Elf habe ihren heiligen Samen gestohlen. Die Elfen sagen, es war ein Mensch. Ihr seid Menschen. Ihr seid also verdächtig. Oder nützlich. Wählt.“
+  ja: ヴァエロル隊長は不機嫌だ。つまり、いつもどおり。「ドライアドは、エルフが聖なる種を盗んだと言う。エルフは人間の仕業だと言う。お前たちは人間だ。つまり容疑者だ。あるいは役に立つ者か。選べ」
 - fr: « Utiles. Nous trouverons le voleur. »
+  en: “Useful. We'll find the thief.”
+  es: «Útiles. Encontraremos al ladrón.»
+  de: „Nützlich. Wir finden den Dieb.“
+  ja: 「役に立つほうで。盗人を見つけます」
 - fr: "La graine volée : le Cercle des dryades"
+  en: "The Stolen Seed: The Circle of the Dryads"
+  es: "La semilla robada: el Círculo de las dríades"
+  de: "Der gestohlene Samen: Der Kreis der Dryaden"
+  ja: 盗まれた種：ドライアドの輪
 - fr: Les sept arbres du Cercle murmurent. Une dryade sort d'une écorce, furieuse, des feuilles plein les cheveux. « La graine de l'Arbre-Premier ! Volée ! Par quelqu'un qui sentait la boue et le champignon ! »
+  en: The seven trees of the Circle murmur. A dryad steps out of the bark, furious, her hair full of leaves. “The seed of the First Tree! Stolen! By someone who smelled of mud and mushrooms!”
+  es: Los siete árboles del Círculo murmuran. Una dríade sale de una corteza, furiosa, con el pelo lleno de hojas. «¡La semilla del Primer Árbol! ¡Robada! ¡Por alguien que olía a barro y a setas!»
+  de: Die sieben Bäume des Kreises murmeln. Eine Dryade tritt wütend aus der Rinde, das Haar voller Blätter. „Der Samen des Ersten Baums! Gestohlen! Von jemandem, der nach Schlamm und Pilzen roch!“
+  ja: 輪の七本の木がざわめく。樹皮から、髪を葉だらけにしたドライアドが怒り狂って出てきた。「最初の木の種よ！盗まれたの！泥とキノコの匂いのするやつに！」
 - fr: « La boue et le champignon… le Marais de brume. »
+  en: “Mud and mushrooms… the Misty Marsh.”
+  es: «Barro y setas… la Marisma de bruma.»
+  de: „Schlamm und Pilze … der Nebelsumpf.“
+  ja: 「泥とキノコ……霧の沼だ」
 - fr: "La graine volée : le voleur"
+  en: "The Stolen Seed: The Thief"
+  es: "La semilla robada: el ladrón"
+  de: "Der gestohlene Samen: Der Dieb"
+  ja: 盗まれた種：盗人
 - fr: Au milieu du marais, des champignons géants entourent un petit tas de terre. Dessus, la graine sacrée brille doucement. Les champignons l'ont « volée » pour la faire pousser chez eux.
+  en: In the middle of the marsh, giant mushrooms surround a small mound of earth. On top, the sacred seed glows softly. The mushrooms “stole” it so that it would grow among them.
+  es: En medio de la marisma, unas setas gigantes rodean un montoncito de tierra. Encima, la semilla sagrada brilla suavemente. Las setas la «robaron» para que creciera entre ellas.
+  de: Mitten im Sumpf umringen Riesenpilze ein Häufchen Erde. Darauf leuchtet sanft der heilige Samen. Die Pilze haben ihn „gestohlen“, damit er bei ihnen wächst.
+  ja: 沼の真ん中で、巨大キノコが小さな土の山を囲んでいる。その上で聖なる種がやさしく光る。キノコたちは、自分たちのもとで育てたくて「盗んだ」のだ。
 - fr: Vous rapportez la graine au Cercle. Les dryades chantent ; Vaelor, lui, ne dit rien. Mais le soir même, il vous laisse passer la Porte des Racines sans vous fouiller. Chez lui, c'est presque une accolade.
+  en: You bring the seed back to the Circle. The dryads sing; Vaelor says nothing. But that very evening, he lets you through the Gate of Roots without searching you. From him, that is almost a hug.
+  es: Devolvéis la semilla al Círculo. Las dríades cantan; Vaelor no dice nada. Pero esa misma noche os deja pasar la Puerta de las Raíces sin registraros. En él, es casi un abrazo.
+  de: Ihr bringt den Samen zum Kreis zurück. Die Dryaden singen; Vaelor sagt nichts. Aber noch am selben Abend lässt er euch ohne Durchsuchung durch das Tor der Wurzeln. Bei ihm ist das fast eine Umarmung.
+  ja: 種を輪に返す。ドライアドは歌い、ヴァエロルは何も言わない。だがその晩、身体検査なしで根の門を通してくれた。あの男にしては、ほとんど抱擁だ。
 - fr: "Les gens du domaine : l'arrivée"
+  en: "The People of the Domain: Arrival"
+  es: "La gente del dominio: la llegada"
+  de: "Die Leute der Ländereien: Die Ankunft"
+  ja: 領地の人々：到着
 - fr: "Votre domaine : un manoir au toit à moitié effondré, cinq fermes, un moulin qui ne tourne plus, et une centaine de personnes qui vous regardent arriver en se demandant si vous serez pires que le précédent seigneur."
+  en: "Your domain: a manor with its roof half fallen in, five farms, a mill that no longer turns, and about a hundred people watching you arrive and wondering whether you will be worse than the last lord."
+  es: "Vuestro dominio: una casa solariega con el tejado medio hundido, cinco granjas, un molino que ya no gira y un centenar de personas que os miran llegar preguntándose si seréis peores que el señor anterior."
+  de: "Eure Ländereien: ein Herrenhaus mit halb eingestürztem Dach, fünf Höfe, eine Mühle, die sich nicht mehr dreht, und rund hundert Menschen, die euch ankommen sehen und sich fragen, ob ihr schlimmer sein werdet als der vorige Herr."
+  ja: 自分たちの領地。屋根の半ば落ちた館、五つの農場、回らなくなった風車。そして百人ほどの民が、前の領主よりひどいのではと案じながら到着を見守っている。
 - fr: Un vieil homme s'avance, chapeau à la main. « Maître Aubin, intendant. Trois fermes ont été pillées ce mois-ci. Des hommes en armure noire, venus de la forêt. Les gens ont peur, mes seigneurs. »
+  en: An old man steps forward, hat in hand. “Master Aubin, steward. Three farms have been plundered this month. Men in black armour, out of the forest. The people are afraid, my lords.”
+  es: Un anciano se adelanta, sombrero en mano. «Maestro Aubin, intendente. Este mes han saqueado tres granjas. Hombres con armadura negra, venidos del bosque. La gente tiene miedo, mis señores.»
+  de: Ein alter Mann tritt vor, den Hut in der Hand. „Meister Aubin, Verwalter. Drei Höfe wurden diesen Monat geplündert. Männer in schwarzer Rüstung, aus dem Wald. Die Leute haben Angst, edle Herrschaften.“
+  ja: 帽子を手に、老人が進み出る。「管理人のオーバンと申します。今月、三つの農場が襲われました。森から来た黒い鎧の男たちです。皆おびえております、領主様」
 - fr: « Plus maintenant. Où sont-ils ? »
+  en: “Not any more. Where are they?”
+  es: «Ya no. ¿Dónde están?»
+  de: „Jetzt nicht mehr. Wo sind sie?“
+  ja: 「もう大丈夫。そいつらはどこに？」
 - fr: « Les gardes forestiers ont vu un camp, au sud-ouest de la forêt. » Il hésite. « Revenez vivants. Le dernier seigneur n'est pas revenu. »
+  en: “The foresters saw a camp, in the south-west of the forest.” He hesitates. “Come back alive. The last lord did not.”
+  es: «Los guardabosques vieron un campamento, al suroeste del bosque.» Duda. «Volved vivos. El último señor no volvió.»
+  de: „Die Förster haben ein Lager gesehen, im Südwesten des Waldes.“ Er zögert. „Kommt lebend zurück. Der letzte Herr kam nicht zurück.“
+  ja: 「森番が、森の南西で野営地を見ております」口ごもる。「どうか生きてお戻りを。前の領主様は、お戻りになりませんでした」
 - fr: "Les gens du domaine : le camp avancé"
+  en: "The People of the Domain: The Forward Camp"
+  es: "La gente del dominio: el campamento avanzado"
+  de: "Die Leute der Ländereien: Das vorgeschobene Lager"
+  ja: 領地の人々：前哨陣地
 - fr: "Sous les fougères, des tentes noires. Des soldats de la Légion, et des diablotins qui rient en comptant des sacs de grain volé : votre grain."
+  en: "Beneath the ferns, black tents. Soldiers of the Legion, and imps laughing as they count sacks of stolen grain: your grain."
+  es: "Bajo los helechos, tiendas negras. Soldados de la Legión, y diablillos que ríen mientras cuentan sacos de grano robado: vuestro grano."
+  de: "Unter den Farnen schwarze Zelte. Soldaten der Legion und Teufelchen, die lachend Säcke mit gestohlenem Korn zählen: eurem Korn."
+  ja: 羊歯の下に黒い天幕。軍団の兵と、盗んだ穀物の袋を笑いながら数える小悪魔。数えているのは、こちらの穀物だ。
 - fr: Le camp est vide. Vous rapportez le grain, et des armes noires que les forgerons du domaine pourront refondre.
+  en: The camp is empty. You bring back the grain, along with black weapons that the domain's blacksmiths can melt down.
+  es: El campamento está vacío. Os lleváis el grano, y unas armas negras que los herreros del dominio podrán refundir.
+  de: Das Lager ist leer. Ihr bringt das Korn zurück und dazu schwarze Waffen, die eure Schmiede einschmelzen können.
+  ja: 陣地は空になった。穀物と、領地の鍛冶屋が打ち直せる黒い武器を持ち帰る。
 - fr: "Vous battez en retraite, mais la Légion a compris : ces terres ont désormais un seigneur. Le camp est abandonné le lendemain."
+  en: "You beat a retreat, but the Legion has understood: these lands now have a lord. The camp is abandoned the next day."
+  es: "Os batís en retirada, pero la Legión ha comprendido: estas tierras tienen ya un señor. Al día siguiente, el campamento está abandonado."
+  de: "Ihr zieht euch zurück, aber die Legion hat verstanden: Dieses Land hat jetzt eine Herrschaft. Am nächsten Tag ist das Lager verlassen."
+  ja: 退却したものの、軍団は悟った。この地には領主がいるのだと。翌日、陣地は捨てられていた。
 - fr: "Les gens du domaine : la milice"
+  en: "The People of the Domain: The Militia"
+  es: "La gente del dominio: la milicia"
+  de: "Die Leute der Ländereien: Die Miliz"
+  ja: 領地の人々：民兵
 - fr: Maître Aubin a réuni les fermiers dans la cour du manoir. « Ils veulent apprendre à se défendre. Avec vous. » Des fourches, des arcs de chasse, des visages déterminés.
+  en: Master Aubin has gathered the farmers in the manor courtyard. “They want to learn to defend themselves. With you.” Pitchforks, hunting bows, determined faces.
+  es: El Maestro Aubin ha reunido a los granjeros en el patio de la casa solariega. «Quieren aprender a defenderse. Con vosotros.» Horcas, arcos de caza, rostros decididos.
+  de: Meister Aubin hat die Bauern im Hof des Herrenhauses versammelt. „Sie wollen lernen, sich zu verteidigen. Mit euch.“ Heugabeln, Jagdbögen, entschlossene Gesichter.
+  ja: オーバン先生が農夫たちを館の中庭に集めた。「身を守るすべを学びたいと。あなた方とともに」熊手、狩りの弓、覚悟を決めた顔。
 - fr: Les entraîner vous-mêmes, chaque matin.
+  en: Train them yourselves, every morning.
+  es: Entrenarlos vosotros mismos, cada mañana.
+  de: Sie selbst ausbilden, jeden Morgen.
+  ja: 毎朝、自分たちで鍛える。
 - fr: Engager des sergents de la Guilde. (150 or)
+  en: Hire sergeants from the Guild. (150 gold)
+  es: Contratar sargentos del Gremio. (150 de oro)
+  de: Feldwebel der Gilde anheuern. (150 Gold)
+  ja: ギルドの軍曹を雇う。（150ゴールド）
 - fr: "Quelques mois plus tard, votre domaine a une milice. Petite, mal équipée, mais fière. Et une bannière : la vôtre."
+  en: "A few months later, your domain has a militia. Small, badly equipped, but proud. And a banner: yours."
+  es: "Unos meses después, vuestro dominio tiene una milicia. Pequeña, mal equipada, pero orgullosa. Y un estandarte: el vuestro."
+  de: "Ein paar Monate später hat euer Land eine Miliz. Klein, schlecht ausgerüstet, aber stolz. Und ein Banner: eures."
+  ja: 数か月後、領地に民兵が生まれた。小さく、装備も貧しいが、誇り高い。そして旗がひとつ。自分たちの旗だ。
 - fr: "« Dans les temps libres, pensez à « Gérer le domaine » : plus vous y passez de temps, plus nous serons nombreux le jour où il faudra marcher au nord. »"
+  en: "“In your free time, remember to ‘Manage the domain’: the more time you spend on it, the more of us there will be on the day we have to march north.”"
+  es: "«En el tiempo libre, pensad en “Gestionar el dominio”: cuanto más tiempo le dediquéis, más seremos el día en que haya que marchar al norte.»"
+  de: "„Denkt in der Freizeit daran, ‚Die Ländereien zu verwalten‘: Je mehr Zeit ihr dafür aufwendet, desto mehr werden wir sein, wenn wir eines Tages nach Norden marschieren müssen.“"
+  ja: 「自由時間には『領地を治める』こともお忘れなく。時間をかけるほど、北へ進軍する日に集まる者が増えます」

@@ -1,30 +1,142 @@
 # Textes de content/campagne/saison-1/chapitre-4/quetes-monde.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: L'Appelé de l'Île aux Épaves
+  en: The Summoned of the Isle of Wrecks
+  es: El Llamado de la Isla de los pecios
+  de: Der Gerufene der Insel der Wracks
+  ja: 難破船の島の召喚者
 - fr: Un vieil ermite vit sur l'Île aux Épaves. Il parle une langue que personne ne comprend, et les noyés rôdent autour de sa cabane.
+  en: An old hermit lives on the Isle of Wrecks. He speaks a language nobody understands, and the drowned prowl around his hut.
+  es: Un viejo ermitaño vive en la Isla de los pecios. Habla una lengua que nadie entiende, y los ahogados rondan su cabaña.
+  de: Auf der Insel der Wracks lebt ein alter Einsiedler. Er spricht eine Sprache, die niemand versteht, und die Ertrunkenen streifen um seine Hütte.
+  ja: 難破船の島に年老いた隠者が住んでいる。誰にも分からない言葉を話し、小屋のまわりを水死者がうろついている。
 - fr: Écouter le Vieux Brann, au Requin Ivre.
+  en: Listen to Old Brann at the Drunken Shark.
+  es: Escuchar al Viejo Brann, en el Tiburón Borracho.
+  de: Den alten Brann im Betrunkenen Hai anhören.
+  ja: 酔いどれ鮫亭でブラン爺さんの話を聞く。
 - fr: Trouver l'ermite sur l'Île aux Épaves.
+  en: Find the hermit on the Isle of Wrecks.
+  es: Encontrar al ermitaño en la Isla de los pecios.
+  de: Den Einsiedler auf der Insel der Wracks finden.
+  ja: 難破船の島で隠者を見つける。
 - fr: Retourner voir Brann, au Requin Ivre.
+  en: Go back to see Brann at the Drunken Shark.
+  es: Volver a ver a Brann, en el Tiburón Borracho.
+  de: Zu Brann in den Betrunkenen Hai zurückkehren.
+  ja: 酔いどれ鮫亭のブランのもとへ戻る。
 - fr: Carnet d'un Appelé
+  en: Notebook of a Summoned
+  es: Cuaderno de un Llamado
+  de: Notizbuch eines Gerufenen
+  ja: ある召喚者の手帳
 - fr: Un carnet couvert de dates, écrit dans votre langue. À chaque Appel de l'Ordre correspond, quelques jours plus tard, une nouvelle fissure rouge dans le ciel du nord.
+  en: A notebook covered in dates, written in your language. A few days after each Calling by the Order, a new red crack appears in the northern sky.
+  es: Un cuaderno cubierto de fechas, escrito en vuestra lengua. A cada Llamada de la Orden le corresponde, unos días después, una nueva grieta roja en el cielo del norte.
+  de: Ein Notizbuch voller Daten, in eurer Sprache geschrieben. Auf jeden Ruf des Ordens folgt wenige Tage später ein neuer roter Riss am Nordhimmel.
+  ja: 日付で埋め尽くされた、元の世界の言葉の手帳。教団が召喚を行うたび、数日後には北の空に新しい赤い亀裂が走っている。
 - fr: "L'Appelé de l'Île aux Épaves : la rumeur"
+  en: "The Summoned of the Isle of Wrecks: The Rumour"
+  es: "El Llamado de la Isla de los pecios: el rumor"
+  de: "Der Gerufene der Insel der Wracks: Das Gerücht"
+  ja: 難破船の島の召喚者：噂
 - fr: Le Vieux Brann pose une petite barrique devant vous. « Pour le Fou des Épaves. Il vit dans une cabane faite de coques de navires, sur l'île d'en face. Il échange du poisson séché contre mon rhum depuis trente ans. Ça fait deux mois qu'il n'est pas venu. »
+  en: Old Brann sets a small cask down in front of you. “For the Madman of the Wrecks. He lives in a hut made of ships' hulls, on the island across the way. He's been trading dried fish for my rum for thirty years. He hasn't come for two months now.”
+  es: El Viejo Brann pone un barrilito ante vosotros. «Para el Loco de los Pecios. Vive en una cabaña hecha con cascos de barcos, en la isla de enfrente. Lleva treinta años cambiando pescado seco por mi ron. Hace dos meses que no viene.»
+  de: Der alte Brann stellt ein kleines Fass vor euch hin. „Für den Irren von den Wracks. Er lebt in einer Hütte aus Schiffsrümpfen, auf der Insel gegenüber. Seit dreißig Jahren tauscht er Trockenfisch gegen meinen Rum. Jetzt war er zwei Monate nicht da.“
+  ja: ブラン爺さんが小さな酒樽を目の前に置く。「難破船の変人に届けてくれ。向かいの島で、船底を組んだ小屋に住んでる。三十年、干し魚とうちのラムを交換してきた仲だ。それがもう、ふた月も来ねえ」
 - fr: « Il parle une langue bizarre, toute ronde. Il écrit des lettres que personne ne sait lire. » Le tavernier vous regarde mieux. « D'ailleurs… ça ressemble un peu à votre accent, à vous. »
+  en: “He speaks a funny language, all rounded. He writes letters nobody can read.” The innkeeper looks at you more closely. “Come to think of it… it's a bit like your accent.”
+  es: «Habla una lengua rara, toda redonda. Escribe unas letras que nadie sabe leer.» El tabernero os mira mejor. «Por cierto… se parece un poco a vuestro acento.»
+  de: „Er spricht eine komische Sprache, ganz rund. Er schreibt Buchstaben, die keiner lesen kann.“ Der Wirt sieht euch genauer an. „Übrigens … das klingt ein bisschen wie euer Akzent.“
+  ja: 「丸っこい、変な言葉をしゃべるんだ。誰にも読めねえ字を書くしな」主人がまじまじとこちらを見る。「そういや……お前さんらの訛りに、ちょっと似てるな」
 - fr: « On lui apporte son rhum. »
+  en: “We'll take him his rum.”
+  es: «Le llevamos su ron.»
+  de: „Wir bringen ihm seinen Rum.“
+  ja: 「ラムを届けてきます」
 - fr: « Méfiez-vous des noyés. Ils aiment les épaves, et ils n'aiment pas les visites. »
+  en: “Beware of the drowned. They like wrecks, and they don't like visitors.”
+  es: «Cuidado con los ahogados. Les gustan los pecios, y no les gustan las visitas.»
+  de: „Nehmt euch vor den Ertrunkenen in Acht. Sie mögen Wracks, und sie mögen keinen Besuch.“
+  ja: 「水死者に気をつけな。やつらは難破船が好きで、客は嫌いだ」
 - fr: "L'Appelé de l'Île aux Épaves : la cabane"
+  en: "The Summoned of the Isle of Wrecks: The Hut"
+  es: "El Llamado de la Isla de los pecios: la cabaña"
+  de: "Der Gerufene der Insel der Wracks: Die Hütte"
+  ja: 難破船の島の召喚者：小屋
 - fr: La cabane est faite de trois coques retournées. Autour, dans l'eau peu profonde, des silhouettes ruisselantes se redressent lentement, couvertes d'algues.
+  en: The hut is made of three overturned hulls. Around it, in the shallow water, dripping figures slowly straighten up, covered in seaweed.
+  es: La cabaña está hecha con tres cascos volcados. Alrededor, en el agua poco profunda, unas siluetas chorreantes se yerguen despacio, cubiertas de algas.
+  de: Die Hütte besteht aus drei umgedrehten Rümpfen. Ringsum richten sich im flachen Wasser langsam triefende, algenbedeckte Gestalten auf.
+  ja: 小屋は、ひっくり返した三つの船底でできている。まわりの浅瀬で、海藻に覆われたずぶ濡れの人影がゆっくりと身を起こす。
 - fr: Un coup de tromblon claque depuis la cabane, puis un deuxième. Les noyés reculent dans l'eau en grognant.
+  en: A blunderbuss goes off from the hut, then goes off again. The drowned retreat into the water, growling.
+  es: Un trabucazo resuena desde la cabaña, y luego otro. Los ahogados retroceden hacia el agua gruñendo.
+  de: Aus der Hütte kracht ein Schuss aus einer Donnerbüchse, dann ein zweiter. Knurrend weichen die Ertrunkenen ins Wasser zurück.
+  ja: 小屋からラッパ銃の音が響き、もう一発続く。水死者たちはうなりながら海へ退いていく。
 - fr: "Un vieil homme maigre sort de la cabane, un vieux tromblon à la main. Il vous dévisage, puis il parle. Et cette fois, vous comprenez tout : c'est votre langue, avec un accent que vous n'aviez pas entendu depuis votre arrivée."
+  en: "A thin old man comes out of the hut, an old blunderbuss in his hand. He stares at you, then he speaks. And this time you understand everything: it is your language, with an accent you had not heard since you arrived."
+  es: "Un anciano flaco sale de la cabaña, con un viejo trabuco en la mano. Os mira de arriba abajo, y luego habla. Y esta vez lo entendéis todo: es vuestra lengua, con un acento que no oíais desde vuestra llegada."
+  de: "Ein magerer alter Mann tritt aus der Hütte, eine alte Donnerbüchse in der Hand. Er mustert euch, dann spricht er. Und diesmal versteht ihr alles: Es ist eure Sprache, mit einem Akzent, den ihr seit eurer Ankunft nicht mehr gehört habt."
+  ja: 古いラッパ銃を手に、痩せた老人が小屋から出てくる。じっとこちらを見て、口を開いた。今度はすべて分かる。元の世界の言葉だ。ここへ来てから一度も聞かなかった訛りの。
 - fr: « Je m'appelle Julien. Julien Marceau. J'ai été appelé en 981, au Temple du Seuil, comme vous. » Il rit, un rire cassé. « Ma fenêtre d'état est bloquée au niveau 19 depuis trente ans. J'ai arrêté de la regarder. »
+  en: “My name is Julien. Julien Marceau. I was summoned in 981, at the Temple of the Threshold, like you.” He laughs, a broken laugh. “My status window has been stuck at level 19 for thirty years. I stopped looking at it.”
+  es: «Me llamo Julien. Julien Marceau. Me llamaron en 981, en el Templo del Umbral, como a vosotros.» Ríe, una risa rota. «Mi ventana de estado lleva treinta años bloqueada en el nivel 19. Dejé de mirarla.»
+  de: „Ich heiße Julien. Julien Marceau. Ich wurde 981 gerufen, im Tempel der Schwelle, wie ihr.“ Er lacht, ein gebrochenes Lachen. „Mein Statusfenster hängt seit dreißig Jahren auf Stufe 19 fest. Ich schaue nicht mehr hin.“
+  ja: 「ジュリアンだ。ジュリアン・マルソー。981年に、境界の神殿で召喚された。君たちと同じさ」しゃがれた笑い。「ステータス画面は三十年、レベル19で止まったままだ。もう見るのもやめたよ」
 - fr: « J'ai déserté en 984. Parce que j'avais compris. À chaque Appel, quelques jours après, le ciel du nord se fissure un peu plus. J'ai tout noté. Personne n'a voulu me lire. »
+  en: “I deserted in 984. Because I had understood. A few days after each Calling, the northern sky cracks a little more. I wrote it all down. Nobody wanted to read me.”
+  es: «Deserté en 984. Porque había comprendido. Unos días después de cada Llamada, el cielo del norte se agrieta un poco más. Lo anoté todo. Nadie quiso leerme.»
+  de: „984 bin ich desertiert. Weil ich es begriffen hatte. Nach jedem Ruf, ein paar Tage später, reißt der Nordhimmel ein Stück weiter auf. Ich habe alles aufgeschrieben. Niemand wollte es lesen.“
+  ja: 「984年に脱走した。気づいてしまったからだ。召喚の数日後には必ず、北の空の亀裂が少し広がる。全部書き留めた。だが、誰も読もうとしなかった」
 - fr: Elianne est devenue très pâle. « C'est exactement ce que je crains… depuis des mois. »
+  en: Elianne has turned very pale. “That is exactly what I have feared… for months.”
+  es: Elianne se ha puesto muy pálida. «Es exactamente lo que temo… desde hace meses.»
+  de: Elianne ist sehr blass geworden. „Das ist genau das, was ich befürchte … seit Monaten.“
+  ja: エリアンヌの顔が真っ青になった。「恐れていたとおりです……何か月も前から」
 - fr: Lui demander son carnet. (Charisme, difficulté 26)
+  en: Ask him for his notebook. (Charisma, difficulty 26)
+  es: Pedirle su cuaderno. (Carisma, dificultad 26)
+  de: Ihn um sein Notizbuch bitten. (Charisma, Schwierigkeit 26)
+  ja: 手帳を譲ってほしいと頼む。（魅力、難易度26）
 - fr: Lui proposer de revenir avec vous à Port-Vérane.
+  en: Offer to take him back with you to Port-Vérane.
+  es: Proponerle volver con vosotros a Port-Vérane.
+  de: Ihm anbieten, mit euch nach Port-Vérane zurückzukehren.
+  ja: 一緒にポール＝ヴェラーヌへ戻ろうと誘う。
 - fr: Julien hésite longtemps, puis vous tend un carnet gonflé d'humidité. « Prenez-le. Vous avez l'âge que j'avais. Vous, peut-être, on vous écoutera. »
+  en: Julien hesitates for a long time, then hands you a notebook swollen with damp. “Take it. You're the age I was. Maybe they'll listen to you.”
+  es: Julien duda largo rato, y luego os tiende un cuaderno hinchado por la humedad. «Tomadlo. Tenéis la edad que yo tenía. A vosotros, quizá, os escuchen.»
+  de: Julien zögert lange, dann reicht er euch ein von Feuchtigkeit aufgequollenes Notizbuch. „Nehmt es. Ihr seid so alt, wie ich damals war. Auf euch hört man vielleicht.“
+  ja: 長くためらった末、ジュリアンは湿気でふくれた手帳を差し出した。「持っていけ。あの頃の私と同じ年頃だ。君たちの話なら、聞いてもらえるかもしれない」
 - fr: "Sur l'Île aux Épaves, Julien, Appelé de 981, confie son carnet à {groupe} : chaque Appel fissure le ciel du nord."
+  en: "On the Isle of Wrecks, Julien, summoned in 981, entrusts his notebook to {groupe}: each Calling cracks the northern sky."
+  es: "En la Isla de los pecios, Julien, Llamado de 981, confía su cuaderno a {groupe}: cada Llamada agrieta el cielo del norte."
+  de: "Auf der Insel der Wracks vertraut Julien, Gerufener von 981, {groupe} sein Notizbuch an: Jeder Ruf lässt den Nordhimmel weiter aufreißen."
+  ja: 難破船の島で、981年の召喚者ジュリアンが{groupe}に手帳を託す。召喚のたび、北の空に亀裂が走る。
 - fr: "Julien serre son carnet contre lui. « C'est tout ce qui me reste de raison. » Il arrache une seule page et vous la donne : une liste de dates, et à côté de chacune, le mot « fissure »."
+  en: "Julien clutches his notebook to him. “It's all the sanity I have left.” He tears out a single page and gives it to you: a list of dates and, next to each one, the word “crack”."
+  es: "Julien aprieta el cuaderno contra sí. «Es toda la cordura que me queda.» Arranca una sola página y os la da: una lista de fechas y, junto a cada una, la palabra «grieta»."
+  de: "Julien drückt sein Notizbuch an sich. „Das ist alles, was mir an Verstand geblieben ist.“ Er reißt eine einzige Seite heraus und gibt sie euch: eine Liste von Daten und neben jedem das Wort „Riss“."
+  ja: ジュリアンは手帳を胸に抱きしめる。「私に残った正気は、これだけなんだ」一ページだけ破って渡してくれた。日付の一覧。どの日付にも「亀裂」と添えてある。
 - fr: Julien secoue la tête doucement. « Revenir ? Ici, personne ne m'appelle plus. C'est la première fois depuis longtemps que je me sens libre. » Il vous tend quand même une page de son carnet, une liste de dates avec le mot « fissure ».
+  en: Julien gently shakes his head. “Go back? Nobody calls me here any more. It's the first time in a long while that I've felt free.” He hands you a page of his notebook all the same, a list of dates with the word “crack”.
+  es: Julien niega suavemente con la cabeza. «¿Volver? Aquí ya nadie me llama. Es la primera vez en mucho tiempo que me siento libre.» Aun así, os tiende una página de su cuaderno, una lista de fechas con la palabra «grieta».
+  de: Julien schüttelt sanft den Kopf. „Zurück? Hier ruft mich niemand mehr. Zum ersten Mal seit Langem fühle ich mich frei.“ Trotzdem reicht er euch eine Seite aus seinem Notizbuch, eine Liste von Daten mit dem Wort „Riss“.
+  ja: ジュリアンは静かに首を振る。「戻る？ここではもう誰にも呼ばれない。久しぶりに自由を感じているんだ」それでも手帳の一ページをくれた。「亀裂」の文字が添えられた日付の一覧だ。
 - fr: "L'Appelé de l'Île aux Épaves : le retour"
+  en: "The Summoned of the Isle of Wrecks: The Return"
+  es: "El Llamado de la Isla de los pecios: el regreso"
+  de: "Der Gerufene der Insel der Wracks: Die Rückkehr"
+  ja: 難破船の島の召喚者：帰還
 - fr: « Il est vivant ? Ce vieux fou ! » Brann se sert un verre, ce qu'il ne fait jamais. « Trente ans que je lui vends du rhum sans savoir son nom. Julien… Je l'écrirai sur la barrique, la prochaine fois. »
+  en: “He's alive? That old madman!” Brann pours himself a drink, which he never does. “Thirty years I've been selling him rum without knowing his name. Julien… I'll write it on the cask next time.”
+  es: «¿Está vivo? ¡Ese viejo loco!» Brann se sirve un vaso, cosa que nunca hace. «Treinta años vendiéndole ron sin saber su nombre. Julien… La próxima vez lo escribiré en el barril.»
+  de: „Er lebt? Dieser alte Irre!“ Brann schenkt sich ein Glas ein, was er sonst nie tut. „Dreißig Jahre verkaufe ich ihm Rum, ohne seinen Namen zu kennen. Julien … Beim nächsten Mal schreibe ich ihn aufs Fass.“
+  ja: 「生きてたか、あの変人め！」ブランは珍しく自分のグラスに酒を注ぐ。「三十年ラムを売ってきて、名前も知らなかった。ジュリアン、か……次は樽に書いといてやるよ」
 - fr: Il vous regarde un moment. « Vous êtes de son pays, hein ? Alors vous savez ce que ça fait, d'être loin de chez soi. Le rhum est pour moi, ce soir. »
+  en: He looks at you for a moment. “You're from his country, eh? Then you know what it's like, being far from home. The rum's on me tonight.”
+  es: Os mira un momento. «Sois de su tierra, ¿eh? Entonces sabéis lo que es estar lejos de casa. Esta noche, el ron lo pago yo.»
+  de: Er sieht euch einen Moment an. „Ihr kommt aus seinem Land, was? Dann wisst ihr, wie es ist, weit weg von zu Hause zu sein. Der Rum geht heute Abend auf mich.“
+  ja: しばらくこちらを見つめる。「同じ国の出なんだな？だったら、故郷を離れる気持ちも分かるだろう。今夜のラムはおごりだ」
