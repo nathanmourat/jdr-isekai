@@ -1,4 +1,4 @@
-# Royaumes et États — V2 (en cours, royaume par royaume)
+# Royaumes et États — V2 (9 royaumes validés)
 
 > Document de travail pour la **V2**, construit avec le groupe, un royaume à la fois. **La V1 ne change pas.**
 > S'appuie sur la [cosmologie](COSMOLOGIE-V2.md) et les [races](RACES-V2.md). Tous les noms sont originaux et modifiables.
@@ -15,9 +15,9 @@
 | 4 | Monts Grisfer (nains) | ✅ validé le 15/11 |
 | 5 | Cimes de Braise (dragons, nouveau) | ✅ validé le 15/11 |
 | 6 | Archipel des Brumes | ✅ validé le 15/11 |
-| 7 | État démoniaque | à faire |
-| 8 | État de la Lumière (nouveau) | à faire |
-| 9 | Domaine nocturne (vampires, nouveau) | à faire |
+| 7 | Royaume Délié (État démoniaque) | ✅ validé le 16/11 |
+| 8 | La Sérénité (État de la Lumière, nouveau) | ✅ validé le 16/11 |
+| 9 | La Vesprée (domaine nocturne, vampires, nouveau) | ✅ validé le 16/11 |
 
 ---
 
@@ -64,13 +64,13 @@ Le plus grand royaume humain, au centre de Velmaris. Une **façade noble et lumi
 
 | Avec | Relation | Pourquoi |
 |---|---|---|
-| **État de la Lumière** | **Allié** | Le « grand frère » religieux : il soutient la Couronne… et la tient |
+| **La Sérénité** (Lumière) | **Allié** | Le « grand frère » religieux : il soutient la Couronne… et la tient |
 | **Concorde de Qarzim** | **Partenaire économique** | Commerce vital, dette croissante (Maison Dorvalle) |
 | **Archipel des Brumes** | Neutre | Accords de pêche ; pirates tolérés quand ils arrangent la Couronne |
-| **Domaine nocturne** | Neutre | Officiellement aucun lien ; officieusement, des vampires à la cour |
+| **La Vesprée** (vampires) | Neutre | Officiellement aucun lien ; officieusement, des vampires à la cour |
 | **Sylvenoire** | **Tension** | La **guerre des Racines** (vers 962 AV) : poussé par l'Ordre, Aubeclaire voulait le **Cœur Immobile**, le fragment de Sérène qui protège la forêt. Ses soldats ont rasé le village de **Thessaëlle** ; la forêt a écrasé « la Colonne perdue ». Chacun accuse l'autre. Les demi-elfes, nés de la paix d'avant, en paient encore le prix. |
 | **Monts Grisfer** | **Ancienne tension** | Les nains ont bâti le **Mur d'Aube** (702) ; Aubeclaire n'a jamais payé toute sa dette et s'en est attribué la gloire. On leur achète toujours des armes, à prix fort et avec rancune. |
-| **État démoniaque** | **Ennemi majeur** | Le Mur d'Aube est la frontière |
+| **Royaume Délié** (démons) | **Ennemi majeur** | Le Mur d'Aube est la frontière |
 
 ### À créer plus tard
 - Les chefs des Maisons Clairmont et Ventaile.
@@ -115,11 +115,11 @@ Une **ligue marchande** de cités-oasis au cœur d'un **désert mystique et mort
 | Avec | Relation | Pourquoi |
 |---|---|---|
 | **Aubeclaire** | **Partenaire économique** | Commerce vital ; Aubeclaire s'endette (Maison Dorvalle) |
-| **Domaine nocturne** | **Allié économique** | Un **pacte** ancien : les vampires ont aidé la Concorde pendant un conflit (proposition : la **guerre des Puits**, contre les seigneurs pillards, quand les vampires tenaient le désert la nuit). Depuis, banques et contrats communs. |
+| **La Vesprée** (vampires) | **Allié économique** | Un **pacte** ancien : les vampires ont aidé la Concorde pendant un conflit (proposition : la **guerre des Puits**, contre les seigneurs pillards, quand les vampires tenaient le désert la nuit). Depuis, banques et contrats communs. |
 | **Monts Grisfer** | **Bonne entente** | Métal et machines naines contre épices, soieries et cristaux |
 | **Sylvenoire** | Neutre | Peu d'échanges ; les elfes désapprouvent en silence l'extraction des cristaux |
-| **État de la Lumière** | Neutre | Neutre en politique, même si l'Ordre est son meilleur client |
-| **État démoniaque** | Neutre | On ne parle pas d'eux… et on ne se demande pas où vont certaines cargaisons |
+| **La Sérénité** (Lumière) | Neutre | Neutre en politique, même si l'Ordre est son meilleur client |
+| **Royaume Délié** (démons) | Neutre | On ne parle pas d'eux… et on ne se demande pas où vont certaines cargaisons |
 | **Archipel des Brumes** | **Conflit** | La Concorde **ne reconnaît pas leurs valeurs** : des pirates qui ne respectent aucun contrat. Piraterie sur les routes maritimes, représailles, primes sur les capitaines. |
 
 ### À créer plus tard
@@ -159,7 +159,7 @@ Une forêt primaire d'arbres géants, cachée sous une **brume bleue**. Un peupl
 - **Pourquoi les elfes ne le céderont jamais** : sans le Cœur, Sylvenoire est **à découvert**. Le perdre, c'est perdre le royaume.
 - **L'ironie** : les elfes sont protégés par un morceau de l'anomalie, et ils l'ignorent (sauf peut-être les Lignées).
 - **Secret (à garder ou non)** : le rituel de l'an 0 **utilisait ce même fragment**. C'est pour ça qu'il a déchiré le monde.
-- **Idée pour la V1/V2** : au chapitre 3, si la Légion réussit à entrer, c'est que **la brume faiblit**. Pourquoi ? (Le Cœur s'épuise, quelqu'un le vole par morceaux, ou l'extraction de Qarzim affaiblit tous les fragments.)
+- **Au chapitre 3**, la Légion attaque pour prendre le Cœur (voir le Royaume Délié : c'est la Voix, liée à l'Ordre, qui l'a voulu). Si elle réussit à entrer, c'est que **la brume faiblit**. Pourquoi ? (Le Cœur s'épuise, quelqu'un le vole par morceaux, ou l'extraction de Qarzim affaiblit tous les fragments.)
 
 ### La guerre des Racines (vers 962 AV)
 - **Il y a environ 50 ans** : tous les elfes s'en souviennent ; quelques vétérans humains sont encore en vie.
@@ -181,9 +181,9 @@ Une forêt primaire d'arbres géants, cachée sous une **brume bleue**. Un peupl
 | **Monts Grisfer** | **Allié** | Pendant la guerre, les nains ont **refusé de vendre des armes** à Aubeclaire et ont **accueilli des réfugiés**. Rancune commune envers Aubeclaire. Échanges : métal et pierre contre remèdes, sève et bois tombé. |
 | **Concorde de Qarzim** | Neutre | Peu d'échanges ; les elfes désapprouvent en silence l'extraction des cristaux |
 | **Archipel des Brumes** | Neutre | Peu de contacts |
-| **État de la Lumière** | **Méfiance** | Allié d'Aubeclaire et de l'Ordre ; il a béni la guerre des Racines. Pas de guerre, mais des relations froides. |
-| **État démoniaque** | **Tension sans conflit** | ⚠️ La Légion attaque la forêt au chapitre 3 (V1) : la Légion agit seule, ou l'État la laisse faire en le niant. **À trancher avec l'État démoniaque.** |
-| **Domaine nocturne** | **Ennemi** | Les elfes vénèrent la Vie ; les vampires ont refusé la Mort et vivent de la vie des autres. Le **sang elfe**, chargé d'éther, est le plus recherché : « **la Chasse Pâle** », des enlèvements à la lisière. Un vampire se tue à vue. |
+| **La Sérénité** (Lumière) | **Méfiance** | Allié d'Aubeclaire et de l'Ordre ; il a béni la guerre des Racines. Pas de guerre, mais des relations froides. |
+| **Royaume Délié** (démons) | **Tension sans conflit** | La Légion a attaqué la forêt au chapitre 3 pour prendre le Cœur Immobile, sur ordre secret de **la Voix** ; le Royaume dément officiellement |
+| **La Vesprée** (vampires) | **Ennemi** | Les elfes vénèrent la Vie ; les vampires ont refusé la Mort et vivent de la vie des autres. Le **sang elfe**, chargé d'éther, est le plus recherché : « **la Chasse Pâle** », des enlèvements à la lisière. Un vampire se tue à vue. |
 
 ### À créer plus tard
 - Les grandes familles des **Lignées Premières** et leurs chefs.
@@ -251,9 +251,9 @@ Les forges volcaniques sont chauffées par le **souffle de Morghast**, qui remon
 | **Concorde de Qarzim** | **Bonne entente** | Métal et machines contre épices, soieries et cristaux |
 | **Sylvenoire** | **Allié** | La guerre des Racines (refus de vendre des armes à Aubeclaire, réfugiés accueillis) et le **commerce du vin** |
 | **Archipel des Brumes** | **Bons termes** | Les pirates sont les **meilleurs clients** des eaux-de-vie naines ; en échange, les nains reçoivent des marchandises « sans poser de questions » |
-| **État démoniaque** | **Neutre des deux côtés** | Un **intérêt stratégique** : les nains sont alliés des elfes. L'État démoniaque évite de les provoquer (pas de second front) ; les nains restent neutres pour protéger leurs montagnes |
-| **Domaine nocturne** | **Tension** | Par solidarité avec les elfes (la Chasse Pâle), sans aller plus loin. Les nains **refusent de leur vendre des armes** |
-| **État de la Lumière** | Neutre | L'Ordre les juge hérétiques, mais a besoin de leur métal |
+| **Royaume Délié** (démons) | **Neutre des deux côtés** | Un **intérêt stratégique** : les nains sont alliés des elfes. L'État démoniaque évite de les provoquer (pas de second front) ; les nains restent neutres pour protéger leurs montagnes |
+| **La Vesprée** (vampires) | **Tension** | Par solidarité avec les elfes (la Chasse Pâle), sans aller plus loin. Les nains **refusent de leur vendre des armes** |
+| **La Sérénité** (Lumière) | Neutre | L'Ordre les juge hérétiques, mais a besoin de leur métal |
 | **Cimes de Braise** | **Allié** | Le **Pacte des Braises** : feu de dragon contre chaleur des volcans et garde des couvées |
 
 ### À créer plus tard
@@ -300,9 +300,9 @@ Quelques **pics volcaniques** à la lisière des Monts Grisfer, où vivent les *
 | **Aubeclaire** | Méfiance | Des chasseurs de trésors humains rôdent autour des cimes |
 | **Concorde de Qarzim** | Neutre | Les marchands rêvent de leurs trésors, sans oser y toucher |
 | **Archipel des Brumes** | Cousins éloignés | Les deux branches de dragons se parlent peu |
-| **État démoniaque** | **Ennemi** | Les Terres Cendrées sont nées de la chute des dragons-rois |
-| **État de la Lumière** | Méfiance | Pour l'Ordre, les dragons sont les restes d'un âge à oublier |
-| **Domaine nocturne** | Neutre | Aucun intérêt commun |
+| **Royaume Délié** (démons) | **Ennemi** | Les Terres Cendrées sont nées de la chute des dragons-rois |
+| **La Sérénité** (Lumière) | Méfiance | Pour l'Ordre, les dragons sont les restes d'un âge à oublier |
+| **La Vesprée** (vampires) | Neutre | Aucun intérêt commun |
 
 ### À créer plus tard
 - Le **nom du roi-dragon** du Pacte et les noms des vieux dragons.
@@ -373,11 +373,199 @@ La brume est le **rêve de Xyrrha**. Personne n'a jamais atteint le centre de l'
 | **Sylvenoire** | Neutre | Peu de contacts |
 | **Monts Grisfer** | **Bons termes** | Les eaux-de-vie naines ; marchandises « sans poser de questions » |
 | **Cimes de Braise** | Cousins éloignés | Par les deux branches de dragons |
-| **État démoniaque** | **Bonne entente** | Un ennemi commun (l'Ordre et l'État de la Lumière), de la contrebande… et les démons paient bien |
-| **État de la Lumière** | **Ennemi** | Il traite les pirates d'hérétiques, leur fait la chasse en mer et veut « purifier » la brume |
-| **Domaine nocturne** | **Neutre, mais toléré** | Les vampires sont acceptés à Port-Vérane tant qu'ils paient et respectent le Code |
+| **Royaume Délié** (démons) | **Bonne entente** | Un ennemi commun (l'Ordre et l'État de la Lumière), de la contrebande… et les démons paient bien |
+| **La Sérénité** (Lumière) | **Ennemi** | Il traite les pirates d'hérétiques, leur fait la chasse en mer et veut « purifier » la brume |
+| **La Vesprée** (vampires) | **Neutre, mais toléré** | Les vampires sont acceptés à Port-Vérane tant qu'ils paient et respectent le Code |
 
 ### À créer plus tard
 - Le **nom du Roi des Pirates**, son navire et son pavillon ; les autres capitaines de la Table.
 - Les **pavillons** des capitaines légendaires.
 - L'épreuve des sirènes pour la quête de l'œuf.
+
+---
+
+## 7. Le Royaume Délié (l'État démoniaque) — « le faux ennemi final » ✅
+
+### En bref
+Au nord, derrière le **Mur d'Aube**, dans les **Terres Cendrées**. Pour Aubeclaire et l'Ordre, ce sont « les Cendres », la Légion, l'ennemi absolu. Pour ceux qui y vivent, c'est le **Royaume Délié** : ceux qui ont **brisé leurs chaînes** et qui disent la vérité sur le Voile. Un ennemi **gris**, qui a en partie raison… et le **faux ennemi final** : le vrai fil remonte jusqu'à l'Ordre (à développer plus tard).
+
+### Ce qui vient de la V1
+- Plaine de cendres, ciel rouge, forteresses noires ; la **Citadelle d'Obsidienne** (boss final de la saison 1).
+- Démons, morts-vivants, humains corrompus ; **demi-démons** le long du Mur.
+- La **Légion Cendrée** ; **Vorthak** (attaque de Lysmont, 1014) ; **Morra**, commandante, qui peut déserter (sa sœur est prisonnière du Souverain).
+- **Orvan**, le Premier Appelé : trahi par l'Ordre en 437, élevé par Morghast, réveillé en **990** comme **Souverain des Cendres**. L'Ordre en a fait « saint Aldebrand ».
+- **Aldric**, le prince disparu, est vivant mais corrompu dans les Cendres.
+- En V2 (cosmologie) : **Morghast** dort sous la Citadelle ; pour eux, le Voile est une **prison** pour les dieux.
+
+### La hiérarchie
+
+| Rang | Qui | Rôle |
+|---|---|---|
+| 1 | **Le Roi démon : Orvan**, et sa famille | Le pouvoir suprême, depuis la Citadelle d'Obsidienne |
+| 2 | **Les Trois Suprêmes** | **La Main** (la guerre, commande la Légion), **la Voix** (diplomatie et commerce), **le Masque** (espions et cultes des Cendres dans les villes) |
+| 3 | **Les Sept Familles** | Les grandes maisons démoniaques, chacune avec sa forteresse (Morra et Vorthak en viennent) |
+| 4 | **Les Démons anciens** | Ceux d'avant la Déchirure : très respectés, peu nombreux |
+| 5 | **Le peuple** | La Légion, les demi-démons, les humains corrompus, les morts-vivants |
+
+Tous suivent d'abord le Roi démon… mais pas tous pour les mêmes raisons.
+
+### La famille royale
+- **Orvan**, le Roi démon : un humain devenu roi des démons. Sa guerre est d'abord une **vengeance** contre l'Ordre, et contre ceux qui le protègent (Aubeclaire, l'État de la Lumière). Avec les autres peuples, il commerce, négocie ou les laisse tranquilles.
+- **La famille du premier seigneur démon**, celui qu'Orvan a vaincu en 430 : il l'a épargnée et liée à lui.
+- **Aldric, l'héritier adoptif** : le prince disparu d'Aubeclaire. Comme Orvan, il a été **trahi par l'Ordre** (qui l'a fait disparaître en 1009). Orvan se reconnaît en lui et en a fait son héritier.
+
+### La Voix : le Suprême qui manipule
+- La Voix murmure aux **Sept Familles**, qui poussent ensuite le roi à décider.
+- **Son pacte secret avec l'Ordre** : l'Ordre a besoin d'un ennemi pour justifier ses Appels ; la Voix **entretient la guerre**. En échange, elle reçoit (à créer : pouvoir, protection, une promesse de trône…).
+- **L'attaque de la forêt (chapitre 3, Nuitlongue 1020)** vient d'elle : la Légion devait s'emparer du **Cœur Immobile**, le fragment de Sérène qui protège Sylvenoire. Officiellement, pour affaiblir le Voile. En réalité, le Cœur devait **finir chez l'Ordre**, qui avait déjà échoué à le prendre pendant la guerre des Racines.
+- **Morra** a mené l'attaque sans savoir qu'on l'utilisait. C'est peut-être ce qui la fera déserter au chapitre 4.
+- Officiellement, le Royaume **dément** l'attaque : c'est pourquoi les elfes restent en « tension sans conflit ».
+
+### Économie
+- La cendre nourrit mal : le Royaume **manque de nourriture** et l'achète en contrebande, par l'**Archipel** et par les « cargaisons » de **Qarzim**.
+- Il paie en **obsidienne**, en **métaux de braise** et en **ingrédients démoniaques**.
+- Les **vampires** servent d'ambassadeurs et de banquiers.
+
+### Religion et zone grise
+- **Morghast** (la Destruction) et **Xyrrha** (le Chaos), vus comme des dieux **enchaînés injustement**.
+- **Ils disent la vérité** sur les Appels : l'Ordre ment, et eux le savent. Certains demi-démons et humains corrompus les ont rejoints **par conviction**, pas par malédiction.
+- Ils oublient pourtant ce que coûterait la destruction du Voile.
+
+### Relations
+
+| Avec | Relation | Pourquoi |
+|---|---|---|
+| **Aubeclaire** | **Ennemi majeur** | Le Mur d'Aube est la frontière ; la Couronne protège l'Ordre |
+| **La Sérénité** (Lumière) | **Ennemi juré** | L'Ordre a trahi Orvan |
+| **Concorde de Qarzim** | Neutre | Commerce discret : on ne se demande pas où vont certaines cargaisons |
+| **Sylvenoire** | **Tension sans conflit** | L'attaque de la forêt, officiellement démentie |
+| **Monts Grisfer** | Neutre | Intérêt stratégique : ne pas provoquer les alliés des elfes (pas de second front) |
+| **Cimes de Braise** | **Ennemi** | Les Terres Cendrées sont nées de la chute des dragons-rois |
+| **Archipel des Brumes** | **Bonne entente** | Ennemi commun, contrebande, et les démons paient bien |
+| **La Vesprée** (vampires) | **Allié** | Deux peuples pourchassés par l'Ordre, qui refusent ce que les dieux leur ont imposé (la Mort pour les uns, le Voile pour les autres). Les vampires sont leurs ambassadeurs et leurs banquiers. |
+
+### À créer plus tard
+- Les **noms des Trois Suprêmes** et des **Sept Familles**.
+- Ce que la Voix reçoit de l'Ordre, et qui est au courant du pacte.
+- Le vrai ennemi final (développement futur).
+
+---
+
+## 8. La Sérénité (l'État de la Lumière) — « la paix des statues » ✅ (nouveau)
+
+### En bref
+Le **cœur de l'Ordre de la Lumière Sereine** : une **cité volante** qui plane au-dessus de Velmaris. Tout y est blanc, propre, silencieux et ordonné, à l'image de **Sérène l'Immobile**. Un peuple **sincère mais aveugle**, qui croit protéger le monde… et une poignée de dirigeants qui savent ce que coûtent les Appels.
+
+### Ce qui vient de la V1 et des documents V2
+- L'**Ordre de la Lumière Sereine**, l'Église officielle, qui pratique les **Appels** au Temple du Seuil (Lysmont).
+- Son secret : **chaque Appel nourrit les Cendres** ; une partie du clergé l'ignore sincèrement. **Elianne** le découvre au chapitre 4.
+- En V2 : l'Ordre vénère **Sérène**, qui est l'**anomalie** ; il a trahi Orvan (« saint Aldebrand »), poussé à la guerre des Racines, fait disparaître Aldric, et conclu un **pacte secret avec la Voix**.
+- Les **anges Gardiens** défendent le Voile et sont alliés de l'Ordre.
+
+### La cité volante
+- **Haute-Clarté** (nom modifiable), la capitale, flotte au-dessus des nuages. Son ombre passe sur les plaines d'Aubeclaire : un rappel permanent de qui tient vraiment la Couronne.
+- **Proposition** : elle est portée par un **immense fragment de Sérène** enchâssé sous ses fondations. Pour rester en l'air, la cité **consomme des cristaux d'éther**, achetés à Qarzim. Si les cristaux viennent à manquer… elle descend.
+- On y monte par des **Escaliers de Lumière** (des passages ouverts seulement aux fidèles autorisés) ou à dos d'ange.
+- Le **Temple du Seuil** de Lysmont n'en est qu'une **branche** : le Grand Prieur **Auréliath** obéit à la Sérénité.
+
+### Le pouvoir : une théocratie à deux visages
+- **Le Hiérarque** : le chef suprême de l'Ordre et le supérieur d'Auréliath. Un humain. **Il connaît le secret** des Appels et le pacte avec la Voix.
+- **Le Conseil du Chœur** : **12 membres**, comme les Douze dieux, répartis en trois voix (proposition : 4 de chaque) :
+
+| Rang | Qui | Rôle |
+|---|---|---|
+| **Grands Prêtres** | Humains de l'Ordre | La doctrine, les Appels, les temples |
+| **Gardiens** | **Anges** Gardiens | La façade sainte et la défense du Voile ; ils y croient **sincèrement** et ignorent le secret |
+| **Exécuteurs** | Les chefs des Purificateurs | La justice et la chasse aux hérétiques |
+
+- **Ceux qui savent** : le Hiérarque et quelques membres du Chœur (à choisir). Le jour où les **anges** apprendront la vérité, ils pourraient devenir des alliés des héros.
+
+### Ambiance
+- **Sincère mais aveugle** : la plupart des habitants croient vraiment protéger le monde.
+- **Une paix parfaite… celle des statues** : tout est réglé, rien ne doit changer. C'est beau, mais on y étouffe.
+
+### Armée et justice
+- **Les Veilleurs Blancs** : des paladins appuyés par des anges.
+- **Les Purificateurs** (menés par les Exécuteurs) : ils chassent les hérétiques, cultes des Cendres, vampires, pirates.
+
+### Économie
+- Les **dîmes** d'Aubeclaire, les **pèlerinages**, les **reliques** (et la lutte contre les fausses).
+- Les **cristaux d'éther** achetés à Qarzim, pour les Appels… et pour faire voler la cité.
+
+### Le vrai ennemi final (piste pour plus tard)
+Si les démons sont le **faux** ennemi final, le vrai fil mène ici : le Hiérarque, ou **Sérène elle-même**, voudrait **figer le monde** pour toujours.
+
+### Relations
+
+| Avec | Relation | Pourquoi |
+|---|---|---|
+| **Aubeclaire** | **Allié** | Le « grand frère » religieux, qui soutient la Couronne… et la tient |
+| **Concorde de Qarzim** | Neutre | Son plus gros client en cristaux |
+| **Sylvenoire** | Méfiance | Il a béni la guerre des Racines et voulait le Cœur Immobile |
+| **Monts Grisfer** | Neutre | Des hérétiques, mais on a besoin de leur métal |
+| **Cimes de Braise** | Méfiance | Les dragons sont les restes d'un âge à oublier |
+| **Archipel des Brumes** | **Ennemi** | Pirates hérétiques ; il veut « purifier » la brume |
+| **Royaume Délié** | **Ennemi juré** | Orvan, trahi par l'Ordre (en secret : le pacte avec la Voix) |
+| **La Vesprée** (vampires) | **Ennemi** | Les Purificateurs chassent les vampires |
+
+### À créer plus tard
+- Le **nom du Hiérarque** et des 12 membres du Chœur ; qui, parmi eux, connaît le secret.
+- La carte de Haute-Clarté (temples, Escaliers de Lumière, le fragment sous la cité).
+- Le développement du vrai ennemi final.
+
+---
+
+## 9. La Vesprée (le domaine nocturne) — « l'élégance et la faim » ✅ (nouveau)
+
+### En bref
+Le royaume des **vampires**, les **Refusés**. Des montagnes sombres et des **marais brumeux** où le soleil perce à peine. Une cour **élégante et raffinée** (bals, salons, contrats signés à minuit), et derrière la politesse : **dettes de sang, chantage, et une faim qui ne s'éteint jamais**.
+
+### Ce qui vient de la fiche des races V2
+- Les Refusés ont **refusé de mourir** quand **Ossaria** est venue les chercher pendant la Rupture ; la Mort a reculé. Ils vivent presque sans fin, mais **sans mana propre** : ils doivent prendre la vie des autres à travers le **sang**.
+- Peau pâle, yeux de chat, crocs discrets ; **pas d'ombre sous une lanterne d'Ossaria** (Fête des Lanternes).
+- Une **aristocratie de la nuit** : banquiers, diplomates, espions, conseillers de cour. Ils honorent **Umbrë**, le dieu des ténèbres.
+
+### Le territoire
+- **Des montagnes sombres et des marais** couverts de brume, entre le désert de Qarzim et les Monts Grisfer (à placer précisément sur la carte).
+- Le soleil n'y perce presque jamais : les vampires y vivent librement, de jour comme de nuit.
+- C'est depuis ces terres qu'ils ont rejoint le désert pendant la **guerre des Puits**, quand ils le tenaient la nuit pour la Concorde.
+
+### Le pouvoir
+- **Le Premier Refusé** : celui qui a fait reculer la Mort. **Toujours vivant**, il règne depuis la Rupture. Un fondateur, comme Orvan pour les démons.
+- **Les quatre Maîtres du Sang** : chacun dirige l'une des **quatre grandes Maisons**, responsable d'un secteur (noms modifiables) :
+
+| Maison | Secteur | Rôle |
+|---|---|---|
+| **Maison Malvoile** | **Politique** | Diplomatie, ambassades, vampires placés dans les cours étrangères (dont celle d'Aubeclaire) |
+| **Maison Sang-d'Or** | **Économie** | Banques, contrats de sang, le pacte avec Qarzim, les comptes du Royaume Délié |
+| **Maison Nuitferre** | **Militaire** | La garde des marais et les troupes ; c'est chez elle que les **Affamés** sont les plus nombreux |
+| **Maison Tacite** | **Renseignement** | Espions, secrets, chantage ; elle sait toujours qui doit quoi à qui |
+
+### Les Sobres et les Affamés
+- **Les Sobres** gouvernent : ils boivent du sang **acheté sous contrat**, souvent à des **pauvres de Qarzim endettés**. C'est le côté sombre de leur alliance avec la Concorde.
+- **Les Affamés** chassent : la **Chasse Pâle** contre les elfes vient d'eux. La Vesprée la **condamne officiellement**… et la tolère.
+
+### Ambiance
+- **L'élégance et l'intrigue** : bals masqués, salons, duels de mots, contrats signés à minuit.
+- Tout se paie : une faveur crée une **dette de sang**, et une dette de sang ne s'efface jamais.
+
+### Secret (piste pour plus tard)
+Ossaria n'a peut-être pas reculé **par peur**. Elle attendrait quelque chose des Refusés.
+
+### Relations
+
+| Avec | Relation | Pourquoi |
+|---|---|---|
+| **Concorde de Qarzim** | **Allié économique** | Le pacte de la **guerre des Puits** ; banques et contrats communs ; le sang acheté aux endettés |
+| **Royaume Délié** | **Allié** | Deux peuples pourchassés par l'Ordre ; les vampires sont les ambassadeurs et les banquiers des démons |
+| **Aubeclaire** | Neutre | Officiellement aucun lien ; officieusement, des vampires à la cour (Maison Malvoile) |
+| **Archipel des Brumes** | Neutre, mais toléré | Bienvenus à Port-Vérane tant qu'ils paient et respectent le Code |
+| **Cimes de Braise** | Neutre | Aucun intérêt commun |
+| **Monts Grisfer** | Tension | Par solidarité avec les elfes ; les nains refusent de leur vendre des armes |
+| **Sylvenoire** | **Ennemi** | La **Chasse Pâle** : le sang elfe, chargé d'éther, est le plus recherché |
+| **La Sérénité** | **Ennemi** | Les Purificateurs chassent les vampires |
+
+### À créer plus tard
+- Le **nom du Premier Refusé** et des quatre Maîtres du Sang.
+- La **capitale** et la carte des marais.
+- Ce qu'Ossaria attend des Refusés.
