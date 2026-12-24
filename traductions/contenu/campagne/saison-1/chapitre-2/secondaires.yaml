@@ -1,70 +1,342 @@
 # Textes de content/campagne/saison-1/chapitre-2/secondaires.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: "La Grande Mère des chacals : l'affaire"
+  en: "The Great Mother of the Jackals: The Case"
+  es: "La Gran Madre de los chacales: el encargo"
+  de: "Die Große Mutter der Schakale: Der Fall"
+  ja: ジャッカルの大母：事件
 - fr: "Ibrek remonte ses lunettes sur son museau roux. « Sept chameaux en un mois, dans le Canyon des Chacals. Les caravaniers parlent d'une matriarche blanche, grande comme un poney. Personne ne veut le contrat : il paie mal. »"
+  en: "Ibrek pushes his glasses back up his russet muzzle. “Seven camels in a month, in Jackal Canyon. The caravanners talk of a white matriarch as big as a pony. Nobody wants the contract: it pays badly.”"
+  es: "Ibrek se sube las gafas sobre el hocico rojizo. «Siete camellos en un mes, en el Cañón de los Chacales. Los caravaneros hablan de una matriarca blanca, grande como un poni. Nadie quiere el contrato: paga mal.»"
+  de: "Ibrek schiebt die Brille auf seiner rötlichen Schnauze hoch. „Sieben Kamele in einem Monat, in der Schakalschlucht. Die Karawanenleute reden von einer weißen Matriarchin, groß wie ein Pony. Den Auftrag will keiner: Er ist schlecht bezahlt.“"
+  ja: イブレクが赤毛の鼻先の眼鏡を押し上げる。「ジャッカル峡谷で、ひと月にラクダが七頭。隊商の連中は、子馬ほどもある白い女族長の話をしている。依頼を受ける者はいない。報酬が安いからな」
 - fr: Kaya ricane. « Il paie mal, mais il paie en gloire. »
+  en: Kaya smirks. “It pays badly, but it pays in glory.”
+  es: Kaya se ríe por lo bajo. «Paga mal, pero paga en gloria.»
+  de: Kaya grinst. „Schlecht bezahlt, aber dafür gibt's Ruhm.“
+  ja: カヤがにやりとする。「金は安いけど、名誉はたっぷりだ」
 - fr: « On prend. »
+  en: “We'll take it.”
+  es: «Lo cogemos.»
+  de: „Wir nehmen ihn.“
+  ja: 「引き受けます」
 - fr: « Le canyon est au sud-est. Prenez de l'eau, et ne faites pas confiance à l'écho. »
+  en: “The canyon is to the south-east. Take water, and don't trust the echo.”
+  es: «El cañón está al sureste. Llevad agua, y no os fiéis del eco.»
+  de: „Die Schlucht liegt im Südosten. Nehmt Wasser mit und traut dem Echo nicht.“
+  ja: 「峡谷は南東だ。水を持っていけ。それと、こだまを信用するな」
 - fr: "La Grande Mère des chacals : le canyon"
+  en: "The Great Mother of the Jackals: The Canyon"
+  es: "La Gran Madre de los chacales: el cañón"
+  de: "Die Große Mutter der Schakale: Die Schlucht"
+  ja: ジャッカルの大母：峡谷
 - fr: Les parois rouges se resserrent. Des jappements résonnent de partout et de nulle part à la fois.
+  en: The red walls close in. Yapping echoes from everywhere and nowhere at once.
+  es: Las paredes rojas se estrechan. Resuenan aullidos cortos, de todas partes y de ninguna a la vez.
+  de: Die roten Wände rücken zusammen. Kläffen hallt von überall und nirgends zugleich.
+  ja: 赤い岩壁が迫ってくる。吠え声が、どこからともなく四方に響く。
 - fr: Avancer en silence et repérer la meute. (Agilité, difficulté 20)
+  en: Advance quietly and locate the pack. (Agility, difficulty 20)
+  es: Avanzar en silencio y localizar la manada. (Agilidad, dificultad 20)
+  de: Leise vorrücken und das Rudel ausspähen. (Geschick, Schwierigkeit 20)
+  ja: 静かに進み、群れを探る。（敏捷、難易度20）
 - fr: "Avancer d'un pas ferme : qu'ils viennent."
+  en: "March straight in: let them come."
+  es: "Avanzar con paso firme: que vengan."
+  de: "Festen Schrittes weitergehen: Sollen sie nur kommen."
+  ja: 堂々と進む。来るなら来い。
 - fr: Vous repérez les guetteurs avant qu'ils ne vous voient. La tanière est au fond du canyon, sous un surplomb.
+  en: You spot the lookouts before they see you. The den is at the end of the canyon, beneath an overhang.
+  es: Localizáis a los vigías antes de que os vean. La guarida está al fondo del cañón, bajo un saliente.
+  de: Ihr entdeckt die Späher, bevor sie euch sehen. Der Bau liegt am Ende der Schlucht, unter einem Überhang.
+  ja: 見張りに気づかれる前に見つけた。巣は峡谷の奥、張り出した岩の下だ。
 - fr: Une meute surgit des rochers !
+  en: A pack bursts out of the rocks!
+  es: ¡Una manada surge de las rocas!
+  de: Ein Rudel bricht zwischen den Felsen hervor!
+  ja: 岩陰から群れが飛び出してきた！
 - fr: Les survivants fuient vers le fond du canyon, sous un surplomb. Vous savez où aller.
+  en: The survivors flee towards the end of the canyon, beneath an overhang. You know where to go.
+  es: Los supervivientes huyen hacia el fondo del cañón, bajo un saliente. Ya sabéis adónde ir.
+  de: Die Überlebenden fliehen ans Ende der Schlucht, unter einen Überhang. Ihr wisst, wohin ihr müsst.
+  ja: 生き残りが峡谷の奥、張り出した岩の下へ逃げていく。行き先は分かった。
 - fr: "La Grande Mère des chacals : la tanière"
+  en: "The Great Mother of the Jackals: The Den"
+  es: "La Gran Madre de los chacales: la guarida"
+  de: "Die Große Mutter der Schakale: Der Bau"
+  ja: ジャッカルの大母：巣穴
 - fr: Sous le surplomb, une chacale énorme, au pelage presque blanc, se dresse devant ses petits. Ses yeux sont fatigués. Ses côtes saillent.
+  en: Beneath the overhang, a huge jackal with an almost white coat rises in front of her cubs. Her eyes are tired. Her ribs show.
+  es: Bajo el saliente, una chacal enorme, de pelaje casi blanco, se alza ante sus crías. Tiene los ojos cansados. Se le marcan las costillas.
+  de: Unter dem Überhang richtet sich eine riesige Schakalin mit fast weißem Fell vor ihren Jungen auf. Ihre Augen sind müde. Ihre Rippen stehen hervor.
+  ja: 岩の下で、ほとんど白い毛並みの巨大なジャッカルが子どもたちの前に立ちはだかる。目は疲れ、あばらが浮いている。
 - fr: Kaya fronce les sourcils. « Elle a faim. Les mines ont fait fuir tout le gibier du canyon. »
+  en: Kaya frowns. “She's hungry. The mines have driven all the game out of the canyon.”
+  es: Kaya frunce el ceño. «Tiene hambre. Las minas han ahuyentado toda la caza del cañón.»
+  de: Kaya runzelt die Stirn. „Sie hat Hunger. Die Minen haben alles Wild aus der Schlucht vertrieben.“
+  ja: カヤが眉をひそめる。「腹を空かせてる。鉱山のせいで、峡谷の獲物がみんな逃げたんだ」
 - fr: Combattre la matriarche.
+  en: Fight the matriarch.
+  es: Combatir a la matriarca.
+  de: Gegen die Matriarchin kämpfen.
+  ja: 女族長と戦う。
 - fr: Lui laisser de la viande et la chasser loin des routes. (Esprit, difficulté 22)
+  en: Leave her some meat and drive her away from the roads. (Spirit, difficulty 22)
+  es: Dejarle carne y alejarla de los caminos. (Espíritu, dificultad 22)
+  de: Ihr Fleisch überlassen und sie weit von den Straßen vertreiben. (Geist, Schwierigkeit 22)
+  ja: 肉を与え、街道から遠ざける。（精神、難易度22）
 - fr: La Grande Mère tombe. Ses petits s'enfuient dans les rochers.
+  en: The Great Mother falls. Her cubs flee into the rocks.
+  es: La Gran Madre cae. Sus crías huyen entre las rocas.
+  de: Die Große Mutter fällt. Ihre Jungen fliehen in die Felsen.
+  ja: 大母が倒れた。子どもたちは岩の間へ逃げていく。
 - fr: La matriarche vous laisse au sol et emporte ses petits vers le désert profond. Elle ne reviendra pas.
+  en: The matriarch leaves you on the ground and takes her cubs away into the deep desert. She will not come back.
+  es: La matriarca os deja en el suelo y se lleva a sus crías al desierto profundo. No volverá.
+  de: Die Matriarchin lässt euch am Boden zurück und führt ihre Jungen in die tiefe Wüste. Sie wird nicht wiederkommen.
+  ja: 女族長は倒れたこちらを残し、子を連れて砂漠の奥へ去った。もう戻ってはこないだろう。
 - fr: La chacale renifle la viande, vous fixe longuement… puis s'éloigne vers le sud avec toute sa meute. Les routes seront tranquilles.
+  en: The jackal sniffs the meat, stares at you for a long time… then heads south with her whole pack. The roads will be quiet.
+  es: La chacal olfatea la carne, os mira largo rato… y se aleja hacia el sur con toda su manada. Los caminos estarán tranquilos.
+  de: Die Schakalin beschnuppert das Fleisch, sieht euch lange an … und zieht mit ihrem ganzen Rudel nach Süden. Auf den Straßen wird Ruhe sein.
+  ja: ジャッカルは肉の匂いを嗅ぎ、長いことこちらを見つめ……やがて群れを率いて南へ去った。これで街道は静かになる。
 - fr: Kaya vous regarde avec un respect nouveau. « Tu parles aux bêtes, maintenant ? »
+  en: Kaya looks at you with new respect. “You talk to animals now?”
+  es: Kaya te mira con un respeto nuevo. «¿Ahora hablas con las bestias?»
+  de: Kaya sieht dich mit neuem Respekt an. „Du redest jetzt mit Tieren?“
+  ja: カヤの目に新しい敬意が浮かぶ。「獣と話せるようになったの？」
 - fr: "La Grande Mère des chacals : le retour"
+  en: "The Great Mother of the Jackals: The Return"
+  es: "La Gran Madre de los chacales: el regreso"
+  de: "Die Große Mutter der Schakale: Die Rückkehr"
+  ja: ジャッカルの大母：帰還
 - fr: "« Le canyon est sûr ? Parfait. » Ibrek trempe sa plume. « Je note : contrat rempli, avec… mention. »"
+  en: "“The canyon is safe? Perfect.” Ibrek dips his quill. “I'm writing: contract fulfilled, with… honours.”"
+  es: "«¿El cañón es seguro? Perfecto.» Ibrek moja la pluma. «Anoto: contrato cumplido, con… mención.»"
+  de: "„Die Schlucht ist sicher? Perfekt.“ Ibrek taucht die Feder ein. „Ich notiere: Auftrag erfüllt, mit … Auszeichnung.“"
+  ja: 「峡谷は安全に？完璧だ」イブレクが羽根ペンを浸す。「記録しておこう。依頼達成、しかも……優秀、と」
 - fr: "Les puits asséchés : l'inquiétude de Ziyane"
+  en: "The Dry Wells: Ziyane's Worry"
+  es: "Los pozos secos: la inquietud de Ziyane"
+  de: "Die versiegten Brunnen: Ziyanes Sorge"
+  ja: 涸れた井戸：ジヤーヌの心配
 - fr: Mère Ziyane trempe la main dans le bassin de l'auberge. « Il baisse. Chaque semaine, un doigt de moins. Le vieux canal de l'Oasis passe par les puits du sud… et mon grand-père disait qu'il n'était jamais à sec. »
+  en: Mother Ziyane dips her hand in the inn's pool. “It's dropping. Every week, a finger lower. The Oasis's old canal runs past the southern wells… and my grandfather used to say it never ran dry.”
+  es: Madre Ziyane mete la mano en el estanque de la posada. «Baja. Cada semana, un dedo menos. El viejo canal del Oasis pasa por los pozos del sur… y mi abuelo decía que nunca se secaba.»
+  de: Mutter Ziyane taucht die Hand ins Becken des Gasthauses. „Es sinkt. Jede Woche einen Fingerbreit. Der alte Kanal der Oase führt an den südlichen Brunnen vorbei … und mein Großvater sagte immer, er sei nie trocken.“
+  ja: ジヤーヌ母さんが宿の水場に手を浸す。「下がってるんだよ。毎週、指一本分ずつ。オアシスの古い水路は南の井戸を通ってるんだがね……祖父さんは、あれが涸れたことはないと言ってたよ」
 - fr: « Nous irons voir. »
+  en: “We'll go and see.”
+  es: «Iremos a ver.»
+  de: „Wir sehen nach.“
+  ja: 「見てきます」
 - fr: « Que les puits vous soient doux. » Elle vous remplit les gourdes, gratuitement.
+  en: “May the wells be sweet to you.” She fills your flasks, free of charge.
+  es: «Que los pozos os sean dulces.» Os llena las cantimploras, gratis.
+  de: „Mögen die Brunnen euch süß sein.“ Sie füllt eure Wasserflaschen, umsonst.
+  ja: 「井戸の水が甘くありますように」彼女は水筒をただで満たしてくれた。
 - fr: "Les puits asséchés : le vieux canal"
+  en: "The Dry Wells: The Old Canal"
+  es: "Los pozos secos: el viejo canal"
+  de: "Die versiegten Brunnen: Der alte Kanal"
+  ja: 涸れた井戸：古い水路
 - fr: "Les puits sont à sec. Mais dans le canal, les traces sont fraîches : des pelles, des roues de chariot… et un barrage de planches neuves qui détourne l'eau vers l'est."
+  en: "The wells are dry. But in the canal, the tracks are fresh: shovels, cart wheels… and a dam of new planks diverting the water to the east."
+  es: "Los pozos están secos. Pero en el canal las huellas son recientes: palas, ruedas de carro… y una presa de tablas nuevas que desvía el agua hacia el este."
+  de: "Die Brunnen sind trocken. Aber im Kanal sind die Spuren frisch: Schaufeln, Wagenräder … und ein Damm aus neuen Brettern, der das Wasser nach Osten umleitet."
+  ja: 井戸は涸れていた。だが水路には新しい跡がある。シャベル、荷車の轍……そして真新しい板の堰が、水を東へ逃がしている。
 - fr: Vers l'est. Vers les mines d'éther.
+  en: East. Towards the ether mines.
+  es: Hacia el este. Hacia las minas de éter.
+  de: Nach Osten. Zu den Ätherminen.
+  ja: 東へ。エーテル鉱山のほうへ。
 - fr: "Les puits asséchés : l'eau des mines"
+  en: "The Dry Wells: The Mines' Water"
+  es: "Los pozos secos: el agua de las minas"
+  de: "Die versiegten Brunnen: Das Wasser der Minen"
+  ja: 涸れた井戸：鉱山の水
 - fr: Aux mines, l'eau du canal sert à laver le minerai violet. Des bassins entiers, troubles, gaspillés, puis rejetés dans le sable.
+  en: At the mines, the canal water is used to wash the violet ore. Whole basins of it, cloudy, wasted, then dumped in the sand.
+  es: En las minas, el agua del canal sirve para lavar el mineral violeta. Balsas enteras, turbias, desperdiciadas, vertidas luego en la arena.
+  de: An den Minen wäscht man mit dem Kanalwasser das violette Erz. Ganze Becken voll, trüb, verschwendet und dann in den Sand gekippt.
+  ja: 鉱山では、水路の水で紫の鉱石を洗っていた。いくつもの水槽が濁り、無駄に使われ、砂の中へ捨てられていく。
 - fr: Un capitaine en cuirasse dorée s'approche. « Propriété de la Concorde. Circulez. »
+  en: A captain in a golden breastplate comes up. “Property of the Concord. Move along.”
+  es: Un capitán de coraza dorada se acerca. «Propiedad de la Concordia. Circulen.»
+  de: Ein Hauptmann mit goldenem Brustpanzer kommt näher. „Eigentum der Konkordia. Weitergehen.“
+  ja: 金の胸甲の隊長が近づいてくる。「協和会の所有地だ。立ち去れ」
 - fr: Détruire le barrage cette nuit, en silence.
+  en: Destroy the dam tonight, quietly.
+  es: Destruir la presa esta noche, en silencio.
+  de: Den Damm heute Nacht leise zerstören.
+  ja: 今夜のうちに、こっそり堰を壊す。
 - fr: Exiger que l'eau soit rendue à Qarzim.
+  en: Demand that the water be returned to Qarzim.
+  es: Exigir que devuelvan el agua a Qarzim.
+  de: Fordern, dass das Wasser an Qarzim zurückgegeben wird.
+  ja: カルジムに水を返せと要求する。
 - fr: Acheter les gardes pour qu'ils « oublient » le barrage. (100 or)
+  en: Bribe the guards to “forget” the dam. (100 gold)
+  es: Comprar a los guardias para que «olviden» la presa. (100 de oro)
+  de: Die Wachen bestechen, damit sie den Damm „vergessen“. (100 Gold)
+  ja: 番兵を買収して堰のことを「忘れて」もらう。（100ゴールド）
 - fr: "Les planches cèdent dans un grand fracas d'eau. Le canal se remplit. Au loin, des cris : on vous a vus."
+  en: "The planks give way in a great crash of water. The canal fills. In the distance, shouts: you have been seen."
+  es: "Las tablas ceden con un gran estruendo de agua. El canal se llena. A lo lejos, gritos: os han visto."
+  de: "Die Bretter geben unter tosendem Wasser nach. Der Kanal füllt sich. In der Ferne Rufe: Man hat euch gesehen."
+  ja: 板が轟音とともに押し流され、水路が満ちていく。遠くで叫び声。見つかった。
 - fr: « Exiger ? » Le capitaine rit. « Gardes ! »
+  en: “Demand?” The captain laughs. “Guards!”
+  es: «¿Exigir?» El capitán se ríe. «¡Guardias!»
+  de: „Fordern?“ Der Hauptmann lacht. „Wachen!“
+  ja: 「要求だと？」隊長が笑う。「衛兵！」
 - fr: Les mercenaires battus démontent eux-mêmes le barrage, sous vos yeux.
+  en: The beaten mercenaries take down the dam themselves, before your eyes.
+  es: Los mercenarios vencidos desmontan ellos mismos la presa, ante vuestros ojos.
+  de: Die besiegten Söldner bauen den Damm vor euren Augen selbst ab.
+  ja: 敗れた傭兵たちが、目の前で堰を自分たちの手で取り壊す。
 - fr: L'or change de main. Au matin, le barrage a « mystérieusement » disparu.
+  en: The gold changes hands. By morning, the dam has “mysteriously” disappeared.
+  es: El oro cambia de manos. Por la mañana, la presa ha desaparecido «misteriosamente».
+  de: Das Gold wechselt den Besitzer. Am Morgen ist der Damm „auf rätselhafte Weise“ verschwunden.
+  ja: 金が手から手へ渡る。朝になると、堰は「不思議なことに」消えていた。
 - fr: "Les puits asséchés : le retour"
+  en: "The Dry Wells: The Return"
+  es: "Los pozos secos: el regreso"
+  de: "Die versiegten Brunnen: Die Rückkehr"
+  ja: 涸れた井戸：帰還
 - fr: Le bassin déborde presque. Mère Ziyane pleure et rit en même temps. « Vous dormirez ici quand vous voudrez. Et la première nuit, c'est la maison qui offre ! »
+  en: The pool is almost overflowing. Mother Ziyane weeps and laughs at the same time. “You can sleep here whenever you like. And the first night is on the house!”
+  es: El estanque casi rebosa. Madre Ziyane llora y ríe a la vez. «Dormiréis aquí cuando queráis. ¡Y la primera noche invita la casa!»
+  de: Das Becken läuft fast über. Mutter Ziyane weint und lacht zugleich. „Ihr schlaft hier, wann immer ihr wollt. Und die erste Nacht geht aufs Haus!“
+  ja: 水場はあふれそうだ。ジヤーヌ母さんは泣きながら笑っている。「いつでも泊まりにおいで。最初の一晩は店のおごりだよ！」
 - fr: "La caravane fantôme : une vieille histoire"
+  en: "The Ghost Caravan: An Old Story"
+  es: "La caravana fantasma: una vieja historia"
+  de: "Die Geisterkarawane: Eine alte Geschichte"
+  ja: 幽霊隊商：昔話
 - fr: Maître Ouzram cesse de polir une lame. « Il y a vingt ans, la caravane de mon frère, Belkhir, s'est perdue dans les Dunes chantantes. Certaines nuits, des caravaniers voient des lanternes là-bas… et entendent des clochettes de chameaux. »
+  en: Master Ouzram stops polishing a blade. “Twenty years ago, the caravan of my brother, Belkhir, was lost in the Singing Dunes. Some nights, caravanners see lanterns out there… and hear camel bells.”
+  es: El Maestro Ouzram deja de pulir una hoja. «Hace veinte años, la caravana de mi hermano Belkhir se perdió en las Dunas cantarinas. Algunas noches, los caravaneros ven faroles allí… y oyen cascabeles de camello.»
+  de: Meister Ouzram hört auf, eine Klinge zu polieren. „Vor zwanzig Jahren verlor sich die Karawane meines Bruders Belkhir in den Singenden Dünen. In manchen Nächten sehen Karawanenleute dort Laternen … und hören Kamelglöckchen.“
+  ja: ウズラム親方が刃を磨く手を止める。「二十年前、兄のベルキールの隊商が歌う砂丘で消えた。夜になると、あそこで灯りを見る者がいる……ラクダの鈴の音もな」
 - fr: « Je ne crois pas aux fantômes. Mais je voudrais savoir. »
+  en: “I don't believe in ghosts. But I would like to know.”
+  es: «No creo en fantasmas. Pero quisiera saber.»
+  de: „Ich glaube nicht an Geister. Aber ich wüsste es gern.“
+  ja: 「幽霊など信じちゃいない。だが、知りたいのだ」
 - fr: « Nous irons voir, Maître Ouzram. »
+  en: “We'll go and see, Master Ouzram.”
+  es: «Iremos a ver, Maestro Ouzram.»
+  de: „Wir sehen nach, Meister Ouzram.“
+  ja: 「見てきます、ウズラム親方」
 - fr: "La caravane fantôme : les Dunes chantantes"
+  en: "The Ghost Caravan: The Singing Dunes"
+  es: "La caravana fantasma: las Dunas cantarinas"
+  de: "Die Geisterkarawane: Die Singenden Dünen"
+  ja: 幽霊隊商：歌う砂丘
 - fr: "La nuit tombe. Les dunes chantent, une note longue et triste. Puis, au loin : des clochettes. Des lanternes. Une file de chameaux translucides avance lentement."
+  en: "Night falls. The dunes sing, one long, sad note. Then, in the distance: bells. Lanterns. A line of translucent camels moves slowly forward."
+  es: "Cae la noche. Las dunas cantan, una nota larga y triste. Luego, a lo lejos: cascabeles. Faroles. Una fila de camellos translúcidos avanza despacio."
+  de: "Die Nacht bricht herein. Die Dünen singen einen langen, traurigen Ton. Dann, in der Ferne: Glöckchen. Laternen. Eine Reihe durchscheinender Kamele zieht langsam heran."
+  ja: 夜が来る。砂丘が歌う。長く悲しい、ひとつの音。やがて遠くに鈴の音。灯り。透きとおったラクダの列が、ゆっくりと進んでくる。
 - fr: À la tête de la caravane, un homme sans visage, couvert de sel, lève la main. Les chameaux s'arrêtent. Les chacals sortent de l'ombre.
+  en: At the head of the caravan, a faceless man covered in salt raises his hand. The camels stop. The jackals come out of the shadows.
+  es: A la cabeza de la caravana, un hombre sin rostro, cubierto de sal, levanta la mano. Los camellos se detienen. Los chacales salen de la sombra.
+  de: An der Spitze der Karawane hebt ein gesichtsloser, salzbedeckter Mann die Hand. Die Kamele bleiben stehen. Die Schakale treten aus dem Schatten.
+  ja: 隊商の先頭で、塩に覆われた顔のない男が手を上げる。ラクダが止まり、闇からジャッカルが現れる。
 - fr: Les lanternes s'éteignent une à une. Dans le sable, à la place du chef de caravane, une boîte de cuivre gravée du nom « Belkhir Telli », et une poignée de cendres.
+  en: The lanterns go out one by one. In the sand, where the caravan leader stood, a copper box engraved with the name “Belkhir Telli”, and a handful of ashes.
+  es: Los faroles se apagan uno a uno. En la arena, donde estaba el jefe de la caravana, una caja de cobre con el nombre «Belkhir Telli» grabado, y un puñado de cenizas.
+  de: Die Laternen erlöschen eine nach der anderen. Im Sand, wo der Karawanenführer stand, liegen ein Kupferkästchen mit dem eingravierten Namen „Belkhir Telli“ und eine Handvoll Asche.
+  ja: 灯りがひとつずつ消えていく。隊商の長がいた砂の上に、「ベルキール・テッリ」と刻まれた銅の箱と、ひと握りの灰。
 - fr: "Une voix, très faible, dans le chant des dunes : « …l'oasis… ramenez-moi à l'oasis… »"
+  en: "A voice, very faint, in the song of the dunes: “…the oasis… take me back to the oasis…”"
+  es: "Una voz, muy débil, en el canto de las dunas: «…el oasis… llevadme de vuelta al oasis…»"
+  de: "Eine Stimme, ganz schwach, im Gesang der Dünen: „… die Oase … bringt mich zurück zur Oase …“"
+  ja: 砂丘の歌の中に、かすかな声。「……オアシス……オアシスへ、帰してくれ……」
 - fr: "La caravane fantôme : l'oasis perdue"
+  en: "The Ghost Caravan: The Lost Oasis"
+  es: "La caravana fantasma: el oasis perdido"
+  de: "Die Geisterkarawane: Die verlorene Oase"
+  ja: 幽霊隊商：失われたオアシス
 - fr: L'oasis perdue n'est que trois palmiers morts. Vous dispersez les cendres de Belkhir au pied du plus grand.
+  en: The Lost Oasis is nothing but three dead palm trees. You scatter Belkhir's ashes at the foot of the tallest.
+  es: El oasis perdido no es más que tres palmeras muertas. Esparcís las cenizas de Belkhir al pie de la más alta.
+  de: Die verlorene Oase besteht nur noch aus drei toten Palmen. Ihr verstreut Belkhirs Asche am Fuß der größten.
+  ja: 失われたオアシスには、枯れた椰子が三本あるだけだった。いちばん高い木の根元に、ベルキールの灰を撒く。
 - fr: "Le lendemain, vous ne l'avez pas rêvé : une pousse verte est sortie du sable. Les dunes, au loin, ne chantent plus."
+  en: "The next day, you did not dream it: a green shoot has come up out of the sand. In the distance, the dunes no longer sing."
+  es: "Al día siguiente, no lo habéis soñado: un brote verde ha salido de la arena. Las dunas, a lo lejos, ya no cantan."
+  de: Am nächsten Tag, und ihr habt es nicht geträumt, ist ein grüner Trieb aus dem Sand gewachsen. Die Dünen in der Ferne singen nicht mehr.
+  ja: 翌日、夢ではなかった。砂から緑の芽が出ている。遠くの砂丘は、もう歌っていない。
 - fr: De retour au Bazar, Maître Ouzram écoute toute l'histoire sans un mot. Puis il vous tend une lame qu'il gardait sous son comptoir. « Elle était à mon frère. Elle sera mieux dans vos mains que dans les miennes. »
+  en: Back at the Bazaar, Master Ouzram listens to the whole story without a word. Then he hands you a blade he kept beneath his counter. “It was my brother's. It will be better in your hands than in mine.”
+  es: De vuelta en el Bazar, el Maestro Ouzram escucha toda la historia sin decir palabra. Luego os tiende una hoja que guardaba bajo el mostrador. «Era de mi hermano. Estará mejor en vuestras manos que en las mías.»
+  de: Zurück im Basar hört sich Meister Ouzram die ganze Geschichte wortlos an. Dann reicht er euch eine Klinge, die er unter seiner Theke aufbewahrte. „Sie gehörte meinem Bruder. In euren Händen ist sie besser aufgehoben als in meinen.“
+  ja: バザールに戻ると、ウズラム親方は黙って話を最後まで聞いた。そして台の下にしまっていた刃を差し出す。「兄のものだ。わしより、あんたたちの手にあるほうがいい」
 - fr: "Le repaire des pillards : le prisonnier"
+  en: "The Raiders' Den: The Prisoner"
+  es: "La guarida de los saqueadores: el prisionero"
+  de: "Der Unterschlupf der Plünderer: Der Gefangene"
+  ja: 略奪者の隠れ家：捕虜
 - fr: Le jeune pillard de la Route des Caravanes a été retrouvé à la Porte, mendiant de l'eau.
+  en: The young raider from the Caravan Road has been found at the Gate, begging for water.
+  es: Han encontrado al joven saqueador de la Ruta de las Caravanas en la Puerta, mendigando agua.
+  de: Der junge Plünderer von der Karawanenstraße wurde am Tor gefunden, wo er um Wasser bettelte.
+  ja: 隊商の道の若い略奪者が、門のそばで水を乞うているのが見つかった。
 - fr: Le jeune pillard de la Route des Caravanes croupit dans la geôle de la Porte.
+  en: The young raider from the Caravan Road is rotting in the Gate's jail.
+  es: El joven saqueador de la Ruta de las Caravanas se pudre en el calabozo de la Puerta.
+  de: Der junge Plünderer von der Karawanenstraße schmachtet im Kerker des Tors.
+  ja: 隊商の道の若い略奪者は、門の牢につながれている。
 - fr: Nadja s'accroupit devant lui. « Qui vous a payés pour retarder la princesse ? »
+  en: Nadja crouches down in front of him. “Who paid you to delay the princess?”
+  es: Nadja se agacha frente a él. «¿Quién os pagó para retrasar a la princesa?»
+  de: Nadja hockt sich vor ihn hin. „Wer hat euch bezahlt, um die Prinzessin aufzuhalten?“
+  ja: ナジャがその前にしゃがむ。「王女を足止めしろと、誰に金をもらったの？」
 - fr: Le convaincre gentiment. (Charisme, difficulté 19)
+  en: Win him over gently. (Charisma, difficulty 19)
+  es: Convencerlo con amabilidad. (Carisma, dificultad 19)
+  de: Ihn freundlich überzeugen. (Charisma, Schwierigkeit 19)
+  ja: やさしく説得する。（魅力、難易度19）
 - fr: Le menacer.
+  en: Threaten him.
+  es: Amenazarlo.
+  de: Ihm drohen.
+  ja: 脅す。
 - fr: "Le garçon fond en larmes. « Un homme en soie est venu au repaire. Avec une bague violette. Il a payé en cristaux. » Il vous dit où trouver le repaire : entre deux rochers en forme de crocs, à l'est."
+  en: "The boy bursts into tears. “A man in silk came to the den. With a violet ring. He paid in crystals.” He tells you where to find the den: between two fang-shaped rocks, to the east."
+  es: "El chico rompe a llorar. «Un hombre vestido de seda vino a la guarida. Con un anillo violeta. Pagó en cristales.» Os dice dónde encontrar la guarida: entre dos rocas con forma de colmillos, al este."
+  de: "Der Junge bricht in Tränen aus. „Ein Mann in Seide kam in den Unterschlupf. Mit einem violetten Ring. Er hat mit Kristallen bezahlt.“ Er verrät euch, wo der Unterschlupf liegt: zwischen zwei Felsen in Form von Fangzähnen, im Osten."
+  ja: 少年が泣き出す。「絹を着た男が隠れ家に来たんだ。紫の指輪をしてた。結晶で払ってくれた」隠れ家の場所も教えてくれた。東の、牙の形をした二つの岩の間だ。
 - fr: Le garçon se recroqueville et parle, terrorisé. Le repaire est à l'est, entre deux rochers en forme de crocs.
+  en: The boy curls up and talks, terrified. The den is to the east, between two fang-shaped rocks.
+  es: El chico se encoge y habla, aterrorizado. La guarida está al este, entre dos rocas con forma de colmillos.
+  de: Der Junge kauert sich zusammen und redet voller Angst. Der Unterschlupf liegt im Osten, zwischen zwei Felsen in Form von Fangzähnen.
+  ja: 少年は身を縮め、おびえながら話す。隠れ家は東、牙の形をした二つの岩の間だ。
 - fr: "Le repaire des pillards : l'assaut"
+  en: "The Raiders' Den: The Assault"
+  es: "La guarida de los saqueadores: el asalto"
+  de: "Der Unterschlupf der Plünderer: Der Angriff"
+  ja: 略奪者の隠れ家：襲撃
 - fr: Des tentes rapiécées, un feu, des chameaux volés. Et des pillards qui vous attendaient.
+  en: Patched tents, a fire, stolen camels. And raiders who were waiting for you.
+  es: Tiendas remendadas, una hoguera, camellos robados. Y unos saqueadores que os esperaban.
+  de: Geflickte Zelte, ein Feuer, gestohlene Kamele. Und Plünderer, die euch erwartet haben.
+  ja: 継ぎはぎの天幕、焚き火、盗まれたラクダ。そして待ち構えていた略奪者たち。
 - fr: Dans la tente du chef, un coffret plein de cristaux d'éther… et un reçu, signé d'un « H. » orné d'une bague.
+  en: In the leader's tent, a box full of ether crystals… and a receipt, signed with an “H.” adorned with a ring.
+  es: En la tienda del jefe, un cofrecillo lleno de cristales de éter… y un recibo, firmado con una «H.» adornada con un anillo.
+  de: Im Zelt des Anführers eine Schatulle voller Ätherkristalle … und eine Quittung, unterschrieben mit einem „H.“, das ein Ring ziert.
+  ja: 頭目の天幕に、エーテルの結晶が詰まった小箱……そして指輪の飾りがついた「H.」の署名入りの受取書。
 - fr: "Le repaire des pillards : la preuve"
+  en: "The Raiders' Den: The Evidence"
+  es: "La guarida de los saqueadores: la prueba"
+  de: "Der Unterschlupf der Plünderer: Der Beweis"
+  ja: 略奪者の隠れ家：証拠
 - fr: Nadja regarde le reçu longtemps. « Un « H. ». Ça ne prouve rien… et ça dit tout. » Elle le glisse dans son carnet. « Quelqu'un, très haut à la Concorde, ne voulait pas de ce traité. »
+  en: Nadja looks at the receipt for a long time. “An ‘H.’. That proves nothing… and says everything.” She slips it into her notebook. “Somebody very high up in the Concord did not want this treaty.”
+  es: Nadja mira el recibo largo rato. «Una “H.”. No prueba nada… y lo dice todo.» Lo mete en su libreta. «Alguien, muy arriba en la Concordia, no quería este tratado.»
+  de: Nadja betrachtet die Quittung lange. „Ein ‚H.‘. Das beweist nichts … und sagt alles.“ Sie schiebt sie in ihr Notizbuch. „Jemand ganz oben in der Konkordia wollte diesen Vertrag nicht.“
+  ja: ナジャは長いこと受取書を見つめる。「『H.』ね。証拠にはならない……でも、すべてを語ってる」手帳に挟む。「協和会のずっと上の誰かが、この条約を望んでいなかった」

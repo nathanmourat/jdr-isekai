@@ -1,151 +1,747 @@
 # Textes de content/campagne/saison-1/chapitre-2/principale.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Le départ
+  en: The Departure
+  es: La partida
+  de: Der Aufbruch
+  ja: 旅立ち
 - fr: Germinal 1015. Trois ans ont passé depuis l'Appel. Les cicatrices de la Nuit des Lanternes se sont refermées ; pas celles des souvenirs.
+  en: Germinal 1015. Three years have passed since the Calling. The scars of the Night of Lanterns have closed; those of memory have not.
+  es: Germinal de 1015. Han pasado tres años desde la Llamada. Las cicatrices de la Noche de las Linternas se han cerrado; las de los recuerdos, no.
+  de: Keimmond 1015. Drei Jahre sind seit dem Ruf vergangen. Die Narben der Nacht der Laternen haben sich geschlossen; die der Erinnerung nicht.
+  ja: 1015年、芽吹月。召喚から三年が過ぎた。灯籠の夜の傷跡はふさがった。記憶の傷は、まだだ。
 - fr: "La princesse Séraphine [[t'attend||vous attend]] dans la salle des cartes, en tenue de voyage, les cheveux noués comme un soldat. « Enfin ! Mon père m'envoie à Qarzim. Officiellement : signer un traité de commerce avec la Concorde. »"
+  en: "Princess Séraphine is waiting for you in the map room, in travelling clothes, her hair tied back like a soldier's. “At last! My father is sending me to Qarzim. Officially: to sign a trade treaty with the Concord.”"
+  es: "La princesa Serafina [[te||os]] espera en la sala de los mapas, vestida de viaje, con el pelo recogido como un soldado. «¡Por fin! Mi padre me envía a Qarzim. Oficialmente: a firmar un tratado comercial con la Concordia.»"
+  de: "Prinzessin Séraphine erwartet [[dich||euch]] im Kartensaal, in Reisekleidung, das Haar gebunden wie ein Soldat. „Endlich! Mein Vater schickt mich nach Qarzim. Offiziell: um einen Handelsvertrag mit der Konkordia zu unterzeichnen.“"
+  ja: 地図の間でセラフィーヌ王女が待っていた。旅装に、兵士のように結った髪。「やっと来た！父上が私をカルジムへ送るの。表向きは、協和会と通商条約を結ぶためよ」
 - fr: "« Officieusement : la Concorde vend des cristaux d'éther à tout le monde… y compris, dit-on, à des gens qui portent des sceaux violets. » Elle pose la main sur la carte du sud. « J'ai demandé [[un Appelé||des Appelés]] pour m'escorter. Je veux [[toi||vous]]. »"
+  en: "“Unofficially: the Concord sells ether crystals to everyone… including, they say, people who carry violet seals.” She lays her hand on the map of the south. “I asked for [[a Summoned||Summoned]] to escort me. I want you.”"
+  es: "«Extraoficialmente: la Concordia vende cristales de éter a todo el mundo… incluso, según dicen, a gente que lleva sellos violetas.» Posa la mano sobre el mapa del sur. «He pedido [[un Llamado||Llamados]] como escolta. [[Te||Os]] quiero a [[ti||vosotros]].»"
+  de: "„Inoffiziell: Die Konkordia verkauft Ätherkristalle an jeden … auch, so heißt es, an Leute mit violetten Siegeln.“ Sie legt die Hand auf die Karte des Südens. „Ich habe [[einen Gerufenen||Gerufene]] als Geleit verlangt. Ich will [[dich||euch]].“"
+  ja: 「本当のところは……協和会は誰にでもエーテルの結晶を売っている。噂では、紫の封印を持つ者たちにまで」彼女は南の地図に手を置く。「護衛に召喚者を頼んだの。来てほしいのは、[[あなた||あなたたち]]よ」
 - fr: "Aveline se tient près de la porte, bras croisés. « Ordre du roi : j'accompagne la princesse. Et… [[toi||vous]] aussi, apparemment. » Elle ne cache pas tout à fait son sourire."
+  en: "Aveline stands by the door, arms crossed. “King's orders: I am accompanying the princess. And… so are you, apparently.” She does not quite hide her smile."
+  es: "Aveline está junto a la puerta, de brazos cruzados. «Orden del rey: acompaño a la princesa. Y… [[tú||vosotros]] también, por lo visto.» No oculta del todo su sonrisa."
+  de: "Aveline steht mit verschränkten Armen an der Tür. „Befehl des Königs: Ich begleite die Prinzessin. Und … [[du||ihr]] offenbar auch.“ Ihr Lächeln verbirgt sie nicht ganz."
+  ja: アヴリーヌが腕を組んで扉のそばに立っている。「王命だ。私が王女に同行する。それと……[[お前||お前たち]]もらしいな」笑みを隠しきれていない。
 - fr: "La porte s'ouvre à la volée. Kaya, sac au dos, oreilles dressées : « Qarzim ? Vous allez dans le désert sans guide ? Vous allez mourir de soif avant midi. J'en suis ! »"
+  en: "The door flies open. Kaya, pack on her back, ears pricked: “Qarzim? You're going into the desert without a guide? You'll die of thirst before noon. I'm in!”"
+  es: "La puerta se abre de golpe. Kaya, mochila a la espalda, orejas tiesas: «¿Qarzim? ¿Vais al desierto sin guía? Moriréis de sed antes del mediodía. ¡Me apunto!»"
+  de: "Die Tür fliegt auf. Kaya, den Rucksack auf dem Rücken, die Ohren gespitzt: „Qarzim? Ihr wollt ohne Führer in die Wüste? Ihr verdurstet noch vor Mittag. Ich bin dabei!“"
+  ja: 扉が勢いよく開いた。荷を背負い、耳を立てたカヤだ。「カルジム？案内もなしで砂漠に行く気？昼前に干からびるよ。あたしも行く！」
 - fr: « Une mission diplomatique ? Nous serons des modèles de politesse. »
+  en: “A diplomatic mission? We will be models of politeness.”
+  es: «¿Una misión diplomática? Seremos modelos de cortesía.»
+  de: „Eine diplomatische Mission? Wir werden Muster an Höflichkeit sein.“
+  ja: 「外交任務？礼儀の手本になってみせます」
 - fr: « Si la Concorde aide les Cendres, je veux le savoir. Le traité, je m'en moque. »
+  en: “If the Concord is helping the Ashes, I want to know. I couldn't care less about the treaty.”
+  es: «Si la Concordia ayuda a las Cenizas, quiero saberlo. El tratado me da igual.»
+  de: „Wenn die Konkordia der Asche hilft, will ich es wissen. Der Vertrag ist mir egal.“
+  ja: 「協和会が灰に手を貸しているなら、突き止めたい。条約なんてどうでもいい」
 - fr: « Kaya, c'est chez toi, là-bas ? Tu seras notre guide. »
+  en: “Kaya, that's your home down there, isn't it? You'll be our guide.”
+  es: «Kaya, aquello es tu tierra, ¿no? Serás nuestra guía.»
+  de: „Kaya, das ist doch deine Heimat da unten? Du wirst uns führen.“
+  ja: 「カヤ、あっちは故郷だろ？案内を頼む」
 - fr: Séraphine éclate de rire. « Des modèles de politesse. Vous. Je garde la phrase pour la raconter à mon père. »
+  en: Séraphine bursts out laughing. “Models of politeness. You. I am saving that line for my father.”
+  es: Serafina se echa a reír. «Modelos de cortesía. Vosotros. Me guardo la frase para contársela a mi padre.»
+  de: Séraphine lacht laut auf. „Muster an Höflichkeit. Ihr. Den Satz hebe ich mir für meinen Vater auf.“
+  ja: セラフィーヌが吹き出す。「礼儀の手本。あなたたちが。その言葉、父上に聞かせるために取っておくわ」
 - fr: « Exactement ce que je voulais entendre. » Elle baisse la voix. « Et pas un mot à la cour. La moitié des nobles a des parts dans les caravanes de la Concorde. »
+  en: “Exactly what I wanted to hear.” She lowers her voice. “And not a word at court. Half the nobles own shares in the Concord's caravans.”
+  es: «Justo lo que quería oír.» Baja la voz. «Y ni una palabra en la corte. La mitad de los nobles tiene participaciones en las caravanas de la Concordia.»
+  de: „Genau das wollte ich hören.“ Sie senkt die Stimme. „Und kein Wort bei Hofe. Die Hälfte der Adligen hält Anteile an den Karawanen der Konkordia.“
+  ja: 「その言葉が聞きたかったの」彼女は声を落とす。「宮廷では一言も漏らさないで。貴族の半分は協和会の隊商に出資しているから」
 - fr: Kaya bombe le torse. « Chez moi, c'est le désert entier. Enfin… c'était. » Son sourire vacille une seconde. « La Concorde nous a pris nos terres. Mais je connais chaque dune. »
+  en: Kaya puffs out her chest. “My home is the whole desert. Well… it was.” Her smile wavers for a second. “The Concord took our lands. But I know every dune.”
+  es: Kaya saca pecho. «Mi tierra es el desierto entero. Bueno… lo era.» Su sonrisa vacila un segundo. «La Concordia nos quitó las tierras. Pero conozco cada duna.»
+  de: Kaya wirft sich in die Brust. „Meine Heimat ist die ganze Wüste. Na ja … war sie.“ Ihr Lächeln flackert kurz. „Die Konkordia hat uns das Land genommen. Aber ich kenne jede Düne.“
+  ja: カヤが胸を張る。「あたしの故郷は砂漠ぜんぶさ。まあ……昔はね」一瞬、笑みが揺らぐ。「土地は協和会に奪われた。でも砂丘はひとつ残らず知ってるよ」
 - fr: "Dame Rowena vous a fait parvenir un mot : « La Guilde a un comptoir à Qarzim. Montrez-vous là-bas, l'intendant Ibrek vous trouvera du travail. Et ramenez la princesse entière. »"
+  en: "Lady Rowena has sent you a note: “The Guild has an office in Qarzim. Show yourselves there; the steward Ibrek will find you work. And bring the princess back in one piece.”"
+  es: "Dama Rowena os ha hecho llegar una nota: «El Gremio tiene una oficina en Qarzim. Dejaos ver por allí, el intendente Ibrek os encontrará trabajo. Y traed de vuelta a la princesa entera.»"
+  de: "Dame Rowena hat euch eine Nachricht geschickt: „Die Gilde hat ein Kontor in Qarzim. Lasst euch dort blicken, der Verwalter Ibrek findet Arbeit für euch. Und bringt die Prinzessin in einem Stück zurück.“"
+  ja: ロウェナ夫人から手紙が届いていた。「カルジムにはギルドの支部がある。顔を出しな。管理人のイブレクが仕事をくれるだろうさ。それと、王女は無傷で連れて帰ること」
 - fr: Trois jours plus tard, la caravane de la princesse quitte Lysmont par la porte du sud. Devant vous, la Route des Caravanes, et au bout, la Marche des Sables.
+  en: Three days later, the princess's caravan leaves Lysmont by the south gate. Ahead of you, the Caravan Road, and at its end, the Sand Marches.
+  es: Tres días después, la caravana de la princesa sale de Lysmont por la puerta sur. Ante vosotros, la Ruta de las Caravanas, y al final, la Marca de las Arenas.
+  de: Drei Tage später verlässt die Karawane der Prinzessin Lysmont durch das Südtor. Vor euch liegt die Karawanenstraße und an ihrem Ende die Sandmark.
+  ja: 三日後、王女の隊商は南門からリスモンを発った。目の前には隊商の道、その先には砂の辺境。
 - fr: "Germinal 1015 : {groupe} partent pour Qarzim avec la princesse Séraphine, Aveline et Kaya."
+  en: "Germinal 1015: {groupe} set out for Qarzim with Princess Séraphine, Aveline and Kaya."
+  es: "Germinal de 1015: {groupe} parten hacia Qarzim con la princesa Serafina, Aveline y Kaya."
+  de: "Keimmond 1015: {groupe} brechen mit Prinzessin Séraphine, Aveline und Kaya nach Qarzim auf."
+  ja: 1015年芽吹月：{groupe}がセラフィーヌ王女、アヴリーヌ、カヤとともにカルジムへ旅立つ。
 - fr: La Route des Caravanes
+  en: The Caravan Road
+  es: La Ruta de las Caravanas
+  de: Die Karawanenstraße
+  ja: 隊商の道にて
 - fr: Dix jours de route. L'herbe d'Aubeclaire devient poussière, puis sable. Le soleil tape comme un marteau sur une enclume.
+  en: Ten days on the road. The grass of Aubeclaire turns to dust, then to sand. The sun beats down like a hammer on an anvil.
+  es: Diez días de camino. La hierba de Aubeclaire se vuelve polvo, y luego arena. El sol golpea como un martillo sobre un yunque.
+  de: Zehn Tage Reise. Das Gras von Aubeclaire wird zu Staub, dann zu Sand. Die Sonne schlägt wie ein Hammer auf den Amboss.
+  ja: 十日の道のり。オーブクレールの草は埃になり、やがて砂になった。太陽が金床を打つ槌のように照りつける。
 - fr: "La caravane appartient à une courtière : une femme en voiles ocre, un carnet à la main, qui compte les tonneaux d'eau à voix haute. « Nadja Kesh. Chaque gorgée que vous buvez est notée. Princesse comprise. »"
+  en: "The caravan belongs to a broker: a woman in ochre veils, notebook in hand, who counts the water barrels out loud. “Nadja Kesh. Every sip you drink is written down. Princess included.”"
+  es: "La caravana pertenece a una corredora: una mujer de velos ocres, libreta en mano, que cuenta los barriles de agua en voz alta. «Nadja Kesh. Cada sorbo que bebáis queda anotado. Princesa incluida.»"
+  de: "Die Karawane gehört einer Maklerin: einer Frau in ockerfarbenen Schleiern, ein Notizbuch in der Hand, die laut die Wasserfässer zählt. „Nadja Kesh. Jeder Schluck, den ihr trinkt, wird notiert. Prinzessin inbegriffen.“"
+  ja: 隊商の持ち主は仲買人だった。黄土色の薄布をまとい、手帳を片手に水樽を声に出して数える女性。「ナジャ・ケシュ。飲んだ水は一口残らず記録するわ。王女様の分もね」
 - fr: Kaya s'arrête net, nez au vent. « Ça sent le cuir et le sang. Des gens nous attendent derrière ces rochers. »
+  en: Kaya stops dead, nose to the wind. “I smell leather and blood. There are people waiting for us behind those rocks.”
+  es: Kaya se para en seco, la nariz al viento. «Huele a cuero y a sangre. Hay gente esperándonos detrás de esas rocas.»
+  de: Kaya bleibt abrupt stehen, die Nase im Wind. „Es riecht nach Leder und Blut. Hinter den Felsen da warten welche auf uns.“
+  ja: カヤが急に足を止め、風を嗅ぐ。「革と血の匂い。あの岩の裏で誰か待ち伏せてる」
 - fr: Préparer une contre-embuscade. (Esprit, difficulté 20)
+  en: Prepare a counter-ambush. (Spirit, difficulty 20)
+  es: Preparar una contraemboscada. (Espíritu, dificultad 20)
+  de: Einen Gegenhinterhalt vorbereiten. (Geist, Schwierigkeit 20)
+  ja: 逆に待ち伏せを仕掛ける。（精神、難易度20）
 - fr: "Continuer et laisser venir : la caravane est bien gardée."
+  en: "Carry on and let them come: the caravan is well guarded."
+  es: "Seguir y dejar que vengan: la caravana está bien protegida."
+  de: "Weiterziehen und sie kommen lassen: Die Karawane ist gut bewacht."
+  ja: このまま進んで迎え撃つ。隊商の守りは固い。
 - fr: Vous contournez les rochers. Les pillards, le dos tourné, guettent la caravane… et ne vous voient pas venir.
+  en: You circle round the rocks. The raiders, their backs turned, are watching the caravan… and do not see you coming.
+  es: Rodeáis las rocas. Los saqueadores, de espaldas, acechan la caravana… y no os ven venir.
+  de: Ihr umgeht die Felsen. Die Plünderer lauern mit dem Rücken zu euch auf die Karawane … und sehen euch nicht kommen.
+  ja: 岩を回り込む。略奪者たちは背を向けて隊商をうかがい……こちらに気づいていない。
 - fr: Des cris. Des flèches. Des silhouettes au chèche turquoise dévalent la dune, cimeterres au clair.
+  en: Shouts. Arrows. Figures in turquoise headscarves hurtle down the dune, scimitars drawn.
+  es: Gritos. Flechas. Unas siluetas con turbante turquesa bajan la duna a la carrera, cimitarras desenvainadas.
+  de: Schreie. Pfeile. Gestalten mit türkisen Kopftüchern stürmen mit blanken Krummsäbeln die Düne hinab.
+  ja: 叫び声。矢。青緑の頭布の人影が、抜き身のシミターを手に砂丘を駆け下りてくる。
 - fr: Le dernier pillard lâche son arme. Un jeune, à peine seize ans, qui tremble sous son chèche.
+  en: The last raider drops his weapon. A youth, barely sixteen, trembling under his headscarf.
+  es: El último saqueador suelta el arma. Un muchacho, de apenas dieciséis años, que tiembla bajo su turbante.
+  de: Der letzte Plünderer lässt seine Waffe fallen. Ein Junge, kaum sechzehn, der unter seinem Kopftuch zittert.
+  ja: 最後の略奪者が武器を落とす。十六になるかならないかの少年が、頭布の下で震えている。
 - fr: Nadja enjambe un corps sans le regarder et rouvre son carnet. « Deux chameaux blessés, un tonneau percé. » Elle lève les yeux vers vous. « Et zéro mort de notre côté. Pas mal, pour des étrangers. »
+  en: Nadja steps over a body without looking at it and opens her notebook again. “Two camels injured, one barrel pierced.” She looks up at you. “And zero dead on our side. Not bad, for foreigners.”
+  es: Nadja pasa por encima de un cuerpo sin mirarlo y vuelve a abrir su libreta. «Dos camellos heridos, un barril agujereado.» Levanta la vista hacia vosotros. «Y cero muertos de nuestro lado. No está mal, para ser extranjeros.»
+  de: Nadja steigt über einen Körper, ohne hinzusehen, und schlägt ihr Notizbuch wieder auf. „Zwei verletzte Kamele, ein löchriges Fass.“ Sie blickt zu euch auf. „Und null Tote auf unserer Seite. Nicht schlecht für Fremde.“
+  ja: ナジャは倒れた体を見もせずにまたぎ、手帳を開き直す。「ラクダ二頭が負傷、樽ひとつに穴」そして顔を上げた。「こちらの死者はゼロ。よそ者にしては悪くないわ」
 - fr: Vous reprenez connaissance sous une toile tendue. Les gardes de la caravane ont repoussé les pillards à grand-peine.
+  en: You come to under a stretched awning. The caravan guards only just managed to drive off the raiders.
+  es: Recobráis el conocimiento bajo un toldo. Los guardias de la caravana han repelido a los saqueadores a duras penas.
+  de: Ihr kommt unter einem aufgespannten Tuch wieder zu euch. Die Karawanenwachen haben die Plünderer mit Mühe zurückgeschlagen.
+  ja: 日よけの下で意識を取り戻す。隊商の護衛がかろうじて略奪者を追い払ったのだ。
 - fr: « Trois chameaux, deux tonneaux et ma réputation. » Nadja soupire. « La prochaine fois, laissez-moi négocier. »
+  en: “Three camels, two barrels and my reputation.” Nadja sighs. “Next time, let me negotiate.”
+  es: «Tres camellos, dos barriles y mi reputación.» Nadja suspira. «La próxima vez, dejadme negociar.»
+  de: „Drei Kamele, zwei Fässer und mein guter Ruf.“ Nadja seufzt. „Nächstes Mal lasst ihr mich verhandeln.“
+  ja: 「ラクダ三頭、樽二つ、それに私の評判」ナジャがため息をつく。「次は交渉させてちょうだい」
 - fr: "Kaya tient le jeune pillard par le col. « Il dit qu'on les a payés. Pas pour voler : pour retarder la princesse. »"
+  en: "Kaya holds the young raider by the collar. “He says they were paid. Not to steal: to delay the princess.”"
+  es: "Kaya tiene al joven saqueador agarrado por el cuello. «Dice que les pagaron. No para robar: para retrasar a la princesa.»"
+  de: "Kaya hält den jungen Plünderer am Kragen. „Er sagt, man hat sie bezahlt. Nicht fürs Stehlen: um die Prinzessin aufzuhalten.“"
+  ja: カヤが若い略奪者の襟首をつかんでいる。「金をもらったってさ。盗むためじゃない。王女を足止めするために」
 - fr: "L'emmener à Qarzim : la garde de la ville le fera parler."
+  en: "Take him to Qarzim: the city guard will make him talk."
+  es: "Llevarlo a Qarzim: la guardia de la ciudad lo hará hablar."
+  de: "Ihn nach Qarzim mitnehmen: Die Stadtwache wird ihn zum Reden bringen."
+  ja: カルジムへ連れて行く。街の衛兵が口を割らせるだろう。
 - fr: Le laisser partir avec de l'eau. Ce n'est qu'un gamin.
+  en: Let him go, with some water. He is only a kid.
+  es: Dejarlo ir con agua. No es más que un crío.
+  de: Ihn mit Wasser ziehen lassen. Er ist nur ein Kind.
+  ja: 水を持たせて逃がす。まだほんの子どもだ。
 - fr: "Au coucher du soleil, Qarzim apparaît : des coupoles bleues, des tours de terre ocre, et au-dessus de la ville, une lueur violette qui ne vient pas du ciel."
+  en: "At sunset, Qarzim appears: blue domes, towers of ochre earth, and above the city, a violet glow that does not come from the sky."
+  es: "Al ponerse el sol aparece Qarzim: cúpulas azules, torres de tierra ocre y, sobre la ciudad, un resplandor violeta que no viene del cielo."
+  de: "Bei Sonnenuntergang taucht Qarzim auf: blaue Kuppeln, Türme aus ockerfarbener Erde und über der Stadt ein violetter Schein, der nicht vom Himmel kommt."
+  ja: 日暮れにカルジムが姿を現す。青い丸屋根、黄土の塔、そして街の上には、空のものではない紫の輝き。
 - fr: « Les cristaux d'éther. » Nadja range son carnet. « Toute la ville en brille. Si vous avez besoin de quelque chose à Qarzim — n'importe quoi — demandez Nadja Kesh, à la Porte des Caravanes. Pour un prix honnête. » Elle sourit. « Enfin, presque. »
+  en: “The ether crystals.” Nadja puts away her notebook. “The whole city glows with them. If you need something in Qarzim — anything at all — ask for Nadja Kesh, at the Caravan Gate. For an honest price.” She smiles. “Well, almost.”
+  es: «Los cristales de éter.» Nadja guarda su libreta. «Toda la ciudad brilla con ellos. Si necesitáis algo en Qarzim, lo que sea, preguntad por Nadja Kesh, en la Puerta de las Caravanas. A un precio honrado.» Sonríe. «Bueno, casi.»
+  de: „Die Ätherkristalle.“ Nadja steckt ihr Notizbuch weg. „Die ganze Stadt leuchtet davon. Wenn ihr in Qarzim etwas braucht – egal was –, fragt am Karawanentor nach Nadja Kesh. Zu einem ehrlichen Preis.“ Sie lächelt. „Na ja, fast.“
+  ja: 「エーテルの結晶よ」ナジャが手帳をしまう。「街じゅうがあれで光ってる。カルジムで何か要るなら――何でもね――隊商の門でナジャ・ケシュを呼んで。正直な値段で用意するわ」彼女は微笑む。「まあ、ほぼ正直な値段で」
 - fr: "{groupe} arrivent à Qarzim avec la caravane de Nadja Kesh, après une embuscade de pillards."
+  en: "{groupe} arrive in Qarzim with Nadja Kesh's caravan, after an ambush by raiders."
+  es: "{groupe} llegan a Qarzim con la caravana de Nadja Kesh, tras una emboscada de saqueadores."
+  de: "{groupe} erreichen nach einem Überfall von Plünderern Qarzim mit der Karawane von Nadja Kesh."
+  ja: "{groupe}は略奪者の待ち伏せを経て、ナジャ・ケシュの隊商とカルジムに到着した。"
 - fr: Le Prévôt de la Concorde
+  en: The Provost of the Concord
+  es: El Preboste de la Concordia
+  de: Der Vogt der Konkordia
+  ja: 協和会の長官との謁見
 - fr: Le Palais de la Concorde est un rêve de marbre et de cristal. Des fontaines coulent dans des vasques violettes. Ici, même l'air sent l'argent.
+  en: The Palace of the Concord is a dream of marble and crystal. Fountains flow into violet basins. Here, even the air smells of money.
+  es: El Palacio de la Concordia es un sueño de mármol y cristal. Las fuentes manan en pilas violetas. Aquí, hasta el aire huele a dinero.
+  de: Der Palast der Konkordia ist ein Traum aus Marmor und Kristall. Brunnen fließen in violette Schalen. Hier riecht sogar die Luft nach Geld.
+  ja: 協和会の宮殿は、大理石と水晶の夢のようだ。泉が紫の水盤に注ぐ。ここでは空気まで金の匂いがする。
 - fr: Le Prévôt Hassad s'incline juste assez. « Princesse. Et les fameux Appelés. » Ses bagues-cristaux scintillent. « La Concorde est honorée. Elle serait plus honorée encore si le traité ne parlait pas des mines. »
+  en: Provost Hassad bows just low enough. “Princess. And the famous Summoned.” His crystal rings glitter. “The Concord is honoured. It would be more honoured still if the treaty did not mention the mines.”
+  es: El Preboste Hassad se inclina lo justo. «Princesa. Y los famosos Llamados.» Sus anillos de cristal centellean. «La Concordia se siente honrada. Más honrada se sentiría si el tratado no hablara de las minas.»
+  de: Vogt Hassad verneigt sich gerade tief genug. „Prinzessin. Und die berühmten Gerufenen.“ Seine Kristallringe funkeln. „Die Konkordia ist geehrt. Noch geehrter wäre sie, wenn der Vertrag die Minen nicht erwähnte.“
+  ja: ハサド長官は礼を失しない程度に頭を下げる。「王女殿下。そして名高き召喚者の方々」結晶の指輪がきらめく。「協和会にとって光栄です。条約が鉱山に触れなければ、なお光栄なのですが」
 - fr: Une conseillère à l'éventail sourit derrière lui. « Les mines sont une affaire de Qarzim, Altesse. Les loups du désert les réclament, mais les loups réclament toujours. »
+  en: A councillor with a fan smiles behind him. “The mines are Qarzim's business, Your Highness. The desert wolves claim them, but wolves are always claiming something.”
+  es: Una consejera con abanico sonríe tras él. «Las minas son asunto de Qarzim, Alteza. Los lobos del desierto las reclaman, pero los lobos siempre reclaman.»
+  de: Eine Rätin mit Fächer lächelt hinter ihm. „Die Minen sind Sache von Qarzim, Hoheit. Die Wüstenwölfe fordern sie, aber Wölfe fordern immer.“
+  ja: その後ろで扇の評議員が微笑む。「鉱山はカルジムの問題ですわ、殿下。砂漠の狼たちが返せと申しますけれど、狼はいつも何かをねだるもの」
 - fr: Kaya serre les poings. Ses oreilles se couchent en arrière.
+  en: Kaya clenches her fists. Her ears flatten back.
+  es: Kaya aprieta los puños. Sus orejas se echan hacia atrás.
+  de: Kaya ballt die Fäuste. Ihre Ohren legen sich an.
+  ja: カヤが拳を握りしめ、耳を伏せる。
 - fr: Le Prévôt se tourne vers {nom}. « Et vous, {pseudo} ? Les Appelés sont-ils venus défendre les traités… ou les tribus ? »
+  en: The Provost turns to {nom}. “And you, {pseudo}? Have the Summoned come to defend treaties… or tribes?”
+  es: El Preboste se vuelve hacia {nom}. «¿Y usted, {pseudo}? ¿Han venido los Llamados a defender los tratados… o a las tribus?»
+  de: Der Vogt wendet sich an {nom}. „Und Sie, {pseudo}? Sind die Gerufenen gekommen, um Verträge zu verteidigen … oder Stämme?“
+  ja: 長官が{nom}のほうを向く。「そちらは、{pseudo}殿？召喚者の方々は条約を守りにいらしたのか……それとも部族を？」
 - fr: « Je suis ourvalis, Prévôt. Les « loups du désert », c'est moi. Choisissez mieux vos mots. »
+  en: “I am Ourvalis, Provost. The ‘desert wolves’ are me. Choose your words better.”
+  es: «Yo soy ourvalis, Preboste. Los “lobos del desierto” soy yo. Elija mejor sus palabras.»
+  de: „Ich bin Ourvalis, Vogt. Die ‚Wüstenwölfe‘, das bin ich. Wählen Sie Ihre Worte besser.“
+  ja: 「私はウルヴァリスだ、長官。『砂漠の狼』とは私のことだ。言葉を選んでもらおう」
 - fr: « Les vulpins commercent avec vous depuis des siècles. Ne me faites pas croire que vous ignorez qui vit sur ces terres. »
+  en: “The Vulpins have traded with you for centuries. Don't tell me you don't know who lives on these lands.”
+  es: «Los vulpins comercian con ustedes desde hace siglos. No me haga creer que ignora quién vive en estas tierras.»
+  de: „Die Vulpins handeln seit Jahrhunderten mit euch. Machen Sie mir nicht weis, Sie wüssten nicht, wer in diesem Land lebt.“
+  ja: 「ヴュルパンは何百年もここで商いをしてきた。この土地に誰が住んでいるか知らないとは言わせない」
 - fr: « On m'a souvent traité de monstre. Je sais reconnaître quand on parle des autres comme ça. »
+  en: “I have often been called a monster. I know it when I hear others spoken of that way.”
+  es: «A menudo me han llamado monstruo. Sé reconocer cuándo se habla así de los demás.»
+  de: „Man hat mich oft ein Monster genannt. Ich erkenne es, wenn man über andere so spricht.“
+  ja: 「怪物と呼ばれたことなら何度もある。他人がそう言われているときも、すぐに分かる」
 - fr: « Nous défendons la princesse. Le reste dépendra de ce que nous verrons. »
+  en: “We defend the princess. The rest will depend on what we see.”
+  es: «Defendemos a la princesa. Lo demás dependerá de lo que veamos.»
+  de: „Wir verteidigen die Prinzessin. Der Rest hängt davon ab, was wir sehen.“
+  ja: 「守るのは王女です。あとは、この目で見たもの次第で」
 - fr: « Les tribus vivaient ici avant vos mines. Ça compte, non ? »
+  en: “The tribes lived here before your mines. That counts, doesn't it?”
+  es: «Las tribus vivían aquí antes que sus minas. Eso cuenta, ¿no?»
+  de: „Die Stämme lebten hier vor euren Minen. Das zählt doch, oder?“
+  ja: 「部族は鉱山より前からここにいた。それは大事なことでは？」
 - fr: « Nous sommes là pour le traité. Et pour le buffet. »
+  en: “We're here for the treaty. And the buffet.”
+  es: «Estamos aquí por el tratado. Y por el bufé.»
+  de: „Wir sind wegen des Vertrags hier. Und wegen des Büfetts.“
+  ja: 「条約のために来ました。あと、ご馳走のために」
 - fr: "Le Prévôt sourit sans que ses yeux bougent. « Intéressant. » Il fait un signe : un serviteur vous tend à chacun un petit cristal violet, serti d'argent. « Un présent de la Concorde. Que la lumière de l'éther éclaire vos chemins. »"
+  en: "The Provost smiles without moving his eyes. “Interesting.” He makes a sign: a servant hands each of you a small violet crystal set in silver. “A gift from the Concord. May the light of ether brighten your paths.”"
+  es: "El Preboste sonríe sin mover los ojos. «Interesante.» Hace una seña: un criado os tiende a cada uno un pequeño cristal violeta engastado en plata. «Un presente de la Concordia. Que la luz del éter ilumine vuestros caminos.»"
+  de: "Der Vogt lächelt, ohne dass sich seine Augen bewegen. „Interessant.“ Er gibt ein Zeichen: Ein Diener reicht jedem von euch einen kleinen violetten, in Silber gefassten Kristall. „Ein Geschenk der Konkordia. Möge das Licht des Äthers eure Wege erhellen.“"
+  ja: 長官は目を動かさずに微笑む。「興味深い」合図すると、召使いが銀細工の小さな紫の結晶を一人ひとりに差し出す。「協和会からの贈り物です。エーテルの光が皆様の道を照らしますように」
 - fr: "Séraphine murmure sans remuer les lèvres : « Ne le portez pas sur vous. J'ai un mauvais pressentiment. »"
+  en: "Séraphine murmurs without moving her lips: “Don't wear it. I have a bad feeling.”"
+  es: "Serafina murmura sin mover los labios: «No lo llevéis encima. Tengo un mal presentimiento.»"
+  de: "Séraphine murmelt, ohne die Lippen zu bewegen: „Tragt ihn nicht bei euch. Ich habe ein ungutes Gefühl.“"
+  ja: セラフィーヌが唇を動かさずにささやく。「身につけないで。嫌な予感がするの」
 - fr: Accepter le cristal avec un grand sourire.
+  en: Accept the crystal with a big smile.
+  es: Aceptar el cristal con una gran sonrisa.
+  de: Den Kristall mit breitem Lächeln annehmen.
+  ja: 満面の笑みで結晶を受け取る。
 - fr: "Refuser poliment : « Nous ne pouvons accepter un tel présent. »"
+  en: "Politely refuse: “We cannot accept such a gift.”"
+  es: "Rechazarlo con cortesía: «No podemos aceptar semejante presente.»"
+  de: "Höflich ablehnen: „Ein solches Geschenk können wir nicht annehmen.“"
+  ja: 丁重に断る。「このような贈り物はいただけません」
 - fr: Accepter, et l'examiner discrètement. (Intelligence, difficulté 20)
+  en: Accept it, and examine it discreetly. (Intelligence, difficulty 20)
+  es: Aceptarlo y examinarlo con discreción. (Inteligencia, dificultad 20)
+  de: Annehmen und ihn unauffällig untersuchen. (Intelligenz, Schwierigkeit 20)
+  ja: 受け取って、こっそり調べる。（知力、難易度20）
 - fr: Dans la lumière, le cristal palpite. Lentement. Comme une veine. À l'intérieur, une minuscule déchirure violette se referme et se rouvre.
+  en: In the light, the crystal pulses. Slowly. Like a vein. Inside, a tiny violet tear closes and opens again.
+  es: A la luz, el cristal palpita. Despacio. Como una vena. En su interior, un minúsculo desgarro violeta se cierra y se vuelve a abrir.
+  de: Im Licht pulsiert der Kristall. Langsam. Wie eine Ader. In seinem Inneren schließt und öffnet sich ein winziger violetter Riss.
+  ja: 光にかざすと、結晶が脈打つ。ゆっくりと、血管のように。中では小さな紫の裂け目が閉じては開いている。
 - fr: "Les négociations dureront des mois : la Concorde est patiente, et sa patience coûte cher. La princesse s'installe à la Résidence d'Aubeclaire."
+  en: "The negotiations will take months: the Concord is patient, and its patience is expensive. The princess settles in at the Aubeclaire Residence."
+  es: "Las negociaciones durarán meses: la Concordia es paciente, y su paciencia sale cara. La princesa se instala en la Residencia de Aubeclaire."
+  de: "Die Verhandlungen werden Monate dauern: Die Konkordia ist geduldig, und ihre Geduld ist teuer. Die Prinzessin bezieht die Residenz von Aubeclaire."
+  ja: 交渉は何か月もかかるだろう。協和会は忍耐強く、その忍耐は高くつく。王女はオーブクレール公館に落ち着いた。
 - fr: "« Le grand banquet de la Résidence aura lieu le 10 Ardent de l'an prochain. Tout Qarzim y sera. » Elle soupire. « D'ici là, faites-vous connaître : la Guilde, les tribus, le Bazar. J'ai besoin d'yeux partout. »"
+  en: "“The Residence's grand banquet will be held on 10 Ardent next year. All of Qarzim will be there.” She sighs. “Until then, make yourselves known: the Guild, the tribes, the Bazaar. I need eyes everywhere.”"
+  es: "«El gran banquete de la Residencia será el 10 de Ardiente del año que viene. Estará todo Qarzim.» Suspira. «Hasta entonces, daos a conocer: el Gremio, las tribus, el Bazar. Necesito ojos en todas partes.»"
+  de: "„Das große Bankett der Residenz findet am 10. Glutmond nächsten Jahres statt. Ganz Qarzim wird da sein.“ Sie seufzt. „Macht euch bis dahin einen Namen: bei der Gilde, bei den Stämmen, im Basar. Ich brauche überall Augen.“"
+  ja: 「公館の大宴会は来年の灼熱月10日。カルジム中の人が来るわ」彼女はため息をつく。「それまでに顔を売っておいて。ギルド、部族、バザール。あらゆる場所に目が必要なの」
 - fr: "{groupe} rencontrent le Prévôt Hassad. La Concorde offre des cristaux d'éther en cadeau."
+  en: "{groupe} meet Provost Hassad. The Concord hands out ether crystals as gifts."
+  es: "{groupe} conocen al Preboste Hassad. La Concordia ofrece cristales de éter como regalo."
+  de: "{groupe} treffen Vogt Hassad. Die Konkordia verschenkt Ätherkristalle."
+  ja: "{groupe}がハサド長官と対面。協和会はエーテルの結晶を贈り物として配っている。"
 - fr: Le banquet
+  en: The Banquet
+  es: El banquete
+  de: Das Bankett
+  ja: 宴
 - fr: "10 Ardent 1016. La Résidence d'Aubeclaire brille de mille lanternes. Musiciens, plats d'argent, marchands de la Concorde en soie : tout Qarzim est là."
+  en: "10 Ardent 1016. The Aubeclaire Residence glows with a thousand lanterns. Musicians, silver dishes, Concord merchants in silk: all of Qarzim is here."
+  es: "10 de Ardiente de 1016. La Residencia de Aubeclaire brilla con mil faroles. Músicos, platos de plata, mercaderes de la Concordia vestidos de seda: está todo Qarzim."
+  de: "10. Glutmond 1016. Die Residenz von Aubeclaire erstrahlt im Licht von tausend Laternen. Musiker, Silberplatten, Händler der Konkordia in Seide: Ganz Qarzim ist da."
+  ja: 1016年灼熱月10日。オーブクレール公館は千の灯りに輝いている。楽師、銀の皿、絹をまとった協和会の商人。カルジム中が集まった。
 - fr: "Séraphine, en robe blanche et or, sourit à tout le monde. Mais sous la table, elle [[te||vous]] glisse un mot : « Vashti n'a pas quitté mon verre des yeux. »"
+  en: "Séraphine, in a white and gold gown, smiles at everyone. But under the table, she slips you a note: “Vashti has not taken her eyes off my glass.”"
+  es: "Serafina, con un vestido blanco y dorado, sonríe a todo el mundo. Pero bajo la mesa [[te||os]] pasa una nota: «Vashti no ha apartado los ojos de mi copa.»"
+  de: "Séraphine, in einem weiß-goldenen Kleid, lächelt allen zu. Doch unter dem Tisch steckt sie [[dir||euch]] einen Zettel zu: „Vashti lässt mein Glas nicht aus den Augen.“"
+  ja: 白と金のドレスのセラフィーヌは、誰にでも微笑みかける。だが卓の下で紙切れを渡してきた。「ヴァシュティが私の杯から目を離さない」
 - fr: La conseillère Vashti lève sa coupe. « À l'amitié entre Aubeclaire et la Concorde ! » Les serviteurs remplissent les verres de la princesse.
+  en: Councillor Vashti raises her cup. “To the friendship between Aubeclaire and the Concord!” The servants fill the princess's glasses.
+  es: La consejera Vashti alza su copa. «¡Por la amistad entre Aubeclaire y la Concordia!» Los criados llenan las copas de la princesa.
+  de: Rätin Vashti hebt ihren Kelch. „Auf die Freundschaft zwischen Aubeclaire und der Konkordia!“ Die Diener füllen die Gläser der Prinzessin.
+  ja: ヴァシュティ評議員が杯を掲げる。「オーブクレールと協和会の友情に！」召使いが王女の杯を満たす。
 - fr: Séraphine porte la coupe à ses lèvres, puis s'arrête et la tend discrètement à {nom}. « {pseudo}… Il y a quelque chose de bizarre avec ce vin, non ? »
+  en: Séraphine raises the cup to her lips, then stops and discreetly holds it out to {nom}. “{pseudo}… There's something odd about this wine, isn't there?”
+  es: Serafina se lleva la copa a los labios, se detiene y se la tiende con discreción a {nom}. «{pseudo}… Este vino tiene algo raro, ¿no?»
+  de: Séraphine führt den Kelch an die Lippen, hält inne und reicht ihn unauffällig {nom}. „{pseudo} … Mit diesem Wein stimmt etwas nicht, oder?“
+  ja: セラフィーヌは杯を口元に運び、手を止めると、そっと{nom}に差し出した。「{pseudo}……このワイン、何か変じゃない？」
 - fr: « Ne bois pas ! L'odeur d'amande… c'est du venin de scorpion bleu. »
+  en: “Don't drink! That smell of almonds… it's blue scorpion venom.”
+  es: «¡No bebas! Ese olor a almendra… es veneno de escorpión azul.»
+  de: „Nicht trinken! Der Mandelgeruch … das ist das Gift des Blauen Skorpions.“
+  ja: 「飲むな！このアーモンドの匂い……青サソリの毒だ」
 - fr: « Je sens une fièvre dans ce liquide. Comme une malédiction. Pose ça. »
+  en: “I sense a fever in this liquid. Like a curse. Put it down.”
+  es: «Siento una fiebre en este líquido. Como una maldición. Déjala.»
+  de: „Ich spüre ein Fieber in dieser Flüssigkeit. Wie einen Fluch. Stell ihn ab.“
+  ja: 「この酒に熱を感じる。呪いのような。置いてください」
 - fr: « Le serviteur qui t'a servie vient de disparaître. Mauvais signe. »
+  en: “The servant who poured for you has just disappeared. Bad sign.”
+  es: «El criado que te ha servido acaba de desaparecer. Mala señal.»
+  de: „Der Diener, der dir eingeschenkt hat, ist gerade verschwunden. Schlechtes Zeichen.“
+  ja: 「酒を注いだ召使いが消えた。悪い兆しだ」
 - fr: « Dans le doute… » (lui prendre la coupe et la renverser sur la nappe)
+  en: “If in doubt…” (take the cup from her and spill it on the tablecloth)
+  es: «En la duda…» (quitarle la copa y volcarla sobre el mantel)
+  de: „Im Zweifel …“ (ihr den Kelch abnehmen und auf dem Tischtuch ausleeren)
+  ja: 「念のため……」（杯を取り上げ、卓布の上にこぼす）
 - fr: « Il est très bon. Pourquoi ? »
+  en: “It's very good. Why?”
+  es: «Está muy bueno. ¿Por qué?»
+  de: „Er ist sehr gut. Warum?“
+  ja: 「とても美味しいけど。どうして？」
 - fr: « Laisse-moi goûter d'abord. » (héroïque, mais imprudent)
+  en: “Let me taste it first.” (heroic, but reckless)
+  es: «Déjame probarlo primero.» (heroico, pero imprudente)
+  de: „Lass mich zuerst kosten.“ (heldenhaft, aber unvorsichtig)
+  ja: 「先に味見させて」（勇敢だが、無謀）
 - fr: La coupe renversée fume en rongeant la nappe. Un silence glacé tombe sur la salle.
+  en: The spilled cup smokes as it eats through the tablecloth. An icy silence falls over the hall.
+  es: El vino derramado humea y corroe el mantel. Un silencio helado cae sobre la sala.
+  de: Der verschüttete Wein raucht und zerfrisst das Tischtuch. Eisige Stille senkt sich über den Saal.
+  ja: こぼれた酒が煙を上げ、布を溶かしていく。広間が凍りついたように静まり返る。
 - fr: Puis les serviteurs lâchent leurs plateaux. Sous les tuniques, des poignards courbes. Des voiles noirs. La Main de Sable.
+  en: Then the servants drop their trays. Beneath the tunics, curved daggers. Black veils. The Sand Hand.
+  es: Entonces los criados sueltan las bandejas. Bajo las túnicas, puñales curvos. Velos negros. La Mano de Arena.
+  de: Dann lassen die Diener ihre Tabletts fallen. Unter den Gewändern Krummdolche. Schwarze Schleier. Die Sandhand.
+  ja: 次の瞬間、召使いたちが盆を投げ捨てた。服の下から曲がった短剣。黒いヴェール。砂の手だ。
 - fr: « Protégez la princesse ! » Aveline renverse une table pour faire barrage.
+  en: “Protect the princess!” Aveline overturns a table to make a barricade.
+  es: «¡Proteged a la princesa!» Aveline vuelca una mesa para hacer de barrera.
+  de: „Schützt die Prinzessin!“ Aveline kippt einen Tisch als Barrikade um.
+  ja: 「王女を守れ！」アヴリーヌが卓を倒して壁にする。
 - fr: Un poignard a effleuré le bras de Séraphine. La garde de la Résidence repousse les assassins, qui s'enfuient par les toits.
+  en: A dagger has grazed Séraphine's arm. The Residence guards drive back the assassins, who flee over the rooftops.
+  es: Un puñal ha rozado el brazo de Serafina. La guardia de la Residencia repele a los asesinos, que huyen por los tejados.
+  de: Ein Dolch hat Séraphines Arm gestreift. Die Wache der Residenz schlägt die Assassinen zurück, die über die Dächer fliehen.
+  ja: 短剣がセラフィーヌの腕をかすめた。公館の衛兵が暗殺者を退け、敵は屋根伝いに逃げていく。
 - fr: Une silhouette voilée de noir vous observe depuis la coupole d'en face. Elle s'incline, moqueuse, et s'éloigne de toit en toit.
+  en: A black-veiled figure watches you from the dome opposite. It bows, mockingly, and moves off from roof to roof.
+  es: Una silueta velada de negro os observa desde la cúpula de enfrente. Se inclina, burlona, y se aleja de tejado en tejado.
+  de: Eine schwarz verschleierte Gestalt beobachtet euch von der Kuppel gegenüber. Sie verneigt sich spöttisch und entfernt sich von Dach zu Dach.
+  ja: 向かいの丸屋根から、黒いヴェールの人影がこちらを見ている。からかうように一礼し、屋根から屋根へと去っていく。
 - fr: « C'est le chef ! Je le sens d'ici. » Kaya bondit déjà vers la fenêtre.
+  en: “That's the leader! I can smell it from here.” Kaya is already leaping for the window.
+  es: «¡Es el jefe! Lo huelo desde aquí.» Kaya ya salta hacia la ventana.
+  de: „Das ist der Anführer! Ich rieche es von hier.“ Kaya springt schon zum Fenster.
+  ja: 「あいつが頭だ！ここからでも匂う」カヤはもう窓へ飛び出している。
 - fr: Le poursuivre sur les toits de Qarzim.
+  en: Chase him across the rooftops of Qarzim.
+  es: Perseguirlo por los tejados de Qarzim.
+  de: Ihn über die Dächer von Qarzim verfolgen.
+  ja: カルジムの屋根の上を追う。
 - fr: "Rester auprès de la princesse : c'est peut-être une diversion."
+  en: "Stay with the princess: it may be a diversion."
+  es: "Quedarse junto a la princesa: puede ser una distracción."
+  de: "Bei der Prinzessin bleiben: Vielleicht ist es ein Ablenkungsmanöver."
+  ja: 王女のそばに残る。陽動かもしれない。
 - fr: "Bien vu : un deuxième groupe d'assassins surgit des cuisines. Vous les attendiez."
+  en: "Good call: a second group of assassins bursts out of the kitchens. You were ready for them."
+  es: "Bien visto: un segundo grupo de asesinos irrumpe desde las cocinas. Los estabais esperando."
+  de: "Gut erkannt: Eine zweite Gruppe von Assassinen stürmt aus der Küche. Ihr habt sie erwartet."
+  ja: 読みは当たった。厨房から暗殺者の第二陣が飛び出してくる。だが、もう待ち構えていた。
 - fr: Sur la plus haute terrasse, l'homme voilé vous attend, deux lames à la main. « Kezir. On m'a payé pour une princesse. Les Appelés seront un bonus. »
+  en: On the highest terrace, the veiled man is waiting for you, a blade in each hand. “Kezir. I was paid for a princess. The Summoned will be a bonus.”
+  es: En la terraza más alta, el hombre velado os espera, con dos hojas en las manos. «Kezir. Me han pagado por una princesa. Los Llamados serán un extra.»
+  de: Auf der höchsten Terrasse erwartet euch der Verschleierte, zwei Klingen in den Händen. „Kezir. Ich wurde für eine Prinzessin bezahlt. Die Gerufenen sind eine Zugabe.“
+  ja: いちばん高い屋上で、ヴェールの男が二本の刃を手に待っていた。「ケジルだ。金をもらったのは王女の分だが、召喚者はおまけだな」
 - fr: Kezir vous laisse au sol et disparaît dans la nuit. Mais dans sa fuite, il a perdu quelque chose.
+  en: Kezir leaves you on the ground and vanishes into the night. But in his flight, he lost something.
+  es: Kezir os deja en el suelo y desaparece en la noche. Pero en su huida ha perdido algo.
+  de: Kezir lässt euch am Boden zurück und verschwindet in der Nacht. Doch auf der Flucht hat er etwas verloren.
+  ja: ケジルは倒れたこちらを残し、夜に消えた。だが逃げる途中で何かを落としていった。
 - fr: "Sur la terrasse, un insigne de bronze : une main tenant un grain de sable. Et, enroulée autour, une lettre de paiement… scellée du sceau personnel de la conseillère Vashti Orren."
+  en: "On the terrace, a bronze badge: a hand holding a grain of sand. And, wrapped around it, a letter of payment… sealed with the personal seal of Councillor Vashti Orren."
+  es: "En la terraza, una insignia de bronce: una mano que sostiene un grano de arena. Y, enrollada alrededor, una carta de pago… con el sello personal de la consejera Vashti Orren."
+  de: "Auf der Terrasse ein Bronzeabzeichen: eine Hand, die ein Sandkorn hält. Und darum gewickelt ein Zahlungsbrief … mit dem persönlichen Siegel der Rätin Vashti Orren."
+  ja: 屋上に青銅の記章がひとつ。砂粒をつまむ手の意匠だ。それに巻きつけてあったのは支払いの手紙……封印はヴァシュティ・オレン評議員のもの。
 - fr: Au dos de la lettre, une rune violette griffonnée à la hâte. La même que sur le sceau cendré de la Crypte.
+  en: On the back of the letter, a hastily scrawled violet rune. The same as on the ashen seal from the Crypt.
+  es: En el reverso de la carta, una runa violeta garabateada a toda prisa. La misma que en el sello cenizo de la Cripta.
+  de: Auf der Rückseite des Briefs eine hastig hingekritzelte violette Rune. Dieselbe wie auf dem Aschensiegel aus der Krypta.
+  ja: 手紙の裏には、走り書きされた紫のルーン。地下墓所の灰の封印と同じものだ。
 - fr: Dénoncer Vashti devant le Conseil de la Concorde, preuve à l'appui.
+  en: Denounce Vashti before the Council of the Concord, with proof.
+  es: Denunciar a Vashti ante el Consejo de la Concordia, con la prueba en la mano.
+  de: Vashti vor dem Rat der Konkordia anklagen, den Beweis in der Hand.
+  ja: 証拠を手に、協和会の評議会でヴァシュティを告発する。
 - fr: "Donner la lettre à Nadja : elle saura quoi en faire, sans bruit."
+  en: "Give the letter to Nadja: she will know what to do with it, quietly."
+  es: "Dar la carta a Nadja: ella sabrá qué hacer, sin ruido."
+  de: "Den Brief Nadja geben: Sie wird wissen, was zu tun ist, ohne Lärm."
+  ja: 手紙をナジャに渡す。彼女なら、うまく静かに使ってくれるだろう。
 - fr: "Aller voir le Prévôt Hassad en privé : qu'il nous doive une faveur."
+  en: "Go and see Provost Hassad in private: let him owe us a favour."
+  es: "Ir a ver al Preboste Hassad en privado: que nos deba un favor."
+  de: "Vogt Hassad unter vier Augen aufsuchen: Soll er uns einen Gefallen schulden."
+  ja: ハサド長官に内密に会う。貸しを作っておこう。
 - fr: Devant le Conseil, Vashti pâlit, puis rit. « Une lettre ? N'importe qui peut voler un sceau. » Mais personne ne rit avec elle. Elle est arrêtée le soir même… et retrouvée morte dans sa cellule à l'aube.
+  en: Before the Council, Vashti turns pale, then laughs. “A letter? Anyone can steal a seal.” But nobody laughs with her. She is arrested that very evening… and found dead in her cell at dawn.
+  es: Ante el Consejo, Vashti palidece y luego ríe. «¿Una carta? Cualquiera puede robar un sello.» Pero nadie ríe con ella. La detienen esa misma noche… y la encuentran muerta en su celda al alba.
+  de: Vor dem Rat erbleicht Vashti, dann lacht sie. „Ein Brief? Jeder kann ein Siegel stehlen.“ Aber niemand lacht mit. Noch am selben Abend wird sie verhaftet … und im Morgengrauen tot in ihrer Zelle gefunden.
+  ja: 評議会の前でヴァシュティは青ざめ、それから笑った。「手紙？印章など誰でも盗めますわ」だが一緒に笑う者はいない。その夜のうちに捕らえられ……夜明けに牢で死んでいるのが見つかった。
 - fr: « Quelqu'un ne voulait pas qu'elle parle. » Séraphine fixe la fenêtre. « Quelqu'un de plus haut. »
+  en: “Somebody didn't want her to talk.” Séraphine stares at the window. “Somebody higher up.”
+  es: «Alguien no quería que hablara.» Serafina mira fijamente la ventana. «Alguien más arriba.»
+  de: „Jemand wollte nicht, dass sie redet.“ Séraphine starrt zum Fenster. „Jemand weiter oben.“
+  ja: 「誰かが口を封じたのね」セラフィーヌは窓を見つめる。「もっと上にいる誰かが」
 - fr: Nadja lit la lettre deux fois, puis la plie avec un soin infini. « Vashti me doit maintenant beaucoup plus que je ne lui dois. » Pour la première fois, son sourire est vrai. « Merci. »
+  en: Nadja reads the letter twice, then folds it with infinite care. “Vashti now owes me far more than I owe her.” For the first time, her smile is real. “Thank you.”
+  es: Nadja lee la carta dos veces y la dobla con infinito cuidado. «Ahora Vashti me debe mucho más de lo que yo le debo a ella.» Por primera vez, su sonrisa es de verdad. «Gracias.»
+  de: Nadja liest den Brief zweimal und faltet ihn dann unendlich sorgsam zusammen. „Jetzt schuldet Vashti mir weit mehr als ich ihr.“ Zum ersten Mal ist ihr Lächeln echt. „Danke.“
+  ja: ナジャは手紙を二度読み、この上なく丁寧に折りたたむ。「これで、ヴァシュティの借りは私の借りよりずっと大きくなったわ」初めて、本物の笑みを見せた。「ありがとう」
 - fr: Le Prévôt brûle la lettre à la flamme d'une bougie sans la lire jusqu'au bout. « La Concorde n'oublie jamais une dette. » Le lendemain, Vashti a quitté Qarzim. Personne ne sait où.
+  en: The Provost burns the letter in a candle flame without reading it to the end. “The Concord never forgets a debt.” The next day, Vashti has left Qarzim. Nobody knows where she went.
+  es: El Preboste quema la carta en la llama de una vela sin leerla hasta el final. «La Concordia nunca olvida una deuda.» Al día siguiente, Vashti ha dejado Qarzim. Nadie sabe adónde ha ido.
+  de: Der Vogt verbrennt den Brief an einer Kerze, ohne ihn zu Ende zu lesen. „Die Konkordia vergisst nie eine Schuld.“ Am nächsten Tag hat Vashti Qarzim verlassen. Niemand weiß, wohin.
+  ja: 長官は最後まで読まずに、手紙を蝋燭の火で焼いた。「協和会は借りを忘れません」翌日、ヴァシュティはカルジムから姿を消した。行き先は誰も知らない。
 - fr: Plus tard, sur la terrasse de la Résidence, Séraphine tient son verre d'eau à deux mains. « Merci. Vraiment. » Elle hésite. « Le Grand Bazar ouvre le premier jour de Brumaire. Les gens y parlent. On y apprendra peut-être qui a payé Vashti. »
+  en: Later, on the terrace of the Residence, Séraphine holds her glass of water in both hands. “Thank you. Truly.” She hesitates. “The Grand Bazaar opens on the first day of Brumaire. People talk there. We may find out who paid Vashti.”
+  es: Más tarde, en la terraza de la Residencia, Serafina sostiene su vaso de agua con ambas manos. «Gracias. De verdad.» Duda. «El Gran Bazar abre el primer día de Brumario. Allí la gente habla. Quizá sepamos quién pagó a Vashti.»
+  de: Später, auf der Terrasse der Residenz, hält Séraphine ihr Wasserglas mit beiden Händen. „Danke. Wirklich.“ Sie zögert. „Der Große Basar öffnet am ersten Tag des Nebelmonds. Dort reden die Leute. Vielleicht erfahren wir, wer Vashti bezahlt hat.“
+  ja: その後、公館のテラスで、セラフィーヌは水の杯を両手で包んでいた。「ありがとう。本当に」少しためらう。「霧月の一日に大バザールが開くの。人は噂をするわ。誰がヴァシュティに金を払ったか、分かるかもしれない」
 - fr: "10 Ardent 1016 : tentative d'assassinat contre la princesse Séraphine à Qarzim. La Main de Sable était payée par la conseillère Vashti."
+  en: "10 Ardent 1016: assassination attempt on Princess Séraphine in Qarzim. The Sand Hand had been paid by Councillor Vashti."
+  es: "10 de Ardiente de 1016: intento de asesinato contra la princesa Serafina en Qarzim. La Mano de Arena estaba pagada por la consejera Vashti."
+  de: "10. Glutmond 1016: Mordanschlag auf Prinzessin Séraphine in Qarzim. Die Sandhand war von Rätin Vashti bezahlt."
+  ja: 1016年灼熱月10日：カルジムでセラフィーヌ王女の暗殺未遂。砂の手を雇ったのはヴァシュティ評議員だった。
 - fr: Le Grand Bazar
+  en: The Grand Bazaar
+  es: El Gran Bazar
+  de: Der Große Basar
+  ja: 大バザールの日
 - fr: "1er Brumaire 1016. Le Grand Bazar de Qarzim s'éveille : des caravanes de tout le continent, des tapis volants (qui ne volent pas), des épices en montagnes, des cris dans dix langues."
+  en: "1 Brumaire 1016. The Grand Bazaar of Qarzim awakens: caravans from the whole continent, flying carpets (which do not fly), mountains of spices, cries in ten languages."
+  es: "1 de Brumario de 1016. El Gran Bazar de Qarzim despierta: caravanas de todo el continente, alfombras voladoras (que no vuelan), montañas de especias, gritos en diez idiomas."
+  de: "1. Nebelmond 1016. Der Große Basar von Qarzim erwacht: Karawanen vom ganzen Kontinent, fliegende Teppiche (die nicht fliegen), Berge von Gewürzen, Rufe in zehn Sprachen."
+  ja: 1016年霧月1日。カルジムの大バザールが目を覚ます。大陸中の隊商、空飛ぶ絨毯（飛ばない）、山積みの香辛料、十の言葉の呼び声。
 - fr: "Et partout, des cristaux d'éther : en colliers, en lampes, en poudre « contre la fatigue ». Les marchands de la Concorde les vendent par caisses entières."
+  en: "And everywhere, ether crystals: as necklaces, as lamps, as powder “for tiredness”. The merchants of the Concord sell them by the crate."
+  es: "Y por todas partes, cristales de éter: en collares, en lámparas, en polvo «contra el cansancio». Los mercaderes de la Concordia los venden por cajas enteras."
+  de: "Und überall Ätherkristalle: als Halsketten, als Lampen, als Pulver „gegen Müdigkeit“. Die Händler der Konkordia verkaufen sie kistenweise."
+  ja: そしていたるところにエーテルの結晶。首飾りに、ランプに、「疲れに効く」粉末に。協和会の商人は箱単位で売っている。
 - fr: Sous une tente verte, une elfe aux cheveux d'argent vend des herbes. Elle vous fixe longuement. « Des Appelés. Ici. Avec ça plein les poches. » Elle désigne les cristaux d'un geste dégoûté.
+  en: Under a green tent, a silver-haired elf sells herbs. She stares at you for a long time. “Summoned. Here. With your pockets full of that.” She points at the crystals with a gesture of disgust.
+  es: Bajo una tienda verde, una elfa de cabello plateado vende hierbas. Os mira largo rato. «Llamados. Aquí. Con los bolsillos llenos de eso.» Señala los cristales con un gesto de asco.
+  de: Unter einem grünen Zelt verkauft eine silberhaarige Elfe Kräuter. Sie mustert euch lange. „Gerufene. Hier. Mit den Taschen voll davon.“ Sie deutet angewidert auf die Kristalle.
+  ja: 緑の天幕の下で、銀髪のエルフが薬草を売っている。長いことこちらを見つめる。「召喚者。こんな所に。あれをポケットに詰めて」嫌悪の仕草で結晶を指す。
 - fr: « Vous savez quelque chose sur ces cristaux ? »
+  en: “Do you know something about these crystals?”
+  es: «¿Sabes algo de estos cristales?»
+  de: „Weißt du etwas über diese Kristalle?“
+  ja: 「この結晶について何か知っているんですか？」
 - fr: Montrer le sceau cendré à l'elfe.
+  en: Show the elf the ashen seal.
+  es: Mostrar el sello cenizo a la elfa.
+  de: Der Elfe das Aschensiegel zeigen.
+  ja: エルフに灰の封印を見せる。
 - fr: À l'instant où le sceau sort du sac, tous les cristaux de la tente se mettent à vibrer. Un bourdonnement monte, aigu, et des lueurs violettes dansent sur les toiles.
+  en: The instant the seal comes out of the bag, all the crystals in the tent start to vibrate. A high-pitched hum rises, and violet lights dance on the canvas.
+  es: En cuanto el sello sale de la bolsa, todos los cristales de la tienda empiezan a vibrar. Sube un zumbido agudo, y unos resplandores violetas bailan en las lonas.
+  de: In dem Augenblick, als das Siegel aus der Tasche kommt, beginnen alle Kristalle im Zelt zu vibrieren. Ein schrilles Summen schwillt an, und violette Lichter tanzen über die Planen.
+  ja: 封印が袋から出た瞬間、天幕の結晶がいっせいに震え出す。甲高い唸りが高まり、紫の光が布の上で踊る。
 - fr: L'elfe recule, livide. « Rangez ça. Tout de suite. » Elle respire mieux quand le sceau a disparu. « Ils se reconnaissent. Ils viennent du même endroit. »
+  en: The elf recoils, ashen-faced. “Put that away. Right now.” She breathes easier once the seal is gone. “They recognise each other. They come from the same place.”
+  es: La elfa retrocede, lívida. «Guardad eso. Ahora mismo.» Respira mejor cuando el sello ha desaparecido. «Se reconocen. Vienen del mismo sitio.»
+  de: Die Elfe weicht kreidebleich zurück. „Steckt das weg. Sofort.“ Sie atmet auf, als das Siegel verschwunden ist. „Sie erkennen einander. Sie kommen vom selben Ort.“
+  ja: エルフが青ざめて後ずさる。「しまって。今すぐ」封印が消えると、息をついた。「互いに引き合っている。同じ場所から来たものだから」
 - fr: « Je m'appelle Faelis. Je viens de Sylvenoire. » Elle baisse la voix. « Chez nous, on enseigne que le Voile n'est pas une idée. C'est une chose. Une peau entre les mondes. Et une peau qu'on gratte… finit par saigner. »
+  en: “My name is Faelis. I come from Sylvenoire.” She lowers her voice. “Among my people, we are taught that the Veil is not an idea. It is a thing. A skin between worlds. And skin that is scratched… ends up bleeding.”
+  es: «Me llamo Faelis. Vengo de Sylvenoire.» Baja la voz. «Entre los míos se enseña que el Velo no es una idea. Es una cosa. Una piel entre los mundos. Y una piel que se rasca… acaba sangrando.»
+  de: „Ich heiße Faelis. Ich komme aus Sylvenoire.“ Sie senkt die Stimme. „Bei uns lehrt man, dass der Schleier keine Idee ist. Er ist ein Ding. Eine Haut zwischen den Welten. Und eine Haut, an der man kratzt … blutet irgendwann.“
+  ja: 「私はファエリス。シルヴェノワールから来たの」彼女は声を落とす。「私たちはこう教わる。ヴェールは観念ではなく、物なのだと。世界と世界の間の皮膚。そして皮膚は掻き続ければ……いつか血が出る」
 - fr: « Ces cristaux ne poussent pas dans la roche. Ce sont des éclats. Des éclats du Voile, tombés lors de la Déchirure. Chaque cristal qu'on arrache affaiblit ce qui reste. »
+  en: “These crystals do not grow in rock. They are shards. Shards of the Veil, fallen during the Rending. Every crystal torn out weakens what is left.”
+  es: «Estos cristales no crecen en la roca. Son fragmentos. Fragmentos del Velo, caídos durante el Desgarro. Cada cristal que se arranca debilita lo que queda.»
+  de: „Diese Kristalle wachsen nicht im Gestein. Es sind Splitter. Splitter des Schleiers, beim Riss herabgefallen. Jeder herausgebrochene Kristall schwächt, was noch übrig ist.“
+  ja: 「この結晶は岩の中で育つものじゃない。破片よ。裂け目のときに落ちた、ヴェールの破片。ひとつ剥がすたびに、残りが弱っていく」
 - fr: « Comment pouvez-vous en être sûre ? » (Intelligence, difficulté 21)
+  en: “How can you be sure?” (Intelligence, difficulty 21)
+  es: «¿Cómo puedes estar segura?» (Inteligencia, dificultad 21)
+  de: „Wie kannst du dir da sicher sein?“ (Intelligenz, Schwierigkeit 21)
+  ja: 「どうして確信できるんですか？」（知力、難易度21）
 - fr: « Si c'est vrai, la Concorde doit l'apprendre. »
+  en: “If it's true, the Concord must be told.”
+  es: «Si es cierto, la Concordia debe saberlo.»
+  de: „Wenn das stimmt, muss die Konkordia es erfahren.“
+  ja: 「本当なら、協和会に知らせなければ」
 - fr: "Faelis déroule un vieux parchemin : un dessin de cristal, des runes elfiques, et une phrase traduite à la main. « Ce que nous avons déchiré, la terre l'a gardé en éclats. »"
+  en: "Faelis unrolls an old parchment: a drawing of a crystal, elven runes, and a sentence translated by hand. “What we tore, the earth has kept in shards.”"
+  es: "Faelis despliega un viejo pergamino: un dibujo de cristal, runas élficas y una frase traducida a mano. «Lo que desgarramos, la tierra lo ha guardado en fragmentos.»"
+  de: "Faelis entrollt ein altes Pergament: die Zeichnung eines Kristalls, elfische Runen und ein von Hand übersetzter Satz. „Was wir zerrissen haben, hat die Erde in Splittern bewahrt.“"
+  ja: ファエリスが古い羊皮紙を広げる。結晶の絵、エルフのルーン、手で訳された一文。「我らが裂いたものを、大地は破片として守った」
 - fr: « Ce parchemin est une copie. L'original est gravé dans les Ruines de Sel, au sud. Les elfes y sont venus il y a mille ans, pour réparer leur faute. Ils ont échoué. »
+  en: “This parchment is a copy. The original is carved in the Salt Ruins, to the south. The elves came there a thousand years ago to mend their fault. They failed.”
+  es: «Este pergamino es una copia. El original está grabado en las Ruinas de Sal, al sur. Los elfos fueron allí hace mil años, para reparar su culpa. Fracasaron.»
+  de: „Dieses Pergament ist eine Abschrift. Das Original ist in den Salzruinen im Süden eingemeißelt. Die Elfen kamen vor tausend Jahren dorthin, um ihre Schuld wiedergutzumachen. Sie scheiterten.“
+  ja: 「これは写し。原本は南の塩の遺跡に刻まれている。千年前、エルフは過ちを償うためにそこへ来て……失敗した」
 - fr: « Vous ne me croyez pas ? » Elle hausse les épaules. « Allez voir les Ruines de Sel, au sud. Les anciens y ont tout écrit. Si les tempêtes vous laissent passer. »
+  en: “You don't believe me?” She shrugs. “Go and see the Salt Ruins, to the south. The ancients wrote it all down there. If the storms let you through.”
+  es: «¿No me creéis?» Se encoge de hombros. «Id a ver las Ruinas de Sal, al sur. Los antiguos lo escribieron todo allí. Si las tormentas os dejan pasar.»
+  de: „Ihr glaubt mir nicht?“ Sie zuckt mit den Schultern. „Seht euch die Salzruinen im Süden an. Die Alten haben dort alles aufgeschrieben. Falls die Stürme euch durchlassen.“
+  ja: 「信じない？」彼女は肩をすくめる。「南の塩の遺跡へ行ってみなさい。昔の人がすべて書き残している。嵐が通してくれればね」
 - fr: « La Concorde le sait. Elle s'en moque. Un cristal vaut plus qu'un village. » Elle range ses herbes. « Les grandes tempêtes viendront au printemps. Les Ruines de Sel ne se montrent qu'après, quand le vent a déplacé les dunes. »
+  en: “The Concord knows. It doesn't care. A crystal is worth more than a village.” She packs up her herbs. “The great storms will come in spring. The Salt Ruins only show themselves afterwards, when the wind has moved the dunes.”
+  es: «La Concordia lo sabe. Le da igual. Un cristal vale más que una aldea.» Recoge sus hierbas. «Las grandes tormentas llegarán en primavera. Las Ruinas de Sal solo se muestran después, cuando el viento ha movido las dunas.»
+  de: „Die Konkordia weiß es. Es ist ihr egal. Ein Kristall ist mehr wert als ein Dorf.“ Sie packt ihre Kräuter ein. „Die großen Stürme kommen im Frühling. Die Salzruinen zeigen sich erst danach, wenn der Wind die Dünen verschoben hat.“
+  ja: 「協和会は知っている。気にしていないだけ。結晶ひとつは村ひとつより高いもの」彼女は薬草をしまう。「春には大嵐が来る。塩の遺跡が姿を見せるのはその後だけ。風が砂丘を動かしたときに」
 - fr: Nadja, qui écoutait depuis l'étal voisin, s'approche. « Une carte des Ruines, ça se trouve. Ça se paie, mais ça se trouve. » Elle hésite. « Et si l'elfe dit vrai… je travaille pour les gens qui vendent la fin du monde au détail. »
+  en: Nadja, who was listening from the next stall, comes closer. “A map of the Ruins can be found. It costs money, but it can be found.” She hesitates. “And if the elf is telling the truth… I work for people who are selling the end of the world, retail.”
+  es: Nadja, que escuchaba desde el puesto de al lado, se acerca. «Un mapa de las Ruinas se puede conseguir. Se paga, pero se consigue.» Duda. «Y si la elfa dice la verdad… trabajo para gente que vende el fin del mundo al por menor.»
+  de: Nadja, die am Nachbarstand zugehört hat, kommt näher. „Eine Karte der Ruinen lässt sich auftreiben. Sie kostet, aber sie lässt sich auftreiben.“ Sie zögert. „Und wenn die Elfe die Wahrheit sagt … arbeite ich für Leute, die das Ende der Welt im Einzelhandel verkaufen.“
+  ja: 隣の屋台で聞いていたナジャが近づいてくる。「遺跡の地図なら手に入るわ。お金はかかるけど」少し言いよどむ。「もしあのエルフの話が本当なら……私は、世界の終わりを小売りしている人たちの下で働いていることになる」
 - fr: "Grand Bazar de 1016 : une elfe de Sylvenoire affirme que les cristaux d'éther sont des éclats du Voile."
+  en: "Grand Bazaar of 1016: an elf from Sylvenoire claims that ether crystals are shards of the Veil."
+  es: "Gran Bazar de 1016: una elfa de Sylvenoire afirma que los cristales de éter son fragmentos del Velo."
+  de: "Großer Basar von 1016: Eine Elfe aus Sylvenoire behauptet, die Ätherkristalle seien Splitter des Schleiers."
+  ja: 1016年の大バザール：シルヴェノワールのエルフが、エーテルの結晶はヴェールの破片だと語る。
 - fr: La tempête et les Ruines de Sel
+  en: The Storm and the Salt Ruins
+  es: La tormenta y las Ruinas de Sal
+  de: Der Sturm und die Salzruinen
+  ja: 嵐と塩の遺跡
 - fr: Solaire 1017. Grâce à la carte de Nadja, vous êtes à deux jours des Ruines de Sel quand le ciel devient jaune.
+  en: Solar 1017. Thanks to Nadja's map, you are two days from the Salt Ruins when the sky turns yellow.
+  es: Solar de 1017. Gracias al mapa de Nadja, estáis a dos días de las Ruinas de Sal cuando el cielo se vuelve amarillo.
+  de: Sonnenmond 1017. Dank Nadjas Karte seid ihr nur noch zwei Tage von den Salzruinen entfernt, als sich der Himmel gelb färbt.
+  ja: 1017年陽月。ナジャの地図のおかげで塩の遺跡まであと二日というとき、空が黄色く染まった。
 - fr: Kaya renifle l'air, puis attrape la bride du premier chameau. « La grande tempête ! Il faut un abri. Maintenant ! »
+  en: Kaya sniffs the air, then grabs the first camel's bridle. “The great storm! We need shelter. Now!”
+  es: Kaya olfatea el aire y agarra la brida del primer camello. «¡La gran tormenta! Necesitamos refugio. ¡Ya!»
+  de: Kaya schnuppert und packt das erste Kamel am Zügel. „Der große Sturm! Wir brauchen Schutz. Sofort!“
+  ja: カヤが空気を嗅ぎ、先頭のラクダの手綱をつかむ。「大嵐だ！隠れる場所を探さなきゃ。今すぐ！」
 - fr: "Un mur de sable haut comme une montagne avale l'horizon. Vous courez. Devant vous, des colonnes blanches sortent des dunes : les Ruines."
+  en: "A wall of sand as tall as a mountain swallows the horizon. You run. Ahead of you, white columns rise from the dunes: the Ruins."
+  es: "Un muro de arena alto como una montaña se traga el horizonte. Corréis. Ante vosotros, unas columnas blancas asoman de las dunas: las Ruinas."
+  de: "Eine Wand aus Sand, hoch wie ein Berg, verschlingt den Horizont. Ihr rennt. Vor euch ragen weiße Säulen aus den Dünen: die Ruinen."
+  ja: 山のような砂の壁が地平線を呑み込む。走る。前方の砂丘から白い柱が突き出ている。遺跡だ。
 - fr: Se réfugier dans les Ruines.
+  en: Take shelter in the Ruins.
+  es: Refugiarse en las Ruinas.
+  de: In den Ruinen Zuflucht suchen.
+  ja: 遺跡に逃げ込む。
 - fr: Un escalier de sel cristallisé descend sous la cité morte. Le vent hurle au-dessus de vos têtes. En bas, des yeux turquoise s'allument dans le noir.
+  en: A staircase of crystallised salt goes down beneath the dead city. The wind howls above your heads. Below, turquoise eyes light up in the dark.
+  es: Una escalera de sal cristalizada desciende bajo la ciudad muerta. El viento aúlla sobre vuestras cabezas. Abajo, unos ojos turquesa se encienden en la oscuridad.
+  de: Eine Treppe aus kristallisiertem Salz führt unter die tote Stadt hinab. Über euren Köpfen heult der Wind. Unten leuchten türkise Augen in der Finsternis auf.
+  ja: 結晶した塩の階段が死んだ都の下へ続いている。頭上で風が吠える。下の闇の中で、青緑の目が灯った。
 - fr: "Épuisés, vous remontez l'escalier de sel. Le Roi de Sel n'a pas bougé de son trône : il attendra encore mille ans."
+  en: "Exhausted, you climb back up the salt staircase. The Salt King has not moved from his throne: he will wait another thousand years."
+  es: "Agotados, volvéis a subir la escalera de sal. El Rey de Sal no se ha movido de su trono: esperará otros mil años."
+  de: "Erschöpft steigt ihr die Salztreppe wieder hinauf. Der Salzkönig hat sich nicht von seinem Thron gerührt: Er wird noch einmal tausend Jahre warten."
+  ja: 疲れ果てて塩の階段を上る。塩の王は玉座から動かない。あと千年でも待つだろう。
 - fr: Mais vous avez vu la fresque. Les elfes en cercle, le ciel déchiré, les éclats violets qui tombent… et la phrase gravée en dessous, que Séraphine a recopiée en tremblant.
+  en: But you have seen the fresco. The elves in a circle, the torn sky, the violet shards falling… and the sentence carved beneath, which Séraphine copied with a trembling hand.
+  es: Pero habéis visto el fresco. Los elfos en círculo, el cielo desgarrado, los fragmentos violetas que caen… y la frase grabada debajo, que Serafina copió temblando.
+  de: Aber ihr habt das Fresko gesehen. Die Elfen im Kreis, der zerrissene Himmel, die fallenden violetten Splitter … und der Satz darunter, den Séraphine mit zitternder Hand abgeschrieben hat.
+  ja: それでも壁画は見た。輪になったエルフ、裂けた空、降りそそぐ紫の破片……そして下に刻まれた一文。セラフィーヌが震える手で書き写した。
 - fr: « « Ce que nous avons déchiré, la terre l'a gardé en éclats. » » Elle range sa copie. « Il faut quelqu'un pour lire ça. Quelqu'un de Sylvenoire. »
+  en: “‘What we tore, the earth has kept in shards.’” She puts away her copy. “We need someone to read this. Someone from Sylvenoire.”
+  es: «“Lo que desgarramos, la tierra lo ha guardado en fragmentos.”» Guarda su copia. «Hace falta alguien que lea esto. Alguien de Sylvenoire.»
+  de: „‚Was wir zerrissen haben, hat die Erde in Splittern bewahrt.‘“ Sie steckt ihre Abschrift weg. „Wir brauchen jemanden, der das lesen kann. Jemanden aus Sylvenoire.“
+  ja: 「『我らが裂いたものを、大地は破片として守った』」彼女は写しをしまう。「これを読める人が必要ね。シルヴェノワールの誰かが」
 - fr: "Solaire 1017 : dans les Ruines de Sel, {groupe} découvrent une fresque elfique sur la Déchirure."
+  en: "Solar 1017: in the Salt Ruins, {groupe} discover an elven fresco about the Rending."
+  es: "Solar de 1017: en las Ruinas de Sal, {groupe} descubren un fresco élfico sobre el Desgarro."
+  de: "Sonnenmond 1017: In den Salzruinen entdecken {groupe} ein elfisches Fresko über den Riss."
+  ja: 1017年陽月：塩の遺跡で、{groupe}が裂け目を描いたエルフの壁画を発見。
 - fr: "Quand vous remontez, la tempête est passée. Le désert a changé de forme : les dunes ont avancé de cent pas."
+  en: "When you climb back up, the storm has passed. The desert has changed shape: the dunes have moved a hundred paces."
+  es: "Cuando volvéis a subir, la tormenta ha pasado. El desierto ha cambiado de forma: las dunas han avanzado cien pasos."
+  de: "Als ihr wieder hinaufsteigt, ist der Sturm vorbei. Die Wüste hat ihre Gestalt verändert: Die Dünen sind hundert Schritte weitergewandert."
+  ja: 地上に戻ると嵐は去っていた。砂漠の形が変わっている。砂丘が百歩分も動いたのだ。
 - fr: Dans votre sac, la tablette d'argile pèse plus lourd qu'elle ne devrait. Les mots elfiques gravés dessus brillent faiblement quand on les touche.
+  en: In your bag, the clay tablet weighs more than it should. The elven words carved on it glow faintly when touched.
+  es: En vuestra bolsa, la tablilla de arcilla pesa más de lo que debería. Las palabras élficas grabadas en ella brillan débilmente al tocarlas.
+  de: In eurer Tasche wiegt die Tontafel schwerer, als sie sollte. Die eingeritzten elfischen Worte leuchten schwach, wenn man sie berührt.
+  ja: 袋の中の粘土板は、見た目より重い。刻まれたエルフの言葉は、触れるとかすかに光る。
 - fr: Séraphine la retourne entre ses mains. « Il faut quelqu'un pour lire ça. Quelqu'un de Sylvenoire. » Elle sourit faiblement. « On dirait que nos routes ne font que commencer. »
+  en: Séraphine turns it over in her hands. “We need someone to read this. Someone from Sylvenoire.” She smiles faintly. “It looks as though our journey is only just beginning.”
+  es: Serafina le da vueltas entre las manos. «Hace falta alguien que lea esto. Alguien de Sylvenoire.» Sonríe débilmente. «Parece que nuestros caminos no han hecho más que empezar.»
+  de: Séraphine dreht sie in den Händen. „Wir brauchen jemanden, der das lesen kann. Jemanden aus Sylvenoire.“ Sie lächelt schwach. „Unsere Reise fängt wohl gerade erst an.“
+  ja: セラフィーヌが手の中で裏返す。「これを読める人が必要ね。シルヴェノワールの誰かが」かすかに微笑む。「私たちの旅は、まだ始まったばかりみたい」
 - fr: "Solaire 1017 : dans les Ruines de Sel, {groupe} trouvent une tablette elfique qui parle de la Déchirure."
+  en: "Solar 1017: in the Salt Ruins, {groupe} find an elven tablet that speaks of the Rending."
+  es: "Solar de 1017: en las Ruinas de Sal, {groupe} encuentran una tablilla élfica que habla del Desgarro."
+  de: "Sonnenmond 1017: In den Salzruinen finden {groupe} eine elfische Tafel, die vom Riss erzählt."
+  ja: 1017年陽月：塩の遺跡で、{groupe}が裂け目について記したエルフの粘土板を発見。
 - fr: La révolte des Lunecroc
+  en: The Mooncrest Revolt
+  es: La revuelta de los Colmillo de Luna
+  de: Der Aufstand der Mondzahns
+  ja: ルヌクロ族の反乱
 - fr: Aurore 1017. Au campement Lunecroc, les tambours de guerre résonnent depuis trois nuits.
+  en: Aurora 1017. At the Mooncrest camp, the war drums have been sounding for three nights.
+  es: Aurora de 1017. En el campamento Colmillo de Luna, los tambores de guerra resuenan desde hace tres noches.
+  de: Morgenrot 1017. Im Lager der Mondzahns dröhnen seit drei Nächten die Kriegstrommeln.
+  ja: 1017年曙月。ルヌクロの野営地では、三夜前から戦の太鼓が鳴り響いている。
 - fr: L'Ancienne Sorha vous reçoit sous sa tente, appuyée sur son bâton gravé de loups. « Mon petit-fils Tavek veut attaquer les mines d'éther demain. Les mercenaires de la Concorde l'attendent. Ce sera un massacre. »
+  en: Elder Sorha receives you in her tent, leaning on her wolf-carved staff. “My grandson Tavek wants to attack the ether mines tomorrow. The Concord's mercenaries are waiting for him. It will be a massacre.”
+  es: La Anciana Sorha os recibe en su tienda, apoyada en su bastón tallado con lobos. «Mi nieto Tavek quiere atacar mañana las minas de éter. Los mercenarios de la Concordia lo esperan. Será una masacre.»
+  de: Die Älteste Sorha empfängt euch in ihrem Zelt, auf ihren Wolfsstab gestützt. „Mein Enkel Tavek will morgen die Ätherminen angreifen. Die Söldner der Konkordia erwarten ihn. Es wird ein Gemetzel.“
+  ja: 狼を彫った杖にすがり、長老ソラが天幕で迎える。「孫のタヴェクが明日、エーテル鉱山を攻めると言う。協和会の傭兵が待ち受けておる。皆殺しになろう」
 - fr: Kaya regarde ses pieds. « Tavek a toujours été le plus courageux. Et le plus têtu. Il dit que si on ne reprend pas la terre maintenant, il n'y aura plus de terre à reprendre. »
+  en: Kaya looks at her feet. “Tavek has always been the bravest. And the most stubborn. He says that if we don't take back the land now, there won't be any land left to take back.”
+  es: Kaya se mira los pies. «Tavek siempre ha sido el más valiente. Y el más terco. Dice que si no recuperamos la tierra ahora, no quedará tierra que recuperar.»
+  de: Kaya blickt auf ihre Füße. „Tavek war immer der Mutigste. Und der Sturste. Er sagt, wenn wir uns das Land nicht jetzt zurückholen, gibt es bald keins mehr zum Zurückholen.“
+  ja: カヤが足元を見る。「タヴェクは昔からいちばん勇敢で、いちばん頑固だった。今取り返さなきゃ、取り返す土地がなくなるって」
 - fr: Le chef de guerre entre sans s'annoncer, griffes de fer aux poings. « Les Appelés de la princesse. Vous êtes venus nous dire d'être sages ? »
+  en: The war chief enters unannounced, iron claws on his fists. “The princess's Summoned. Have you come to tell us to be good?”
+  es: El jefe de guerra entra sin anunciarse, garras de hierro en los puños. «Los Llamados de la princesa. ¿Habéis venido a decirnos que nos portemos bien?»
+  de: Der Kriegshäuptling tritt unangekündigt ein, Eisenkrallen an den Fäusten. „Die Gerufenen der Prinzessin. Seid ihr gekommen, um uns zu sagen, wir sollen brav sein?“
+  ja: 戦士長が断りもなく入ってくる。拳には鉄の爪。「王女の召喚者か。おとなしくしろと言いに来たのか？」
 - fr: "Un messager couvert de poussière apporte une lettre : la Concorde promet « une prime généreuse » à quiconque aidera à protéger les mines."
+  en: "A messenger covered in dust brings a letter: the Concord promises “a generous bonus” to anyone who helps protect the mines."
+  es: "Un mensajero cubierto de polvo trae una carta: la Concordia promete «una prima generosa» a quien ayude a proteger las minas."
+  de: "Ein staubbedeckter Bote bringt einen Brief: Die Konkordia verspricht jedem, der beim Schutz der Minen hilft, „eine großzügige Prämie“."
+  ja: 埃まみれの使者が手紙を届ける。鉱山の防衛に手を貸す者には「気前のよい報酬」を約束する、と協和会。
 - fr: "Soutenir la tribu Lunecroc : vous attaquerez les mines avec Tavek."
+  en: "Support the Mooncrest tribe: you will attack the mines with Tavek."
+  es: "Apoyar a la tribu Colmillo de Luna: atacaréis las minas con Tavek."
+  de: "Den Stamm der Mondzahns unterstützen: Ihr greift mit Tavek die Minen an."
+  ja: ルヌクロ族に味方し、タヴェクとともに鉱山を攻める。
 - fr: "Défendre les mines : la paix avec la Concorde avant tout."
+  en: "Defend the mines: peace with the Concord above all."
+  es: "Defender las minas: la paz con la Concordia ante todo."
+  de: "Die Minen verteidigen: Der Frieden mit der Konkordia geht vor."
+  ja: 鉱山を守る。協和会との平和が最優先だ。
 - fr: Négocier une trêve entre Tavek et la Concorde. (Charisme, difficulté 22)
+  en: Negotiate a truce between Tavek and the Concord. (Charisma, difficulty 22)
+  es: Negociar una tregua entre Tavek y la Concordia. (Carisma, dificultad 22)
+  de: Einen Waffenstillstand zwischen Tavek und der Konkordia aushandeln. (Charisma, Schwierigkeit 22)
+  ja: タヴェクと協和会の休戦を取りもつ。（魅力、難易度22）
 - fr: À l'aube, les guerriers lunecroc dévalent la falaise en hurlant. Vous êtes en tête. Aux mines, le capitaine Orlen Vask vous attend, cuirasse dorée au soleil.
+  en: At dawn, the Mooncrest warriors charge down the cliff, howling. You are at their head. At the mines, Captain Orlen Vask is waiting for you, his golden breastplate gleaming in the sun.
+  es: Al alba, los guerreros Colmillo de Luna bajan el acantilado aullando. Vais en cabeza. En las minas os espera el capitán Orlen Vask, coraza dorada al sol.
+  de: Im Morgengrauen stürmen die Mondzahn-Krieger heulend die Klippe hinab. Ihr lauft an der Spitze. An den Minen erwartet euch Hauptmann Orlen Vask, der goldene Brustpanzer blitzt in der Sonne.
+  ja: 夜明け、ルヌクロの戦士たちが雄叫びを上げて崖を駆け下りる。その先頭に立つ。鉱山では、日を浴びた金の胸甲のオルレン・ヴァスク隊長が待っていた。
 - fr: « Des Appelés avec des loups. La Concorde va adorer cette histoire. » Il lève son fendoir. « Feu à volonté ! »
+  en: “Summoned running with wolves. The Concord is going to love this story.” He raises his cleaver. “Fire at will!”
+  es: «Llamados con lobos. A la Concordia le va a encantar esta historia.» Alza su hendedora. «¡Fuego a discreción!»
+  de: „Gerufene bei den Wölfen. Diese Geschichte wird der Konkordia gefallen.“ Er hebt seinen Spalter. „Feuer frei!“
+  ja: 「狼とつるむ召喚者か。協和会が喜びそうな話だ」大鉈を振り上げる。「撃て！」
 - fr: Vask s'enfuit à travers le désert. Les mercenaires jettent leurs lances. Sur la plus haute galerie, Tavek plante le bâton de Sorha dans la roche violette.
+  en: Vask flees across the desert. The mercenaries throw down their spears. On the highest gallery, Tavek plants Sorha's staff in the violet rock.
+  es: Vask huye por el desierto. Los mercenarios arrojan sus lanzas. En la galería más alta, Tavek clava el bastón de Sorha en la roca violeta.
+  de: Vask flieht durch die Wüste. Die Söldner werfen ihre Speere weg. Auf der höchsten Galerie rammt Tavek Sorhas Stab in den violetten Fels.
+  ja: ヴァスクは砂漠へ逃げ、傭兵たちは槍を捨てた。いちばん高い坑道で、タヴェクがソラの杖を紫の岩に突き立てる。
 - fr: « Cette terre est à nous. » Il se tourne vers vous, et pour la première fois, il s'incline. « Merci, Appelés. Les Lunecroc ne l'oublieront jamais. »
+  en: “This land is ours.” He turns to you and, for the first time, he bows. “Thank you, Summoned. The Mooncrest will never forget.”
+  es: «Esta tierra es nuestra.» Se vuelve hacia vosotros y, por primera vez, se inclina. «Gracias, Llamados. Los Colmillo de Luna no lo olvidarán jamás.»
+  de: „Dieses Land gehört uns.“ Er wendet sich euch zu und verneigt sich zum ersten Mal. „Danke, Gerufene. Die Mondzahns werden das nie vergessen.“
+  ja: 「この地は我らのものだ」こちらを向き、初めて頭を下げた。「礼を言う、召喚者。ルヌクロは決して忘れない」
 - fr: La charge se brise sur les boucliers dorés. Vous couvrez la retraite des blessés, pas à pas, jusqu'à la falaise.
+  en: The charge breaks on the golden shields. You cover the retreat of the wounded, step by step, back to the cliff.
+  es: La carga se estrella contra los escudos dorados. Cubrís la retirada de los heridos, paso a paso, hasta el acantilado.
+  de: Der Angriff zerschellt an den goldenen Schilden. Ihr deckt den Rückzug der Verwundeten, Schritt für Schritt, bis zur Klippe.
+  ja: 突撃は金の盾に砕けた。負傷者の退却を、一歩ずつ、崖まで守り抜く。
 - fr: Tavek saigne mais vit. « Vous êtes restés. Jusqu'au bout. » Il serre la main de Kaya. « On reviendra. »
+  en: Tavek is bleeding, but alive. “You stayed. To the end.” He squeezes Kaya's hand. “We'll be back.”
+  es: Tavek sangra, pero vive. «Os quedasteis. Hasta el final.» Aprieta la mano de Kaya. «Volveremos.»
+  de: Tavek blutet, aber er lebt. „Ihr seid geblieben. Bis zum Schluss.“ Er drückt Kayas Hand. „Wir kommen wieder.“
+  ja: タヴェクは血を流しているが、生きている。「最後まで残ったな」カヤの手を握る。「また来よう」
 - fr: Vous prenez position sur les galeries des mines, aux côtés des mercenaires. Quand la charge lunecroc arrive, Kaya n'est pas avec vous.
+  en: You take up position on the galleries of the mines, alongside the mercenaries. When the Mooncrest charge comes, Kaya is not with you.
+  es: Tomáis posición en las galerías de las minas, junto a los mercenarios. Cuando llega la carga de los Colmillo de Luna, Kaya no está con vosotros.
+  de: Ihr bezieht Stellung auf den Galerien der Minen, an der Seite der Söldner. Als der Angriff der Mondzahns kommt, ist Kaya nicht bei euch.
+  ja: 傭兵たちと並んで鉱山の坑道に陣取る。ルヌクロの突撃が来たとき、そばにカヤの姿はなかった。
 - fr: Tavek vous voit et s'arrête net. « Toi aussi ? » Il crache dans le sable. « Alors tu mourras avec l'or de la Concorde. »
+  en: Tavek sees you and stops dead. “You too?” He spits in the sand. “Then you will die with the Concord's gold.”
+  es: Tavek os ve y se para en seco. «¿Tú también?» Escupe en la arena. «Entonces morirás con el oro de la Concordia.»
+  de: Tavek sieht euch und bleibt wie angewurzelt stehen. „Du auch?“ Er spuckt in den Sand. „Dann stirb mit dem Gold der Konkordia.“
+  ja: タヴェクがこちらを見て立ち止まる。「お前もか」砂に唾を吐く。「なら、協和会の金を抱いて死ね」
 - fr: Tavek recule, blessé, et ordonne la retraite. La Concorde garde ses mines. Le Prévôt vous fera envoyer une bourse d'or.
+  en: Tavek falls back, wounded, and orders the retreat. The Concord keeps its mines. The Provost will send you a purse of gold.
+  es: Tavek retrocede, herido, y ordena la retirada. La Concordia conserva sus minas. El Preboste os hará llegar una bolsa de oro.
+  de: Tavek weicht verwundet zurück und befiehlt den Rückzug. Die Konkordia behält ihre Minen. Der Vogt wird euch einen Beutel Gold schicken lassen.
+  ja: 傷ついたタヴェクが退却を命じる。鉱山は協和会のものとして残った。長官から金貨の袋が届くだろう。
 - fr: Le soir, Kaya vous attend à la porte de l'auberge. Elle ne dit rien. Elle vous regarde seulement, longtemps. Puis elle s'en va.
+  en: That evening, Kaya is waiting for you at the door of the inn. She says nothing. She only looks at you, for a long time. Then she leaves.
+  es: Por la noche, Kaya os espera en la puerta de la posada. No dice nada. Solo os mira, mucho rato. Luego se va.
+  de: Am Abend wartet Kaya vor der Tür des Gasthauses auf euch. Sie sagt nichts. Sie sieht euch nur an, lange. Dann geht sie.
+  ja: その晩、宿の戸口でカヤが待っていた。何も言わない。ただ長いことこちらを見つめ、そして去っていった。
 - fr: Les Lunecroc prennent les mines. Tavek vous épargne, avec mépris. « Va dire à tes marchands ce qui arrive quand on vole la terre des loups. »
+  en: The Mooncrest take the mines. Tavek spares you, with contempt. “Go and tell your merchants what happens when you steal the wolves' land.”
+  es: Los Colmillo de Luna toman las minas. Tavek os perdona la vida, con desprecio. «Ve a decirles a tus mercaderes lo que pasa cuando se roba la tierra de los lobos.»
+  de: Die Mondzahns nehmen die Minen ein. Tavek verschont euch voller Verachtung. „Geh und sag deinen Händlern, was passiert, wenn man den Wölfen ihr Land stiehlt.“
+  ja: ルヌクロが鉱山を奪い取った。タヴェクは軽蔑の目で命を助ける。「商人どもに伝えろ。狼の土地を盗めばどうなるかをな」
 - fr: Vous parlez toute la nuit. À Tavek, à Sorha, puis au Prévôt Hassad, venu en personne sous un dais de soie.
+  en: You talk all night. To Tavek, to Sorha, then to Provost Hassad, who has come in person beneath a silk canopy.
+  es: Habláis toda la noche. Con Tavek, con Sorha y luego con el Preboste Hassad, llegado en persona bajo un dosel de seda.
+  de: Ihr redet die ganze Nacht. Mit Tavek, mit Sorha, dann mit Vogt Hassad, der persönlich unter einem Seidenbaldachin erschienen ist.
+  ja: 夜通し話し合う。タヴェクと、ソラと、そして絹の天蓋の下に自ら現れたハサド長官と。
 - fr: « Un tiers des mines rendu aux Lunecroc. Et la Concorde achète leur protection, au lieu de payer des mercenaires. » Le Prévôt plisse les yeux. « Vous feriez de redoutables marchands. »
+  en: “A third of the mines returned to the Mooncrest. And the Concord buys their protection instead of paying mercenaries.” The Provost narrows his eyes. “You would make formidable merchants.”
+  es: «Un tercio de las minas devuelto a los Colmillo de Luna. Y la Concordia compra su protección, en vez de pagar mercenarios.» El Preboste entorna los ojos. «Seríais unos mercaderes temibles.»
+  de: „Ein Drittel der Minen geht an die Mondzahns zurück. Und die Konkordia kauft ihren Schutz, statt Söldner zu bezahlen.“ Der Vogt kneift die Augen zusammen. „Ihr würdet furchterregende Händler abgeben.“
+  ja: 「鉱山の三分の一をルヌクロへ返還。協和会は傭兵を雇う代わりに、彼らの護りを買う」長官が目を細める。「恐るべき商人になれますな」
 - fr: L'Ancienne Sorha pose sa main ridée sur votre front. « Le vent se souviendra de ton nom. »
+  en: Elder Sorha lays her wrinkled hand on your brow. “The wind will remember your name.”
+  es: La Anciana Sorha posa su mano arrugada en tu frente. «El viento recordará tu nombre.»
+  de: Die Älteste Sorha legt dir ihre faltige Hand auf die Stirn. „Der Wind wird sich an deinen Namen erinnern.“
+  ja: 長老ソラが皺だらけの手を額に当てる。「風がお前の名を覚えておくだろう」
 - fr: Tavek vous coupe la parole. « Des mots. Toujours des mots. » Il sort de la tente. La guerre aura lieu, avec ou sans vous.
+  en: Tavek cuts you off. “Words. Always words.” He leaves the tent. There will be war, with or without you.
+  es: Tavek os corta. «Palabras. Siempre palabras.» Sale de la tienda. Habrá guerra, con vosotros o sin vosotros.
+  de: Tavek schneidet euch das Wort ab. „Worte. Immer nur Worte.“ Er verlässt das Zelt. Es wird Krieg geben, mit euch oder ohne euch.
+  ja: タヴェクが話を遮る。「言葉だ。いつも言葉だけだ」天幕を出ていく。戦は起きる。こちらがいようといまいと。
 - fr: Alors combattre avec les Lunecroc.
+  en: Then fight alongside the Mooncrest.
+  es: Entonces, luchar con los Colmillo de Luna.
+  de: Dann mit den Mondzahns kämpfen.
+  ja: ならばルヌクロとともに戦う。
 - fr: "Rester à l'écart : ce n'est pas votre guerre."
+  en: "Stay out of it: this is not your war."
+  es: "Quedarse al margen: no es vuestra guerra."
+  de: "Sich heraushalten: Das ist nicht euer Krieg."
+  ja: 手を出さない。これは自分たちの戦ではない。
 - fr: La bataille dure une journée. Les Lunecroc reprennent une galerie, en perdent deux. Au soir, chacun compte ses morts, et rien n'a changé.
+  en: The battle lasts a whole day. The Mooncrest retake one gallery and lose two. By evening, everyone is counting their dead, and nothing has changed.
+  es: La batalla dura un día entero. Los Colmillo de Luna recuperan una galería y pierden dos. Al anochecer, cada cual cuenta sus muertos, y nada ha cambiado.
+  de: Die Schlacht dauert einen ganzen Tag. Die Mondzahns erobern eine Galerie zurück und verlieren zwei. Am Abend zählt jeder seine Toten, und nichts hat sich geändert.
+  ja: 戦いは丸一日続いた。ルヌクロは坑道をひとつ取り返し、二つ失った。夕方には誰もが死者を数え、何も変わっていなかった。
 - fr: "Quelques jours plus tard, une lettre royale arrive à Qarzim : le traité est signé, ou presque. Séraphine la lit, puis la jette sur la table. « Mon père veut que je rentre. Moi, je veux savoir ce que dit cette tablette. »"
+  en: "A few days later, a royal letter arrives in Qarzim: the treaty is signed, or nearly. Séraphine reads it, then throws it on the table. “My father wants me home. I want to know what this tablet says.”"
+  es: "Unos días después llega a Qarzim una carta real: el tratado está firmado, o casi. Serafina la lee y la tira sobre la mesa. «Mi padre quiere que vuelva. Yo quiero saber qué dice esa tablilla.»"
+  de: "Einige Tage später trifft in Qarzim ein königlicher Brief ein: Der Vertrag ist unterzeichnet, oder fast. Séraphine liest ihn und wirft ihn auf den Tisch. „Mein Vater will, dass ich heimkehre. Ich will wissen, was auf dieser Tafel steht.“"
+  ja: 数日後、カルジムに王の手紙が届く。条約は調印された、ほぼ。セラフィーヌは読むと卓に放り投げた。「父上は帰ってこいと言う。私はあの石板に何が書いてあるか知りたい」
 - fr: Aveline déplie une carte. « Sylvenoire. La forêt des elfes, à l'ouest d'Aubeclaire. Personne n'y entre sans invitation. » Elle hausse les épaules. « Il faudra donc une invitation. »
+  en: Aveline unfolds a map. “Sylvenoire. The forest of the elves, west of Aubeclaire. Nobody enters without an invitation.” She shrugs. “So we'll need an invitation.”
+  es: Aveline despliega un mapa. «Sylvenoire. El bosque de los elfos, al oeste de Aubeclaire. Nadie entra sin invitación.» Se encoge de hombros. «Así que hará falta una invitación.»
+  de: Aveline faltet eine Karte auf. „Sylvenoire. Der Wald der Elfen, westlich von Aubeclaire. Niemand betritt ihn ohne Einladung.“ Sie zuckt mit den Schultern. „Dann brauchen wir eben eine Einladung.“
+  ja: アヴリーヌが地図を広げる。「シルヴェノワール。オーブクレールの西、エルフの森だ。招かれずに入れる者はいない」肩をすくめる。「なら、招待が要るな」
 - fr: La Marche des Sables a changé. Vous aussi. Derrière vous, les dunes effacent vos traces ; devant vous, une forêt qui se souvient.
+  en: The Sand Marches have changed. So have you. Behind you, the dunes erase your tracks; ahead of you, a forest that remembers.
+  es: La Marca de las Arenas ha cambiado. Vosotros también. Detrás, las dunas borran vuestras huellas; delante, un bosque que recuerda.
+  de: Die Sandmark hat sich verändert. Ihr auch. Hinter euch verwischen die Dünen eure Spuren; vor euch liegt ein Wald, der sich erinnert.
+  ja: 砂の辺境は変わった。自分たちも。背後では砂丘が足跡を消し、行く手には、記憶する森がある。

@@ -1,37 +1,177 @@
 # Textes de content/campagne/saison-1/chapitre-2/quetes-monde.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Le cristal qui murmure
+  en: The Whispering Crystal
+  es: El cristal que susurra
+  de: Der flüsternde Kristall
+  ja: ささやく結晶の謎
 - fr: Maître Ouzram a serti un cristal d'éther dans une dague. Depuis, son client entend des voix et ne dort plus.
+  en: Master Ouzram set an ether crystal in a dagger. Since then, his customer hears voices and cannot sleep.
+  es: El Maestro Ouzram engastó un cristal de éter en una daga. Desde entonces, su cliente oye voces y ya no duerme.
+  de: Meister Ouzram hat einen Ätherkristall in einen Dolch gefasst. Seitdem hört sein Kunde Stimmen und schläft nicht mehr.
+  ja: ウズラム親方がエーテルの結晶を短剣にはめ込んだ。以来、客は声を聞き、眠れなくなった。
 - fr: Écouter Maître Ouzram, au Grand Bazar.
+  en: Listen to Master Ouzram at the Grand Bazaar.
+  es: Escuchar al Maestro Ouzram en el Gran Bazar.
+  de: Meister Ouzram im Großen Basar anhören.
+  ja: 大バザールでウズラム親方の話を聞く。
 - fr: Rendre visite à Idris, chez Mère Ziyane, à l'Oasis Bleue.
+  en: Visit Idris at Mother Ziyane's, at the Blue Oasis.
+  es: Visitar a Idris en casa de Madre Ziyane, en el Oasis Azul.
+  de: Idris bei Mutter Ziyane in der Blauen Oase besuchen.
+  ja: 青のオアシス亭のジヤーヌ母さんのもとにいるイドリスを訪ねる。
 - fr: Rapporter le cristal à la veine d'où il vient, dans les mines d'éther.
+  en: Take the crystal back to the vein it came from, in the ether mines.
+  es: Devolver el cristal a la veta de la que salió, en las minas de éter.
+  de: Den Kristall zu der Ader zurückbringen, aus der er stammt, in den Ätherminen.
+  ja: エーテル鉱山の、結晶が採れた鉱脈へ返しに行く。
 - fr: Retourner à l'Oasis Bleue.
+  en: Return to the Blue Oasis.
+  es: Volver al Oasis Azul.
+  de: Zur Blauen Oase zurückkehren.
+  ja: 青のオアシス亭に戻る。
 - fr: Cristal murmurant
+  en: Whispering Crystal
+  es: Cristal susurrante
+  de: Flüsternder Kristall
+  ja: ささやく結晶
 - fr: Un éclat d'éther gros comme une noix. La nuit, si on l'approche de l'oreille, on entend une voix lointaine qui pleure dans une langue que seuls les Appelés comprennent.
+  en: An ether shard the size of a walnut. At night, if you hold it to your ear, you hear a distant voice weeping in a language only the Summoned understand.
+  es: Un fragmento de éter grande como una nuez. De noche, si te lo acercas al oído, se oye una voz lejana que llora en un idioma que solo los Llamados comprenden.
+  de: Ein walnussgroßer Äthersplitter. Hält man ihn nachts ans Ohr, hört man eine ferne Stimme, die in einer Sprache weint, die nur die Gerufenen verstehen.
+  ja: 胡桃ほどのエーテルの破片。夜、耳に近づけると、召喚者にしか分からない言葉で泣く遠い声が聞こえる。
 - fr: "Le cristal qui murmure : l'armurier"
+  en: "The Whispering Crystal: The Armourer"
+  es: "El cristal que susurra: el armero"
+  de: "Der flüsternde Kristall: Der Waffenschmied"
+  ja: ささやく結晶：武具師
 - fr: "Ouzram ne vante pas ses lames, aujourd'hui. Il tourne une dague entre ses doigts brûlés : au pommeau, un cristal d'éther pâle. « J'en ai serti des centaines. Celui-ci, je l'ai vendu au jeune Idris, un scribe du Palais. Trois jours après, il me l'a rapporté en tremblant. Il dit que le cristal lui parle. »"
+  en: "Ouzram is not singing the praises of his blades today. He turns a dagger in his burnt fingers: in the pommel, a pale ether crystal. “I've set hundreds of them. This one I sold to young Idris, a scribe at the Palace. Three days later, he brought it back, trembling. He says the crystal talks to him.”"
+  es: "Hoy Ouzram no alaba sus hojas. Hace girar una daga entre sus dedos quemados: en el pomo, un cristal de éter pálido. «He engastado cientos. Este se lo vendí al joven Idris, un escriba del Palacio. Tres días después me lo devolvió temblando. Dice que el cristal le habla.»"
+  de: "Ouzram preist heute keine Klingen an. Er dreht einen Dolch zwischen den verbrannten Fingern: im Knauf ein blasser Ätherkristall. „Hunderte davon habe ich gefasst. Diesen habe ich dem jungen Idris verkauft, einem Schreiber im Palast. Drei Tage später brachte er ihn zitternd zurück. Er sagt, der Kristall spricht mit ihm.“"
+  ja: 今日のウズラムは刃の自慢をしない。火傷だらけの指で短剣を回している。柄頭には淡いエーテルの結晶。「何百とはめ込んできた。こいつは宮殿の書記、若いイドリスに売ったものだ。三日後、震えながら返しに来た。結晶が話しかけてくると言ってな」
 - fr: « Moi, je n'entends rien. Mais Idris ne dort plus, ne mange plus. Il est chez Mère Ziyane. Je me sens responsable. Allez le voir, et prenez cette maudite dague avec vous. »
+  en: “I hear nothing. But Idris no longer sleeps or eats. He is at Mother Ziyane's. I feel responsible. Go and see him, and take this cursed dagger with you.”
+  es: «Yo no oigo nada. Pero Idris ya no duerme ni come. Está en casa de Madre Ziyane. Me siento responsable. Id a verlo, y llevaos esta maldita daga.»
+  de: „Ich höre nichts. Aber Idris schläft nicht mehr, isst nicht mehr. Er ist bei Mutter Ziyane. Ich fühle mich verantwortlich. Geht zu ihm, und nehmt diesen verfluchten Dolch mit.“
+  ja: 「わしには何も聞こえん。だがイドリスは眠れず、食べられずにいる。今はジヤーヌ母さんのところだ。わしにも責任がある。様子を見てやってくれ。この忌々しい短剣も持っていってくれ」
 - fr: « On y va. »
+  en: “We're on our way.”
+  es: «Vamos.»
+  de: „Wir gehen hin.“
+  ja: 「行ってきます」
 - fr: « Si c'est une malédiction, je rembourse. Si c'est autre chose… je ne veux pas le savoir. »
+  en: “If it's a curse, I'll give a refund. If it's something else… I don't want to know.”
+  es: «Si es una maldición, devuelvo el dinero. Si es otra cosa… no quiero saberlo.»
+  de: „Wenn es ein Fluch ist, erstatte ich das Geld. Wenn es etwas anderes ist … will ich es nicht wissen.“
+  ja: 「呪いなら金は返す。そうでないなら……知りたくもない」
 - fr: "Le cristal qui murmure : Idris"
+  en: "The Whispering Crystal: Idris"
+  es: "El cristal que susurra: Idris"
+  de: "Der flüsternde Kristall: Idris"
+  ja: ささやく結晶：イドリス
 - fr: Mère Ziyane a installé Idris sous les voiles, avec du thé et une couverture. Le jeune scribe a les yeux cernés jusqu'aux joues. « Ne l'approchez pas de moi », souffle-t-il en voyant la dague. « Il pleure toute la nuit. Il appelle quelqu'un. »
+  en: Mother Ziyane has settled Idris beneath the awnings, with tea and a blanket. The young scribe has shadows under his eyes down to his cheeks. “Don't bring it near me,” he breathes when he sees the dagger. “It cries all night. It's calling someone.”
+  es: Madre Ziyane ha acomodado a Idris bajo los velos, con té y una manta. El joven escriba tiene ojeras hasta las mejillas. «No me lo acerquéis», susurra al ver la daga. «Llora toda la noche. Llama a alguien.»
+  de: Mutter Ziyane hat Idris unter den Tüchern untergebracht, mit Tee und einer Decke. Der junge Schreiber hat Augenringe bis zu den Wangen. „Kommt mir damit nicht zu nahe“, haucht er, als er den Dolch sieht. „Er weint die ganze Nacht. Er ruft nach jemandem.“
+  ja: ジヤーヌ母さんは、日よけの布の下にイドリスを寝かせ、茶と毛布を与えていた。若い書記の目の下には頬まで隈がある。「それを近づけないで」短剣を見てかすれ声で言う。「一晩じゅう泣くんです。誰かを呼んでる」
 - fr: Écouter le cristal de très près. (Esprit, difficulté 18)
+  en: Listen to the crystal very closely. (Spirit, difficulty 18)
+  es: Escuchar el cristal muy de cerca. (Espíritu, dificultad 18)
+  de: Den Kristall ganz nah ans Ohr halten. (Geist, Schwierigkeit 18)
+  ja: 結晶に耳を寄せる。（精神、難易度18）
 - fr: "Ne pas écouter : emporter le cristal loin d'Idris."
+  en: "Don't listen: take the crystal far away from Idris."
+  es: "No escuchar: llevarse el cristal lejos de Idris."
+  de: "Nicht hinhören: den Kristall weit weg von Idris bringen."
+  ja: 聞かずに、結晶をイドリスから遠ざける。
 - fr: "D'abord, un bruit de vent. Puis une voix, très loin, comme au fond d'un puits. Et vous comprenez chaque mot, parce que c'est votre langue. Celle de votre monde. Quelqu'un pleure, donne un nom de rue que vous connaissez presque, et répète : « Je ne trouve plus la sortie. »"
+  en: "At first, the sound of wind. Then a voice, very far away, as if at the bottom of a well. And you understand every word, because it is your language. That of your world. Someone is weeping, names a street you almost know, and repeats: “I can't find the way out.”"
+  es: "Primero, un ruido de viento. Luego una voz, muy lejos, como en el fondo de un pozo. Y entendéis cada palabra, porque es vuestra lengua. La de vuestro mundo. Alguien llora, da el nombre de una calle que casi conocéis, y repite: «No encuentro la salida.»"
+  de: "Zuerst das Rauschen von Wind. Dann eine Stimme, sehr weit weg, wie auf dem Grund eines Brunnens. Und ihr versteht jedes Wort, denn es ist eure Sprache. Die eurer Welt. Jemand weint, nennt einen Straßennamen, den ihr fast kennt, und wiederholt: „Ich finde den Ausgang nicht mehr.“"
+  ja: まず、風の音。それから声。井戸の底のように、ずっと遠くから。一言残らず分かる。自分たちの言葉だから。元の世界の言葉。誰かが泣きながら、どこか聞き覚えのある通りの名を口にし、繰り返す。「出口が見つからない」
 - fr: Idris vous regarde, bouche ouverte. « Vous… vous la comprenez ? » Personne d'autre à Qarzim ne pourrait.
+  en: Idris stares at you, mouth open. “You… you understand it?” Nobody else in Qarzim could.
+  es: Idris os mira, boquiabierto. «¿Vosotros… vosotros la entendéis?» Nadie más en Qarzim podría.
+  de: Idris starrt euch mit offenem Mund an. „Ihr … ihr versteht sie?“ Niemand sonst in Qarzim könnte das.
+  ja: イドリスが口を開けてこちらを見る。「あなたたちは……分かるんですか？」カルジムの誰にも分からないはずの言葉だ。
 - fr: Kaya a les oreilles plaquées en arrière. « Les anciens disent que l'éther, c'est du ciel cassé. J'ai toujours cru que c'était une façon de parler. »
+  en: Kaya's ears are flat against her head. “The elders say that ether is broken sky. I always thought it was just a way of speaking.”
+  es: Kaya tiene las orejas pegadas hacia atrás. «Los ancianos dicen que el éter es cielo roto. Siempre creí que era una forma de hablar.»
+  de: Kaya hat die Ohren flach angelegt. „Die Alten sagen, Äther ist zerbrochener Himmel. Ich dachte immer, das sagt man nur so.“
+  ja: カヤの耳がぺたりと伏せている。「年寄りたちは、エーテルは割れた空だって言う。ただのたとえだと思ってたのに」
 - fr: À l'Oasis Bleue, {groupe} entend dans un cristal d'éther une voix de son propre monde.
+  en: At the Blue Oasis, {groupe} heard, inside an ether crystal, a voice from their own world.
+  es: "En el Oasis Azul, {groupe}: una voz de su propio mundo resuena dentro de un cristal de éter."
+  de: In der Blauen Oase vernehmen {groupe} in einem Ätherkristall eine Stimme aus der eigenen Welt.
+  ja: 青のオアシスで、{groupe}がエーテルの結晶から自分たちの世界の声を聞く。
 - fr: Vous n'entendez qu'un bourdonnement qui vous laisse un mal de crâne. Idris, lui, se détend dès que la dague quitte la pièce. « Rendez-le à la mine. Il veut rentrer chez lui, j'en suis sûr. »
+  en: You hear only a hum that leaves you with a headache. Idris, though, relaxes the moment the dagger leaves the room. “Give it back to the mine. It wants to go home, I'm sure of it.”
+  es: Solo oís un zumbido que os deja dolor de cabeza. Idris, en cambio, se relaja en cuanto la daga sale de la sala. «Devolvedlo a la mina. Quiere volver a casa, estoy seguro.»
+  de: Ihr hört nur ein Summen, das euch Kopfschmerzen macht. Idris dagegen entspannt sich, sobald der Dolch den Raum verlässt. „Gebt ihn der Mine zurück. Er will nach Hause, da bin ich sicher.“
+  ja: 聞こえるのは、頭の痛くなるような唸りだけだ。だが短剣が部屋を出たとたん、イドリスの体から力が抜ける。「鉱山に返してやってください。帰りたがっているんです、きっと」
 - fr: "Le cristal qui murmure : la veine"
+  en: "The Whispering Crystal: The Vein"
+  es: "El cristal que susurra: la veta"
+  de: "Der flüsternde Kristall: Die Ader"
+  ja: ささやく結晶：鉱脈
 - fr: Au fond d'une galerie abandonnée, la veine d'éther brille faiblement, comme une plaie mal refermée. Mais deux hommes de la Concorde montent la garde. « Personne ne touche aux veines sans un sceau du Prévôt. Encore moins pour y rapporter quelque chose. »
+  en: At the end of an abandoned gallery, the ether vein glows faintly, like a wound that has not healed properly. But two men of the Concord stand guard. “Nobody touches the veins without a seal from the Provost. Still less to put something back.”
+  es: Al fondo de una galería abandonada, la veta de éter brilla débilmente, como una herida mal cerrada. Pero dos hombres de la Concordia montan guardia. «Nadie toca las vetas sin un sello del Preboste. Y menos aún para devolver algo.»
+  de: Am Ende eines verlassenen Stollens glimmt die Ätherader schwach, wie eine schlecht verheilte Wunde. Doch zwei Männer der Konkordia halten Wache. „Niemand rührt die Adern ohne Siegel des Vogts an. Und schon gar nicht, um etwas zurückzubringen.“
+  ja: 廃坑の奥で、エーテルの鉱脈がふさがりきらない傷のように淡く光っている。だが協和会の男が二人、見張りに立つ。「長官の印なしに鉱脈に触れるな。まして何かを返すなど論外だ」
 - fr: Les convaincre de vous laisser passer. (Charisme, difficulté 19)
+  en: Convince them to let you through. (Charisma, difficulty 19)
+  es: Convencerlos de que os dejen pasar. (Carisma, dificultad 19)
+  de: Sie überreden, euch durchzulassen. (Charisma, Schwierigkeit 19)
+  ja: 通してくれるよう説得する。（魅力、難易度19）
 - fr: Passer de force.
+  en: Force your way through.
+  es: Pasar por la fuerza.
+  de: Mit Gewalt durchbrechen.
+  ja: 力ずくで通る。
 - fr: Les gardes vous repoussent, puis partent chercher du renfort. Il vous reste quelques instants, seuls devant la veine.
+  en: The guards push you back, then go for reinforcements. You have a few moments left, alone before the vein.
+  es: Los guardias os rechazan y van a buscar refuerzos. Os quedan unos instantes, a solas ante la veta.
+  de: Die Wachen drängen euch zurück und holen dann Verstärkung. Euch bleiben ein paar Augenblicke, allein vor der Ader.
+  ja: 番兵たちはこちらを押し返し、応援を呼びに行った。鉱脈の前に残されたのは、わずかな時間。
 - fr: Le cristal tremble dans votre main quand vous l'approchez de la paroi. La voix, à l'intérieur, se tait, comme si elle écoutait.
+  en: The crystal trembles in your hand as you bring it near the wall. Inside, the voice falls silent, as if it were listening.
+  es: El cristal tiembla en tu mano cuando lo acercas a la pared. Dentro, la voz calla, como si escuchara.
+  de: Der Kristall zittert in deiner Hand, als du ihn der Wand näherst. Die Stimme in ihm verstummt, als würde sie lauschen.
+  ja: 壁に近づけると、結晶が手の中で震える。中の声が、耳を澄ますように静まった。
 - fr: Briser le cristal contre la veine, pour que la voix retourne d'où elle vient.
+  en: Break the crystal against the vein, so that the voice returns to where it came from.
+  es: Romper el cristal contra la veta, para que la voz vuelva al lugar del que viene.
+  de: Den Kristall an der Ader zerbrechen, damit die Stimme dorthin zurückkehrt, woher sie kommt.
+  ja: 鉱脈に打ちつけて結晶を砕き、声を元の場所へ帰す。
 - fr: Le garder, pour comprendre un jour ce qu'il contient.
+  en: Keep it, to understand one day what it holds.
+  es: Guardarlo, para comprender algún día lo que contiene.
+  de: Ihn behalten, um eines Tages zu verstehen, was er enthält.
+  ja: 手元に置き、いつか中身の正体を突き止める。
 - fr: L'éclat se brise sans bruit. Un souffle froid traverse la galerie, et pendant une seconde, toutes les veines de la mine s'éteignent, puis se rallument. Vous ne saurez jamais si la voix a trouvé la sortie.
+  en: The shard breaks without a sound. A cold breath sweeps through the gallery, and for a second, every vein in the mine goes dark, then lights up again. You will never know whether the voice found the way out.
+  es: El fragmento se rompe sin ruido. Un soplo frío recorre la galería y, durante un segundo, todas las vetas de la mina se apagan y se vuelven a encender. Nunca sabréis si la voz encontró la salida.
+  de: Der Splitter zerbricht lautlos. Ein kalter Hauch zieht durch den Stollen, und für eine Sekunde erlöschen alle Adern der Mine und leuchten dann wieder auf. Ihr werdet nie erfahren, ob die Stimme den Ausgang gefunden hat.
+  ja: 破片は音もなく砕けた。冷たい風が坑道を抜け、一瞬、鉱山じゅうの鉱脈が消え、また灯る。あの声が出口を見つけたのか、知ることはないだろう。
 - fr: Vous enveloppez le cristal dans un tissu épais. À travers l'étoffe, la voix continue, très bas. Elle a l'air un peu moins seule.
+  en: You wrap the crystal in thick cloth. Through the fabric, the voice goes on, very low. It sounds a little less lonely.
+  es: Envolvéis el cristal en una tela gruesa. A través del paño, la voz continúa, muy baja. Parece un poco menos sola.
+  de: Ihr wickelt den Kristall in dicken Stoff. Durch das Tuch spricht die Stimme weiter, ganz leise. Sie klingt ein wenig weniger einsam.
+  ja: 結晶を厚い布で包む。布越しに、声はごく小さく続いている。少しだけ、寂しさが和らいだように聞こえた。
 - fr: "Le cristal qui murmure : le sommeil d'Idris"
+  en: "The Whispering Crystal: Idris Sleeps"
+  es: "El cristal que susurra: el sueño de Idris"
+  de: "Der flüsternde Kristall: Idris schläft"
+  ja: ささやく結晶：イドリスの眠り
 - fr: « Il a dormi douze heures d'affilée ! » Mère Ziyane rit si fort que ses bracelets tintent. « Et Ouzram a envoyé ça pour vous. Il dit qu'il ne sertira plus jamais d'éther. Pour un armurier de Qarzim, c'est presque un vœu religieux. »
+  en: “He slept twelve hours straight!” Mother Ziyane laughs so hard that her bracelets jingle. “And Ouzram sent this for you. He says he will never set ether again. For an armourer of Qarzim, that's almost a religious vow.”
+  es: «¡Ha dormido doce horas seguidas!» Madre Ziyane ríe con tanta fuerza que le tintinean las pulseras. «Y Ouzram ha mandado esto para vosotros. Dice que no volverá a engastar éter en su vida. Para un armero de Qarzim, es casi un voto religioso.»
+  de: „Er hat zwölf Stunden am Stück geschlafen!“ Mutter Ziyane lacht so laut, dass ihre Armreifen klimpern. „Und Ouzram hat das hier für euch geschickt. Er sagt, er fasst nie wieder Äther. Für einen Waffenschmied aus Qarzim ist das fast ein Gelübde.“
+  ja: 「十二時間ぶっ通しで眠ったよ！」ジヤーヌ母さんが腕輪を鳴らして笑う。「それと、ウズラムからこれを預かってる。エーテルは二度と使わないってさ。カルジムの武具師にしたら、出家するようなもんだよ」
 - fr: Elle baisse la voix. « Combien de cristaux dorment dans les palais de la Concorde, d'après vous ? Et combien pleurent sans que personne les entende ? »
+  en: She lowers her voice. “How many crystals sleep in the palaces of the Concord, do you think? And how many are weeping without anyone hearing them?”
+  es: Baja la voz. «¿Cuántos cristales duermen en los palacios de la Concordia, según vosotros? ¿Y cuántos lloran sin que nadie los oiga?»
+  de: Sie senkt die Stimme. „Wie viele Kristalle liegen wohl in den Palästen der Konkordia, was meint ihr? Und wie viele weinen, ohne dass jemand sie hört?“
+  ja: 彼女は声を落とす。「協和会の宮殿には、いったいいくつの結晶が眠ってるんだろうね。そして、誰にも聞かれずに泣いてるのは、いくつあるんだろう」

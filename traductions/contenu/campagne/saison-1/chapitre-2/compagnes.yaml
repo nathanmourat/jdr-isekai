@@ -1,64 +1,312 @@
 # Textes de content/campagne/saison-1/chapitre-2/compagnes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Kaya — Le concours de brochettes
+  en: Kaya — The Skewer Contest
+  es: Kaya — El concurso de brochetas
+  de: Kaya — Der Spießwettbewerb
+  ja: カヤ — 串焼き大食い勝負
 - fr: Kaya pose deux montagnes de brochettes sur la table. « Concours ! Celui qui en mange le plus a gagné. Le perdant paie. Et ne viens pas pleurer après. »
+  en: Kaya sets two mountains of skewers on the table. “Contest! Whoever eats the most wins. The loser pays. And don't come crying afterwards.”
+  es: Kaya planta dos montañas de brochetas en la mesa. «¡Concurso! Quien más coma, gana. Quien pierda, paga. Y luego no vengas llorando.»
+  de: Kaya stellt zwei Berge von Spießen auf den Tisch. „Wettbewerb! Wer am meisten isst, gewinnt. Wer verliert, zahlt. Und heul mir danach nichts vor.“
+  ja: カヤが串焼きの山を二つ、卓にどんと置く。「勝負！いちばん食べたほうの勝ち。負けたほうが払う。あとで泣きついても知らないよ」
 - fr: Relever le défi. (Vitalité, difficulté 19)
+  en: Accept the challenge. (Vitality, difficulty 19)
+  es: Aceptar el reto. (Vitalidad, dificultad 19)
+  de: Die Herausforderung annehmen. (Vitalität, Schwierigkeit 19)
+  ja: 受けて立つ。（体力、難易度19）
 - fr: Tricher en glissant des brochettes sous la table.
+  en: Cheat by slipping skewers under the table.
+  es: Hacer trampa deslizando brochetas bajo la mesa.
+  de: Schummeln und Spieße unter den Tisch schmuggeln.
+  ja: 串を卓の下に落としてごまかす。
 - fr: « Je te regarde manger, ça me suffit. »
+  en: “Watching you eat is enough for me.”
+  es: «A mí me basta con verte comer.»
+  de: „Dir beim Essen zuzusehen, reicht mir.“
+  ja: 「食べてるところを見てるだけで十分」
 - fr: Kaya fixe votre assiette vide, puis la sienne, à moitié pleine. « Impossible. Tu as un deuxième estomac. Avoue. »
+  en: Kaya stares at your empty plate, then at her own, still half full. “Impossible. You've got a second stomach. Admit it.”
+  es: Kaya mira tu plato vacío y luego el suyo, medio lleno. «Imposible. Tienes un segundo estómago. Confiésalo.»
+  de: Kaya starrt auf deinen leeren Teller, dann auf ihren, der noch halb voll ist. „Unmöglich. Du hast einen zweiten Magen. Gib's zu.“
+  ja: カヤは空の皿を見て、半分残った自分の皿を見る。「ありえない。胃袋が二つあるんだろ。白状しな」
 - fr: Elle éclate de rire et vous donne une tape dans le dos à vous décrocher une épaule. « Revanche demain ! »
+  en: She bursts out laughing and gives you a slap on the back that nearly dislocates your shoulder. “Rematch tomorrow!”
+  es: Se echa a reír y te da una palmada en la espalda que casi te disloca un hombro. «¡Mañana, la revancha!»
+  de: Sie lacht laut los und schlägt dir auf den Rücken, dass dir fast die Schulter auskugelt. „Morgen Revanche!“
+  ja: 大笑いして、肩が外れそうな勢いで背中を叩く。「明日、再戦だ！」
 - fr: « HA ! » Kaya lève les bras au ciel, une brochette dans chaque main. « La reine des brochettes ! Tu paies ! »
+  en: “HA!” Kaya raises her arms to the sky, a skewer in each hand. “The queen of skewers! You're paying!”
+  es: «¡JA!» Kaya alza los brazos al cielo, con una brocheta en cada mano. «¡La reina de las brochetas! ¡Pagas tú!»
+  de: „HA!“ Kaya reißt die Arme hoch, in jeder Hand einen Spieß. „Die Königin der Spieße! Du zahlst!“
+  ja: 「はっ！」カヤが両手に串を持って腕を突き上げる。「串焼きの女王様だ！おごりだからね！」
 - fr: Kaya renifle. Une fois. Deux fois. Puis elle se penche sous la table. « Sérieusement ? Tu triches à un concours de brochettes ? » Elle vous jette un os à la figure… mais elle rit à moitié.
+  en: Kaya sniffs. Once. Twice. Then she leans under the table. “Seriously? You're cheating in a skewer contest?” She throws a bone in your face… but she is half laughing.
+  es: Kaya olfatea. Una vez. Dos. Luego se agacha bajo la mesa. «¿En serio? ¿Haces trampas en un concurso de brochetas?» Te tira un hueso a la cara… pero medio riéndose.
+  de: Kaya schnuppert. Einmal. Zweimal. Dann beugt sie sich unter den Tisch. „Im Ernst? Du schummelst bei einem Spießwettbewerb?“ Sie wirft dir einen Knochen ins Gesicht … aber halb lacht sie dabei.
+  ja: カヤが鼻をひくつかせる。一度。二度。そして卓の下をのぞき込む。「本気？串焼き勝負でズルするの？」顔に骨を投げつけてくる……が、半分笑っている。
 - fr: Kaya s'arrête, une brochette à mi-chemin. Ses oreilles rougissent. « Mange au lieu de dire des bêtises. »
+  en: Kaya stops, a skewer halfway to her mouth. Her ears turn red. “Eat instead of talking nonsense.”
+  es: Kaya se detiene, con una brocheta a medio camino. Se le ponen rojas las orejas. «Come, en vez de decir tonterías.»
+  de: Kaya hält inne, den Spieß auf halbem Weg zum Mund. Ihre Ohren werden rot. „Iss, statt Unsinn zu reden.“
+  ja: 串を口に運びかけて、カヤが止まる。耳が赤い。「ばかなこと言ってないで、食べなよ」
 - fr: Kaya — Le Hurlement des Ancêtres
+  en: Kaya — The Howl of the Ancestors
+  es: Kaya — El Aullido de los Antepasados
+  de: Kaya — Das Geheul der Ahnen
+  ja: カヤ — 祖霊の咆哮
 - fr: La nuit est pleine. L'Ancienne Sorha a allumé un feu bleu au centre du campement. « Kaya veut hurler avec les ancêtres. Elle a choisi qui l'accompagnerait. » Elle vous regarde de son œil valide. « Toi. »
+  en: The moon is full. Elder Sorha has lit a blue fire in the middle of the camp. “Kaya wants to howl with the ancestors. She has chosen who will go with her.” She looks at you with her good eye. “You.”
+  es: Es noche de luna llena. La Anciana Sorha ha encendido un fuego azul en el centro del campamento. «Kaya quiere aullar con los antepasados. Ha elegido quién la acompañará.» Te mira con su ojo sano. «Tú.»
+  de: Es ist Vollmond. Die Älteste Sorha hat in der Mitte des Lagers ein blaues Feuer entzündet. „Kaya will mit den Ahnen heulen. Sie hat gewählt, wer sie begleitet.“ Sie sieht dich mit ihrem gesunden Auge an. „Du.“
+  ja: 満月の夜。長老ソラが野営地の真ん中に青い火を灯した。「カヤが祖霊とともに吠えたいと言う。誰を連れていくかは、あれが決めた」見えるほうの目でこちらを見る。「お前じゃ」
 - fr: Kaya ne plaisante pas, pour une fois. « Quand un Lunecroc hurle sur la falaise, les ancêtres répondent. Ou pas. S'ils ne répondent pas, c'est qu'on ne mérite pas encore. Moi, ils ne m'ont jamais répondu. »
+  en: For once, Kaya is not joking. “When a Mooncrest howls on the cliff, the ancestors answer. Or they don't. If they don't, it means you don't deserve it yet. They have never answered me.”
+  es: Por una vez, Kaya no bromea. «Cuando un Colmillo de Luna aúlla en el acantilado, los antepasados responden. O no. Si no responden, es que aún no lo mereces. A mí no me han respondido nunca.»
+  de: Ausnahmsweise scherzt Kaya nicht. „Wenn ein Mondzahn auf der Klippe heult, antworten die Ahnen. Oder nicht. Wenn sie nicht antworten, ist man es noch nicht wert. Mir haben sie nie geantwortet.“
+  ja: 珍しく、カヤは冗談を言わない。「ルヌクロの者が崖で吠えると、祖霊が応える。応えないこともある。そのときは、まだふさわしくないってこと。あたしには、一度も応えてくれたことがない」
 - fr: Hurler avec elle, de toutes vos forces.
+  en: Howl with her, with all your might.
+  es: Aullar con ella, con todas tus fuerzas.
+  de: Mit ihr heulen, aus voller Kehle.
+  ja: ありったけの声で、一緒に吠える。
 - fr: Lui prendre la main, en silence, pendant qu'elle hurle.
+  en: Take her hand, in silence, while she howls.
+  es: Tomarla de la mano, en silencio, mientras aúlla.
+  de: Schweigend ihre Hand halten, während sie heult.
+  ja: 吠える彼女の手を、黙って握る。
 - fr: Vos deux voix montent dans la nuit, maladroites puis justes. Et du fond du désert… quelque chose répond. Un hurlement immense, qui fait trembler le sable.
+  en: Your two voices rise into the night, clumsy, then true. And from the depths of the desert… something answers. An immense howl that shakes the sand.
+  es: Vuestras dos voces suben en la noche, torpes, luego afinadas. Y desde el fondo del desierto… algo responde. Un aullido inmenso que hace temblar la arena.
+  de: Eure beiden Stimmen steigen in die Nacht, erst unbeholfen, dann rein. Und aus der Tiefe der Wüste … antwortet etwas. Ein gewaltiges Heulen, das den Sand erzittern lässt.
+  ja: 二つの声が夜に昇る。ぎこちなく、やがてぴたりと重なって。すると砂漠の奥底から……何かが応えた。砂を震わせる、途方もない咆哮。
 - fr: Kaya hurle. Sa main serre la vôtre à vous briser les doigts. Et du fond du désert… quelque chose répond. Un hurlement immense, qui fait trembler le sable.
+  en: Kaya howls. Her hand squeezes yours hard enough to break your fingers. And from the depths of the desert… something answers. An immense howl that shakes the sand.
+  es: Kaya aúlla. Su mano aprieta la tuya hasta casi romperte los dedos. Y desde el fondo del desierto… algo responde. Un aullido inmenso que hace temblar la arena.
+  de: Kaya heult. Ihre Hand umklammert deine, als wollte sie dir die Finger brechen. Und aus der Tiefe der Wüste … antwortet etwas. Ein gewaltiges Heulen, das den Sand erzittern lässt.
+  ja: カヤが吠える。指が折れそうなほど強く手を握ってくる。すると砂漠の奥底から……何かが応えた。砂を震わせる、途方もない咆哮。
 - fr: Kaya pleure sans s'en cacher. « Ils ont répondu. Ils ont répondu… » Elle s'essuie les yeux d'un revers de bras. « Je deviendrai rang S. Je reprendrai nos terres. Et tu seras là pour voir ça. C'est un ordre. »
+  en: Kaya weeps openly. “They answered. They answered…” She wipes her eyes with the back of her arm. “I'll become rank S. I'll take back our lands. And you'll be there to see it. That's an order.”
+  es: Kaya llora sin esconderse. «Han respondido. Han respondido…» Se seca los ojos con el antebrazo. «Llegaré al rango S. Recuperaré nuestras tierras. Y tú estarás ahí para verlo. Es una orden.»
+  de: Kaya weint, ohne es zu verbergen. „Sie haben geantwortet. Sie haben geantwortet …“ Sie wischt sich mit dem Arm über die Augen. „Ich werde Rang S. Ich hole unser Land zurück. Und du bist dabei und siehst es. Das ist ein Befehl.“
+  ja: カヤは隠しもせずに泣く。「応えてくれた。応えて……」腕で目をぬぐう。「あたしはSランクになる。土地を取り返す。それを、そばで見てて。命令だからね」
 - fr: Nadja — Leçon de marchandage
+  en: Nadja — A Lesson in Haggling
+  es: Nadja — Lección de regateo
+  de: Nadja — Lektion im Feilschen
+  ja: ナジャ — 値切りの授業
 - fr: "Nadja vous entraîne devant un étal de tapis. « Leçon numéro un : on ne paie jamais le premier prix. Montre-moi ce que tu vaux. »"
+  en: "Nadja drags you to a carpet stall. “Lesson number one: never pay the first price. Show me what you're worth.”"
+  es: "Nadja te lleva ante un puesto de alfombras. «Lección número uno: nunca se paga el primer precio. Enséñame lo que vales.»"
+  de: "Nadja zieht dich zu einem Teppichstand. „Lektion Nummer eins: Man zahlt nie den ersten Preis. Zeig mir, was du kannst.“"
+  ja: ナジャに絨毯の屋台へ引っ張っていかれる。「授業その一。最初の値段では絶対に買わないこと。腕前を見せてちょうだい」
 - fr: Marchander avec aplomb. (Charisme, difficulté 18)
+  en: Haggle with nerve. (Charisma, difficulty 18)
+  es: Regatear con aplomo. (Carisma, dificultad 18)
+  de: Selbstbewusst feilschen. (Charisma, Schwierigkeit 18)
+  ja: 堂々と値切る。（魅力、難易度18）
 - fr: Laisser Nadja faire, et prendre des notes.
+  en: Let Nadja do it, and take notes.
+  es: Dejar hacer a Nadja y tomar apuntes.
+  de: Nadja machen lassen und mitschreiben.
+  ja: ナジャに任せて、メモを取る。
 - fr: « Ce marchand a l'air pauvre. Payons le prix qu'il demande. »
+  en: “This merchant looks poor. Let's pay what he asks.”
+  es: «Este mercader parece pobre. Paguemos lo que pide.»
+  de: „Dieser Händler sieht arm aus. Zahlen wir, was er verlangt.“
+  ja: 「この商人、貧しそうだ。言い値で払おう」
 - fr: Le marchand finit par vous offrir le thé ET le tapis. Nadja vous dévisage. « …Tu as déjà fait ça. Avoue. »
+  en: The merchant ends up offering you the tea AND the carpet. Nadja stares at you. “…You've done this before. Admit it.”
+  es: El mercader acaba regalándote el té Y la alfombra. Nadja te mira de arriba abajo. «…Tú ya has hecho esto. Confiésalo.»
+  de: Am Ende schenkt dir der Händler den Tee UND den Teppich. Nadja mustert dich. „… Du machst das nicht zum ersten Mal. Gib's zu.“
+  ja: 商人はついに、茶も絨毯もただでくれた。ナジャがまじまじと見る。「……初めてじゃないわね。白状なさい」
 - fr: Vous repartez avec un tapis hors de prix et un sourire de vainqueur. Nadja se masse les tempes. « On reprendra la leçon. Depuis le début. »
+  en: You leave with an overpriced carpet and a victor's smile. Nadja massages her temples. “We'll do the lesson again. From the beginning.”
+  es: Te marchas con una alfombra carísima y una sonrisa de triunfo. Nadja se masajea las sienes. «Repetiremos la lección. Desde el principio.»
+  de: Du ziehst mit einem überteuerten Teppich und einem Siegerlächeln ab. Nadja massiert sich die Schläfen. „Wir wiederholen die Lektion. Ganz von vorn.“
+  ja: 法外な値の絨毯を抱え、勝ち誇った笑顔で店を出る。ナジャはこめかみを揉んだ。「授業はやり直し。最初からね」
 - fr: En trois phrases, Nadja divise le prix par quatre. « Tu vois ? Le secret, c'est de toujours avoir l'air de pouvoir partir. » Elle vous fait un clin d'œil. « Avec les gens aussi. »
+  en: In three sentences, Nadja cuts the price to a quarter. “See? The secret is always to look as if you could walk away.” She winks at you. “With people, too.”
+  es: En tres frases, Nadja divide el precio entre cuatro. «¿Ves? El secreto es parecer siempre a punto de marcharse.» Te guiña un ojo. «Con la gente también.»
+  de: Mit drei Sätzen drückt Nadja den Preis auf ein Viertel. „Siehst du? Das Geheimnis ist, immer so auszusehen, als könnte man gehen.“ Sie zwinkert dir zu. „Bei Menschen auch.“
+  ja: ナジャは三言で値段を四分の一にした。「ほらね？いつでも立ち去れるって顔をするのが秘訣よ」片目をつぶる。「人が相手でもね」
 - fr: "Nadja vous regarde comme si vous veniez de jeter de l'or dans un puits. Puis, plus doucement : « …Tu es bizarre. Ça me plaît, bizarrement. »"
+  en: "Nadja looks at you as if you had just thrown gold down a well. Then, more softly: “…You're strange. I like it, strangely enough.”"
+  es: "Nadja te mira como si acabaras de tirar oro a un pozo. Luego, más suave: «…Qué rareza la tuya. Me gusta, curiosamente.»"
+  de: "Nadja sieht dich an, als hättest du gerade Gold in einen Brunnen geworfen. Dann, sanfter: „… Du bist seltsam. Das gefällt mir, seltsamerweise.“"
+  ja: ナジャは、金貨を井戸に投げ込むのを見たような顔をする。それから、少しやわらかく。「……変わってるわね。なぜか、嫌いじゃないわ」
 - fr: Nadja — Le Grand Livre rouge
+  en: Nadja — The Red Great Ledger
+  es: Nadja — El Gran Libro rojo
+  de: Nadja — Das rote Große Buch
+  ja: ナジャ — 赤い大帳簿
 - fr: Minuit, au pied du Palais. Nadja a troqué ses voiles contre une tenue noire. « Ma dette est écrite dans le Grand Livre rouge, au dernier étage. Avec celles de la moitié de Qarzim, et le nom de tous les acheteurs de cristaux. Je veux une copie. Tu m'aides ? »
+  en: Midnight, at the foot of the Palace. Nadja has swapped her veils for a black outfit. “My debt is written in the Red Great Ledger, on the top floor. Along with those of half of Qarzim, and the name of every crystal buyer. I want a copy. Will you help me?”
+  es: Medianoche, al pie del Palacio. Nadja ha cambiado sus velos por ropa negra. «Mi deuda está escrita en el Gran Libro rojo, en la última planta. Con las de medio Qarzim, y el nombre de todos los compradores de cristales. Quiero una copia. ¿Me ayudas?»
+  de: Mitternacht, am Fuß des Palasts. Nadja hat ihre Schleier gegen schwarze Kleidung getauscht. „Meine Schuld steht im roten Großen Buch, im obersten Stockwerk. Zusammen mit denen von halb Qarzim und den Namen aller Kristallkäufer. Ich will eine Abschrift. Hilfst du mir?“
+  ja: 真夜中、宮殿の下。ナジャは薄布を黒装束に替えていた。「私の借金は、最上階の赤い大帳簿に書いてあるの。カルジム半分の借金と、結晶の買い手全員の名前もね。写しが欲しい。手伝ってくれる？」
 - fr: Grimper par les terrasses. (Agilité, difficulté 21)
+  en: Climb by way of the terraces. (Agility, difficulty 21)
+  es: Trepar por las terrazas. (Agilidad, dificultad 21)
+  de: Über die Terrassen hinaufklettern. (Geschick, Schwierigkeit 21)
+  ja: テラス伝いによじ登る。（敏捷、難易度21）
 - fr: Faire diversion pendant qu'elle entre. (Charisme, difficulté 20)
+  en: Create a diversion while she gets in. (Charisma, difficulty 20)
+  es: Crear una distracción mientras ella entra. (Carisma, dificultad 20)
+  de: Für Ablenkung sorgen, während sie hineingeht. (Charisma, Schwierigkeit 20)
+  ja: 彼女が忍び込む間、気を引く。（魅力、難易度20）
 - fr: Le Grand Livre est un registre de cuir rouge, épais comme un tronc. Nadja recopie à toute vitesse, à la lueur d'un cristal.
+  en: The Great Ledger is a register bound in red leather, as thick as a tree trunk. Nadja copies at top speed, by the light of a crystal.
+  es: El Gran Libro es un registro de cuero rojo, grueso como un tronco. Nadja copia a toda velocidad, a la luz de un cristal.
+  de: Das Große Buch ist ein Register in rotem Leder, dick wie ein Baumstamm. Nadja schreibt im Schein eines Kristalls in Windeseile ab.
+  ja: 大帳簿は、丸太のように分厚い赤革の台帳だった。結晶の光を頼りに、ナジャが猛然と書き写す。
 - fr: Elle s'arrête sur une page. « Ces cristaux… ils partent vers le nord. Des caisses entières. Payées en or noir, par un acheteur qui signe d'une rune violette. » Elle pâlit. « La Concorde vend aux Cendres. »
+  en: She stops on one page. “These crystals… they're going north. Whole crates. Paid for in black gold, by a buyer who signs with a violet rune.” She turns pale. “The Concord is selling to the Ashes.”
+  es: Se detiene en una página. «Estos cristales… van hacia el norte. Cajas enteras. Pagadas en oro negro, por un comprador que firma con una runa violeta.» Palidece. «La Concordia vende a las Cenizas.»
+  de: Bei einer Seite hält sie inne. „Diese Kristalle … gehen nach Norden. Kistenweise. Bezahlt in schwarzem Gold, von einem Käufer, der mit einer violetten Rune unterschreibt.“ Sie erbleicht. „Die Konkordia verkauft an die Asche.“
+  ja: あるページで手が止まる。「この結晶……北へ送られてる。何箱も。支払いは黒い金で、買い手の署名は紫のルーン」彼女の顔から血の気が引く。「協和会は、灰に売っているのよ」
 - fr: Une cloche sonne. Des gardes ! Vous sautez de terrasse en terrasse, Nadja serrant contre elle les quelques pages qu'elle a pu arracher.
+  en: A bell rings. Guards! You leap from terrace to terrace, Nadja clutching the few pages she managed to tear out.
+  es: Suena una campana. ¡Guardias! Saltáis de terraza en terraza; Nadja aprieta contra sí las pocas páginas que ha podido arrancar.
+  de: Eine Glocke läutet. Wachen! Ihr springt von Terrasse zu Terrasse, Nadja drückt die paar Seiten an sich, die sie herausreißen konnte.
+  ja: 鐘が鳴る。衛兵だ！テラスからテラスへ跳ぶ。ナジャは、やっと破り取った数ページを胸に抱えている。
 - fr: Dans une ruelle, à bout de souffle, elle déplie les pages. « C'est peu… mais c'est assez. Des caisses de cristaux vers le nord. Signées d'une rune violette. »
+  en: In an alley, out of breath, she unfolds the pages. “It's not much… but it's enough. Crates of crystals going north. Signed with a violet rune.”
+  es: En un callejón, sin aliento, despliega las páginas. «Es poco… pero basta. Cajas de cristales hacia el norte. Firmadas con una runa violeta.»
+  de: In einer Gasse faltet sie atemlos die Seiten auf. „Es ist wenig … aber es reicht. Kistenweise Kristalle nach Norden. Unterschrieben mit einer violetten Rune.“
+  ja: 路地裏で息を切らしながら、ページを広げる。「少ないけど……これで十分。北へ向かう結晶の箱。署名は紫のルーン」
 - fr: « Merci. » Nadja range les pages contre son cœur. « Personne n'avait jamais pris de risque pour moi. Personne. » Elle détourne les yeux. « Je n'aime pas avoir des dettes. Celle-là, je la garderai. »
+  en: “Thank you.” Nadja tucks the pages against her heart. “Nobody had ever taken a risk for me. Nobody.” She looks away. “I don't like having debts. That one, I'll keep.”
+  es: «Gracias.» Nadja guarda las páginas contra su corazón. «Nadie se había arriesgado nunca por mí. Nadie.» Aparta la mirada. «No me gusta tener deudas. Esta me la quedo.»
+  de: „Danke.“ Nadja verstaut die Seiten an ihrem Herzen. „Noch nie ist jemand für mich ein Risiko eingegangen. Niemand.“ Sie wendet den Blick ab. „Ich habe nicht gern Schulden. Diese hier behalte ich.“
+  ja: 「ありがとう」ナジャはページを胸元にしまう。「私のために危険を冒してくれた人なんていなかった。一人も」そして目をそらす。「借りを作るのは嫌いなの。でもこの借りは、大事に取っておくわ」
 - fr: Séraphine — Les contes de l'autre monde
+  en: Séraphine — Tales from the Other World
+  es: Serafina — Los cuentos del otro mundo
+  de: Séraphine — Geschichten aus der anderen Welt
+  ja: セラフィーヌ — 異世界のおとぎ話
 - fr: Séraphine vous attend dans le jardin de la Résidence, pieds nus dans l'herbe, un carnet sur les genoux. « Raconte-moi ton monde. Pas les guerres. Les petites choses. Ce que vous mangiez le matin. Les histoires qu'on racontait aux enfants. »
+  en: Séraphine is waiting for you in the Residence garden, barefoot in the grass, a notebook on her knees. “Tell me about your world. Not the wars. The little things. What you ate in the morning. The stories people told children.”
+  es: Serafina te espera en el jardín de la Residencia, descalza en la hierba, con un cuaderno en las rodillas. «Cuéntame tu mundo. Las guerras no. Las pequeñas cosas. Lo que desayunabais. Las historias que se contaban a los niños.»
+  de: Séraphine erwartet dich im Garten der Residenz, barfuß im Gras, ein Heft auf den Knien. „Erzähl mir von deiner Welt. Nicht von den Kriegen. Von den kleinen Dingen. Was ihr morgens gegessen habt. Welche Geschichten man den Kindern erzählte.“
+  ja: 公館の庭で、セラフィーヌが裸足で草の上に座り、膝に手帳を載せて待っていた。「あなたの世界の話をして。戦争じゃなくて、小さなことを。朝に何を食べたとか、子どもにどんなお話を聞かせたとか」
 - fr: Elle hésite. « Toi, tu as eu une autre vie, avant. Tu t'en souviens ? »
+  en: She hesitates. “You had another life, before. Do you remember it?”
+  es: Duda. «Tú tuviste otra vida, antes. ¿La recuerdas?»
+  de: Sie zögert. „Du hattest vorher ein anderes Leben. Erinnerst du dich daran?“
+  ja: 少しためらう。「あなたには前にも人生があったのよね。覚えている？」
 - fr: Lui raconter un conte de votre enfance.
+  en: Tell her a story from your childhood.
+  es: Contarle un cuento de tu infancia.
+  de: Ihr ein Märchen aus deiner Kindheit erzählen.
+  ja: 子どものころに聞いたおとぎ話をする。
 - fr: Lui décrire une ville de votre monde, avec ses lumières qui ne s'éteignent jamais.
+  en: Describe a city from your world, with its lights that never go out.
+  es: Describirle una ciudad de tu mundo, con sus luces que nunca se apagan.
+  de: Ihr eine Stadt deiner Welt beschreiben, mit Lichtern, die nie ausgehen.
+  ja: 灯りの消えない、元の世界の街を語る。
 - fr: « Ce n'est pas si intéressant, tu sais. »
+  en: “It's not that interesting, you know.”
+  es: «No es tan interesante, ¿sabes?»
+  de: „So spannend ist das nicht, weißt du.“
+  ja: 「そんなに面白いものじゃないよ」
 - fr: Elle note tout, les yeux brillants, et vous fait répéter la fin trois fois. « Il faut que je l'écrive avant de l'oublier. Un jour, je ferai un livre. « Contes de l'autre côté du Voile ». »
+  en: She writes everything down, eyes shining, and makes you repeat the ending three times. “I must write it before I forget it. One day, I'll make a book. ‘Tales from the Other Side of the Veil’.”
+  es: Lo anota todo, con los ojos brillantes, y te hace repetir el final tres veces. «Tengo que escribirlo antes de que se me olvide. Un día haré un libro. “Cuentos del otro lado del Velo”.»
+  de: Sie schreibt mit leuchtenden Augen alles mit und lässt dich das Ende dreimal wiederholen. „Ich muss es aufschreiben, bevor ich es vergesse. Eines Tages mache ich ein Buch daraus. ‚Geschichten von der anderen Seite des Schleiers‘.“
+  ja: 目を輝かせてすべて書きとめ、結末を三度も繰り返させる。「忘れないうちに書かなくちゃ。いつか本にするの。『ヴェールの向こうの物語』って」
 - fr: « Des lumières partout, la nuit ? Sans magie ? » Elle reste silencieuse un long moment. « Chez vous, personne n'a besoin d'Appelés. C'est peut-être ça, un monde heureux. »
+  en: “Lights everywhere, at night? Without magic?” She stays silent for a long moment. “Where you come from, nobody needs Summoned. Perhaps that's what a happy world is.”
+  es: «¿Luces por todas partes, de noche? ¿Sin magia?» Guarda silencio un largo rato. «En tu mundo nadie necesita Llamados. Quizá eso sea un mundo feliz.»
+  de: „Überall Lichter, nachts? Ohne Magie?“ Sie schweigt einen langen Moment. „Bei euch braucht niemand Gerufene. Vielleicht ist das eine glückliche Welt.“
+  ja: 「夜なのに、どこもかしこも灯り？魔法もなしに？」長い沈黙。「あなたの世界では、誰も召喚者を必要としないのね。幸せな世界って、そういうものかもしれない」
 - fr: Elle referme son carnet. « Tout est intéressant, quand on ne l'a jamais vu. » Elle sourit poliment, mais quelque chose s'est éteint.
+  en: She closes her notebook. “Everything is interesting when you've never seen it.” She smiles politely, but something has gone out.
+  es: Cierra su cuaderno. «Todo es interesante cuando no se ha visto nunca.» Sonríe con cortesía, pero algo se ha apagado.
+  de: Sie klappt ihr Heft zu. „Alles ist spannend, wenn man es noch nie gesehen hat.“ Sie lächelt höflich, aber etwas ist erloschen.
+  ja: 手帳を閉じる。「見たことのないものは、何だって面白いわ」礼儀正しく微笑むが、何かが消えていた。
 - fr: Séraphine — L'anneau d'Aldric
+  en: Séraphine — Aldric's Ring
+  es: Serafina — El anillo de Aldric
+  de: Séraphine — Aldrics Ring
+  ja: セラフィーヌ — アルドリックの指輪
 - fr: Séraphine vous entraîne au fond du Bazar, chez un prêteur sur gages. Elle tremble. « Un marchand m'a écrit. Il a vu passer un anneau gravé d'un griffon. Celui de mon frère. »
+  en: Séraphine leads you to the back of the Bazaar, to a pawnbroker's. She is trembling. “A merchant wrote to me. He saw a ring engraved with a griffin. My brother's.”
+  es: Serafina te lleva al fondo del Bazar, a casa de un prestamista. Tiembla. «Un mercader me ha escrito. Vio pasar un anillo con un grifo grabado. El de mi hermano.»
+  de: Séraphine führt dich tief in den Basar, zu einem Pfandleiher. Sie zittert. „Ein Händler hat mir geschrieben. Er hat einen Ring mit einem Greifen gesehen. Den meines Bruders.“
+  ja: セラフィーヌに連れられ、バザールの奥の質屋へ。彼女は震えている。「商人から手紙が来たの。グリフォンを刻んだ指輪を見たって。兄様の指輪よ」
 - fr: "Le prêteur sort l'anneau d'un coffret. Un griffon d'argent, une pierre bleue. Et, à l'intérieur, une inscription : « À A., de S. — reviens-moi »."
+  en: "The pawnbroker takes the ring out of a box. A silver griffin, a blue stone. And, on the inside, an inscription: “To A., from S. — come back to me”."
+  es: "El prestamista saca el anillo de un cofrecillo. Un grifo de plata, una piedra azul. Y, por dentro, una inscripción: «Para A., de S. — vuelve a mí»."
+  de: "Der Pfandleiher holt den Ring aus einer Schatulle. Ein silberner Greif, ein blauer Stein. Und innen eine Inschrift: „Für A., von S. — komm zu mir zurück“."
+  ja: 質屋が小箱から指輪を取り出す。銀のグリフォンに青い石。内側には刻印があった。「Aへ、Sより — 帰ってきて」
 - fr: « C'est moi qui le lui ai offert. » Sa voix se brise. « Il l'avait au doigt le jour où il a disparu. »
+  en: “I gave it to him.” Her voice breaks. “He was wearing it the day he disappeared.”
+  es: «Se lo regalé yo.» Se le quiebra la voz. «Lo llevaba puesto el día que desapareció.»
+  de: „Ich habe ihn ihm geschenkt.“ Ihre Stimme bricht. „Er trug ihn an dem Tag, als er verschwand.“
+  ja: 「私が贈ったの」声が詰まる。「いなくなった日も、指にはめていた」
 - fr: Demander au prêteur d'où il vient. (Charisme, difficulté 20)
+  en: Ask the pawnbroker where it came from. (Charisma, difficulty 20)
+  es: Preguntar al prestamista de dónde viene. (Carisma, dificultad 20)
+  de: Den Pfandleiher fragen, woher er stammt. (Charisma, Schwierigkeit 20)
+  ja: どこから来た物か質屋に尋ねる。（魅力、難易度20）
 - fr: Racheter l'anneau pour Séraphine. (100 or)
+  en: Buy the ring back for Séraphine. (100 gold)
+  es: Comprar el anillo para Serafina. (100 de oro)
+  de: Den Ring für Séraphine zurückkaufen. (100 Gold)
+  ja: セラフィーヌのために指輪を買い戻す。（100ゴールド）
 - fr: "Le prêteur finit par parler : l'anneau a été vendu par un marchand du nord, qui l'avait lui-même échangé contre de l'eau… à un homme en armure noire, sur le Mur d'Aube, il y a deux ans."
+  en: "The pawnbroker finally talks: the ring was sold by a merchant from the north, who had himself traded it for water… with a man in black armour, on the Dawnwall, two years ago."
+  es: "El prestamista acaba hablando: el anillo lo vendió un mercader del norte, que a su vez lo había cambiado por agua… a un hombre de armadura negra, en el Muro del Alba, hace dos años."
+  de: "Schließlich redet der Pfandleiher: Der Ring wurde von einem Händler aus dem Norden verkauft, der ihn selbst gegen Wasser eingetauscht hatte … bei einem Mann in schwarzer Rüstung, am Morgenwall, vor zwei Jahren."
+  ja: 質屋がようやく口を開く。指輪を売ったのは北の商人。その商人は水と引き換えに手に入れたという……二年前、暁の壁で、黒い鎧の男から。
 - fr: « Deux ans. » Séraphine serre l'anneau. « Il y a deux ans, il était vivant. » Elle vous regarde, et pour la première fois depuis longtemps, elle sourit à travers ses larmes. « Merci. »
+  en: “Two years.” Séraphine clutches the ring. “Two years ago, he was alive.” She looks at you and, for the first time in a long while, smiles through her tears. “Thank you.”
+  es: «Dos años.» Serafina aprieta el anillo. «Hace dos años estaba vivo.» Te mira y, por primera vez en mucho tiempo, sonríe entre lágrimas. «Gracias.»
+  de: „Zwei Jahre.“ Séraphine umklammert den Ring. „Vor zwei Jahren war er am Leben.“ Sie sieht dich an und lächelt zum ersten Mal seit Langem unter Tränen. „Danke.“
+  ja: 「二年」セラフィーヌが指輪を握りしめる。「二年前、兄様は生きていた」こちらを見て、ずいぶん久しぶりに、涙の中で微笑んだ。「ありがとう」
 - fr: Le prêteur ne dira rien de plus. Mais Séraphine repart avec l'anneau au doigt.
+  en: The pawnbroker will say no more. But Séraphine leaves with the ring on her finger.
+  es: El prestamista no dirá nada más. Pero Serafina se marcha con el anillo en el dedo.
+  de: Der Pfandleiher sagt nichts weiter. Aber Séraphine geht mit dem Ring am Finger.
+  ja: 質屋はそれ以上話さなかった。それでも、セラフィーヌは指輪をはめて店を出た。
 - fr: « Il est vivant quelque part. Je le sens. » Elle serre votre main. « Tu m'aideras à le retrouver ? »
+  en: “He is alive somewhere. I can feel it.” She squeezes your hand. “Will you help me find him?”
+  es: «Está vivo en alguna parte. Lo siento.» Te aprieta la mano. «¿Me ayudarás a encontrarlo?»
+  de: „Er lebt irgendwo. Ich spüre es.“ Sie drückt deine Hand. „Hilfst du mir, ihn zu finden?“
+  ja: 「どこかで生きている。そう感じるの」手を握ってくる。「捜すのを手伝ってくれる？」
 - fr: Aveline — La lettre de Valgrane
+  en: Aveline — The Letter from Valgrane
+  es: Aveline — La carta de Valgrane
+  de: Aveline — Der Brief aus Valgrane
+  ja: アヴリーヌ — ヴァルグランの手紙
 - fr: Aveline vous attend dans la bibliothèque de la Résidence, une lettre jaunie entre les mains. « Séraphine l'a fait sortir des archives royales. En secret. Elle a risqué gros. »
+  en: Aveline is waiting for you in the Residence library, a yellowed letter in her hands. “Séraphine had it taken out of the royal archives. In secret. She took a big risk.”
+  es: Aveline te espera en la biblioteca de la Residencia, con una carta amarillenta en las manos. «Serafina la hizo sacar de los archivos reales. En secreto. Se arriesgó mucho.»
+  de: Aveline erwartet dich in der Bibliothek der Residenz, einen vergilbten Brief in den Händen. „Séraphine hat ihn aus den königlichen Archiven holen lassen. Heimlich. Sie hat viel riskiert.“
+  ja: 公館の書庫で、アヴリーヌが黄ばんだ手紙を手に待っていた。「セラフィーヌが王家の文書庫から持ち出させた。内密にな。大きな危険を冒してくれた」
 - fr: "« C'est l'ordre de repli de Valgrane. Signé de mon père, oui. Mais regarde : le sceau du bas. Ce n'est pas celui de la Couronne. C'est celui de l'Ordre de la Lumière. »"
+  en: "“It's the order to fall back from Valgrane. Signed by my father, yes. But look: the seal at the bottom. It isn't the Crown's. It's that of the Order of Light.”"
+  es: "«Es la orden de repliegue de Valgrane. Firmada por mi padre, sí. Pero mira: el sello de abajo. No es el de la Corona. Es el de la Orden de la Luz.»"
+  de: „Das ist der Rückzugsbefehl von Valgrane. Unterschrieben von meinem Vater, ja. Aber sieh dir das Siegel unten an. Es ist nicht das der Krone. Es ist das des Lichtordens.“
+  ja: 「ヴァルグランの撤退命令だ。署名は確かに父のもの。だが、下の印を見ろ。王家の印ではない。光の教団の印だ」
 - fr: « Mon père n'a pas ouvert les portes. On lui a ordonné de se replier. L'Ordre a donné l'ordre… puis l'a laissé accuser. »
+  en: “My father didn't open the gates. He was ordered to fall back. The Order gave the order… then let him be accused.”
+  es: «Mi padre no abrió las puertas. Le ordenaron replegarse. La Orden dio la orden… y luego dejó que lo acusaran.»
+  de: „Mein Vater hat die Tore nicht geöffnet. Man hat ihm den Rückzug befohlen. Der Orden gab den Befehl … und ließ dann zu, dass er beschuldigt wurde.“
+  ja: 「父は門を開けてなどいない。撤退を命じられたんだ。教団が命令し……そのうえで、父が罪を着せられるのを見過ごした」
 - fr: « Nous irons jusqu'au bout. Même s'il faut regarder l'Ordre en face. »
+  en: “We'll see this through. Even if we have to look the Order in the eye.”
+  es: «Llegaremos hasta el final. Aunque haya que mirar a la Orden a la cara.»
+  de: „Wir gehen bis zum Ende. Auch wenn wir dem Orden ins Gesicht sehen müssen.“
+  ja: 「最後までやろう。教団と正面から向き合うことになっても」
 - fr: « Prends ton temps. On ne renverse pas l'Ordre sur une lettre. »
+  en: “Take your time. You can't bring down the Order with one letter.”
+  es: «Tómate tu tiempo. No se derriba a la Orden con una carta.»
+  de: „Lass dir Zeit. Man stürzt den Orden nicht mit einem Brief.“
+  ja: 「焦らずに。手紙一通で教団は倒せない」
 - fr: Elle replie la lettre et vous la confie. « Garde-la. Si on me fouille, on ne la trouvera pas. » Elle vous regarde. « Je te fais confiance. Plus qu'à moi-même. »
+  en: She folds the letter and entrusts it to you. “Keep it. If I'm searched, nobody will find it.” She looks at you. “I trust you. More than I trust myself.”
+  es: Dobla la carta y te la confía. «Guárdala. Si me registran, no la encontrarán.» Te mira. «Confío en ti. Más que en mí misma.»
+  de: Sie faltet den Brief zusammen und vertraut ihn dir an. „Bewahr du ihn auf. Wenn man mich durchsucht, findet man ihn nicht.“ Sie sieht dich an. „Ich vertraue dir. Mehr als mir selbst.“
+  ja: 手紙をたたみ、こちらに託す。「持っていてくれ。私が調べられても、見つからずに済む」まっすぐ見つめてくる。「信じている。自分自身よりも」

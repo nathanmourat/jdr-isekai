@@ -1,14 +1,50 @@
 # Textes de content/campagne/saison-1/chapitre-2/quetes.yaml
 # Outil : npm run traductions:extraire (ne retire jamais une traduction). Voir scripts/traductions.ts.
 - fr: Chapitre 2 — Les Routes du Sud
+  en: Chapter 2 — The Southern Roads
+  es: Capítulo 2 — Los Caminos del Sur
+  de: Kapitel 2 — Die Straßen des Südens
+  ja: 第2章 — 南への道
 - fr: Une mission diplomatique à Qarzim, avec la princesse Séraphine. Mais dans la cité de la Concorde, les cristaux d'éther cachent quelque chose.
+  en: A diplomatic mission to Qarzim with Princess Séraphine. But in the city of the Concord, the ether crystals are hiding something.
+  es: Una misión diplomática en Qarzim con la princesa Serafina. Pero en la ciudad de la Concordia, los cristales de éter ocultan algo.
+  de: Eine diplomatische Mission nach Qarzim mit Prinzessin Séraphine. Doch in der Stadt der Konkordia verbergen die Ätherkristalle etwas.
+  ja: セラフィーヌ王女とカルジムへの外交任務。だが協和会の都で、エーテルの結晶は何かを隠している。
 - fr: Répondre à la convocation de la princesse Séraphine, au château de Lysmont (Germinal 1015).
+  en: Answer Princess Séraphine's summons at Lysmont Castle (Germinal 1015).
+  es: Acudir a la llamada de la princesa Serafina en el castillo de Lysmont (Germinal de 1015).
+  de: Der Einladung von Prinzessin Séraphine ins Schloss von Lysmont folgen (Keimmond 1015).
+  ja: リスモン城でセラフィーヌ王女の招集に応じる（1015年芽吹月）。
 - fr: Escorter la caravane sur la Route des Caravanes.
+  en: Escort the caravan along the Caravan Road.
+  es: Escoltar la caravana por la Ruta de las Caravanas.
+  de: Die Karawane auf der Karawanenstraße geleiten.
+  ja: 隊商の道で隊商を護衛する。
 - fr: Être reçus par le Prévôt Hassad au Palais de la Concorde.
+  en: Be received by Provost Hassad at the Palace of the Concord.
+  es: Ser recibidos por el Preboste Hassad en el Palacio de la Concordia.
+  de: Sich von Vogt Hassad im Palast der Konkordia empfangen lassen.
+  ja: 協和会の宮殿でハサド長官に謁見する。
 - fr: Assister au banquet de la Résidence d'Aubeclaire (10 Ardent 1016).
+  en: Attend the banquet at the Aubeclaire Residence (10 Ardent 1016).
+  es: Asistir al banquete de la Residencia de Aubeclaire (10 de Ardiente de 1016).
+  de: Am Bankett in der Residenz von Aubeclaire teilnehmen (10. Glutmond 1016).
+  ja: オーブクレール公館の宴に出席する（1016年灼熱月10日）。
 - fr: Enquêter pendant le Grand Bazar de Qarzim (1er Brumaire 1016).
+  en: Investigate during Qarzim's Grand Bazaar (1 Brumaire 1016).
+  es: Investigar durante el Gran Bazar de Qarzim (1 de Brumario de 1016).
+  de: Während des Großen Basars von Qarzim ermitteln (1. Nebelmond 1016).
+  ja: カルジムの大バザールで調査する（1016年霧月1日）。
 - fr: Traverser le désert vers les Ruines de Sel (Solaire 1017).
+  en: Cross the desert to the Salt Ruins (Solar 1017).
+  es: Cruzar el desierto hacia las Ruinas de Sal (Solar de 1017).
+  de: Die Wüste zu den Salzruinen durchqueren (Sonnenmond 1017).
+  ja: 砂漠を越えて塩の遺跡へ向かう（1017年陽月）。
 - fr: "Rejoindre le campement Lunecroc : la révolte gronde (Aurore 1017)."
+  en: "Go to the Mooncrest camp: revolt is brewing (Aurora 1017)."
+  es: "Ir al campamento Colmillo de Luna: la revuelta se avecina (Aurora de 1017)."
+  de: "Zum Lager der Mondzahns gehen: Es gärt der Aufstand (Morgenrot 1017)."
+  ja: ルヌクロの野営地へ向かう。反乱が迫っている（1017年曙月）。
 - fr: Chapitre terminé.
   en: Chapter complete.
   es: Capítulo terminado.
@@ -20,96 +56,432 @@
   de: Die Große Mutter der Schakale
   ja: ジャッカルの大母との対決
 - fr: Les caravanes qui passent par le canyon perdent des chameaux. Une meute énorme, menée par une matriarche presque blanche.
+  en: The caravans passing through the canyon are losing camels. A huge pack, led by an almost white matriarch.
+  es: Las caravanas que pasan por el cañón pierden camellos. Una manada enorme, guiada por una matriarca casi blanca.
+  de: Die Karawanen, die durch die Schlucht ziehen, verlieren Kamele. Ein riesiges Rudel, angeführt von einer fast weißen Matriarchin.
+  ja: 峡谷を通る隊商のラクダが消える。ほとんど白い女族長が率いる、巨大な群れの仕業だ。
 - fr: Écouter Ibrek au Comptoir de la Guilde de Qarzim.
+  en: Listen to Ibrek at the Guild Office in Qarzim.
+  es: Escuchar a Ibrek en la Oficina del Gremio de Qarzim.
+  de: Ibrek im Gildenkontor von Qarzim anhören.
+  ja: カルジムのギルド支部でイブレクの話を聞く。
 - fr: Descendre dans le Canyon des Chacals.
+  en: Go down into Jackal Canyon.
+  es: Bajar al Cañón de los Chacales.
+  de: In die Schakalschlucht hinabsteigen.
+  ja: ジャッカル峡谷へ下りる。
 - fr: Affronter la matriarche au fond du canyon.
+  en: Face the matriarch at the end of the canyon.
+  es: Enfrentarse a la matriarca en el fondo del cañón.
+  de: Der Matriarchin am Ende der Schlucht gegenübertreten.
+  ja: 峡谷の奥で女族長と対決する。
 - fr: Revenir au Comptoir de la Guilde.
   en: Return to the Guild Office.
   es: Volver a la Oficina del Gremio.
   de: Zum Gildenkontor zurückkehren.
   ja: ギルド支部に戻る。
 - fr: Les puits asséchés
+  en: The Dry Wells
+  es: Los pozos secos
+  de: Die versiegten Brunnen
+  ja: 涸れた井戸
 - fr: Le bassin de l'Oasis Bleue baisse chaque semaine. Mère Ziyane soupçonne quelqu'un de voler l'eau de Qarzim.
+  en: The pool of the Blue Oasis is dropping every week. Mother Ziyane suspects someone of stealing Qarzim's water.
+  es: El estanque del Oasis Azul baja cada semana. Madre Ziyane sospecha que alguien roba el agua de Qarzim.
+  de: Das Becken der Blauen Oase sinkt jede Woche. Mutter Ziyane glaubt, dass jemand das Wasser von Qarzim stiehlt.
+  ja: 青のオアシスの水場が毎週下がっている。誰かがカルジムの水を盗んでいると、ジヤーヌ母さんはにらんでいる。
 - fr: Parler à Mère Ziyane, à l'auberge de l'Oasis Bleue.
+  en: Talk to Mother Ziyane at the Blue Oasis Inn.
+  es: Hablar con Madre Ziyane en la posada del Oasis Azul.
+  de: Mit Mutter Ziyane im Gasthaus zur Blauen Oase sprechen.
+  ja: 青のオアシス亭でジヤーヌ母さんと話す。
 - fr: Suivre l'ancien canal jusqu'aux puits asséchés.
+  en: Follow the ancient canal to the dry wells.
+  es: Seguir el antiguo canal hasta los pozos secos.
+  de: Dem alten Kanal bis zu den versiegten Brunnen folgen.
+  ja: 古い水路をたどって涸れ井戸へ行く。
 - fr: Trouver où va l'eau, du côté des mines d'éther.
+  en: Find out where the water goes, over by the ether mines.
+  es: Averiguar adónde va el agua, cerca de las minas de éter.
+  de: Herausfinden, wohin das Wasser fließt, bei den Ätherminen.
+  ja: エーテル鉱山のあたりで、水の行き先を突き止める。
 - fr: Rapporter la vérité à Mère Ziyane.
+  en: Tell Mother Ziyane the truth.
+  es: Contarle la verdad a Madre Ziyane.
+  de: Mutter Ziyane die Wahrheit berichten.
+  ja: ジヤーヌ母さんに真実を伝える。
 - fr: La caravane fantôme
   en: The Ghost Caravan
   es: La caravana fantasma
   de: Die Geisterkarawane
   ja: 幽霊隊商
 - fr: Une caravane disparue il y a vingt ans réapparaît certaines nuits dans les Dunes chantantes.
+  en: A caravan that vanished twenty years ago reappears on certain nights in the Singing Dunes.
+  es: Una caravana desaparecida hace veinte años reaparece algunas noches en las Dunas cantarinas.
+  de: Eine vor zwanzig Jahren verschollene Karawane taucht in manchen Nächten in den Singenden Dünen wieder auf.
+  ja: 二十年前に消えた隊商が、ある夜、歌う砂丘に再び現れる。
 - fr: Écouter Maître Ouzram, au Grand Bazar.
+  en: Listen to Master Ouzram at the Grand Bazaar.
+  es: Escuchar al Maestro Ouzram en el Gran Bazar.
+  de: Meister Ouzram im Großen Basar anhören.
+  ja: 大バザールでウズラム親方の話を聞く。
 - fr: Attendre la nuit dans les Dunes chantantes.
+  en: Wait for nightfall in the Singing Dunes.
+  es: Esperar la noche en las Dunas cantarinas.
+  de: In den Singenden Dünen auf die Nacht warten.
+  ja: 歌う砂丘で夜を待つ。
 - fr: Rapporter les cendres du marchand à l'Oasis perdue.
+  en: Bring the merchant's ashes to the Lost Oasis.
+  es: Llevar las cenizas del mercader al Oasis perdido.
+  de: Die Asche des Händlers zur verlorenen Oase bringen.
+  ja: 商人の遺灰を失われたオアシスへ届ける。
 - fr: Le repaire des pillards
+  en: The Raiders' Den
+  es: La guarida de los saqueadores
+  de: Der Unterschlupf der Plünderer
+  ja: 略奪者の隠れ家を探せ
 - fr: Les pillards qui ont attaqué votre caravane ont un repaire. Et quelqu'un, à Qarzim, les paie.
+  en: The raiders who attacked your caravan have a den. And someone in Qarzim is paying them.
+  es: Los saqueadores que atacaron vuestra caravana tienen una guarida. Y alguien, en Qarzim, les paga.
+  de: Die Plünderer, die eure Karawane überfallen haben, haben einen Unterschlupf. Und jemand in Qarzim bezahlt sie.
+  ja: 隊商を襲った略奪者には隠れ家がある。そしてカルジムの誰かが金を払っている。
 - fr: Faire parler le prisonnier, à la Porte des Caravanes.
+  en: Make the prisoner talk at the Caravan Gate.
+  es: Hacer hablar al prisionero en la Puerta de las Caravanas.
+  de: Den Gefangenen am Karawanentor zum Reden bringen.
+  ja: 隊商の門で捕虜に口を割らせる。
 - fr: Attaquer le repaire des pillards.
+  en: Attack the raiders' den.
+  es: Atacar la guarida de los saqueadores.
+  de: Den Unterschlupf der Plünderer angreifen.
+  ja: 略奪者の隠れ家を攻める。
 - fr: Montrer les preuves à Nadja, à la Porte des Caravanes.
+  en: Show the evidence to Nadja at the Caravan Gate.
+  es: Mostrar las pruebas a Nadja en la Puerta de las Caravanas.
+  de: Nadja am Karawanentor die Beweise zeigen.
+  ja: 隊商の門でナジャに証拠を見せる。
 - fr: Le Hurlement des Ancêtres
+  en: The Howl of the Ancestors
+  es: El Aullido de los Antepasados
+  de: Das Geheul der Ahnen
+  ja: 祖霊の咆哮
 - fr: Kaya revient chez les siens, chassés de leurs terres. Elle veut devenir rang S pour leur rendre leur fierté.
+  en: Kaya returns to her people, driven from their lands. She wants to become rank S to give them back their pride.
+  es: Kaya vuelve con los suyos, expulsados de sus tierras. Quiere llegar al rango S para devolverles el orgullo.
+  de: Kaya kehrt zu ihrem Volk zurück, das von seinem Land vertrieben wurde. Sie will Rang S erreichen, um ihm seinen Stolz zurückzugeben.
+  ja: 土地を追われた一族のもとへカヤが帰る。Sランクになって、皆に誇りを取り戻させたいのだ。
 - fr: Accompagner Kaya au campement Lunecroc (palier « Proche »).
+  en: Accompany Kaya to the Mooncrest camp (“Close” tier).
+  es: Acompañar a Kaya al campamento Colmillo de Luna (nivel «Cercana»).
+  de: Kaya ins Lager der Mondzahns begleiten (Stufe „Vertraute“).
+  ja: カヤとルヌクロの野営地へ行く（「親しい仲」段階）。
 - fr: Aider Kaya à reprendre une part des terres de sa tribu (chapitre 4).
+  en: Help Kaya take back part of her tribe's lands (chapter 4).
+  es: Ayudar a Kaya a recuperar parte de las tierras de su tribu (capítulo 4).
+  de: Kaya helfen, einen Teil des Landes ihres Stammes zurückzuholen (Kapitel 4).
+  ja: カヤが部族の土地の一部を取り戻すのを助ける（第4章）。
 - fr: Passer l'épreuve du rang S avec Kaya (chapitre 5).
+  en: Take the rank S trial with Kaya (chapter 5).
+  es: Pasar la prueba del rango S con Kaya (capítulo 5).
+  de: Mit Kaya die Prüfung für Rang S ablegen (Kapitel 5).
+  ja: カヤとSランクの試練に挑む（第5章）。
 - fr: Le Grand Livre rouge
+  en: The Red Great Ledger
+  es: El Gran Libro rojo
+  de: Das rote Große Buch
+  ja: 赤い大帳簿
 - fr: La dette de Nadja est écrite dans un livre de comptes secret de la Concorde. Ce livre dit aussi qui achète les cristaux.
+  en: Nadja's debt is written in a secret account book of the Concord. That book also says who buys the crystals.
+  es: La deuda de Nadja está escrita en un libro de cuentas secreto de la Concordia. Ese libro dice también quién compra los cristales.
+  de: Nadjas Schuld steht in einem geheimen Rechnungsbuch der Konkordia. Dieses Buch verrät auch, wer die Kristalle kauft.
+  ja: ナジャの借金は協和会の秘密の帳簿に記されている。そこには結晶の買い手の名もある。
 - fr: Aider Nadja à copier le Grand Livre rouge (palier « Proche »).
+  en: Help Nadja copy the Red Great Ledger (“Close” tier).
+  es: Ayudar a Nadja a copiar el Gran Libro rojo (nivel «Cercana»).
+  de: Nadja helfen, das rote Große Buch abzuschreiben (Stufe „Vertraute“).
+  ja: ナジャが赤い大帳簿を写すのを手伝う（「親しい仲」段階）。
 - fr: Suivre la piste des acheteurs de cristaux (chapitre 4).
+  en: Follow the trail of the crystal buyers (chapter 4).
+  es: Seguir la pista de los compradores de cristales (capítulo 4).
+  de: Der Spur der Kristallkäufer folgen (Kapitel 4).
+  ja: 結晶の買い手の足取りを追う（第4章）。
 - fr: Libérer Nadja de sa dette (chapitre 5).
+  en: Free Nadja from her debt (chapter 5).
+  es: Liberar a Nadja de su deuda (capítulo 5).
+  de: Nadja von ihrer Schuld befreien (Kapitel 5).
+  ja: ナジャを借金から解放する（第5章）。
 - fr: La Couronne et le Masque
+  en: The Crown and the Mask
+  es: La Corona y la Máscara
+  de: Die Krone und die Maske
+  ja: 王冠と仮面
 - fr: Séraphine n'a jamais cru à la mort de son frère Aldric. À Qarzim, quelqu'un a vu un homme portant son anneau.
+  en: Séraphine never believed in the death of her brother Aldric. In Qarzim, someone has seen a man wearing his ring.
+  es: Serafina nunca creyó en la muerte de su hermano Aldric. En Qarzim, alguien ha visto a un hombre con su anillo.
+  de: Séraphine hat nie an den Tod ihres Bruders Aldric geglaubt. In Qarzim hat jemand einen Mann mit seinem Ring gesehen.
+  ja: セラフィーヌは兄アルドリックの死を信じたことがない。カルジムで、兄の指輪をした男が目撃された。
 - fr: Suivre la piste de l'anneau d'Aldric avec Séraphine (palier « Proche »).
+  en: Follow the trail of Aldric's ring with Séraphine (“Close” tier).
+  es: Seguir la pista del anillo de Aldric con Serafina (nivel «Cercana»).
+  de: Mit Séraphine der Spur von Aldrics Ring folgen (Stufe „Vertraute“).
+  ja: セラフィーヌとアルドリックの指輪の行方を追う（「親しい仲」段階）。
 - fr: Trouver où l'anneau a été vendu (chapitre 4).
+  en: Find out where the ring was sold (chapter 4).
+  es: Averiguar dónde se vendió el anillo (capítulo 4).
+  de: Herausfinden, wo der Ring verkauft wurde (Kapitel 4).
+  ja: 指輪がどこで売られたかを突き止める（第4章）。
 - fr: Retrouver Aldric (chapitre 5).
+  en: Find Aldric (chapter 5).
+  es: Encontrar a Aldric (capítulo 5).
+  de: Aldric finden (Kapitel 5).
+  ja: アルドリックを見つけ出す（第5章）。
 - fr: Classe — La rune perdue
+  en: Class — The Lost Rune
+  es: Clase — La runa perdida
+  de: Klasse — Die verlorene Rune
+  ja: クラス — 失われたルーン
 - fr: Une rune gravée sur une colonne des Ruines de Sel ne ressemble à aucune autre.
+  en: A rune carved on a column of the Salt Ruins is like no other.
+  es: Una runa grabada en una columna de las Ruinas de Sal no se parece a ninguna otra.
+  de: Eine Rune auf einer Säule der Salzruinen gleicht keiner anderen.
+  ja: 塩の遺跡の柱に刻まれたルーンは、ほかのどれとも似ていない。
 - fr: Déchiffrer la rune de la colonne brisée (Lame runique).
+  en: Decipher the rune of the broken column (Runeblade).
+  es: Descifrar la runa de la columna rota (Hoja rúnica).
+  de: Die Rune der zerbrochenen Säule entziffern (Runenklinge).
+  ja: 折れた柱のルーンを読み解く（ルーンブレイド）。
 - fr: Forger la rune à Ardenclume (chapitre 4).
+  en: Forge the rune in Ardenclume (chapter 4).
+  es: Forjar la runa en Ardenclume (capítulo 4).
+  de: Die Rune in Ardenclume schmieden (Kapitel 4).
+  ja: アルダンクリュームでルーンを鍛える（第4章）。
 - fr: Graver la rune des Mille Sceaux (chapitre 5).
+  en: Engrave the rune of the Thousand Seals (chapter 5).
+  es: Grabar la runa de los Mil Sellos (capítulo 5).
+  de: Die Rune der Tausend Siegel eingravieren (Kapitel 5).
+  ja: 千の封印のルーンを刻む（第5章）。
 - fr: Classe — Le feu du désert
+  en: Class — The Fire of the Desert
+  es: Clase — El fuego del desierto
+  de: Klasse — Das Feuer der Wüste
+  ja: クラス — 砂漠の火
 - fr: Un ermite du désert dit savoir dompter la foudre des tempêtes de sable.
+  en: A desert hermit says he can tame the lightning of sandstorms.
+  es: Un ermitaño del desierto dice saber domar el rayo de las tormentas de arena.
+  de: Ein Einsiedler der Wüste behauptet, die Blitze der Sandstürme zähmen zu können.
+  ja: 砂嵐の雷を操れるという砂漠の隠者がいる。
 - fr: Trouver l'ermite des dunes (Arcaniste).
+  en: Find the hermit of the dunes (Arcanist).
+  es: Encontrar al ermitaño de las dunas (Arcanista).
+  de: Den Einsiedler der Dünen finden (Arkanist).
+  ja: 砂丘の隠者を見つける（アルカニスト）。
 - fr: Capturer le feu d'un volcan de Grisfer (chapitre 4).
+  en: Capture the fire of a Greyiron volcano (chapter 4).
+  es: Capturar el fuego de un volcán de Grisfer (capítulo 4).
+  de: Das Feuer eines Vulkans im Grauerz einfangen (Kapitel 4).
+  ja: グリフェルの火山の火を手に入れる（第4章）。
 - fr: Faire converger les quatre éléments (chapitre 5).
+  en: Bring the four elements together (chapter 5).
+  es: Hacer converger los cuatro elementos (capítulo 5).
+  de: Die vier Elemente zusammenführen (Kapitel 5).
+  ja: 四つの元素をひとつに束ねる（第5章）。
 - fr: Classe — Le pacte des bêtes
+  en: Class — The Pact of Beasts
+  es: Clase — El pacto de las bestias
+  de: Klasse — Der Pakt der Tiere
+  ja: クラス — 獣の盟約
 - fr: Les esprits des bêtes du désert répondent mal à l'appel. Il faut leur parler, pas leur ordonner.
+  en: The beast spirits of the desert respond poorly to being called. You have to talk to them, not command them.
+  es: Los espíritus de las bestias del desierto responden mal a la llamada. Hay que hablarles, no darles órdenes.
+  de: Die Tiergeister der Wüste folgen dem Ruf nur widerwillig. Man muss mit ihnen reden, nicht ihnen befehlen.
+  ja: 砂漠の獣の精霊は呼んでもなかなか応えない。命じるのではなく、語りかけなければ。
 - fr: Parler à l'esprit du grand fennec (Invocateur).
+  en: Speak to the spirit of the great fennec (Summoner).
+  es: Hablar con el espíritu del gran fénec (Invocador).
+  de: Mit dem Geist des großen Fenneks sprechen (Beschwörer).
+  ja: 大フェネックの精霊と話す（召喚士）。
 - fr: Gagner la confiance d'un esprit-dragon (chapitre 4).
+  en: Earn the trust of a dragon spirit (chapter 4).
+  es: Ganarse la confianza de un espíritu dragón (capítulo 4).
+  de: Das Vertrauen eines Drachengeistes gewinnen (Kapitel 4).
+  ja: 竜の精霊の信頼を得る（第4章）。
 - fr: Ouvrir la Porte du Bestiaire (chapitre 5).
+  en: Open the Gate of the Bestiary (chapter 5).
+  es: Abrir la Puerta del Bestiario (capítulo 5).
+  de: Das Tor des Bestiariums öffnen (Kapitel 5).
+  ja: 獣界の門を開く（第5章）。
 - fr: Classe — La Main et l'Ombre
+  en: Class — The Hand and the Shadow
+  es: Clase — La Mano y la Sombra
+  de: Klasse — Die Hand und der Schatten
+  ja: クラス — 手と影
 - fr: La Main de Sable recrute. Pour une Ombre, c'est une occasion… ou un piège.
+  en: The Sand Hand is recruiting. For a Shadow, it is an opportunity… or a trap.
+  es: La Mano de Arena recluta. Para una Sombra, es una oportunidad… o una trampa.
+  de: Die Sandhand sucht Leute. Für einen Schatten ist das eine Gelegenheit … oder eine Falle.
+  ja: 砂の手が人を集めている。シャドウにとっては好機か……それとも罠か。
 - fr: Répondre à l'invitation sur les toits de Qarzim (Ombre).
+  en: Answer the invitation on the rooftops of Qarzim (Shadow).
+  es: Responder a la invitación en los tejados de Qarzim (Sombra).
+  de: Der Einladung auf die Dächer von Qarzim folgen (Schatten).
+  ja: カルジムの屋上への誘いに応じる（シャドウ）。
 - fr: Retrouver le maître qui a formé Kezir (chapitre 4).
+  en: Find the master who trained Kezir (chapter 4).
+  es: Encontrar al maestro que formó a Kezir (capítulo 4).
+  de: Den Meister finden, der Kezir ausgebildet hat (Kapitel 4).
+  ja: ケジルを育てた師を見つける（第4章）。
 - fr: Apprendre les Mille Coupures (chapitre 5).
+  en: Learn the Thousand Cuts (chapter 5).
+  es: Aprender los Mil Cortes (capítulo 5).
+  de: Die Tausend Schnitte erlernen (Kapitel 5).
+  ja: 千の斬撃を習得する（第5章）。
 - fr: Classe — Le serment du bouclier
+  en: Class — The Oath of the Shield
+  es: Clase — El juramento del escudo
+  de: Klasse — Der Eid des Schildes
+  ja: クラス — 盾の誓い
 - fr: Un vieux paladin de l'Ordre vit en ermite près des puits. Il garde un bouclier sans blason.
+  en: An old paladin of the Order lives as a hermit near the wells. He keeps a shield without a crest.
+  es: Un viejo paladín de la Orden vive como ermitaño cerca de los pozos. Guarda un escudo sin blasón.
+  de: Ein alter Paladin des Ordens lebt als Einsiedler bei den Brunnen. Er hütet einen Schild ohne Wappen.
+  ja: 教団の老聖騎士が、井戸のそばで隠者として暮らしている。紋章のない盾を守りながら。
 - fr: Trouver le paladin des puits (Gardien).
+  en: Find the paladin of the wells (Guardian).
+  es: Encontrar al paladín de los pozos (Guardián).
+  de: Den Paladin der Brunnen finden (Hüter).
+  ja: 井戸の聖騎士を見つける（ガーディアン）。
 - fr: Tenir la passe des Mille Marches (chapitre 4).
+  en: Hold the pass of the Thousand Steps (chapter 4).
+  es: Defender el paso de los Mil Escalones (capítulo 4).
+  de: Den Engpass der Tausend Stufen halten (Kapitel 4).
+  ja: 千の階の隘路を守り抜く（第4章）。
 - fr: Prêter le serment du Bastion éternel (chapitre 5).
+  en: Swear the oath of the Eternal Bastion (chapter 5).
+  es: Prestar el juramento del Bastión eterno (capítulo 5).
+  de: Den Eid der Ewigen Bastion leisten (Kapitel 5).
+  ja: 永遠の砦の誓いを立てる（第5章）。
 - fr: Classe — L'atelier d'airain
+  en: Class — The Brass Workshop
+  es: Clase — El taller de bronce
+  de: Klasse — Die Messingwerkstatt
+  ja: クラス — 真鍮の工房
 - fr: Au fond du Bazar, un atelier vend des plans d'automates. Il manque toujours une pièce.
+  en: At the back of the Bazaar, a workshop sells plans for automatons. One piece is always missing.
+  es: Al fondo del Bazar, un taller vende planos de autómatas. Siempre falta una pieza.
+  de: Hinten im Basar verkauft eine Werkstatt Pläne für Automaten. Immer fehlt ein Teil.
+  ja: バザールの奥の工房が自動人形の設計図を売っている。いつも部品がひとつ足りない。
 - fr: Racheter les plans de l'atelier du Bazar (Alchimiste).
+  en: Buy the plans from the Bazaar workshop (Alchemist).
+  es: Comprar los planos del taller del Bazar (Alquimista).
+  de: Die Pläne der Basarwerkstatt kaufen (Alchemist).
+  ja: バザールの工房の設計図を買い取る（錬金術師）。
 - fr: Trouver un cœur de forge à Ardenclume (chapitre 4).
+  en: Find a forge heart in Ardenclume (chapter 4).
+  es: Encontrar un corazón de forja en Ardenclume (capítulo 4).
+  de: In Ardenclume ein Schmiedeherz finden (Kapitel 4).
+  ja: アルダンクリュームで炉の心臓を見つける（第4章）。
 - fr: Achever le Golem d'airain (chapitre 5).
+  en: Complete the Brass Golem (chapter 5).
+  es: Terminar el Gólem de bronce (capítulo 5).
+  de: Den Messinggolem vollenden (Kapitel 5).
+  ja: 真鍮のゴーレムを完成させる（第5章）。
 - fr: Classe — Le chant des ancêtres
+  en: Class — The Song of the Ancestors
+  es: Clase — El canto de los antepasados
+  de: Klasse — Der Gesang der Ahnen
+  ja: クラス — 祖霊の歌
 - fr: Les Ourvalis disent que les ancêtres guident les flèches de ceux qui savent écouter le vent.
+  en: The Ourvalis say that the ancestors guide the arrows of those who know how to listen to the wind.
+  es: Los Ourvalis dicen que los antepasados guían las flechas de quienes saben escuchar el viento.
+  de: Die Ourvalis sagen, die Ahnen lenken die Pfeile derer, die dem Wind zuhören können.
+  ja: 風の声を聞ける者の矢は祖霊が導くと、ウルヴァリスは言う。
 - fr: Écouter le vent avec l'Ancienne Sorha (Archer).
+  en: Listen to the wind with Elder Sorha (Archer).
+  es: Escuchar el viento con la Anciana Sorha (Arquero).
+  de: Mit der Ältesten Sorha dem Wind lauschen (Schütze).
+  ja: 長老ソラと風の声を聞く（射手）。
 - fr: Tirer sur la cible des vents, dans l'Archipel (chapitre 4).
+  en: Shoot the target of the winds in the Archipelago (chapter 4).
+  es: Disparar a la diana de los vientos, en el Archipiélago (capítulo 4).
+  de: Im Archipel auf das Ziel der Winde schießen (Kapitel 4).
+  ja: 群島で風の的を射る（第4章）。
 - fr: Appeler la Pluie des Ancêtres (chapitre 5).
+  en: Call the Rain of the Ancestors (chapter 5).
+  es: Invocar la Lluvia de los Antepasados (capítulo 5).
+  de: Den Regen der Ahnen herbeirufen (Kapitel 5).
+  ja: 祖霊の雨を呼ぶ（第5章）。
 - fr: Classe — Le souffle des vivants
+  en: Class — The Breath of the Living
+  es: Clase — El aliento de los vivos
+  de: Klasse — Der Atem der Lebenden
+  ja: クラス — 生者の息吹
 - fr: Une fièvre touche les mineurs de l'éther. Les guérisseurs de la Concorde refusent de les soigner.
+  en: A fever is striking the ether miners. The Concord's healers refuse to treat them.
+  es: Una fiebre afecta a los mineros del éter. Los sanadores de la Concordia se niegan a atenderlos.
+  de: Ein Fieber befällt die Bergleute der Ätherminen. Die Heiler der Konkordia weigern sich, sie zu behandeln.
+  ja: エーテルの鉱夫たちが熱病に倒れている。協和会の癒し手は治療を拒んでいる。
 - fr: Soigner les mineurs malades (Guérisseur).
+  en: Heal the sick miners (Healer).
+  es: Curar a los mineros enfermos (Sanador).
+  de: Die kranken Bergleute heilen (Heiler).
+  ja: 病の鉱夫たちを癒す（ヒーラー）。
 - fr: Trouver la source sacrée de l'Archipel (chapitre 4).
+  en: Find the sacred spring of the Archipelago (chapter 4).
+  es: Encontrar la fuente sagrada del Archipiélago (capítulo 4).
+  de: Die heilige Quelle des Archipels finden (Kapitel 4).
+  ja: 群島の聖なる泉を見つける（第4章）。
 - fr: Apprendre le Second Souffle (chapitre 5).
+  en: Learn the Second Wind (chapter 5).
+  es: Aprender el Segundo aliento (capítulo 5).
+  de: Den Zweiten Atem erlernen (Kapitel 5).
+  ja: 再起の息吹を習得する（第5章）。
 - fr: Classe — Le sang qui chante
+  en: Class — The Blood That Sings
+  es: Clase — La sangre que canta
+  de: Klasse — Das singende Blut
+  ja: クラス — 歌う血
 - fr: Dans les fosses de combat de Qarzim, un vieux sang-dragon défie quiconque prétend avoir du feu dans les veines.
+  en: In the fighting pits of Qarzim, an old dragonblood challenges anyone who claims to have fire in their veins.
+  es: En los fosos de combate de Qarzim, un viejo sangre de dragón desafía a quien diga tener fuego en las venas.
+  de: In den Kampfgruben von Qarzim fordert ein alter Drachenblütiger jeden heraus, der behauptet, Feuer in den Adern zu haben.
+  ja: カルジムの闘技穴で、老いた竜の血族が「血に火が流れる」と言う者すべてに挑む。
 - fr: Relever le défi des fosses de Qarzim (Berserker).
+  en: Take up the challenge of the pits of Qarzim (Berserker).
+  es: Aceptar el desafío de los fosos de Qarzim (Berserker).
+  de: Die Herausforderung der Gruben von Qarzim annehmen (Berserker).
+  ja: カルジムの闘技穴の挑戦を受ける（バーサーカー）。
 - fr: Écouter le sang au Nid des Wyrms (chapitre 4).
+  en: Listen to the blood at the Wyrms' Nest (chapter 4).
+  es: Escuchar la sangre en el Nido de los Wyrms (capítulo 4).
+  de: Im Nest der Wyrms auf das Blut lauschen (Kapitel 4).
+  ja: ワームの巣で血の声を聞く（第4章）。
 - fr: Prendre la Forme du Wyrm (chapitre 5).
+  en: Take on the Wyrm Form (chapter 5).
+  es: Adoptar la Forma de Sierpe (capítulo 5).
+  de: Die Wyrmgestalt annehmen (Kapitel 5).
+  ja: ワームの姿になる（第5章）。
 - fr: Classe — La chanson perdue
+  en: Class — The Lost Song
+  es: Clase — La canción perdida
+  de: Klasse — Das verlorene Lied
+  ja: クラス — 失われた歌
 - fr: Les Dunes chantantes chantent une mélodie que personne n'a jamais su noter.
+  en: The Singing Dunes sing a melody that nobody has ever managed to write down.
+  es: Las Dunas cantarinas cantan una melodía que nadie ha sabido anotar jamás.
+  de: Die Singenden Dünen singen eine Melodie, die noch niemand niederschreiben konnte.
+  ja: 歌う砂丘の旋律を書きとめた者は、まだ誰もいない。
 - fr: Noter le chant des dunes (Barde).
+  en: Write down the song of the dunes (Bard).
+  es: Anotar el canto de las dunas (Bardo).
+  de: Den Gesang der Dünen niederschreiben (Barde).
+  ja: 砂丘の歌を書きとめる（吟遊詩人）。
 - fr: Trouver le dernier couplet chez les sirènes (chapitre 4).
+  en: Find the last verse among the sirens (chapter 4).
+  es: Encontrar la última estrofa entre las sirenas (capítulo 4).
+  de: Die letzte Strophe bei den Sirenen finden (Kapitel 4).
+  ja: 人魚のもとで最後の一節を見つける（第4章）。
 - fr: Jouer la Symphonie du dernier acte (chapitre 5).
+  en: Play the Symphony of the Final Act (chapter 5).
+  es: Tocar la Sinfonía del último acto (capítulo 5).
+  de: Die Sinfonie des letzten Akts spielen (Kapitel 5).
+  ja: 終幕の交響曲を奏でる（第5章）。
