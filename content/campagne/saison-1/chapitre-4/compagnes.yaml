@@ -195,6 +195,7 @@ scenes:
       debut:
         repliques:
           - { qui: elianne, dit: "Elianne est restée seule dans la salle du trône, devant le feu de lave. Elle a posé son voile de l'Ordre sur ses genoux. « J'ai prié toute la nuit. Pour la première fois de ma vie, personne n'a répondu. »" }
+          - { qui: elianne, expression: tristesse, dit: "« La lettre de la lanterne noire… “Chaque Appel ouvre la porte un peu plus.” J'ai répondu que c'était un mensonge de cultistes. » Ses doigts se serrent sur le voile. « Ils disaient la vérité. C'est nous qui mentions. »", si: { flag: lettre-elianne } }
           - { qui: elianne, expression: tristesse, dit: "« J'ai été élevée par l'Ordre. J'ai vu votre Appel. J'ai chanté pendant qu'on vous arrachait à votre monde. » Elle lève les yeux vers vous. « Comment peux-tu encore me regarder ? »" }
         choix:
           - texte: "« Tu ne savais pas. Et maintenant que tu sais, tu te bats pour la vérité. C'est ça qui compte. »"

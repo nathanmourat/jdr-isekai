@@ -155,6 +155,11 @@
   es: "Elianne lee, con la ayuda de un viejo escriba enano que ha venido con vosotros. «Año 430: primera Llamada. Un solo Llamado. Su nombre…» Entorna los ojos. «Orvan. El precio: el valle de Cendre, al norte. Mil almas.»"
   de: "Elianne liest, unterstützt von einem alten Zwergenschreiber, der euch begleitet hat. „Jahr 430: erster Ruf. Ein einziger Gerufener. Sein Name …“ Sie kneift die Augen zusammen. „Orvan. Der Preis: das Tal von Cendre, im Norden. Tausend Seelen.“"
   ja: 同行した老ドワーフの書記に助けられ、エリアンヌが読む。「430年、最初の召喚。召喚者は一人。名は……」目を細める。「オルヴァン。代償、北のサンドルの谷。千の魂」
+- fr: Ce nom, vous l'avez déjà lu. Vous parlez à Elianne de l'Arbre des Noms, et d'une feuille datée de 430, toujours verte. Elle blêmit. « Alors nos livres mentent. Le Premier Appelé n'est pas mort en héros. Il n'est pas mort du tout. »
+  en: You have read that name before. You tell Elianne about the Tree of Names, and a leaf dated 430, still green. She turns pale. “Then our books are lying. The First Summoned did not die a hero. He did not die at all.”
+  es: Ese nombre ya lo habéis leído. Le habláis a Elianne del Árbol de los Nombres, y de una hoja fechada en 430, todavía verde. Ella palidece. «Entonces nuestros libros mienten. El Primer Llamado no murió como un héroe. No murió en absoluto.»
+  de: Diesen Namen habt ihr schon einmal gelesen. Ihr erzählt Elianne vom Baum der Namen und von einem Blatt aus dem Jahr 430, das noch immer grün ist. Sie erbleicht. „Dann lügen unsere Bücher. Der Erste Gerufene ist nicht den Heldentod gestorben. Er ist überhaupt nicht gestorben.“
+  ja: その名には見覚えがあった。名の樹のこと、430年と記された、今も緑の葉のことをエリアンヌに話す。彼女は青ざめた。「では、私たちの書物は嘘をついています。最初の召喚者は、英雄として死んだのではありません。そもそも、死んでいないのです」
 - fr: "« An 611 : deuxième Appel. Le prix : la ville de Merran. An 874 : troisième Appel. Le prix : les îles du Levant. » Sa voix tremble. « Chaque Appel ouvre le Voile. Chaque ouverture laisse entrer les Cendres. Chaque fois, une terre meurt. »"
   en: "“Year 611: second Calling. The price: the city of Merran. Year 874: third Calling. The price: the islands of the Levant.” Her voice shakes. “Each Calling opens the Veil. Each opening lets the Ashes in. Each time, a land dies.”"
   es: "«Año 611: segunda Llamada. El precio: la ciudad de Merran. Año 874: tercera Llamada. El precio: las islas de Levante.» Le tiembla la voz. «Cada Llamada abre el Velo. Cada apertura deja entrar a las Cenizas. Cada vez, una tierra muere.»"
@@ -445,6 +450,16 @@
   es: «Y ahora hace falta una nueva Llamada. Veinte Llamados, cien quizá. Para ganar la guerra.» Os mira. «Os pido que calléis. El pueblo no lo entendería.»
   de: „Und nun braucht es einen neuen Ruf. Zwanzig Gerufene, vielleicht hundert. Um den Krieg zu gewinnen.“ Er sieht euch an. „Ich bitte euch zu schweigen. Das Volk würde es nicht verstehen.“
   ja: 「そして今、新たな召喚が必要です。二十人、あるいは百人の召喚者が。戦に勝つために」こちらを見る。「どうか、黙っていていただきたい。民には理解できますまい」
+- fr: Elianne ouvre sur l'autel un carnet gonflé d'humidité. « An 981. Un Appel qui ne figure même pas dans les Registres des nains. L'Appelé qui a écrit ces lignes avait tout compris, et personne n'a voulu le lire. » Elle tourne le carnet vers le Grand Prieur. « Lisez, vous. »
+  en: Elianne opens a notebook swollen with damp on the altar. “The year 981. A Calling that does not even appear in the dwarves' Registers. The Summoned who wrote these lines had understood everything, and nobody wanted to read him.” She turns the notebook towards the Grand Prior. “You read it.”
+  es: Elianne abre sobre el altar un cuaderno hinchado por la humedad. «Año 981. Una Llamada que ni siquiera figura en los Registros de los enanos. El Llamado que escribió estas líneas lo había comprendido todo, y nadie quiso leerlo.» Gira el cuaderno hacia el Gran Prior. «Leedlo vos.»
+  de: Elianne schlägt auf dem Altar ein von Feuchtigkeit aufgequollenes Notizbuch auf. „Das Jahr 981. Ein Ruf, der nicht einmal in den Registern der Zwerge steht. Der Gerufene, der diese Zeilen schrieb, hatte alles begriffen, und niemand wollte es lesen.“ Sie dreht das Notizbuch zum Großprior. „Lest Ihr es.“
+  ja: エリアンヌが、湿気でふくらんだ手帳を祭壇の上に開く。「981年。ドワーフの記録にさえ載っていない召喚です。これを書いた召喚者は、すべてに気づいていました。なのに、誰も読もうとしなかった」手帳を大修道院長のほうへ向ける。「あなたが、お読みください」
+- fr: "Elianne déplie une page arrachée, couverte de dates. « An 981. Un Appel qui ne figure même pas dans les Registres des nains. Et à côté, un seul mot : “fissure”. » Elle regarde le Grand Prieur. « Combien d'autres nous avez-vous cachés ? »"
+  en: "Elianne unfolds a torn-out page covered in dates. “The year 981. A Calling that does not even appear in the dwarves' Registers. And beside it, a single word: ‘crack’.” She looks at the Grand Prior. “How many others have you hidden from us?”"
+  es: "Elianne despliega una página arrancada, cubierta de fechas. «Año 981. Una Llamada que ni siquiera figura en los Registros de los enanos. Y al lado, una sola palabra: “grieta”.» Mira al Gran Prior. «¿Cuántas más nos habéis ocultado?»"
+  de: "Elianne faltet eine herausgerissene Seite voller Daten auseinander. „Das Jahr 981. Ein Ruf, der nicht einmal in den Registern der Zwerge steht. Und daneben ein einziges Wort: ‚Riss‘.“ Sie sieht den Großprior an. „Wie viele andere habt Ihr uns verschwiegen?“"
+  ja: エリアンヌが、日付で埋まった一枚の切れ端を広げる。「981年。ドワーフの記録にさえ載っていない召喚です。その横に、たった一言。『亀裂』と」大修道院長を見つめる。「ほかにいくつ、私たちに隠しているのですか？」
 - fr: "Elianne, d'une voix que vous ne lui connaissiez pas : « Le peuple comprendrait très bien. C'est pour ça que vous avez peur. »"
   en: "Elianne, in a voice you have never heard from her: “The people would understand very well. That is why you are afraid.”"
   es: "Elianne, con una voz que no le conocíais: «El pueblo lo entendería muy bien. Por eso tiene miedo.»"

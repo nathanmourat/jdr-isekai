@@ -111,7 +111,7 @@ Si une demande est floue ou contradictoire : poser la question plutôt que devin
 - **Phaser chargé à part** (`src/ui/phaser.ts`, `chargerPhaser`) : ne jamais importer `phaser`, `SceneCombat` ou `SceneDonjon` autrement qu'en `import type` dans l'interface, sinon tout revient dans le fichier principal. Le contenu des 6 chapitres reste chargé d'un bloc (le rejeu en a besoin tout de suite).
 - **IA de combat** : un sort nommé que le héros n'a pas est signalé (« Vous n'avez pas « Boule de feu » : je prends « Javelot de flamme ». »).
 - `npm run contenu:verifier` vérifie tout `content/`. **Tous les tests navigateur se lancent avec `npx tsx tests/e2e/<nom>.mjs`** ; un test de combat attend que les étiquettes existent (`__velmarisCombat.etiquettes()`), jamais un délai fixe.
-- Reste une idée du rapport à décider par le groupe : faire réagir Orvan (chapitre 6) et Elianne (chapitre 4) aux drapeaux des quêtes du monde.
+- **Réactions aux quêtes du monde (25/12, web et Roblox, textes à valider par le groupe)** : 11 répliques conditionnelles d'Elianne (chapitre 4) et d'Orvan (chapitre 6), sans effet sur le rejeu ; tableau dans `rapports/quetes-monde.md`, test `tests/reactions-monde.test.ts`. Condition « A et B » sur deux drapeaux : `{ flag: a, ou: [{ flag: b }] }`.
 
 ## Interface plein écran (14/11)
 - **L'écran de jeu fait exactement la taille de la fenêtre, et la page ne défile jamais** (`src/ui/ecrans/Jeu.svelte`). La scène (carte, plan, lieu, dialogue, combat, donjon) est un cadre 16:9 agrandi au maximum (`src/ui/Cadre169.svelte`, bandes sombres) ; les zones cliquables se placent en pourcentages de ce cadre. Tout le reste passe **par-dessus** l'image.

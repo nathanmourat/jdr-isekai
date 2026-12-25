@@ -33,7 +33,7 @@ J'ai aussi regardé les captures une par une.
 | 6 | **Premier chargement lourd** : tout le jeu est dans un seul fichier de 3,5 Mo (1 Mo compressé). Sur un téléphone en 4G, plusieurs secondes d'écran noir. Découper : Phaser à part, contenu des chapitres 2 à 6 chargé plus tard. | Confort sur mobile |
 | 7 | **Carte du monde** : en haut, la bande du nord (Terres Cendrées et Mur) ressemble à du bruit de pixels en 1280 × 800. | Lisibilité |
 | 8 | IA de combat : « boule de feu sur le gobelin » devient « Javelot de flamme » sans le dire. Ajouter « (vous n'avez pas Boule de feu : je prends Javelot de flamme) ». | Le joueur comprend pourquoi |
-| 9 | Les 7 nouvelles quêtes posent des drapeaux (feuille verte d'Orvan, insigne de son écuyer, carnet d'un Appelé…) : en faire réagir Orvan au chapitre 6 et Elianne au chapitre 4. | Choix qui comptent (voir `rapports/quetes-monde.md`) |
+| 9 | Les 7 nouvelles quêtes posent des drapeaux (feuille verte d'Orvan, insigne de son écuyer, carnet d'un Appelé…) : en faire réagir Orvan au chapitre 6 et Elianne au chapitre 4. | Choix qui comptent : **fait le 25/12** (voir `rapports/quetes-monde.md`) |
 
 ## Prompt pour Claude Code
 

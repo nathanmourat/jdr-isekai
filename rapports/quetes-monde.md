@@ -77,4 +77,18 @@
 | `triage-soldats`, `triage-civils`, `triage-regard` | Triage de la Gamelle |
 | `promesse-ecuyer`, `repos-ecuyer` | Adieu à Lucan |
 
-**Idée pour plus tard (pas encore fait) :** une réplique d'Orvan au sommet de la Citadelle, ou d'Elianne au chapitre 4, qui change si ces drapeaux sont posés. Par exemple, Orvan reconnaît l'insigne de Lucan.
+## Réactions d'Elianne et d'Orvan (ajoutées le 25/12, à valider par le groupe)
+
+11 répliques courtes s'ajoutent aux scènes principales quand le groupe a vécu ces quêtes. Elles ne changent ni les choix, ni les combats, ni les récompenses : une partie en cours n'est pas touchée, et un groupe qui n'a pas fait les quêtes voit les scènes comme avant.
+
+| Où | Il faut avoir… | Ce qui se passe |
+|---|---|---|
+| Ch. 4, Salle des Registres | vu la feuille verte (`arbre-orvan-vert`) | Elianne comprend que le Premier Appelé n'est pas mort |
+| Ch. 4, « Ce que la Lumière cache » (Elianne) | montré la lettre à Elianne (`lettre-elianne`) | elle reconnaît que les cultistes disaient vrai |
+| Ch. 4, face au Grand Prieur | le carnet ou la page de Julien (`carnet-appele`, `page-appele`), Elianne recrutée | elle s'en sert contre lui : l'Appel de 981 ne figure même pas dans les Registres |
+| Ch. 6, Orvan | trouvé la lettre (`lettre-du-premier`) | « J'en avais », de la patience |
+| Ch. 6, Orvan | vu la feuille verte | il voudrait la voir tomber |
+| Ch. 6, Orvan | rencontré Lucan (`promesse-ecuyer` ou `repos-ecuyer`) | les paladins lui avaient dit que Lucan l'avait vendu ; deux entrées selon l'adieu choisi |
+| Ch. 6, fin du combat | rencontré Lucan | une réplique si Orvan est épargné, une autre s'il est achevé |
+
+Test : `tests/reactions-monde.test.ts`. Les pensions, le cristal et le triage n'ont pas encore de réaction plus tard dans l'histoire.

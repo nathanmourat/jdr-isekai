@@ -177,12 +177,17 @@ scenes:
         repliques:
           - { dit: "Aurore 1029. Au sommet de la Citadelle, le ciel est si proche qu'on pourrait le toucher. Au centre de la salle, un trône d'obsidienne. Sous le trône, une fente de lumière violette : la première déchirure du Voile." }
           - { qui: orvan, dit: "Sur le trône, un homme se lève. Grand, maigre, une couronne de flammes noires sur la tête. Il a l'air fatigué. Il vous regarde un par un, longuement. « Vous avez mis le temps. »" }
+          - { qui: orvan, dit: "« Sous Lysmont, vous avez trouvé une lettre. “Le Premier attend, et il a de la patience.” » L'ombre d'un sourire. « J'en avais. »", si: { flag: lettre-du-premier } }
           - { qui: orvan, dit: "« Je suis Orvan. Le premier. Ils m'ont arraché à mon monde comme vous, et quand ils n'ont plus eu besoin de moi, ils m'ont jeté de l'autre côté. » Il sourit sans joie. « Chaque Appel depuis m'a rendu plus fort. Chaque Appelé est un peu mon enfant. Vous aussi. »" }
           - { qui: orvan, dit: "Il lève la main gauche : il lui manque deux phalanges. « Saint Aldebrand. C'est le nom qu'ils m'ont donné, après. Un saint sans visage et sans histoire, pour que personne ne se souvienne du mien. » Un rire sec. « Ils vendent même mes os dans vos tavernes. »" }
+          - { qui: orvan, dit: "« J'avais envoyé mes éclaireurs couper vos feuilles, sur l'Arbre des Noms. Et vous, vous avez trouvé la mienne. » Il baisse les yeux. « Toujours verte. Il y a des siècles que je voudrais la voir tomber. »", si: { flag: arbre-orvan-vert } }
           - { qui: orvan, dit: "« Vous avez dit la vérité au peuple. Je l'ai senti, ici. Le Voile a tremblé. » Il penche la tête. « C'est la première fois en six cents ans que quelqu'un fait ça. »", si: { flag: secret-revele } }
           - { qui: orvan, dit: "« Vous avez épargné Cendrebourg. » Il a l'air surpris. Vraiment surpris. « Pourquoi ? »", si: { flag: demons-epargnes } }
           - { qui: orvan, dit: "« Vous avez brûlé Cendrebourg. » Il hoche la tête, lentement. « Vous êtes bien mes enfants. »", si: { flag: demons-extermines } }
           - { qui: orvan, dit: "« Morwenna. » Il regarde Morra. « Tu as trahi. » Morra soutient son regard. « J'ai choisi. » Il réfléchit. « Oui. C'est peut-être la même chose. »", si: { flag: morra-recrutee } }
+          - { dit: "Vous tenez votre promesse. Vous montrez à Orvan l'insigne de bronze fendu. « Lucan ne t'a jamais trahi. Il t'a attendu six siècles, à genoux, dans la Forêt pétrifiée. »", si: { flag: promesse-ecuyer } }
+          - { dit: "Le regard d'Orvan s'arrête sur l'insigne de bronze fendu que vous portez. « Où avez-vous trouvé ça ? » Vous lui parlez d'une statue à genoux dans la Forêt pétrifiée, et du nom de l'écuyer : Lucan.", si: { flag: repos-ecuyer } }
+          - { qui: orvan, dit: "« Lucan. » Il prononce ce nom tout bas, comme un mot d'une langue oubliée. « Les paladins m'ont dit qu'il m'avait vendu. J'ai maudit son nom pendant six cents ans. » Sa voix redevient dure. « Un mensonge de plus. L'Ordre me l'a pris, lui aussi. »", si: { ou: [{ flag: promesse-ecuyer }, { flag: repos-ecuyer }] } }
           - { qui: orvan, dit: "« Maintenant, je vais faire ce que l'Ordre m'a appris : je vais vous utiliser. Vos vies vont déchirer le Voile pour de bon, et les Cendres recouvriront tout. Ce sera juste. » Il lève son épée. « Défendez-vous. »" }
         choix:
           - texte: "« Nous ne sommes pas tes enfants. » Combattre."
@@ -244,10 +249,12 @@ scenes:
       epargne:
         repliques:
           - { qui: orvan, dit: "Orvan ferme les yeux. Pour la première fois depuis six siècles, il pleure. « Merci. » Il a la voix d'un garçon. « Je m'appelais… Je m'appelle Orvan. »" }
+          - { qui: orvan, dit: "Il effleure l'insigne de Lucan, dans votre main, sans le prendre. « Gardez-le. Il chantait faux, vous savez. Du matin au soir. » Il rit, d'un rire maladroit, qui n'a pas servi depuis longtemps. « Que quelqu'un d'autre s'en souvienne. »", si: { ou: [{ flag: promesse-ecuyer }, { flag: repos-ecuyer }] } }
         suite: choix-fin
       mort:
         repliques:
           - { dit: "La lame tombe. Le Souverain des Cendres ne se relève pas. Sur son visage, il n'y a ni colère ni peur. Seulement du repos." }
+          - { dit: "Dans votre main, l'insigne de Lucan devient tiède, un instant. Puis il refroidit. Quelque part, un écuyer a fini d'attendre.", si: { ou: [{ flag: promesse-ecuyer }, { flag: repos-ecuyer }] } }
         suite: choix-fin
       choix-fin:
         repliques:
